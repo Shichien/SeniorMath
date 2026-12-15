@@ -1,3 +1,4 @@
+\newpage
 \section{概率计算}
 
 \subsection{正难则反思想}
@@ -23,7 +24,30 @@
 
 \end{example}
 
+\begin{solution}
+    四条支路只要有一条通，系统就能正常工作．如果直接数，还得考虑同时有两条、三条支路通的情况．反过来，系统不能正常工作，就只有一种要求：四条支路全都不通．
+
+    $A,B$ 串联，两个部件都正常这一条支路才通，所以它不通的概率是 $1-\dfrac12\times\dfrac12=\dfrac34$．$E,F$ 所在支路同理．四条支路用到的部件互不重复，且各部件相互独立，故系统正常工作的概率为
+    \[1-\frac34\times\frac12\times\frac12\times\frac34=\frac{55}{64}.\]
+    故选 A．
+\end{solution}
+
 \subsection{二项分布}
+
+\begin{definition}[二项分布]
+    独立重复做 $n$ 次试验，每次事件 $A$ 发生的概率均为 $p$（$0<p<1$）．记 $X$ 为 $A$ 发生的次数，则称 $X$ 服从二项分布，记作 $X\sim B(n,p)$．
+    \[P(X=k)=\mathrm{C}_n^k p^k(1-p)^{n-k},\qquad k=0,1,\ldots,n.\]
+\end{definition}
+
+举个例子，连续投篮三次，每次投中的概率都是 $p$，且各次投篮相互独立．恰好投中两次，是哪两次呢？
+\[\underbrace{\text{中、中、不中}}_{p^2(1-p)}\qquad
+  \underbrace{\text{中、不中、中}}_{p(1-p)p}\qquad
+  \underbrace{\text{不中、中、中}}_{(1-p)p^2}\]
+这三种情况互斥，概率又相等，加起来就是 $3p^2(1-p)$．公式中的 $\mathrm{C}_n^k$，数的就是从 $n$ 次中挑出哪 $k$ 次发生．
+
+\begin{tips}
+    相互独立，不代表每次的概率都一样．下面两题先把概率相同的几次放在一起，再看剩下的那一次发生还是不发生．
+\end{tips}
 
 \begin{enumerate}
 
@@ -44,6 +68,17 @@
           \end{tasks}
 \end{enumerate}
 
+\newpage
+\begin{solution}
+    第 1 题，按 $C$ 答错、答对分类，分别要求前两题全对、恰好对一道，故
+    \[a^2\times\frac12+2a(1-a)\times\frac12=\frac14,\quad\text{即}\quad (1-a)^2=\frac12.\]
+    要不要把 $a$ 解出来？不必，三道都错的概率正好是 $(1-a)^2\times\dfrac12=\dfrac14$，选 C．
+
+    第 2 题，若第四个路口是红灯，前三个就都不能是红灯；若第四个不是红灯，前三个就要恰好有一个是红灯．故所求概率为
+    \[\left(\frac12\right)^3\times\frac13+3\left(\frac12\right)^3\times\frac23=\frac7{24}.\]
+    故选 A．
+\end{solution}
+
 \begin{example}
     有一种摸奖游戏，在一个口袋中有红球 4 个，黑球 2 个，小球除颜色外没有任何区别．
     规定：摸到红球记 1 分，摸到黑球记 -1 分．抽奖人从中一次摸 1 个球，摸 3 个球为一次抽奖，总分记为 $X$ ，若 $X \geq 0$ ，则获奖．
@@ -52,3 +87,19 @@
         \item 若每次取出后放回，求 $X$ 的分布列和数学期望．
     \end{enumerate}
 \end{example}
+\begin{solution}
+    设三次共摸到 $Y$ 个红球，则黑球有 $3-Y$ 个，故 $X=Y-(3-Y)=2Y-3$．要获奖，至少得摸到两个红球．
+
+    （1）不放回．把六个球分别编号，从中任选三个，有 $\mathrm{C}_6^3$ 种等可能的选法．获奖可以是两红一黑，也可以是三红，故
+    \[P(X\geq 0)=\frac{\mathrm{C}_4^2\mathrm{C}_2^1+\mathrm{C}_4^3}{\mathrm{C}_6^3}=\frac45.\]
+    为什么这里不能直接套二项分布？第一次若摸到红球，第二次摸到红球的概率就变成了 $\dfrac35$；第一次若摸到黑球，这个概率又变成了 $\dfrac45$．
+
+    （2）放回并混匀后再摸，每次摸到红球的概率都是 $\dfrac23$，且各次相互独立，所以 $Y\sim B\left(3,\dfrac23\right)$．注意，题目要的是得分 $X$ 的分布列．例如
+    \[P(X=1)=P(Y=2)=\mathrm{C}_3^2\left(\frac23\right)^2\frac13=\frac49.\]
+    同理可得 $X$ 的分布列：
+    \[\begin{array}{c|cccc}
+        X & -3 & -1 & 1 & 3 \\ \hline
+        P & 1/27 & 2/9 & 4/9 & 8/27
+    \end{array}\]
+    故 $E(X)=-3\times\dfrac1{27}-\dfrac29+\dfrac49+3\times\dfrac8{27}=1$．
+\end{solution}

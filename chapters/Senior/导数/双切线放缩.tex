@@ -1,0 +1,54 @@
+\newpage
+\subsection{双切线放缩}
+
+\begin{example}
+    已知 $x,y>0$，且 $x+2y=4$，求 $\ln x+\ln y$ 的最大值．
+\end{example}
+
+\begin{solution}
+    先用熟悉的办法试一下，$2xy\leq\left(\dfrac{x+2y}{2}\right)^2=4$，当且仅当 $x=2y$，即 $x=2,y=1$ 时取等号．故 $\ln x+\ln y=\ln(xy)\leq\ln2$．
+\end{solution}
+
+如果用切线来做呢？两次套用 $\ln t\leq t-1$，加起来是 $x+y-2$，可题目给的是 $x+2y$．怎么把这个 $2$ 凑出来？
+
+\begin{theorem}[对数函数在任意一点的切线]
+    对任意 $t,b>0$，由 $\ln\dfrac tb\leq\dfrac tb-1$ 得
+    \[\ln t\leq\ln b+\frac{t-b}{b},\]
+    当且仅当 $t=b$ 时取等号．切点的横坐标选为 $b$，切线的斜率就是 $\dfrac1b$．
+\end{theorem}
+\begin{center}
+\begin{tikzpicture}[x=2.2cm,y=1.55cm]
+    \draw[->] (0,0)--(3.55,0) node[right] {$t$};
+    \draw[->] (0,-1.1)--(0,1.86) node[above] {$y$};
+    \draw[teal,very thick,domain=0.35:3.26,samples=100] plot (\x,{ln(\x)}) node[right] {$y=\ln t$};
+    \draw[red,thick] (0,-1)--(2.68,1.68) node[above] {$k=1$};
+    \draw[blue,thick] (0,-0.306853)--(3.4,1.393147) node[above right] {$k=\frac12$};
+    \draw[dashed] (2,0) node[below] {$2$} --(2,0.693147)--(0,0.693147) node[left] {$\ln2$};
+    \fill[red] (1,0) circle (1.8pt) node[below right] {$1$};
+    \fill[blue] (2,0.693147) circle (1.8pt);
+\end{tikzpicture}
+\end{center}
+\begin{solution} （切线法）
+    设两条切线的切点横坐标分别为 $u,v$．为了把一次项凑成 $x+2y$ 的倍数，需要 $\dfrac1v=\dfrac2u$；为了能同时取等号，还要 $u+2v=4$．联立得 $u=2,v=1$．于是
+    \[\ln x\leq\ln2+\frac{x-2}2,\qquad \ln y\leq y-1.\]
+    相加得 $\ln x+\ln y\leq\ln2+\dfrac{x+2y-4}{2}=\ln2$，当且仅当 $x=2,y=1$ 时取等号．
+\end{solution}
+\begin{tips}
+    两条切线的斜率比由条件决定，两个切点又必须能同时取到．这就给了我们两个方程．
+\end{tips}
+\begin{example}[变式]
+    若 $x,y>0$，且 $x+y=6$，求 $\ln x+2\ln y$ 的最大值．
+\end{example}
+\begin{solution}
+    这次 $2$ 跑到对数前面去了．令 $1/u=2/v$，再由 $u+v=6$ 得 $u=2,v=4$．故
+    \[\ln x+2\ln y\leq\ln2+\frac{x-2}2+2\ln4+\frac{y-4}2=\ln32.\]
+    当 $x=2,y=4$ 时取等号，故最大值为 $\ln32$．
+\end{solution}
+
+\begin{example}[两条不同的曲线]
+    证明：对一切 $x>0$，都有 $\mathrm e^x-\ln x\geq (\mathrm e-1)x+1$．
+\end{example}
+\begin{solution}
+    代入 $x=1$，两边都是 $\mathrm e$．于是分别在 $x=1$ 处作切线，由 $\mathrm e^{x-1}\geq 1+(x-1)$ 得 $\mathrm e^x\geq\mathrm e x$，又 $-\ln x\geq1-x$，相加即得．等号当且仅当 $x=1$ 时成立．
+\end{solution}
+\newpage

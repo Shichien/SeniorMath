@@ -2,20 +2,124 @@
 
 \subsection{古典概型}
 
+\begin{example}
+    从 $\dfrac14,\dfrac12,\dfrac34$ 中等可能地取一个数，记为 $x$，放回后再独立地取一次，记为 $y$．求 $x+y<\dfrac32$ 的概率．
+\end{example}
+
+先不急着算．两次取出的数的和只有 $\dfrac12,\dfrac34,1,\dfrac54,\dfrac32$ 这五种可能，只有最后一种不满足要求，答案是不是 $\dfrac45$ 呢？
+
+\begin{solution}
+    我们把第一次取出的数放在横轴上，第二次取出的数放在纵轴上．每取两次，就得到图中的一个点．
+    \begin{center}
+        \begin{tikzpicture}[scale=0.95]
+            \draw[gray!25] (0,0) grid (4,4);
+            \draw[->] (0,0) node[below left] {$O$} -- (4.55,0) node[right] {$x$};
+            \draw[->] (0,0) -- (0,4.35) node[above] {$y$};
+            \foreach \i/\t in {1/\frac14,2/\frac12,3/\frac34,4/1}{
+                \node[below] at (\i,0) {$\t$};
+                \node[left] at (0,\i) {$\t$};
+            }
+            \draw[red!75!black] (2,4) -- (4,2) node[right] {$x+y=\frac32$};
+            \foreach \i in {1,2,3}{\foreach \j in {1,2,3}{\fill[teal] (\i,\j) circle (2.5pt);}}
+            \fill[red!75!black] (3,3) circle (2.5pt);
+            \draw[blue,dashed] (0.7,3.3) -- (3.3,0.7) node[right] {$x+y=1$};
+        \end{tikzpicture}
+    \end{center}
+    看蓝色虚线，和为 $1$ 有 $\left(\dfrac14,\dfrac34\right),\left(\dfrac12,\dfrac12\right),\left(\dfrac34,\dfrac14\right)$ 三种取法，而和为 $\dfrac32$ 只有一种取法．所以这五个和出现的可能性并不相同．
+
+    等可能的是图中的 $9$ 个点，去掉右上角的红点即可．故 $P\left(x+y<\dfrac32\right)=1-\dfrac19=\dfrac89$．
+\end{solution}
+
+\begin{definition}[古典概型]
+    如果一次试验的基本事件只有有限个，并且每个基本事件发生的可能性相同，则称这种概率模型为古典概型．设基本事件共有 $n$ 个，事件 $A$ 包含其中的 $m$ 个，则
+    \[P(A)=\frac{m}{n}.\]
+\end{definition}
+
+\begin{tips}
+    列举的时候，先问自己一句：我数出来的这几种情况，真的等可能吗？
+\end{tips}
+
+\begin{example}[变式]
+    把上题中的“放回”改为“不放回”，求 $x+y=1$ 的概率．
+\end{example}
+\begin{solution}
+    不放回，第二次就不能再取第一次取过的数．把图中 $x=y$ 的三个点去掉，蓝色虚线上还剩两个点，故所求概率为 $\dfrac{2}{9-3}=\dfrac13$．
+\end{solution}
+
+\begin{example}[再想一想]
+    仍从这三个数中有放回地独立等可能取两次．若不区分先后顺序，共有六种搭配，其中两数不同的有三种．能否据此说两数不同的概率是 $\dfrac36$？
+\end{example}
+\begin{solution}
+    不能．比如 $\dfrac14$ 和 $\dfrac12$ 可以交换顺序，两个 $\dfrac14$ 却只能对应一个点．与其把九个点合并，还不如反过来数：两数相同的点恰好在直线 $y=x$ 上，共有三个，故两数不同的概率为 $1-\dfrac39=\dfrac23$．
+\end{solution}
+
+\newpage
 \subsection{几何概型}
 
+还是求 $x+y<\dfrac32$ 的概率．如果不再限于刚才那三个数，而是在 $(0,1)$ 内任意取数，上图中的九个点就变成了整个单位正方形的内部．这时怎么数呢？
+
+\begin{definition}[几何概型]
+    在一个长度、面积或体积有限且大于零的区域 $\Omega$ 内均匀随机取一点，若事件 $A$ 对应的区域为 $D$，则
+    \[P(A)=\frac{D\text{ 的几何度量}}{\Omega\text{ 的几何度量}}.\]
+    这里的几何度量，在线段上指长度，在平面图形中指面积，在空间几何体中指体积．
+\end{definition}
+
+\begin{example}
+    在区间 $(0,1)$ 内独立、均匀地随机取两个数 $x,y$，则两数之和小于 $\dfrac32$ 的概率为（\quad）
+    \begin{tasks}(4)
+        \task $\dfrac18$ \task $\dfrac38$ \task $\dfrac58$ \task $\dfrac78$
+    \end{tasks}
+\end{example}
+\begin{solution}
+    \begin{minipage}[c]{0.59\linewidth}
+        令 $x=1$，得 $y=\dfrac12$；令 $y=1$，得 $x=\dfrac12$．连接这两点就画出了直线 $x+y=\dfrac32$ 在正方形内的部分．
+
+        要求的是直线下方五边形的面积，直接算不太方便，反过来看，右上角不就是一个等腰直角三角形吗？
+        \[P\left(x+y<\frac32\right)=1-\frac12\times\frac12\times\frac12=\frac78.\]
+        故选 D．
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.37\linewidth}
+        \centering
+        \begin{tikzpicture}[scale=3.15]
+            \fill[teal!14] (0,0) rectangle (1,1);
+            \fill[red!18] (0.5,1) -- (1,1) -- (1,0.5) -- cycle;
+            \draw[->] (0,0) node[below left] {$O$} -- (1.2,0) node[right] {$x$};
+            \draw[->] (0,0) -- (0,1.18) node[above] {$y$};
+            \draw (0,1) node[left] {$1$} -- (1,1) -- (1,0) node[below] {$1$};
+            \draw[dashed,gray] (0,0.5) node[left] {$\frac12$} -- (1,0.5) (0.5,0) node[below] {$\frac12$} -- (0.5,1);
+            \draw[red!75!black,thick] (0.5,1) -- (1,0.5);
+            \node at (0.29,0.28) {$x+y<\frac32$};
+        \end{tikzpicture}
+    \end{minipage}
+\end{solution}
+
+\begin{tips}
+    把“小于”改为“小于或等于”，前面放回取数的题要多算一个红点，概率由 $\dfrac89$ 变为 $1$．这道题多算的是一条线段，它的面积为 $0$，概率仍为 $\dfrac78$．
+\end{tips}
+
 \begin{enumerate}
-    \item 在等边 $\triangle A B C$ 中，$D$、$E$、$F$ 分别是 $A B$、$B C$、$C A$ 的中点．若在 $\triangle A B C$ 内随机取一点，则此点取自黑色部分的概率为 \underline{\hspace{2cm}}
-
-    \item $\triangle A B C$ 是一个小型花园，阴影部分为一个圆形水池，且与 $\triangle A B C$ 的三边相切，知 $A B=10 \mathrm{~m}, A C=8 \mathrm{~m}, B C=6 \mathrm{~m}$ ．若从天空飘落下一片树叶恰好落入花园里，则落入水池的概率为 \underline{\hspace{2cm}} 。（ $\pi$ 取 3）
-
-    \item 在区间 $(0,1)$ 随机取两个数，则两数之和小于 $\frac{3}{2}$ 的概率为
-          \begin{tasks}(4)
-              \task $\frac{1}{8}$
-              \task $\frac{3}{8}$
-              \task $\frac{5}{8}$
-              \task $\frac{7}{8}$
-          \end{tasks}
+    \item 如图（1），在等边 $\triangle ABC$ 中，$D,E,F$ 分别是 $AB,BC,CA$ 的中点．在 $\triangle ABC$ 内均匀随机取一点，此点落在阴影部分的概率为 \underline{\hspace{2cm}}．
+    \item 如图（2），$\triangle ABC$ 是一个小型花园，阴影部分为与三边相切的圆形水池，$AB=10\,\mathrm{m}, AC=8\,\mathrm{m}, BC=6\,\mathrm{m}$．若一片树叶在花园内的落点均匀分布，则落入水池的概率为 \underline{\hspace{2cm}}．（$\pi$ 取 $3$）
 \end{enumerate}
+\begin{center}
+    \begin{tikzpicture}[scale=0.75]
+        \fill[teal!35] (1,1.732) -- (2,0) -- (3,1.732) -- cycle;
+        \draw (2,3.464) node[above] {$A$} -- (0,0) node[below] {$B$} -- (4,0) node[below] {$C$} -- cycle;
+        \draw (1,1.732) node[left] {$D$} -- (2,0) node[below] {$E$} -- (3,1.732) node[right] {$F$} -- cycle;
+        \node at (2,-0.95) {（1）};
+        \begin{scope}[xshift=8cm,scale=0.55]
+            \draw (8,0) node[below] {$A$} -- (0,6) node[above] {$B$} -- (0,0) node[below] {$C$} -- cycle;
+            \draw[fill=teal!35] (2,2) circle (2);
+            \draw (0,0.45) -- (0.45,0.45) -- (0.45,0);
+        \end{scope}
+        \node at (10.2,-0.95) {（2）};
+    \end{tikzpicture}
+\end{center}
 
+\begin{solution}
+    第 1 题，连接三边中点，原三角形恰好分成四个全等的小三角形，阴影占其中一个，故所求概率为 $\dfrac14$．
 
+    第 2 题，水池的半径从哪里来？把圆心与三个顶点分别连接，得到的三个小三角形以原三角形的三边为底，高恰好都是半径 $r$．由面积相等得
+    \[\frac12(6+8+10)r=\frac12\times6\times8,\quad r=2.\]
+    所以落入水池的概率为 $\dfrac{\pi\times 2^2}{24}=\dfrac{\pi}{6}$，按题意取 $\pi=3$，得 $\dfrac12$．
+\end{solution}

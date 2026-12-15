@@ -1,0 +1,45 @@
+\newpage
+\section{借助导数研究函数单调性与极值}
+\subsection{导数的应用}
+\begin{example}
+    已知 $f(x)=x^3-3x$．求 $f(x)$ 的极值及其在 $[-2,3]$ 上的最值．若方程 $f(x)=a$ 有三个不同的实根，求 $a$ 的取值范围．
+\end{example}
+\begin{solution}
+    令 $f'(x)=3(x+1)(x-1)=0$，解得 $x=\pm1$．用这两个数把数轴分成三段，列表如下：
+    \begin{center}
+    \begin{tabular}{c|ccccc}
+    $x$ & $(-\infty,-1)$ & $-1$ & $(-1,1)$ & $1$ & $(1,+\infty)$ \\ \hline
+    $f'(x)$ & $+$ & $0$ & $-$ & $0$ & $+$ \\ \hline
+    $f(x)$ & $\nearrow$ & $2$ & $\searrow$ & $-2$ & $\nearrow$
+    \end{tabular}
+    \end{center}
+    在 $x=-1$ 处，导数由正变负，故极大值为 $2$；在 $x=1$ 处，导数由负变正，故极小值为 $-2$．
+
+    求闭区间上的最值还要看两头．$f(-2)=-2$，$f(3)=18$，所以最大值为 $18$，最小值为 $-2$，且最小值在 $x=-2$ 和 $x=1$ 两处取到．
+    \begin{center}
+    \begin{tikzpicture}[x=1.8cm,y=.78cm]
+        \draw[->] (-2.5,0)--(2.5,0) node[right] {$x$};
+        \draw[->] (0,-3.4)--(0,3.5) node[above] {$y$};
+        \draw[teal,very thick,domain=-2.12:2.12,samples=120] plot (\x,{\x^3-3*\x});
+        \draw[dashed,gray] (-2.3,2)--(2.3,2) (-2.3,-2)--(2.3,-2);
+        \draw[red,thick] (-2.3,0.8)--(2.3,0.8) node[right] {$y=a$};
+        \foreach \x in {-1.57904,-0.27349,1.85252} {\fill[red] (\x,.8) circle (1.8pt);}
+        \fill (-1,2) circle (1.5pt) node[above] {$(-1,2)$};
+        \fill (1,-2) circle (1.5pt) node[below] {$(1,-2)$};
+    \end{tikzpicture}
+    \end{center}
+    最后一问，把直线 $y=a$ 上下平移．要使它与曲线有三个交点，必须在三段上各交一次，故 $-2<a<2$．当 $a=2$ 或 $a=-2$ 时，有两个交点并在了一起，只剩两个不同的实根．
+\end{solution}
+\begin{tips}
+    取 $a=2$ 验算一下，$x^3-3x-2=(x+1)^2(x-2)$．虽然因式 $x+1$ 出现了两次，$-1$ 只能算一个不同的根．
+\end{tips}
+\begin{example}[变式]
+    若把最后一问的定义域限制在 $[-1,2]$，还有可能出现三个不同的实根吗？
+\end{example}
+\begin{solution}
+    没有．只剩 $[-1,1]$ 和 $[1,2]$ 两段，每段上至多一个根．当 $-2<a\leq 2$ 时恰有两个不同的根，$a=-2$ 时两段共用一个根 $x=1$．
+\end{solution}
+\begin{tips}
+    只解出 $f'(x)=0$ 能确定极值点吗？试看 $y=x^3$，在 $x=0$ 两侧导数都为正，曲线一直在上升．
+\end{tips}
+\newpage

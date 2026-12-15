@@ -1,0 +1,52 @@
+\newpage
+\subsection{飘带不等式}
+
+\begin{example}
+    不用计算器，比较 $\ln2$ 与 $\dfrac23,\dfrac34$ 的大小．
+\end{example}
+
+用 $\ln x\leq x-1$，分别代入 $2$ 和 $\dfrac12$，只能得到 $\dfrac12<\ln2<1$．想再夹紧一点，不妨把 $2$ 换成 $x$，看一看下面这三条曲线．
+\begin{center}
+\begin{tikzpicture}[x=1.95cm,y=1.25cm]
+    \draw[->] (0,0)--(3.75,0) node[right] {$x$};
+    \draw[->] (0,-1.8)--(0,1.95) node[above] {$y$};
+    \draw[blue,thick,domain=0.28:3.5,samples=120] plot (\x,{2*(\x-1)/(\x+1)}) node[below right] {$\frac{2(x-1)}{x+1}$};
+    \draw[red,thick,domain=0.28:3.5,samples=120] plot (\x,{(\x-1/\x)/2}) node[above right] {$\frac12(x-\frac1x)$};
+    \draw[teal,very thick,domain=0.28:3.5,samples=120] plot (\x,{ln(\x)}) node[right] {$\ln x$};
+    \fill (1,0) circle (1.5pt) node[below right] {$1$};
+\end{tikzpicture}
+\end{center}
+\begin{theorem}[飘带不等式]
+    当 $x>1$ 时，$\displaystyle\frac{2(x-1)}{x+1}<\ln x<\frac12\left(x-\frac1x\right)$．当 $0<x<1$ 时，两个不等号同时反向；当 $x=1$ 时三式相等．
+\end{theorem}
+\begin{proof}
+    分别用中间的减去左边的、右边的减去中间的，记
+    \[F(x)=\ln x-\frac{2(x-1)}{x+1},\qquad G(x)=\frac12\left(x-\frac1x\right)-\ln x.\]
+    通分后正好都出现了完全平方：
+    \[F'(x)=\frac1x-\frac4{(x+1)^2}=\frac{(x-1)^2}{x(x+1)^2},\qquad
+      G'(x)=\frac12+\frac1{2x^2}-\frac1x=\frac{(x-1)^2}{2x^2}.\]
+    两个函数在 $(0,+\infty)$ 上都严格递增，且 $F(1)=G(1)=0$，分别与 $0$ 比较即得．
+\end{proof}
+\begin{solution}
+    现在令 $x=2$，所求的两个数就出来了：$\dfrac23<\ln2<\dfrac34$．
+\end{solution}
+\begin{example}[变式]
+    已知 $a>b>0$，证明：$\dfrac{2ab}{a+b}<\dfrac{a-b}{\ln a-\ln b}<\dfrac{a+b}{2}$．
+\end{example}
+\begin{solution}
+    看到 $\ln a-\ln b$，自然想到令 $x=\dfrac ab>1$，于是
+    \[\frac{2(a-b)}{a+b}<\ln a-\ln b<\frac{(a-b)(a+b)}{2ab}.\]
+    三式同除以正数 $a-b$，再取倒数即得．
+\end{solution}
+\begin{tips}
+    忘记不等号方向时，先看 $x$ 在 $1$ 的哪一边．若 $x<1$，也可以对 $1/x$ 用结论，再利用 $\ln(1/x)=-\ln x$．
+\end{tips}
+
+\begin{example}[这两个分式是怎么想到的]
+    设 $x>1$，令 $t=\dfrac{x-1}{x+1}$．把飘带不等式改写成关于 $t$ 的不等式．
+\end{example}
+\begin{solution}
+    由 $0<t<1$，$x=\dfrac{1+t}{1-t}$，代入得
+    \[ 2t<\ln(1+t)-\ln(1-t)<\frac{2t}{1-t^2}. \]
+    现在看中间这项，记它为 $h(t)$，则 $h(0)=0$，$h'(t)=\dfrac{2}{1-t^2}$．在 $[0,t]$ 上导数递增，故割线斜率 $\dfrac{h(t)-h(0)}{t}$ 介于两端的切线斜率 $2$ 和 $\dfrac{2}{1-t^2}$ 之间．这也解释了两个界为什么长这样．
+\end{solution}

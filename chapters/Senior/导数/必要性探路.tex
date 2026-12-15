@@ -1,0 +1,45 @@
+\newpage
+\subsection{必要性探路}
+
+\begin{example}
+    若对任意 $x>0$，都有 $\ln x\leq a(x-1)$，求实数 $a$ 的取值范围．
+\end{example}
+
+看到恒成立问题，先代个特殊值试试看．令 $x=1$，得到 $0\leq 0$，好像什么都没算出来．但是对任意的 $a$，两边在这里都取等号，这个信息能不能用？
+
+\begin{solution}
+    令 $F(x)=a(x-1)-\ln x$．若原不等式恒成立，则 $F(x)\geq F(1)=0$．由于 $1$ 是定义域的内点，且 $F$ 在此处可导，故
+    \[ F'(1)=a-1=0,\quad a=1. \]
+    反过来检验，当 $a=1$ 时，$F'(x)=\dfrac{x-1}{x}$，于是 $F$ 在 $(0,1)$ 上递减，在 $(1,+\infty)$ 上递增，故 $F(x)\geq F(1)=0$．综上，$a=1$．
+\end{solution}
+
+\begin{center}
+\begin{tikzpicture}[x=2.35cm,y=1.45cm]
+    \draw[->] (0,0)--(3.35,0) node[right] {$x$};
+    \draw[->] (0,-1.32)--(0,1.78) node[above] {$y$};
+    \draw[teal,very thick,domain=0.28:3.05,samples=100] plot (\x,{ln(\x)}) node[right] {$y=\ln x$};
+    \draw[red,thick] (0,-1)--(2.6,1.6) node[above] {$a=1$};
+    \draw[blue,dashed] (0,-0.5)--(3.04,1.02) node[below right] {$a=\frac12$};
+    \draw[orange!90!black,dashed] (0.38,-1.24)--(1.76,1.52) node[above] {$a=2$};
+    \fill (1,0) circle (1.6pt) node[below right] {$(1,0)$};
+\end{tikzpicture}
+\end{center}
+看图，所有直线都绕着 $(1,0)$ 转．斜率调大一点，左边就压到了曲线下面；斜率调小一点，右边又不行了．如果题目只管右边呢？
+
+\begin{example}[端点效应]
+    若对任意 $x\geq1$，都有 $\ln x\leq a(x-1)$，求 $a$ 的取值范围．
+\end{example}
+\begin{solution}
+    这时 $1$ 是左端点．当 $h>0$ 时，$\dfrac{F(1+h)-F(1)}h\geq0$，令 $h\to0^+$，得 $a-1\geq0$．
+
+    反过来，当 $a\geq1$ 时，$a(x-1)\geq x-1\geq\ln x$，故 $a\in[1,+\infty)$．
+\end{solution}
+\begin{tips}
+    换成 $0<x\leq1$，同理得 $a\leq1$．注意 $x-1<0$ 时，除以它要改变不等号方向．
+\end{tips}
+\begin{example}[只验证导数够不够]
+    是否存在实数 $a$，使 $\mathrm e^x\leq 1+ax$ 对一切实数 $x$ 成立？
+\end{example}
+\begin{solution}
+    两边在 $x=0$ 处相等，若恒成立，必有 $a=1$．代入 $x=1$ 却得到 $\mathrm e\leq2$，矛盾，故不存在．可见探路找出的参数还得放回原题检验．
+\end{solution}

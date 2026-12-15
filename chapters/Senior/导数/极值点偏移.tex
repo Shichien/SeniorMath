@@ -1,0 +1,46 @@
+\newpage
+\subsection{极值点偏移}
+
+\begin{example}
+    已知 $f(x)=x-\ln x$，直线 $y=a\ (a>1)$ 与曲线 $y=f(x)$ 交于 $A,B$ 两点，横坐标分别为 $x_1,x_2\ (x_1<x_2)$．证明：$x_1+x_2>2$．
+\end{example}
+\begin{solution}
+    $f'(x)=\dfrac{x-1}{x}$，故 $f(x)$ 在 $(0,1)$ 上单调递减，在 $(1,+\infty)$ 上单调递增，且 $f(1)=1$．于是 $0<x_1<1<x_2$．
+
+    把要证的式子挪一下，$x_2-1>1-x_1$．原来题目问的是：从最低点往两边走，走到同一高度，哪一边的水平距离更长？
+    \begin{center}
+    \begin{tikzpicture}[x=3.1cm,y=2.15cm]
+        \draw[->] (0,0)--(2.65,0) node[right] {$x$};
+        \draw[->] (0,0) node[below left] {$O$}--(0,2.32) node[above] {$y$};
+        \draw[teal,very thick,domain=0.13:2.56,samples=130] plot (\x,{\x-ln(\x)});
+        \draw[blue] (0,1.50397) node[left] {$a$}--(2.52,1.50397);
+        \draw[gray,dashed] (1,0) node[below,black] {$1$}--(1,2.08);
+        \foreach \u/\t in {0.3/x_1,2.36457/x_2}{\draw[dashed] (\u,0) node[below] {$\t$}--(\u,1.50397);}
+        \draw[red,dashed] (1.7,0) node[below] {$2-x_1$}--(1.7,1.50397);
+        \fill (0.3,1.50397) circle (1.5pt) node[above right] {$A$};
+        \fill (2.36457,1.50397) circle (1.5pt) node[above left] {$B$};
+        \fill[red] (1.7,1.16937) circle (1.6pt) node[below right] {$C$};
+        \draw[<->,orange!80!black] (0.3,0.58)--node[above] {$t$}(1,0.58);
+        \draw[<->,orange!80!black] (1,0.58)--node[above] {$t$}(1.7,0.58);
+    \end{tikzpicture}
+    \end{center}
+    两边走多远不好比，那就先让它们走得一样远，比较谁高．令 $0\leq t<1$，作差得
+    \[g(t)=f(1-t)-f(1+t)=\ln\frac{1+t}{1-t}-2t,\qquad
+      g'(t)=\frac{2t^2}{1-t^2}>0\quad(0<t<1).\]
+    又 $g(0)=0$，所以当 $0<t<1$ 时，$f(1-t)>f(1+t)$．取 $t=1-x_1$，右边走到了图中的 $C$ 点，于是
+    \[ f(2-x_1)<f(x_1)=f(x_2). \]
+    $2-x_1$ 和 $x_2$ 都在增区间 $(1,+\infty)$ 内，所以 $2-x_1<x_2$，即 $x_1+x_2>2$．
+\end{solution}
+
+\begin{tips}
+    $A$ 关于直线 $x=1$ 的对称点和 $C$ 的横坐标相同，纵坐标却不同．正是这段高度差，告诉我们还要往右走．
+\end{tips}
+
+\begin{example}[变式]
+    仍用上题中的 $x_1,x_2$．若把和换成积，$x_1x_2$ 与 $1$ 谁大？
+\end{example}
+\begin{solution}
+    和与 $2$ 比，想到 $2-x_1$；积与 $1$ 比，就想到 $\dfrac1{x_1}$．令 $u=1/x_1>1$，由前面的飘带不等式，
+    \[f(u)-f(1/u)=u-\frac1u-2\ln u>0.\]
+    故 $f(u)>f(x_1)=f(x_2)$．两点仍在同一增区间内，所以 $u>x_2$，即 $x_1x_2<1$．
+\end{solution}
