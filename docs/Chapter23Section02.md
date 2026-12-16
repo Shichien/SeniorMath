@@ -23,7 +23,7 @@
 `````{admonition} 例题 1
 :class: note
 
-点 $O$ 是平行四边形 $A B C D$ 的两条对角线的交点，则 $\overrightarrow{A O}+\overrightarrow{O C}+\overrightarrow{C B}$ 等于 （ ）
+点 $O$ 是平行四边形 $A B C D$ 的两条对角线的交点，则 $\overrightarrow{A O}+\overrightarrow{O C}+\overrightarrow{C B}$ 等于 $\bigl(\qquad\bigr)$
 
 **A.** $\overrightarrow{A B}$
 
@@ -31,14 +31,14 @@
 
 **C.** $\overrightarrow{C D}$
 
-**D.** 0
+**D.** $0$
 
 `````
 
 `````{admonition} 例题 2
 :class: note
 
-如图，在正六边形 $A B C D E F$ 中， $\overrightarrow{B A}+\overrightarrow{C D}+\overrightarrow{F B}$ 等于 （ ）
+如图，在正六边形 $A B C D E F$ 中， $\overrightarrow{B A}+\overrightarrow{C D}+\overrightarrow{F B}$ 等于 $\bigl(\qquad\bigr)$
 
 **A.** $\overrightarrow{0}$
 
@@ -65,15 +65,15 @@
 
 1. $\overrightarrow{A B}+\overrightarrow{C A}+\overrightarrow{B D}+\overrightarrow{D C}$.
 
-其中结果为 $\overrightarrow{0}$ 的个数是（ ）
+其中结果为 $\overrightarrow{0}$ 的个数是$\bigl(\qquad\bigr)$
 
-**A.** 1
+**A.** $1$
 
-**B.** 2
+**B.** $2$
 
-**C.** 3
+**C.** $3$
 
-**D.** 4
+**D.** $4$
 
 `````
 
@@ -123,7 +123,7 @@
 `````{admonition} 例题 6
 :class: note
 
-已知 $\overrightarrow{a}$、$\overrightarrow{b}$ 是不平行的向量，若 $\overrightarrow{A B}=\overrightarrow{a}+2 \overrightarrow{b}, \overrightarrow{B C}=-4 \overrightarrow{a}-\overrightarrow{b}, \overrightarrow{C D}=-5 \overrightarrow{a}-3 \overrightarrow{b}$ ，则下列关系中正确的是 （ ）
+已知 $\overrightarrow{a}$、$\overrightarrow{b}$ 是不平行的向量，若 $\overrightarrow{A B}=\overrightarrow{a}+2 \overrightarrow{b}, \overrightarrow{B C}=-4 \overrightarrow{a}-\overrightarrow{b}, \overrightarrow{C D}=-5 \overrightarrow{a}-3 \overrightarrow{b}$ ，则下列关系中正确的是 $\bigl(\qquad\bigr)$
 
 **A.** $\overrightarrow{A D}=\overrightarrow{C B}$
 
@@ -141,7 +141,11 @@
 :class: important
 
 减法可以转化为加法：
-$\overrightarrow{a}-\overrightarrow{b} = \overrightarrow{a}+(-\overrightarrow{b})$
+
+$$
+\overrightarrow{a}-\overrightarrow{b} = \overrightarrow{a}+(-\overrightarrow{b})
+$$
+
 ，当然也可以采用三角形定则，移项即可得到：
 
 $$
@@ -188,7 +192,7 @@ $$
 `````{admonition} 例题 7
 :class: note
 
-已知 $|\overrightarrow{a}|=|\overrightarrow{b}|=1$ ，且 $\overrightarrow{a}$ 与 $\overrightarrow{b}$ 的夹角为 $\frac{\pi}{3}$ ，则 $\overrightarrow{b}$ 与 $\overrightarrow{a}+\overrightarrow{b}$ 的夹角为 （ ）
+已知 $|\overrightarrow{a}|=|\overrightarrow{b}|=1$ ，且 $\overrightarrow{a}$ 与 $\overrightarrow{b}$ 的夹角为 $\frac{\pi}{3}$ ，则 $\overrightarrow{b}$ 与 $\overrightarrow{a}+\overrightarrow{b}$ 的夹角为 $\bigl(\qquad\bigr)$
 
 **A.** $\frac{\pi}{12}$
 
@@ -203,7 +207,7 @@ $$
 `````{admonition} 例题 8
 :class: note
 
-已知两个单位向量 $\overrightarrow{a}, \overrightarrow{b}$ 满足 $|\overrightarrow{a}+3 \overrightarrow{b}|=3$ ，则 $\overrightarrow{a}, \overrightarrow{b}$ 夹角的余弦值为 （ ）
+已知两个单位向量 $\overrightarrow{a}, \overrightarrow{b}$ 满足 $|\overrightarrow{a}+3 \overrightarrow{b}|=3$ ，则 $\overrightarrow{a}, \overrightarrow{b}$ 夹角的余弦值为 $\bigl(\qquad\bigr)$
 
 **A.** $-\frac{1}{6}$
 
@@ -218,7 +222,7 @@ $$
 `````{admonition} 例题 9
 :class: note
 
-已知向量 $\overrightarrow{a}$ ，$\overrightarrow{b}$ 满足 $|\overrightarrow{a}+\overrightarrow{b}|=2|\overrightarrow{a}-\overrightarrow{b}|$ ，则 $\sin \langle\overrightarrow{a}, \overrightarrow{b}\rangle$ 的最大值为 （ ）
+已知向量 $\overrightarrow{a}$ ，$\overrightarrow{b}$ 满足 $|\overrightarrow{a}+\overrightarrow{b}|=2|\overrightarrow{a}-\overrightarrow{b}|$ ，则 $\sin \langle\overrightarrow{a}, \overrightarrow{b}\rangle$ 的最大值为 $\bigl(\qquad\bigr)$
 
 **A.** $\frac{\sqrt{3}}{3}$
 

@@ -117,7 +117,7 @@ $$
 `````{admonition} 例题 9
 :class: note
 
-已知函数 $y=\log _a(x-15)+4(a>0, a \neq 1)$ 过定点 $P$ ，幂函数的图象经过点 $P$ ，则该幂函数的大致图象是（$\quad$）
+已知函数 $y=\log _a(x-15)+4(a>0, a \neq 1)$ 过定点 $P$ ，幂函数的图象经过点 $P$ ，则该幂函数的大致图象是$\bigl(\qquad\bigr)$
 
 `````
 
@@ -137,9 +137,9 @@ $$
 
 已知函数 $f(x)=\ln \frac{1}{\mathrm{e}^2\left(\sqrt{1+4 x^2}-2 x\right)}$ ，则：
 
-- 函数 $f(x)$ 的单调递增区间为 ＿＿＿＿ ；
+- 函数 $f(x)$ 的单调递增区间为 $\underline{\qquad\qquad}$ ；
 
-- 若 $f(a+2)+f(5 a+2)+4>0$ ，则实数 $a$ 的取值范围为 ＿＿＿＿.
+- 若 $f(a+2)+f(5 a+2)+4>0$ ，则实数 $a$ 的取值范围为 $\underline{\qquad\qquad}$.
 
 `````
 
@@ -148,9 +148,9 @@ $$
 
 已知函数 $f(x)=\ln \left(\sqrt{1+x^2}-x\right)+3$ ，并且 $f(m)=2$ ，那么：
 
-- $f(-m)$ 的值为 ＿＿＿＿；
+- $f(-m)$ 的值为 $\underline{\qquad\qquad}$；
 
-- 不等式 $f(x)+f(x-2)<6$ 的解集是 ＿＿＿＿.
+- 不等式 $f(x)+f(x-2)<6$ 的解集是 $\underline{\qquad\qquad}$.
 
 `````
 
@@ -159,9 +159,9 @@ $$
 
 已知 $f(x)=\ln \left(\sqrt{x^2+1}+x\right)+\frac{2^x-1}{2^x+1}$
 
-- 若 $f(a)=2$ ，则$f(-a)=$ ＿＿＿＿；
+- 若 $f(a)=2$ ，则$f(-a)=$ $\underline{\qquad\qquad}$；
 
-- 若 $f\left(\log _{\frac{1}{3}} x^2-1\right) \geq 0$ ，则实数 $x$ 的取值范围是 ＿＿＿＿.
+- 若 $f\left(\log _{\frac{1}{3}} x^2-1\right) \geq 0$ ，则实数 $x$ 的取值范围是 $\underline{\qquad\qquad}$.
 
 `````
 

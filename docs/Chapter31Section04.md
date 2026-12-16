@@ -52,11 +52,11 @@ $$
 
 **A.** $2 \sqrt{2}$
 
-**B.** 4
+**B.** $4$
 
 **C.** $3+2 \sqrt{2}$
 
-**D.** 6
+**D.** $6$
 
 `````
 
@@ -76,13 +76,17 @@ $$
 `````{admonition} 证明
 :class: tip dropdown
 
-$\overrightarrow{OA} \cdot \overrightarrow{OB} = x_1 x_2 + y_1 y_2 = -\frac34p^2$
+$$
+\overrightarrow{OA} \cdot \overrightarrow{OB} = x_1 x_2 + y_1 y_2 = -\frac34p^2
+$$
 
 `````
 
 `````{admonition} 证明
 :class: tip dropdown
 
-$k_{OA} \times k_{OB} = \frac{y_1}{x_1} \times \frac{y_2}{x_2} = \frac{y_1 y_2}{x_1 x_2} = \frac{-p^2}{\frac{p^2}{4}} = -4$
+$$
+k_{OA} \times k_{OB} = \frac{y_1}{x_1} \times \frac{y_2}{x_2} = \frac{y_1 y_2}{x_1 x_2} = \frac{-p^2}{\frac{p^2}{4}} = -4
+$$
 
 `````

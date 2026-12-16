@@ -12,14 +12,14 @@
 `````{admonition} 例题 88
 :class: note
 
-已知数列 $\left\{a_n\right\}$ 满足 $a_1=1, a_{n+1}=a_n+3 n$ ，则 $a_4=$ $\qquad$ ，数列的通项公式 $a_n=$ $\qquad$ ．
+已知数列 $\left\{a_n\right\}$ 满足 $a_1=1, a_{n+1}=a_n+3 n$ ，则 $a_4=$ $\underline{\qquad\qquad}$ ，数列的通项公式 $a_n=$ $\underline{\qquad\qquad}$ ．
 
 `````
 
 `````{admonition} 例题 89
 :class: note
 
-已知数列 $\left\{a_n\right\}$ 满足 $a_1=1, a_{n+1}=a_n+2 n-1$ ，设 $b_n=\frac{2 a_n+4 n-4}{n}$ ，则数列 $\left\{b_n\right\}$ 的前 $n$ 项和为 （ ）
+已知数列 $\left\{a_n\right\}$ 满足 $a_1=1, a_{n+1}=a_n+2 n-1$ ，设 $b_n=\frac{2 a_n+4 n-4}{n}$ ，则数列 $\left\{b_n\right\}$ 的前 $n$ 项和为 $\bigl(\qquad\bigr)$
 
 **A.** $n^2-\frac{n}{2}$
 
@@ -34,13 +34,13 @@
 `````{admonition} 例题 90
 :class: note
 
-已知数列 $\left\{a_n\right\}$ 满足：$a_1=1, a_2=2, S_{n+1}+S_{n-1}=2 S_n+\log _2\left(1+\frac{1}{n}\right)\left(n \geq 2, n \in \mathbf{N}^*\right)$ ，则 $a_8$= （ ）
+已知数列 $\left\{a_n\right\}$ 满足：$a_1=1, a_2=2, S_{n+1}+S_{n-1}=2 S_n+\log _2\left(1+\frac{1}{n}\right)\left(n \geq 2, n \in \mathbf{N}^*\right)$ ，则 $a_8=$ $\bigl(\qquad\bigr)$
 
 **A.** $2 \sqrt{2}$
 
-**B.** 3
+**B.** $3$
 
-**C.** 4
+**C.** $4$
 
 **D.** $4 \sqrt{2}$
 
@@ -58,7 +58,7 @@
 `````{admonition} 例题 91
 :class: note
 
-在数列 $\left\{a_n\right\}$ 中，首项 $a_1=1, ~ n>1$ 时，$(n-1) a_n=(n+1) a_{n-1}$ ，则数列 $\left\{\frac{1}{a_n}\right\}$ 的前 100 项和为 $\quad$．
+在数列 $\left\{a_n\right\}$ 中，首项 $a_1=1, ~ n>1$ 时，$(n-1) a_n=(n+1) a_{n-1}$ ，则数列 $\left\{\frac{1}{a_n}\right\}$ 的前 100 项和为 $\underline{\qquad\qquad}$．
 
 `````
 
@@ -146,11 +146,11 @@
 `````{admonition} 例题 98
 :class: note
 
-已知数列 $\left\{a_n\right\}$ 满足 $a_1=1, a_n-a_{n+1}=a_n a_{n+1}\left(n \in \mathbf{N}^*\right)$ 则 $a_{2024}=$（ ）
+已知数列 $\left\{a_n\right\}$ 满足 $a_1=1, a_n-a_{n+1}=a_n a_{n+1}\left(n \in \mathbf{N}^*\right)$ 则 $a_{2024}=$ $\bigl(\qquad\bigr)$
 
-**A.** 2024
+**A.** $2024$
 
-**B.** 2025
+**B.** $2025$
 
 **C.** $\frac{1}{2024}$
 
@@ -161,7 +161,7 @@
 `````{admonition} 例题 99
 :class: note
 
-已知数列 $\left\{a_n\right\}$ 满足 $a_1=1, a_n-a_{n+1}=2 a_n a_{n+1}$ ，则数列 $\left\{a_n a_{n+1}\right\}$ 的前 8 项和为 （ ）
+已知数列 $\left\{a_n\right\}$ 满足 $a_1=1, a_n-a_{n+1}=2 a_n a_{n+1}$ ，则数列 $\left\{a_n a_{n+1}\right\}$ 的前 8 项和为 $\bigl(\qquad\bigr)$
 
 **A.** $\frac{8}{17}$
 
@@ -189,7 +189,7 @@
 `````{admonition} 例题 101
 :class: note
 
-已知数列 $\left\{a_n\right\}$ 的前 $n$ 项和为 $S_n, S_{n+1} S_n+a_{n+1}=0, a_1=1$ ，则 $a_{10}=$ ＿＿＿＿.
+已知数列 $\left\{a_n\right\}$ 的前 $n$ 项和为 $S_n, S_{n+1} S_n+a_{n+1}=0, a_1=1$ ，则 $a_{10}=$ $\underline{\qquad\qquad}$.
 
 `````
 
@@ -198,7 +198,7 @@
 `````{admonition} 例题 102
 :class: note
 
-已知数列 $\left\{a_n\right\}$ 满足 $a_{n+1}=5 a_n-4 a_{n-1}(n \geq 2), ~ a_1=1, ~ a_2=13$ ，则 （ ）
+已知数列 $\left\{a_n\right\}$ 满足 $a_{n+1}=5 a_n-4 a_{n-1}(n \geq 2), ~ a_1=1, ~ a_2=13$ ，则 $\bigl(\qquad\bigr)$
 
 - $a_{16}$ 的个位数为 3
 
@@ -226,7 +226,7 @@
 `````{admonition} 例题 104
 :class: note
 
-数列 $\left\{a_n\right\}$ 中，已知对任意自然数 $n, ~ a_1+a_2+a_3+\ldots+a_n=2^n-1$ ，则 $a_1^2+a_2^2+a_3^2+\cdots+a_n^2$ 等于 （ ）
+数列 $\left\{a_n\right\}$ 中，已知对任意自然数 $n, ~ a_1+a_2+a_3+\ldots+a_n=2^n-1$ ，则 $a_1^2+a_2^2+a_3^2+\cdots+a_n^2$ 等于 $\bigl(\qquad\bigr)$
 
 **A.** $2^n-1$
 
@@ -241,7 +241,7 @@
 `````{admonition} 例题 105
 :class: note
 
-已知数列 $\left\{a_n\right\}$ 的前 $n$ 项和为 $S_n$ ，且 $\left\{a_n\right\},\left\{b_n\right\}$ 分别满足：$a_1+2 a_2+3 a_3+\cdots \cdots+n a_n=(n-1)\left(S_n+1\right)+1$ \ $b_n=2 \log _2 a_n+1$ ．
+已知数列 $\left\{a_n\right\}$ 的前 $n$ 项和为 $S_n$ ，且 $\left\{a_n\right\},\left\{b_n\right\}$ 分别满足：$a_1+2 a_2+3 a_3+\cdots \cdots+n a_n=(n-1)\left(S_n+1\right)+1$，$b_n=2 \log _2 a_n+1$ ．
 
 1. 求通项公式 $a_n, b_n$ ；
 

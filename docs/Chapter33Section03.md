@@ -72,7 +72,7 @@ $$
 `````{admonition} 例题 10
 :class: note
 
-下列函数求导正确的是（  ）
+下列函数求导正确的是$\bigl(\qquad\bigr)$
 
 - 已知 $f(x)=x \ln x+x$ ，则 $f^{\prime}(x)=2+\ln x$
 
@@ -87,7 +87,7 @@ $$
 `````{admonition} 例题 11
 :class: note
 
-下列函数的导数计算正确的是（  ）
+下列函数的导数计算正确的是$\bigl(\qquad\bigr)$
 
 - $f(x)=x \mathrm{e}^x, f^{\prime}(x)=(x+1) \mathrm{e}^x$
 
@@ -111,11 +111,11 @@ $$
 `````{admonition} 例题 12
 :class: note
 
-若函数 $f(x) = 6x^{3} - 2f'(1)x$，则 $f'(1) =$ （ ）
+若函数 $f(x) = 6x^{3} - 2f'(1)x$，则 $f'(1) =$ $\bigl(\qquad\bigr)$
 
-**A.** 3
+**A.** $3$
 
-**B.** 6
+**B.** $6$
 
 **C.** $- 6$
 
@@ -126,14 +126,14 @@ $$
 `````{admonition} 例题 13
 :class: note
 
-已知函数 $f(x)=3 \ln (x-1)-x^2 f^{\prime}(2)$ ，则 $f^{\prime}(2)=$ $\qquad$ ．
+已知函数 $f(x)=3 \ln (x-1)-x^2 f^{\prime}(2)$ ，则 $f^{\prime}(2)=$ $\underline{\qquad\qquad}$ ．
 
 `````
 
 `````{admonition} 例题 14
 :class: note
 
-已知函数 $f(x)=\frac{1}{2} f^{\prime}(1) x^2+\ln x+\frac{f(1)}{3 x}$ ，则 $f^{\prime}(2)=$ $\qquad$ ．
+已知函数 $f(x)=\frac{1}{2} f^{\prime}(1) x^2+\ln x+\frac{f(1)}{3 x}$ ，则 $f^{\prime}(2)=$ $\underline{\qquad\qquad}$ ．
 
 `````
 
@@ -171,7 +171,7 @@ $$
 `````{admonition} 例题 16
 :class: note
 
-已知曲线 $y = f(x)$ 在 $x = 5$ 处的切线方程是 $y = - 2x + 8$，则 $f(5) + f'(5)$ 的值为（ ）
+已知曲线 $y = f(x)$ 在 $x = 5$ 处的切线方程是 $y = - 2x + 8$，则 $f(5) + f'(5)$ 的值为$\bigl(\qquad\bigr)$
 
 **A.** $- 4$
 
@@ -186,7 +186,7 @@ $$
 `````{admonition} 例题 17
 :class: note
 
-已知函数 $f(x) = 1 - 2x - \sin x$，则曲线 $y = f(x)$ 在点 $(0,f(0))$ 处的切线方程为（ ）
+已知函数 $f(x) = 1 - 2x - \sin x$，则曲线 $y = f(x)$ 在点 $(0,f(0))$ 处的切线方程为$\bigl(\qquad\bigr)$
 
 **A.** $3x + y - 1 = 0$
 
@@ -202,35 +202,35 @@ $$
 :class: note
 
 曲线 $f(x)=\frac{\ln x}{x^2}+\frac{1}{x+1}$ 在 $(1, f(1))$ 处的切线方程为
-$\qquad$ ．
+$\underline{\qquad\qquad}$ ．
 
 `````
 
 `````{admonition} 例题 19
 :class: note
 
-曲线 $y=\left(x^2-2\right) \ln x+x$ 在点 $(1,1)$ 处的切线方程为 $\qquad$ ．
+曲线 $y=\left(x^2-2\right) \ln x+x$ 在点 $(1,1)$ 处的切线方程为 $\underline{\qquad\qquad}$ ．
 
 `````
 
 `````{admonition} 例题 20
 :class: note
 
-已知 $f(x)$ 为偶函数，曲线 $y = f(x)$ 在点 $(2,f(2))$ 处的切线与直线 $4x - y - 3 = 0$ 垂直，设 $f(x)$ 的导函数为 $f'(x)$，则 $f'(-2) = \underline{ }$.
+已知 $f(x)$ 为偶函数，曲线 $y = f(x)$ 在点 $(2,f(2))$ 处的切线与直线 $4x - y - 3 = 0$ 垂直，设 $f(x)$ 的导函数为 $f'(x)$，则 $f'(-2) = \underline{\qquad\qquad}$.
 
 `````
 
 `````{admonition} 例题 21
 :class: note
 
-已知直线 $y=a x$ 是曲线 $y=\ln x$ 的切线，则实数 $a=$ $\qquad$.
+已知直线 $y=a x$ 是曲线 $y=\ln x$ 的切线，则实数 $a=$ $\underline{\qquad\qquad}$.
 
 `````
 
 `````{admonition} 例题 22
 :class: note
 
-已知函数 $f(x)=a x^2-2$ 的图象在点 $(\sqrt{3}, f(\sqrt{3}))$ 处的切线的倾斜角为 $\frac{\pi}{3}$ ，则曲线 $y=f(x)$ 在点 $(1, f(1))$ 处的切线的方程为（ ）
+已知函数 $f(x)=a x^2-2$ 的图象在点 $(\sqrt{3}, f\left(\sqrt{3}\right))$ 处的切线的倾斜角为 $\frac{\pi}{3}$ ，则曲线 $y=f(x)$ 在点 $(1, f(1))$ 处的切线的方程为$\bigl(\qquad\bigr)$
 
 **A.** $2 x+2 y-5=0$
 
@@ -245,7 +245,7 @@ $\qquad$ ．
 `````{admonition} 例题 23
 :class: note
 
-过点 $(1,6)$ 且与曲线 $y=2 x^3+4$ 相切的直线方程为（ ）
+过点 $(1,6)$ 且与曲线 $y=2 x^3+4$ 相切的直线方程为$\bigl(\qquad\bigr)$
 
 - $6 x-y=0$
 

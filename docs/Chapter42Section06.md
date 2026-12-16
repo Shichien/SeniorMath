@@ -126,11 +126,11 @@ $\therefore$ 圆柱的体积 $V=\pi\times 1^2\times 2=2\pi$
 
 **答案：** D
 
-A．不共线的三点确定一个平面，如果三点共线，不能确定一个平面，故A错误
+**A.** 不共线的三点确定一个平面，如果三点共线，不能确定一个平面，故A错误
 
-B．两条直线异面时，不能确定一个平面，故B错误
+**B.** 两条直线异面时，不能确定一个平面，故B错误
 
-C．若点在直线上，则不能确定一个平面，故C错误
+**C.** 若点在直线上，则不能确定一个平面，故C错误
 
 故选：D．
 
@@ -241,9 +241,13 @@ C．若点在直线上，则不能确定一个平面，故C错误
 
 则 $V_{D_1-ADC}=\dfrac{1}{3}\times\dfrac{1}{2}\times 2\times 2\times 2=\dfrac{4}{3}$
 
-$\because AD_1=AC=CD_1=2\sqrt{2}$
+$$
+\because AD_1=AC=CD_1=2\sqrt{2}
+$$
 
-$\therefore S_{\triangle ACD_1}=\dfrac{\sqrt{3}}{4}\times\left(2\sqrt{2}\right)^2=2\sqrt{3}$
+$$
+\therefore S_{\triangle ACD_1}=\dfrac{\sqrt{3}}{4}\times\left(2\sqrt{2}\right)^2=2\sqrt{3}
+$$
 
 设 $D$ 到平面 $ACD_1$ 的距离为 $d$
 

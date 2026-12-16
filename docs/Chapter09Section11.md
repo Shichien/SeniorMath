@@ -7,9 +7,11 @@
 
 证明一：$\frac{AB}{AC}=\frac{S_{\triangle ABM}}{S_{\triangle ACM}}=\frac{BM}{MC}$.
 
-证明二：作$CN\parallel \parallel AB$交$AM$于$N$，易得$AC=NC$;
+证明二：作$CN\parallel AB$交$AM$于$N$，易得$AC=NC$;
 
-$\frac{AB}{AC}=\frac{AB}{NC}=\frac{BM}{MC}.$
+$$
+\frac{AB}{AC}=\frac{AB}{NC}=\frac{BM}{MC}.
+$$
 
 `````
 

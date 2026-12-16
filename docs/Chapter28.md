@@ -37,7 +37,7 @@ $$
 `````{admonition} 例题 1
 :class: note
 
-曲线 $x^2+x y-y-3=0$ 与直线 $y=x$ 交于 $A$、$B$ 两点，则线段 $A B$ 的长度为 ＿＿＿＿.
+曲线 $x^2+x y-y-3=0$ 与直线 $y=x$ 交于 $A$、$B$ 两点，则线段 $A B$ 的长度为 $\underline{\qquad\qquad}$.
 
 `````
 
@@ -117,8 +117,14 @@ $$
 设点 $P$ 的坐标为 $(x_0, y_0)$，满足 $\frac{x_0^2}{9} + \frac{y_0^2}{5} = 1$。动点 $M$ 的坐标为 $(x, y)$。
 
 根据中点坐标公式，可得：
-$x = \frac{x_0+0}{2} = \frac{x_0}{2}$
-$y = \frac{y_0+0}{2} = \frac{y_0}{2}$
+
+$$
+x = \frac{x_0+0}{2} = \frac{x_0}{2}
+$$
+
+$$
+y = \frac{y_0+0}{2} = \frac{y_0}{2}
+$$
 
 从上述关系中，我们可以表示出 $x_0$ 和 $y_0$ 与 $x, y$ 的关系：$x_0 = 2x$, $y_0 = 2y$
 
@@ -129,14 +135,17 @@ $$
 $$
 
 整理，得到点 $M$ 的轨迹方程：
-$\frac{x^2}{9/4} + \frac{y^2}{5/4} = 1$
+
+$$
+\frac{x^2}{9/4} + \frac{y^2}{5/4} = 1
+$$
 
 `````
 
 `````{admonition} 例题 5
 :class: note
 
-若 $Q$ 是 $x^2-y^2=2$ 上任一点，$F$ 是右焦点，点 $P$ 在 $F Q$ 的延长线上，且 $\overrightarrow{P Q}=2 \overrightarrow{Q F}$ ，则 $P$ 点的轨迹方程是 ＿＿＿＿．
+若 $Q$ 是 $x^2-y^2=2$ 上任一点，$F$ 是右焦点，点 $P$ 在 $F Q$ 的延长线上，且 $\overrightarrow{P Q}=2 \overrightarrow{Q F}$ ，则 $P$ 点的轨迹方程是 $\underline{\qquad\qquad}$．
 
 `````
 
@@ -164,7 +173,7 @@ $\therefore\left(\frac{4+x}{3}\right)^2-\left(\frac{y}{3}\right)^2=2$ ，整理�
 `````{admonition} 例题 7
 :class: note
 
-已知星形线：$C: x^{\frac{2}{3}}+y^{\frac{2}{3}}=8^{\frac{2}{3}}=4$ ，下列说法正确的是 （ ）
+已知星形线：$C: x^{\frac{2}{3}}+y^{\frac{2}{3}}=8^{\frac{2}{3}}=4$ ，下列说法正确的是 $\bigl(\qquad\bigr)$
 
 **A.** 点 $(1,5)$ 在曲线外
 

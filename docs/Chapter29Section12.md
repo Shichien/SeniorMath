@@ -18,7 +18,7 @@
 `````{admonition} 例题 57
 :class: note
 
-点 $P$ 是椭圆 $\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1 \quad (a>b>0)$ 上的一个动点，$F_1, F_2$ 是其两个焦点。若 $M$ 是 $\triangle PF_1F_2$ 的重心，则点 $M$ 的轨迹方程为 ＿＿＿＿.
+点 $P$ 是椭圆 $\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1 \quad (a>b>0)$ 上的一个动点，$F_1, F_2$ 是其两个焦点。若 $M$ 是 $\triangle PF_1F_2$ 的重心，则点 $M$ 的轨迹方程为 $\underline{\qquad\qquad}$.
 
 `````
 
@@ -39,7 +39,7 @@
 `````{admonition} 习题 8
 :class: note
 
-已知在平面直角坐标系 $x O y$ 中，动点 $P$ 到 $(-\sqrt{3}, 0)$ 和 $(\sqrt{3}, 0)$ 的距离和为 4 ，设点 $A\left(1, \frac{1}{2}\right)$．
+已知在平面直角坐标系 $x O y$ 中，动点 $P$ 到 $\left(-\sqrt{3}, 0\right)$ 和 $\left(\sqrt{3}, 0\right)$ 的距离和为 4 ，设点 $A\left(1, \frac{1}{2}\right)$．
 
 1. 求动点 $P$ 的轨迹方程；
 

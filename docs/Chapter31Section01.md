@@ -25,16 +25,16 @@
 :class: tip dropdown
 
 根据抛物线的定义来证明即可。
-设抛物线的焦点为 $F(0,\frac{p}{2})$，准线为 $y = -\frac{p}{2}$，则任意点 $P(x,y)$ 到焦点的距离等于到准线的距离。
+设抛物线的焦点为 $F\left(0,\frac{p}{2}\right)$，准线为 $y = -\frac{p}{2}$，则任意点 $P(x,y)$ 到焦点的距离等于到准线的距离。
 
 $$
-\begin{aligned} PF & = \sqrt{x^2 + (y-\frac{p}{2})^2} \\ PD & = |y + \frac{p}{2}| \end{aligned}
+\begin{aligned} PF & = \sqrt{x^2 + \left(y-\frac{p}{2}\right)^2} \\ PD & = |y + \frac{p}{2}| \end{aligned}
 $$
 
 由抛物线的定义可得：
 
 $$
-\begin{aligned} PF & = PD \\ \sqrt{x^2 + (y-\frac{p}{2})^2} & = |y + \frac{p}{2}| \\ x^2 + (y-\frac{p}{2})^2 & = (y+\frac{p}{2})^2 \\ \end{aligned}
+\begin{aligned} PF & = PD \\ \sqrt{x^2 + \left(y-\frac{p}{2}\right)^2} & = |y + \frac{p}{2}| \\ x^2 + \left(y-\frac{p}{2}\right)^2 & = \left(y+\frac{p}{2}\right)^2 \\ \end{aligned}
 $$
 
 拆开化简即可。

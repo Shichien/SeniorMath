@@ -61,6 +61,6 @@ $$
 `````{admonition} 例题 1
 :class: note
 
-设 $m \in \mathbf{R}, m^2+m-2+\left(m^2-1\right) \mathrm{i}$ 是纯虚数，则 $m=$ ＿＿＿＿.
+设 $m \in \mathbf{R}, m^2+m-2+\left(m^2-1\right) \mathrm{i}$ 是纯虚数，则 $m=$ $\underline{\qquad\qquad}$.
 
 `````

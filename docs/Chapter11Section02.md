@@ -33,7 +33,7 @@
 
 二次函数的顶点：
 
-一般式：$y=ax^2+bx+c(a\ne 0)$ 顶点为$(-\frac{b}{2a},\frac{4ac-b^2}{4a})$
+一般式：$y=ax^2+bx+c(a\ne 0)$ 顶点为$\left(-\frac{b}{2a},\frac{4ac-b^2}{4a}\right)$
 
 顶点式：$y=a(x-h)^2+k(a\ne 0)$ 顶点为$(h,k)$
 

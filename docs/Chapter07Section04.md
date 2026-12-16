@@ -22,7 +22,7 @@
 `````{admonition} 习题 19
 :class: note
 
-如图，$AB\parallel \parallel DC \parallel \parallel EF,AD\parallel \parallel CF\parallel \parallel BE$，请画出一条直线，平分该多边形的面积。
+如图，$AB\parallel DC \parallel EF,AD\parallel CF\parallel BE$，请画出一条直线，平分该多边形的面积。
 
 `````
 

@@ -19,7 +19,7 @@
 `````{admonition} 例题 24
 :class: note
 
-在复平面内, 复数 $\frac{a+2i}{i}(a\in \mathbb{R})$ 对应的点在第四象限, 则实数a的取值范围是(   )
+在复平面内, 复数 $\frac{a+2i}{i}(a\in \mathbb{R})$ 对应的点在第四象限, 则实数 $a$ 的取值范围是$\bigl(\qquad\bigr)$
 
 **A.** $(0,+\infty)$
 
@@ -34,7 +34,7 @@
 `````{admonition} 例题 25
 :class: note
 
-已知复数 $z=\frac{1+\sqrt{3} i}{\sqrt{3}+i}$（其中 $i$ 为虚数单位），则 $z$ 在复平面内对应的点位于 （ ）
+已知复数 $z=\frac{1+\sqrt{3} i}{\sqrt{3}+i}$（其中 $i$ 为虚数单位），则 $z$ 在复平面内对应的点位于 $\bigl(\qquad\bigr)$
 
 **A.** 第一象限
 
@@ -49,7 +49,7 @@
 `````{admonition} 例题 26
 :class: note
 
-已知复数 $z=2+\frac{1+i}{1-i}$（ $i$ 为虚数单位），则 （ ）
+已知复数 $z=2+\frac{1+i}{1-i}$（ $i$ 为虚数单位），则 $\bigl(\qquad\bigr)$
 
 **A.** $z$ 的共轭复数 $z$ 的虚部为 $-i$
 
@@ -66,7 +66,7 @@
 `````{admonition} 例题 27
 :class: note
 
-在复平面内, O为坐标原点, 复数 $z_{1}=i(-4+3i)$, $z_{2}=7+i$ 对应的点分别为 $Z_{1}$, $Z_{2}$, 则 $\angle Z_{1}OZ_{2}$ 的大小为(   )
+在复平面内, O为坐标原点, 复数 $z_{1}=i(-4+3i)$, $z_{2}=7+i$ 对应的点分别为 $Z_{1}$, $Z_{2}$, 则 $\angle Z_{1}OZ_{2}$ 的大小为$\bigl(\qquad\bigr)$
 
 **A.** $\frac{\pi}{3}$
 

@@ -19,11 +19,17 @@
 
 (7)$\triangle ANM \sim \triangle AEF \sim \triangle DNF \sim \triangle BEM \sim \triangle DAM \sim \triangle BNA$
 
-$\Rightarrow \frac{S_{\triangle AMN}}{S_{\triangle AEF}}=\frac{1}{2}$
+$$
+\Rightarrow \frac{S_{\triangle AMN}}{S_{\triangle AEF}}=\frac{1}{2}
+$$
 
-$\Rightarrow AM^2=MD\cdot MN$
+$$
+\Rightarrow AM^2=MD\cdot MN
+$$
 
-$\Rightarrow AN^2=NB\cdot NM$
+$$
+\Rightarrow AN^2=NB\cdot NM
+$$
 
 (8)$BE=DF$时，$\triangle CEF$面积最大
 

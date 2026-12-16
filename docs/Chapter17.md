@@ -112,7 +112,7 @@ $$
 `````{admonition} 例题 1
 :class: note
 
-设命题 $p: \forall m \in Z, m^2>2 m-3$ ，则 $\neg p$ 为 （ ）
+设命题 $p: \forall m \in Z, m^2>2 m-3$ ，则 $\neg p$ 为 $\bigl(\qquad\bigr)$
 
 **A.** $\forall m \in \mathrm{Z}, m^2 \leq 2 m-3$
 
@@ -127,7 +127,7 @@ $$
 `````{admonition} 例题 2
 :class: note
 
-命题＂$\forall x \in \mathrm{R}, \exists n \in \mathrm{~N}^*$ ，使得 $n \geq x^2$＂的否定形式是 （ ）
+命题＂$\forall x \in \mathrm{R}, \exists n \in \mathrm{~N}^*$ ，使得 $n \geq x^2$＂的否定形式是 $\bigl(\qquad\bigr)$
 
 **A.** $\forall x \in \mathrm{R}, \exists n \in \mathrm{~N}^*$ ，使得 $n<x^2$
 

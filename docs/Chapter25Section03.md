@@ -45,15 +45,15 @@ $$
 `````{admonition} 例题 42
 :class: note
 
-在各项均为正数的等比数列 $\{a_n\}$ 中，若 $a_3 a_7 = 16$，则 $a_5$ 的值为（ ）
+在各项均为正数的等比数列 $\{a_n\}$ 中，若 $a_3 a_7 = 16$，则 $a_5$ 的值为$\bigl(\qquad\bigr)$
 
-**A.** 2
+**A.** $2$
 
-**B.** 4
+**B.** $4$
 
-**C.** 8
+**C.** $8$
 
-**D.** 16
+**D.** $16$
 
 `````
 
@@ -146,7 +146,7 @@ $$
 `````{admonition} 例题 46
 :class: note
 
-已知数列 $\left\{a_n\right\}$ 的首项为 1 ，前 $n$ 项和为 $S_n$ ，且 $a_{n+1}=2 S_n$ ，则 （ ）
+已知数列 $\left\{a_n\right\}$ 的首项为 1 ，前 $n$ 项和为 $S_n$ ，且 $a_{n+1}=2 S_n$ ，则 $\bigl(\qquad\bigr)$
 
 **A.** 数列 $\left\{a_n\right\}$ 是等比数列
 
@@ -183,21 +183,21 @@ $$
 `````{admonition} 例题 47
 :class: note
 
-在各项均为正数的等比数列 $\left\{a_n\right\}$ 中，前 $n$ 项和为 $S_n$ ，满足 $\lim _{n \rightarrow+\infty} S_n=\frac{2}{a_1}$ ，那么 $a_1$ 的取值范围是 ＿＿＿＿.
+在各项均为正数的等比数列 $\left\{a_n\right\}$ 中，前 $n$ 项和为 $S_n$ ，满足 $\lim _{n \rightarrow+\infty} S_n=\frac{2}{a_1}$ ，那么 $a_1$ 的取值范围是 $\underline{\qquad\qquad}$.
 
 `````
 
 `````{admonition} 例题 48
 :class: note
 
-已知无穷数列 $\left\{a_n\right\}$ 满足 $a_{n+1}=\frac{1}{2} a_n$（ $n$ 为正整数），且 $a_1=2$ ，则 $\sum_{i=1}^{+\infty} a_i=$ ＿＿＿＿
+已知无穷数列 $\left\{a_n\right\}$ 满足 $a_{n+1}=\frac{1}{2} a_n$（ $n$ 为正整数），且 $a_1=2$ ，则 $\sum_{i=1}^{+\infty} a_i=$ $\underline{\qquad\qquad}$
 
 `````
 
 `````{admonition} 例题 49
 :class: note
 
-无穷等比数列 $\left\{a_n\right\}$ 满足：$a_1+a_2=1, ~ a_3+a_4=\frac{1}{4}$ ，则 $\left\{a_n\right\}$ 的各项和为 ＿＿＿＿
+无穷等比数列 $\left\{a_n\right\}$ 满足：$a_1+a_2=1, ~ a_3+a_4=\frac{1}{4}$ ，则 $\left\{a_n\right\}$ 的各项和为 $\underline{\qquad\qquad}$
 
 `````
 
@@ -228,15 +228,15 @@ $$
 `````{admonition} 例题 50
 :class: note
 
-在等比数列 $\left\{a_n\right\}$ 中，$a_3, a_{15}$ 是方程 $2 x^2+11 x+8=0$ 的两根，则 $\frac{a_2 a_{16}}{a_9}$ 的值为 （ ）
+在等比数列 $\left\{a_n\right\}$ 中，$a_3, a_{15}$ 是方程 $2 x^2+11 x+8=0$ 的两根，则 $\frac{a_2 a_{16}}{a_9}$ 的值为 $\bigl(\qquad\bigr)$
 
-**A.** -4
+**A.** $-4$
 
 **B.** -2 或 2
 
-**C.** -2
+**C.** $-2$
 
-**D.** 2
+**D.** $2$
 
 `````
 
@@ -250,7 +250,7 @@ $$
 `````{admonition} 例题 52
 :class: note
 
-在正项等比数列 $\left\{a_n\right\}$ 中，$a_5^2+2 a_2 a_{12}+a_9^2=100$ ，则 $a_5+a_9=$ ＿＿＿＿．
+在正项等比数列 $\left\{a_n\right\}$ 中，$a_5^2+2 a_2 a_{12}+a_9^2=100$ ，则 $a_5+a_9=$ $\underline{\qquad\qquad}$．
 
 `````
 
@@ -293,30 +293,30 @@ $$
 `````{admonition} 例题 55
 :class: note
 
-在各项均为正数的等比数列 $\{a_n\}$ 中，若 $a_3 a_7 = 16$，则 $a_5$ 的值为（ ）
+在各项均为正数的等比数列 $\{a_n\}$ 中，若 $a_3 a_7 = 16$，则 $a_5$ 的值为$\bigl(\qquad\bigr)$
 
-**A.** 2
+**A.** $2$
 
-**B.** 4
+**B.** $4$
 
-**C.** 8
+**C.** $8$
 
-**D.** 16
+**D.** $16$
 
 `````
 
 `````{admonition} 例题 56
 :class: note
 
-已知正项等差数列 $\left\{a_n\right\}$ 满足 $3 a_n=a_{3 n}$ ，且 $a_4$ 是 $a_3-3$ 与 $a_8$ 的等比中项，则 $a_3=$ （ ）
+已知正项等差数列 $\left\{a_n\right\}$ 满足 $3 a_n=a_{3 n}$ ，且 $a_4$ 是 $a_3-3$ 与 $a_8$ 的等比中项，则 $a_3=$ $\bigl(\qquad\bigr)$
 
-**A.** 3
+**A.** $3$
 
-**B.** 6
+**B.** $6$
 
-**C.** 9
+**C.** $9$
 
-**D.** 12
+**D.** $12$
 
 `````
 
@@ -345,10 +345,10 @@ $$
 |  | 等 差 数 列 | 等 比 数 列 |
 | --- | --- | --- |
 | 定 义 | 从第二项起，每一项与它的前一项的差等于常数 | 从第二项起，每一项与它的前一项的比等于常数 |
-| 通项 | $a_n=\underline{\qquad \qquad}=a_m+(n-m) d$ | $a_n=\underline{\qquad \qquad}=a_m q^{n-m}$ |
-| 中项 | 如果 $a, b, c$ 成等差数列，则 $\qquad \qquad$ | 如果 $a, b, c$ 成等比数列，则 $\qquad \qquad$ |
+| 通项 | $a_n=\underline{\qquad\qquad}=a_m+(n-m) d$ | $a_n=\underline{\qquad\qquad}=a_m q^{n-m}$ |
+| 中项 | 如果 $a, b, c$ 成等差数列，则 $\underline{\qquad\qquad}$ | 如果 $a, b, c$ 成等比数列，则 $\underline{\qquad\qquad}$ |
 | 和 | $S_n=$ $na_1 + \frac{n(n-1)d}{2}$ $=\frac{d}{2} n^2+\left(a_1-\frac{d}{2}\right) n$ | $S_n = \begin{cases} na_1, & q=1 \\ a_1\frac{1-q^n}{1-q}, & q \neq 1 \end{cases}$ |
-| 性质 | 若 $m+n=p+q$ 则 $\qquad \qquad$ | 若 $m+n=p+q$ 则 $\qquad \qquad$ |
+| 性质 | 若 $m+n=p+q$ 则 $\underline{\qquad\qquad}$ | 若 $m+n=p+q$ 则 $\underline{\qquad\qquad}$ |
 | 常数列 | 当 $d=0, q=1$ 时，$a_n$ 为常数列。即：常数列即是等差数列，也是等比数列。 |  |
 
 `````{admonition} 例题 58

@@ -55,14 +55,14 @@ $$
 `````{admonition} 例题 31
 :class: note
 
-已知 $x_1$ 和 $x_2$ 为一元二次方程 $2 x^2-2 x+3 m-1=0$ 的两个实根，并 $x_1$ 和 $x_2$ 满足不等式 $\frac{x_1 x_2}{x_1+x_2-4}<1$ ，则实数 $m$ 取值范围是 ＿＿＿＿.
+已知 $x_1$ 和 $x_2$ 为一元二次方程 $2 x^2-2 x+3 m-1=0$ 的两个实根，并 $x_1$ 和 $x_2$ 满足不等式 $\frac{x_1 x_2}{x_1+x_2-4}<1$ ，则实数 $m$ 取值范围是 $\underline{\qquad\qquad}$.
 
 `````
 
 `````{admonition} 例题 32
 :class: note
 
-已知关于 $x$ 的一元二次方程 $8 x^2+(m+1) x+m-7=0$ 有两个负数根，那么实数 $m$ 的取值范围是 ＿＿＿＿.
+已知关于 $x$ 的一元二次方程 $8 x^2+(m+1) x+m-7=0$ 有两个负数根，那么实数 $m$ 的取值范围是 $\underline{\qquad\qquad}$.
 
 `````
 
@@ -94,7 +94,7 @@ $$
 `````{admonition} 例题 33
 :class: note
 
-如果 $a$、$b$ 都是质数，且 $a^2-13 a+m=0, b^2-13 b+m=0$ ，那么 $\frac{b}{a}+\frac{a}{b}$ 的值为 （ ）
+如果 $a$、$b$ 都是质数，且 $a^2-13 a+m=0, b^2-13 b+m=0$ ，那么 $\frac{b}{a}+\frac{a}{b}$ 的值为 $\bigl(\qquad\bigr)$
 
 **A.** $\frac{123}{22}$
 
@@ -116,7 +116,7 @@ $$
 `````{admonition} 例题 35
 :class: note
 
-已知 $\alpha$、$\beta$ 是方程 $x^2-x-1=0$ 的两个根，则 $\alpha^4+3 \beta$ 的值为 ＿＿＿＿.
+已知 $\alpha$、$\beta$ 是方程 $x^2-x-1=0$ 的两个根，则 $\alpha^4+3 \beta$ 的值为 $\underline{\qquad\qquad}$.
 
 `````
 
@@ -130,11 +130,11 @@ $$
 `````{admonition} 例题 36
 :class: note
 
-方程 $x^2+p x+1997=0$ 恰有两个正整数根 $x_1$、$x_2$ ，则 $\frac{p}{\left(x_1+1\right)\left(x_2+1\right)}$ 的值是 （ ）
+方程 $x^2+p x+1997=0$ 恰有两个正整数根 $x_1$、$x_2$ ，则 $\frac{p}{\left(x_1+1\right)\left(x_2+1\right)}$ 的值是 $\bigl(\qquad\bigr)$
 
-**A.** 1
+**A.** $1$
 
-**B.** -1
+**B.** $-1$
 
 **C.** $-\frac{1}{2}$
 

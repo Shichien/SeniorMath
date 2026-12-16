@@ -51,7 +51,7 @@
 `````{admonition} 习题 28
 :class: note
 
-如图，$P$为$\triangle ABC$边$BC$上一动点，$MN\parallel \parallel BC$交$\angle BCA$平分线于点$E$，交$\angle BCA$外角平分线于点$F$。
+如图，$P$为$\triangle ABC$边$BC$上一动点，$MN\parallel BC$交$\angle BCA$平分线于点$E$，交$\angle BCA$外角平分线于点$F$。
 
 (1)求证：$PE=PF$
 
@@ -68,7 +68,7 @@
 `````{admonition} 习题 29
 :class: note
 
-如图，等腰梯形$ABCD$中，$AB\parallel \parallel CD,AD=BC$，对角线$AC,BD$交于$O$，$E,F$分别在$OA,OB$上，$OC=OE,OD=OF$，求证：四边形$DEFC$为矩形。
+如图，等腰梯形$ABCD$中，$AB\parallel CD,AD=BC$，对角线$AC,BD$交于$O$，$E,F$分别在$OA,OB$上，$OC=OE,OD=OF$，求证：四边形$DEFC$为矩形。
 
 `````
 

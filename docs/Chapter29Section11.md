@@ -68,7 +68,7 @@ $$
 :class: note
 
 （2023年全国甲卷）
-椭圆 $\frac{x^2}{9}+\frac{y^2}{6}=1$ 的两焦点为 $F_1, F_2, O$ 为原点，$P$ 为椭圆上一点， $\cos \angle F_1 P F_2=\frac{3}{5}$ ，则 $|O P|=( )$
+椭圆 $\frac{x^2}{9}+\frac{y^2}{6}=1$ 的两焦点为 $F_1, F_2, O$ 为原点，$P$ 为椭圆上一点， $\cos \angle F_1 P F_2=\frac{3}{5}$ ，则 $|O P|=\bigl(\qquad\bigr)$
 
 **A.** $\frac{2}{5}$
 
@@ -83,7 +83,7 @@ $$
 `````{admonition} 例题 45
 :class: note
 
-（2003 北京卷 15 题）如图，$\mathrm{F}_1, \mathrm{~F}_2$ 分别为椭圆 $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$ 的左、右焦点，点 P 在椭圆上，$\triangle \mathrm{POF}_2$ 是面积为 $\sqrt{3}$的正三角形，则 $\mathrm{b}^2$ 的值是 $\qquad$ ．
+（2003 北京卷 15 题）如图，$\mathrm{F}_1, \mathrm{~F}_2$ 分别为椭圆 $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$ 的左、右焦点，点 $P$ 在椭圆上，$\triangle \mathrm{POF}_2$ 是面积为 $\sqrt{3}$的正三角形，则 $\mathrm{b}^2$ 的值是 $\underline{\qquad\qquad}$ ．
 
 `````
 
@@ -117,7 +117,7 @@ $$
 `````{admonition} 例题 46
 :class: note
 
-已知动点 $P(x, y)$ 满足 $10 \sqrt{(x-1)^2+(y-2)^2}=|3 \mathrm{x}+4 \mathrm{y}+2|$ ，则动点 P 的轨迹是 （ ）
+已知动点 $P(x, y)$ 满足 $10 \sqrt{(x-1)^2+(y-2)^2}=|3 \mathrm{x}+4 \mathrm{y}+2|$ ，则动点 $P$ 的轨迹是 $\bigl(\qquad\bigr)$
 
 **A.** 椭圆
 
@@ -154,14 +154,14 @@ $$
 `````{admonition} 例题 48
 :class: note
 
-椭圆 $\frac{x^2}{25}+\frac{y^2}{16}=1$ 上的点 $M$ 到左准线的距离是 2.5 ，则 $M$ 到左焦点的距离为 ＿＿＿＿ ，$M$ 到右焦点的距离为 ＿＿＿＿
+椭圆 $\frac{x^2}{25}+\frac{y^2}{16}=1$ 上的点 $M$ 到左准线的距离是 2.5 ，则 $M$ 到左焦点的距离为 $\underline{\qquad\qquad}$ ，$M$ 到右焦点的距离为 $\underline{\qquad\qquad}$
 
 `````
 
 `````{admonition} 例题 49
 :class: note
 
-已知 $A, ~ B$ 为椭圆 $\frac{x^2}{9}+\frac{y^2}{5}=1$ 上两个不同的点，$F$ 为右焦点，$|A F|+|B F|=4$ ，若线段 $A B$ 的垂直平分线交 $x$ 轴于点 $T$ ，则 $|F T|=$ ＿＿＿＿.
+已知 $A, ~ B$ 为椭圆 $\frac{x^2}{9}+\frac{y^2}{5}=1$ 上两个不同的点，$F$ 为右焦点，$|A F|+|B F|=4$ ，若线段 $A B$ 的垂直平分线交 $x$ 轴于点 $T$ ，则 $|F T|=$ $\underline{\qquad\qquad}$.
 
 `````
 

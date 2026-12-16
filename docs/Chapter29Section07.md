@@ -3,18 +3,18 @@
 `````{admonition} 定理 · 椭圆的范围
 :class: important
 
-在椭圆 $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1(a>b>0)$ 上的点可以改写成 $x^2=a^2 (1-\frac{y^2}{b^2})$，因此 $x$ 的取值范围是 $[-a, a]$，$y$ 的取值范围是 $[-b, b]$。
+在椭圆 $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1(a>b>0)$ 上的点可以改写成 $x^2=a^2 \left(1-\frac{y^2}{b^2}\right)$，因此 $x$ 的取值范围是 $[-a, a]$，$y$ 的取值范围是 $[-b, b]$。
 
 `````
 
 `````{admonition} 例题 37
 :class: note
 
-已知椭圆的标准方程为 $\frac{x^2}{4}+\frac{y^2}{3}=1$ ，下列说法正确的是 （ ）
+已知椭圆的标准方程为 $\frac{x^2}{4}+\frac{y^2}{3}=1$ ，下列说法正确的是 $\bigl(\qquad\bigr)$
 
 **A.** 椭圆的长轴长为 2
 
-**B.** 椭圆的焦点坐标为 $(\sqrt{7}, 0),(-\sqrt{7}, 0)$
+**B.** 椭圆的焦点坐标为 $\left(\sqrt{7}, 0\right),\left(-\sqrt{7}, 0\right)$
 
 **C.** 椭圆关于直线 $y=x$ 对称
 
@@ -25,7 +25,7 @@
 `````{admonition} 例题 38
 :class: note
 
-已知全集 $U=\mathbf{R}$ ，集合 $M=\left\{x \left\lvert\, \frac{x^2}{4}+y^2=1\right.\right\}, N=\left\{x \left\lvert\, \frac{x-3}{x+1} \leq 0\right.\right\}$ ，则集合 $P=\{x| | 2 x+3 \mid \leq 1\}$ 可表示为 （ ）
+已知全集 $U=\mathbf{R}$ ，集合 $M=\left\{x \left\lvert\, \frac{x^2}{4}+y^2=1\right.\right\}, N=\left\{x \left\lvert\, \frac{x-3}{x+1} \leq 0\right.\right\}$ ，则集合 $P=\{x| | 2 x+3 \mid \leq 1\}$ 可表示为 $\bigl(\qquad\bigr)$
 
 **A.** $M \cap N$
 
@@ -76,7 +76,7 @@
 `````{admonition} 例题 40
 :class: note
 
-已知点 $P\left(x_0, y_0\right)$ 是椭圆 $C: \frac{x^2}{5}+y^2=1$ 上的动点，若 $A(1,0)$ ，则 $|P A|$ 的最小值为 ＿＿＿＿.
+已知点 $P\left(x_0, y_0\right)$ 是椭圆 $C: \frac{x^2}{5}+y^2=1$ 上的动点，若 $A(1,0)$ ，则 $|P A|$ 的最小值为 $\underline{\qquad\qquad}$.
 
 `````
 

@@ -10,7 +10,7 @@
 `````{admonition} 例题 31
 :class: note
 
-已知集合 $A=\left\{x \mid y=\sqrt{-x^2+3 x+10}, x \in \mathbf{R}\right\}$ ，集合 $B=\{x \mid m+1 \leq x \leq 2 m-1\}$ ，\ 集合 $C=\{x \mid 3 \leq x<10, x \in \mathbf{Z}\}$ ．
+已知集合 $A=\left\{x \mid y=\sqrt{-x^2+3 x+10}, x \in \mathbf{R}\right\}$ ，集合 $B=\{x \mid m+1 \leq x \leq 2 m-1\}$ ，集合 $C=\{x \mid 3 \leq x<10, x \in \mathbf{Z}\}$ ．
 
 1. 求 $\left(\mathrm{C}_{\mathrm{R}} A\right) \cap C$ 的子集的个数；
 
@@ -28,7 +28,7 @@
 `````{admonition} 例题 32
 :class: note
 
-设集合 $M=\{x \mid a<x<3+a\}, ~ N=\{x \mid x<2$ 或 $x>4\}$ ，则下列结论中正确的是 （ ）
+设集合 $M=\{x \mid a<x<3+a\}, ~ N=\{x \mid x<2$ 或 $x>4\}$ ，则下列结论中正确的是 $\bigl(\qquad\bigr)$
 
 **A.** 若 $a<-1$ ，则 $M \subseteq N$
 
@@ -61,6 +61,6 @@
 `````{admonition} 例题 34
 :class: note
 
-设区间 $A=[2 a+1,3 a-5), B=(-\infty, 16)$ ，则使 $A \subseteq(A \cap B)$ 成立的 $a$ 的取值范围为 ＿＿＿＿.
+设区间 $A=[2 a+1,3 a-5), B=(-\infty, 16)$ ，则使 $A \subseteq(A \cap B)$ 成立的 $a$ 的取值范围为 $\underline{\qquad\qquad}$.
 
 `````

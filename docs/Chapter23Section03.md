@@ -22,15 +22,15 @@ $$
 `````{admonition} 例题 10
 :class: note
 
-已知向量 $\overrightarrow{a}, \overrightarrow{b}$ 满足 $|\overrightarrow{a}|=1, \overrightarrow{b}=(-1, \sqrt{2})$ ，且 $\overrightarrow{a}, \overrightarrow{b}$ 的夹角为 $\frac{\pi}{6}$ ，则 $|2 \overrightarrow{a}-\overrightarrow{b}|=$ （ ）
+已知向量 $\overrightarrow{a}, \overrightarrow{b}$ 满足 $|\overrightarrow{a}|=1, \overrightarrow{b}=\left(-1, \sqrt{2}\right)$ ，且 $\overrightarrow{a}, \overrightarrow{b}$ 的夹角为 $\frac{\pi}{6}$ ，则 $|2 \overrightarrow{a}-\overrightarrow{b}|=$ $\bigl(\qquad\bigr)$
 
 **A.** $\sqrt{2}$
 
-**B.** 1
+**B.** $1$
 
-**C.** 2
+**C.** $2$
 
-**D.** 4
+**D.** $4$
 
 `````
 
@@ -107,14 +107,14 @@ $$
 `````{admonition} 例题 11
 :class: note
 
-设 $\vec{a}, \vec{b}$ 不共线， $\overrightarrow{A B}=2 \vec{a}+p \vec{b}, \overrightarrow{B C}= \vec{a}+\vec{b}, \overrightarrow{C D}=\vec{a}-2 \vec{b}$ ，若 $A, B, D$ 三点共线，则实数 $p$ 的值为 ＿＿＿＿.
+设 $\vec{a}, \vec{b}$ 不共线， $\overrightarrow{A B}=2 \vec{a}+p \vec{b}, \overrightarrow{B C}= \vec{a}+\vec{b}, \overrightarrow{C D}=\vec{a}-2 \vec{b}$ ，若 $A, B, D$ 三点共线，则实数 $p$ 的值为 $\underline{\qquad\qquad}$.
 
 `````
 
 `````{admonition} 例题 12
 :class: note
 
-如图所示，在 $\triangle \mathrm{ABC}$ 中，点 O 是 BC 的中点，过点 O 的直线分别交直线 $\mathrm{AB}$、$\mathrm{AC}$ 于不同的两点 $M, N$ ，若 $\overrightarrow{A B}=m \overrightarrow{A M}, \overrightarrow{A C}=n \overrightarrow{A N}$ ，则 $m+n$ 的值为 ＿＿＿＿.
+如图所示，在 $\triangle \mathrm{ABC}$ 中，点 $O$ 是 BC 的中点，过点 $O$ 的直线分别交直线 $\mathrm{AB}$、$\mathrm{AC}$ 于不同的两点 $M, N$ ，若 $\overrightarrow{A B}=m \overrightarrow{A M}, \overrightarrow{A C}=n \overrightarrow{A N}$ ，则 $m+n$ 的值为 $\underline{\qquad\qquad}$.
 
 ![向量的坐标表示 · 图 460](images/fig-460.png)
 
@@ -123,15 +123,15 @@ $$
 `````{admonition} 例题 13
 :class: note
 
-如图，在 $\triangle A B C$ 中，点 $O$ 是 $B C$ 的中点，过点 $O$ 的直线分别交直线 $A B, ~ A C$ 于不同的两点 $M, N$, 若 $\overrightarrow{A B}=m \overrightarrow{A M}, \overrightarrow{A C}=n \overrightarrow{A N}, m>0, n>0$ ，则 $\frac{2}{m}+\frac{8}{n}$ 的最小值为（ ）
+如图，在 $\triangle A B C$ 中，点 $O$ 是 $B C$ 的中点，过点 $O$ 的直线分别交直线 $A B, ~ A C$ 于不同的两点 $M, N$, 若 $\overrightarrow{A B}=m \overrightarrow{A M}, \overrightarrow{A C}=n \overrightarrow{A N}, m>0, n>0$ ，则 $\frac{2}{m}+\frac{8}{n}$ 的最小值为$\bigl(\qquad\bigr)$
 
-**A.** 2
+**A.** $2$
 
-**B.** 9
+**B.** $9$
 
-**C.** 10
+**C.** $10$
 
-**D.** 18
+**D.** $18$
 
 `````
 
@@ -140,7 +140,7 @@ $$
 `````{admonition} 例题 14
 :class: note
 
-如图，正方形 $A B C D$ 中， $\overrightarrow{D E}=2 \overrightarrow{E C}, ~ P$ 是线段 $B E$ 上的动点，且 $\overrightarrow{A P}=x \overrightarrow{A B}+y \overrightarrow{A D}(x>0, y>0)$ ，则 $\frac{1}{x}+\frac{1}{y}$ 的最小值为 ＿＿＿＿.
+如图，正方形 $A B C D$ 中， $\overrightarrow{D E}=2 \overrightarrow{E C}, ~ P$ 是线段 $B E$ 上的动点，且 $\overrightarrow{A P}=x \overrightarrow{A B}+y \overrightarrow{A D}(x>0, y>0)$ ，则 $\frac{1}{x}+\frac{1}{y}$ 的最小值为 $\underline{\qquad\qquad}$.
 
 `````
 
@@ -149,7 +149,7 @@ $$
 `````{admonition} 例题 15
 :class: note
 
-如图，已知点 $G$ 是 $\triangle A B C$ 的重心，过点 $G$ 作直线分别与 $A B, ~ A C$ 两边交于 $M, N$ 两点，设 $\overrightarrow{A B}=x \overrightarrow{A M}, \overrightarrow{A C}=y \overrightarrow{A N}$ ，则 $x+y$ 的值为（ ）
+如图，已知点 $G$ 是 $\triangle A B C$ 的重心，过点 $G$ 作直线分别与 $A B, ~ A C$ 两边交于 $M, N$ 两点，设 $\overrightarrow{A B}=x \overrightarrow{A M}, \overrightarrow{A C}=y \overrightarrow{A N}$ ，则 $x+y$ 的值为$\bigl(\qquad\bigr)$
 
 `````
 
@@ -158,7 +158,7 @@ $$
 `````{admonition} 例题 16
 :class: note
 
-如图，在 $\triangle A B C$ 中， $\overrightarrow{B O}=2 \overrightarrow{O C}$ ，过点 $O$ 的直线分别交直线 $A B, A C$ 于不同的两点 $M, N$ ，设 $\overrightarrow{A B}=x \overrightarrow{A M}, \overrightarrow{A C}=y \overrightarrow{A N}$ ，则 $\frac{1}{x}+\frac{4}{y}$ 的最小值为 ＿＿＿＿.
+如图，在 $\triangle A B C$ 中， $\overrightarrow{B O}=2 \overrightarrow{O C}$ ，过点 $O$ 的直线分别交直线 $A B, A C$ 于不同的两点 $M, N$ ，设 $\overrightarrow{A B}=x \overrightarrow{A M}, \overrightarrow{A C}=y \overrightarrow{A N}$ ，则 $\frac{1}{x}+\frac{4}{y}$ 的最小值为 $\underline{\qquad\qquad}$.
 
 `````
 
@@ -233,7 +233,7 @@ O是内心$\iff a\overrightarrow{OA} + b\overrightarrow{OB} + c\overrightarrow{O
 这是比较容易的：
 
 $$
-\begin{aligned} & a\overrightarrow{OA} + b\overrightarrow{OB} + c\overrightarrow{OC} = \overrightarrow{0} \\ \implies & (a+b+c)\overrightarrow{OA} +b\overrightarrow{AB}+c\overrightarrow{AB} = \overrightarrow{0} \\ \implies & \overrightarrow{AO} = \frac{1}{a+b+c}(b\overrightarrow{AB}+c\overrightarrow{AC}) \\ \implies & \overrightarrow{AO} = \frac{bc}{a+b+c}(\frac{1}{c}\overrightarrow{AB}+\frac{1}{b}\overrightarrow{AC}) \end{aligned}
+\begin{aligned} & a\overrightarrow{OA} + b\overrightarrow{OB} + c\overrightarrow{OC} = \overrightarrow{0} \\ \implies & (a+b+c)\overrightarrow{OA} +b\overrightarrow{AB}+c\overrightarrow{AB} = \overrightarrow{0} \\ \implies & \overrightarrow{AO} = \frac{1}{a+b+c}(b\overrightarrow{AB}+c\overrightarrow{AC}) \\ \implies & \overrightarrow{AO} = \frac{bc}{a+b+c}\left(\frac{1}{c}\overrightarrow{AB}+\frac{1}{b}\overrightarrow{AC}\right) \end{aligned}
 $$
 
 其中

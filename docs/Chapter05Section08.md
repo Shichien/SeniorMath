@@ -9,9 +9,13 @@
 
 说明$k$的所有系数为零。
 
-$(3-x)k+2x-y=0$
+$$
+(3-x)k+2x-y=0
+$$
 
-$\begin{cases} 3-x=0 \\ 2x-y=0 \\ \end{cases} \Rightarrow x=3,y=6$
+$$
+\begin{cases} 3-x=0 \\ 2x-y=0 \\ \end{cases} \Rightarrow x=3,y=6
+$$
 
 所以一次函数过定点(3,6)
 

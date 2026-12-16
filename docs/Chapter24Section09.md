@@ -5,7 +5,7 @@
 `````{admonition} 例题 23
 :class: note
 
-已知长方体 $A B C D-A_1 B_1 C_1 D_1, A B=2, A D=1, A A_1=\sqrt{3}$ ，则直线 $A_1 B$ 与直线 $B_1 C$ 所成角的余弦值为 （ ）
+已知长方体 $A B C D-A_1 B_1 C_1 D_1, A B=2, A D=1, A A_1=\sqrt{3}$ ，则直线 $A_1 B$ 与直线 $B_1 C$ 所成角的余弦值为 $\bigl(\qquad\bigr)$
 
 **A.** $\frac{3 \sqrt{7}}{7}$
 
@@ -22,7 +22,7 @@
 `````{admonition} 例题 24
 :class: note
 
-如图所示，在正三棱柱 $A B C-A_1 B_1 C_1$ 中，$A A_1=A B=2$ ，则异面直线 $A_1 C$ 与 $A B_1$ 所成角的余弦值为 （ ）
+如图所示，在正三棱柱 $A B C-A_1 B_1 C_1$ 中，$A A_1=A B=2$ ，则异面直线 $A_1 C$ 与 $A B_1$ 所成角的余弦值为 $\bigl(\qquad\bigr)$
 
 **A.** $\frac{1}{2}$
 
@@ -41,7 +41,7 @@
 `````{admonition} 例题 25
 :class: note
 
-正四棱锥 $S-A B C D$ 中，$O$ 为顶点 $S$ 在底面 $A B C D$ 内的正投影，$P$ 为侧棱 $S D$ 的中点，且 $S O=O D=\sqrt{2}$ ，则异面直线 $P C$ 与 $B D$ 的距离为 （ ）
+正四棱锥 $S-A B C D$ 中，$O$ 为顶点 $S$ 在底面 $A B C D$ 内的正投影，$P$ 为侧棱 $S D$ 的中点，且 $S O=O D=\sqrt{2}$ ，则异面直线 $P C$ 与 $B D$ 的距离为 $\bigl(\qquad\bigr)$
 
 **A.** $\frac{\sqrt{10}}{10}$
 

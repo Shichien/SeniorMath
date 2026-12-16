@@ -3,7 +3,7 @@
 `````{admonition} 例题 31
 :class: note
 
-记 $\triangle A B C$ 的内角 $A, B, C$ 的对边分别为 $a, b, c$ ，已知向量 $\overrightarrow{m}=(\sqrt{3} \sin C,-\cos A), ~ \overrightarrow{n}=(a, c)$ ，且 $\overrightarrow{m} \perp \overrightarrow{n}$ ．
+记 $\triangle A B C$ 的内角 $A, B, C$ 的对边分别为 $a, b, c$ ，已知向量 $\overrightarrow{m}=\left(\sqrt{3} \sin C,-\cos A\right), ~ \overrightarrow{n}=(a, c)$ ，且 $\overrightarrow{m} \perp \overrightarrow{n}$ ．
 
 1. 求 $A$ ；
 
@@ -29,7 +29,7 @@
 `````{admonition} 例题 33
 :class: note
 
-在 $\triangle A B C$ 中，角 $A, B, C$ 所对的边分别为 $a, ~ b, ~ c$ ，满足 $\sqrt{3} c=b(\sin A+\sqrt{3} \cos A)$ ．
+在 $\triangle A B C$ 中，角 $A, B, C$ 所对的边分别为 $a, ~ b, ~ c$ ，满足 $\sqrt{3} c=b\left(\sin A+\sqrt{3} \cos A\right)$ ．
 
 1. 求角 $B$ 的大小；
 

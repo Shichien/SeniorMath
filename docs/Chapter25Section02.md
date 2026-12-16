@@ -87,22 +87,22 @@ $$
 `````{admonition} 例题 20
 :class: note
 
-在等差数列 $\{a_n\}$ 中，已知 $a_3 = 7$，$a_8 = 22$。则该数列的第10项 $a_{10}$ 为 ＿＿＿＿
+在等差数列 $\{a_n\}$ 中，已知 $a_3 = 7$，$a_8 = 22$。则该数列的第10项 $a_{10}$ 为 $\underline{\qquad\qquad}$
 
 `````
 
 `````{admonition} 例题 21
 :class: note
 
-已知等差数列 $\{a_n\}$ 的前 $n$ 项和为 $S_n$，若 $a_1+a_9 = 10$，则 $S_9$ 的值为（ ）
+已知等差数列 $\{a_n\}$ 的前 $n$ 项和为 $S_n$，若 $a_1+a_9 = 10$，则 $S_9$ 的值为$\bigl(\qquad\bigr)$
 
-**A.** 40
+**A.** $40$
 
-**B.** 45
+**B.** $45$
 
-**C.** 50
+**C.** $50$
 
-**D.** 90
+**D.** $90$
 
 `````
 
@@ -156,7 +156,7 @@ $$
 `````{admonition} 例题 25
 :class: note
 
-已知 $S_n$ 是等差数列 $\left\{a_n\right\}$ 的前 $n$ 项和，且 $a_7>0, ~ a_6+a_9<0$ ，则 （ ）
+已知 $S_n$ 是等差数列 $\left\{a_n\right\}$ 的前 $n$ 项和，且 $a_7>0, ~ a_6+a_9<0$ ，则 $\bigl(\qquad\bigr)$
 
 **A.** 数列 $\left\{a_n\right\}$ 为递减数列
 
@@ -197,14 +197,14 @@ $$
 `````{admonition} 例题 26 · 使 $a_n$ 和 $S_n$ 之间相互转化
 :class: note
 
-已知 $S_{13}=13$，求 $a_7 =$ ＿＿＿＿.
+已知 $S_{13}=13$，求 $a_7 =$ $\underline{\qquad\qquad}$.
 
 `````
 
 `````{admonition} 例题 27
 :class: note
 
-若两个等差数列 $\left\{a_n\right\}$ 和 $\left\{b_n\right\}$ 的前 $n$ 项和分别是 $S_n$、$T_n$ ，已知 $\frac{S_n}{T_n}=\frac{3 n}{n+2}$ ，则 $\frac{a_7}{b_7}=$ ＿＿＿＿.
+若两个等差数列 $\left\{a_n\right\}$ 和 $\left\{b_n\right\}$ 的前 $n$ 项和分别是 $S_n$、$T_n$ ，已知 $\frac{S_n}{T_n}=\frac{3 n}{n+2}$ ，则 $\frac{a_7}{b_7}=$ $\underline{\qquad\qquad}$.
 
 `````
 
@@ -222,14 +222,14 @@ $$
 `````{admonition} 例题 28
 :class: note
 
-（ 2022 春•上饶月考）设等差数列 $\left\{a_n\right\}$ 的前 $n$ 项和为 $S_n$ ，且 $S_{4045}>0, S_{4044}<0$ ，则当 $n=$ ＿＿＿＿ 时，$S_n$ 最小.
+（ 2022 春•上饶月考）设等差数列 $\left\{a_n\right\}$ 的前 $n$ 项和为 $S_n$ ，且 $S_{4045}>0, S_{4044}<0$ ，则当 $n=$ $\underline{\qquad\qquad}$ 时，$S_n$ 最小.
 
 `````
 
 `````{admonition} 例题 29
 :class: note
 
-若数列 $\left\{a_n\right\}$ 为等差数列，$S_n$ 为数列 $\left\{a_n\right\}$ 的前 $n$ 项和，$a_4+a_9>0, ~ S_{11}<0$ ，则 $S_n$ 的最小值为 （ ）
+若数列 $\left\{a_n\right\}$ 为等差数列，$S_n$ 为数列 $\left\{a_n\right\}$ 的前 $n$ 项和，$a_4+a_9>0, ~ S_{11}<0$ ，则 $S_n$ 的最小值为 $\bigl(\qquad\bigr)$
 
 **A.** $S_5$
 
@@ -244,7 +244,7 @@ $$
 `````{admonition} 例题 30
 :class: note
 
-已知 $S_n$ 是等差数列 $\left\{a_n\right\}$ 的前 $n$ 项和，且 $S_6>S_7>S_5$ ，有下列四个命题，其中正确的是 （ ）
+已知 $S_n$ 是等差数列 $\left\{a_n\right\}$ 的前 $n$ 项和，且 $S_6>S_7>S_5$ ，有下列四个命题，其中正确的是 $\bigl(\qquad\bigr)$
 
 **A.** $d>0$
 
@@ -279,7 +279,7 @@ $S_n$ 中因为 $n$ 是正整数，所以不一定 $S_n$ 的最大值就在对�
 `````{admonition} 例题 31
 :class: note
 
-已知等差数列 $\left\{a_n\right\}$ ，前 $n$ 项和 $S_n=n^2-4 n$ ，则 （ ）
+已知等差数列 $\left\{a_n\right\}$ ，前 $n$ 项和 $S_n=n^2-4 n$ ，则 $\bigl(\qquad\bigr)$
 
 **A.** $a_1=-3$
 
@@ -294,7 +294,7 @@ $S_n$ 中因为 $n$ 是正整数，所以不一定 $S_n$ 的最大值就在对�
 `````{admonition} 例题 32
 :class: note
 
-设等差数列 $\left\{a_n\right\}$ 的前 $n$ 项和为 $S_n$ ，公差为 $d, ~ a_1>0, ~ a_6+a_7>0, ~ a_6 \cdot a_7<0$ ，下列结论正确的是 （ ）
+设等差数列 $\left\{a_n\right\}$ 的前 $n$ 项和为 $S_n$ ，公差为 $d, ~ a_1>0, ~ a_6+a_7>0, ~ a_6 \cdot a_7<0$ ，下列结论正确的是 $\bigl(\qquad\bigr)$
 
 **A.** $a_6<0, a_7>0$
 
@@ -309,7 +309,7 @@ $S_n$ 中因为 $n$ 是正整数，所以不一定 $S_n$ 的最大值就在对�
 `````{admonition} 例题 33
 :class: note
 
-设等差数列 $\left\{a_n\right\}$ 的前 $n$ 项和为 $S_n$ ，公差为 $d$ ，若 $a_1=30, S_{12}=S_{19}$ ，则 （ ）
+设等差数列 $\left\{a_n\right\}$ 的前 $n$ 项和为 $S_n$ ，公差为 $d$ ，若 $a_1=30, S_{12}=S_{19}$ ，则 $\bigl(\qquad\bigr)$
 
 **A.** $d=-2$
 
@@ -324,7 +324,7 @@ $S_n$ 中因为 $n$ 是正整数，所以不一定 $S_n$ 的最大值就在对�
 `````{admonition} 例题 34
 :class: note
 
-已知数列 $\left\{a_n\right\}$ 的前 $n$ 项和为 $S_n=\frac{1}{2} n^2-\frac{13}{2} n+6$ ，则下列说法正确的是 （ ）
+已知数列 $\left\{a_n\right\}$ 的前 $n$ 项和为 $S_n=\frac{1}{2} n^2-\frac{13}{2} n+6$ ，则下列说法正确的是 $\bigl(\qquad\bigr)$
 
 **A.** $a_n=n-7$
 
@@ -405,7 +405,7 @@ $$
 `````{admonition} 例题 37
 :class: note
 
-（2020·海南·15）将数列 $\{2 n-1\}$ 与 $\{3 n-2\}$ 的公共项从小到大排列得到数列 $\left\{a_n\right\}$ ，则 $\left\{a_n\right\}$ 的前 $n$ 项和为 $\quad$ ．
+（2020·海南·15）将数列 $\{2 n-1\}$ 与 $\{3 n-2\}$ 的公共项从小到大排列得到数列 $\left\{a_n\right\}$ ，则 $\left\{a_n\right\}$ 的前 $n$ 项和为 $\underline{\qquad\qquad}$ ．
 
 `````
 

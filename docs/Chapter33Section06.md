@@ -18,7 +18,7 @@
 `````{admonition} 例题 32
 :class: note
 
-已知函数 $f(x)=\frac{\ln x}{x}+2$ ，则（ ）
+已知函数 $f(x)=\frac{\ln x}{x}+2$ ，则$\bigl(\qquad\bigr)$
 
 **A.** $f(x)$ 在 $(0, \mathrm{e})$ 上单调递增
 
@@ -66,7 +66,7 @@
 `````{admonition} 例题 35
 :class: note
 
-已知 $a=\frac{4(2-\ln 4)}{e^2}, b=\frac{1}{e}, c=\frac{\ln 4}{4}$ ，其中 $e$ 为自然对数的底数，则 $a, b, c$ 的大小关系为（ ）
+已知 $a=\frac{4(2-\ln 4)}{e^2}, b=\frac{1}{e}, c=\frac{\ln 4}{4}$ ，其中 $e$ 为自然对数的底数，则 $a, b, c$ 的大小关系为$\bigl(\qquad\bigr)$
 
 **A.** $a<c<b$
 
@@ -81,7 +81,7 @@
 `````{admonition} 例题 36
 :class: note
 
-（2022 吉林高二期末）下列命题为真命题的有（ ）
+（2022 吉林高二期末）下列命题为真命题的有$\bigl(\qquad\bigr)$
 
 **A.** $\ln 3<\sqrt{3} \ln 2$ ；
 
@@ -96,7 +96,7 @@
 `````{admonition} 例题 37
 :class: note
 
-（2021 陕西汉中高二期末）已知 $a, b, c \in (0, \mathrm{e})$，$a \ln 5=5 \ln a, b \ln 6= 6 \ln b, c \ln 7=7 \ln c$ ，则 （  ）
+（2021 陕西汉中高二期末）已知 $a, b, c \in (0, \mathrm{e})$，$a \ln 5=5 \ln a, b \ln 6= 6 \ln b, c \ln 7=7 \ln c$ ，则 $\bigl(\qquad\bigr)$
 
 **A.** $a>c>b$
 
@@ -111,7 +111,7 @@
 `````{admonition} 例题 38
 :class: note
 
-（2022 四川省资阳中学高二期末）若 $a=\frac{\ln 2}{2}, b=\frac{1}{\mathrm{e}}, c=\frac{2 \ln 3}{9}$ ，则（  ）
+（2022 四川省资阳中学高二期末）若 $a=\frac{\ln 2}{2}, b=\frac{1}{\mathrm{e}}, c=\frac{2 \ln 3}{9}$ ，则$\bigl(\qquad\bigr)$
 
 **A.** $b>a>c$
 
@@ -165,7 +165,7 @@
 `````{admonition} 例题 41
 :class: note
 
-已知函数 $f(x)=x^3-x$ ，曲线 $f(x)$ 经过点 $P(1,0)$ 的切线方程为 ＿＿＿＿.
+已知函数 $f(x)=x^3-x$ ，曲线 $f(x)$ 经过点 $P(1,0)$ 的切线方程为 $\underline{\qquad\qquad}$.
 
 `````
 
@@ -174,7 +174,7 @@
 `````{admonition} 例题 42
 :class: note
 
-已知函数 $f(x)=x^3-3 x^2+1$，下列选项正确的是（   ）
+已知函数 $f(x)=x^3-3 x^2+1$，下列选项正确的是$\bigl(\qquad\bigr)$
 
 **A.** $f(x)$ 在 $(0,2)$ 上单调递增
 
@@ -200,7 +200,7 @@
 `````{admonition} 例题 43
 :class: note
 
-（2022 山东菏泽高二期末）已知 $a=\frac{9}{10}, b=\mathrm{e}^{-\frac{1}{9}}, c=1+\ln \frac{10}{11}$ ，则 （ ）
+（2022 山东菏泽高二期末）已知 $a=\frac{9}{10}, b=\mathrm{e}^{-\frac{1}{9}}, c=1+\ln \frac{10}{11}$ ，则 $\bigl(\qquad\bigr)$
 
 **A.** $a<b<c$
 
@@ -215,7 +215,7 @@
 `````{admonition} 例题 44
 :class: note
 
-（2022 四川凉山高二期末）已知 $a=\mathrm{e}^{0.01}, b=1.01, c=1-\ln \frac{100}{101}$ ，则 （ ）
+（2022 四川凉山高二期末）已知 $a=\mathrm{e}^{0.01}, b=1.01, c=1-\ln \frac{100}{101}$ ，则 $\bigl(\qquad\bigr)$
 
 **A.** $c>a>b$
 
@@ -230,7 +230,7 @@
 `````{admonition} 例题 45
 :class: note
 
-（2022 四川绵阳高二期末）若 $a=\ln \frac{8}{7}, b=\frac{1}{8}, c=\ln \frac{7}{6}$ ，则 （ ）
+（2022 四川绵阳高二期末）若 $a=\ln \frac{8}{7}, b=\frac{1}{8}, c=\ln \frac{7}{6}$ ，则 $\bigl(\qquad\bigr)$
 
 **A.** $a<c<b$
 
@@ -245,7 +245,7 @@
 `````{admonition} 例题 46
 :class: note
 
-（2022 全国甲卷高考 12 题）已知 $a=\frac{31}{32}, b=\cos \frac{1}{4}, c=4 \sin \frac{1}{4}$ ，则 （ ）
+（2022 全国甲卷高考 12 题）已知 $a=\frac{31}{32}, b=\cos \frac{1}{4}, c=4 \sin \frac{1}{4}$ ，则 $\bigl(\qquad\bigr)$
 
 **A.** $c>b>a$
 
@@ -260,7 +260,7 @@
 `````{admonition} 例题 47
 :class: note
 
-（2022 吉林长春市二中高二期末）已知 $a=\cos \frac{1}{5}, b=\frac{49}{50}, c=5 \sin \frac{1}{5}$ ，则 （ ）
+（2022 吉林长春市二中高二期末）已知 $a=\cos \frac{1}{5}, b=\frac{49}{50}, c=5 \sin \frac{1}{5}$ ，则 $\bigl(\qquad\bigr)$
 
 **A.** $b>a>c$
 

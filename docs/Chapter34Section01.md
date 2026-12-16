@@ -90,7 +90,7 @@ $$
 `````{admonition} 例题 4
 :class: note
 
-在区间 $(0,1)$ 内独立、均匀地随机取两个数 $x,y$，则两数之和小于 $\dfrac32$ 的概率为（ ）
+在区间 $(0,1)$ 内独立、均匀地随机取两个数 $x,y$，则两数之和小于 $\dfrac32$ 的概率为$\bigl(\qquad\bigr)$
 
 **A.** $\dfrac18$
 
@@ -126,9 +126,9 @@ $$
 
 `````
 
-1. 如图（1），在等边 $\triangle ABC$ 中，$D,E,F$ 分别是 $AB,BC,CA$ 的中点．在 $\triangle ABC$ 内均匀随机取一点，此点落在阴影部分的概率为 ＿＿＿＿．
+1. 如图（1），在等边 $\triangle ABC$ 中，$D,E,F$ 分别是 $AB,BC,CA$ 的中点．在 $\triangle ABC$ 内均匀随机取一点，此点落在阴影部分的概率为 $\underline{\qquad\qquad}$．
 
-1. 如图（2），$\triangle ABC$ 是一个小型花园，阴影部分为与三边相切的圆形水池，$AB=10\,\mathrm{m}, AC=8\,\mathrm{m}, BC=6\,\mathrm{m}$．若一片树叶在花园内的落点均匀分布，则落入水池的概率为 ＿＿＿＿．（$\pi$ 取 $3$）
+1. 如图（2），$\triangle ABC$ 是一个小型花园，阴影部分为与三边相切的圆形水池，$AB=10\,\mathrm{m}, AC=8\,\mathrm{m}, BC=6\,\mathrm{m}$．若一片树叶在花园内的落点均匀分布，则落入水池的概率为 $\underline{\qquad\qquad}$．（$\pi$ 取 $3$）
 
 ![概率模型 · 图 537](images/fig-537.png)
 

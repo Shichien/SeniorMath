@@ -18,7 +18,7 @@
 `````{admonition} 定理 · $arcsinx$ 的性质
 :class: important
 
-- 首先是一个奇函数，则可以 $arcsin(-\frac{1}{2}) = -arcsin(\frac{1}{2}) = -\frac{\pi}{6}$
+- 首先是一个奇函数，则可以 $arcsin\left(-\frac{1}{2}\right) = -arcsin\left(\frac{1}{2}\right) = -\frac{\pi}{6}$
 
 - 显然是有界的，而且单调递增。
 

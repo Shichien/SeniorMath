@@ -30,7 +30,7 @@
 `````{admonition} 例题 25
 :class: note
 
-已知 $\{a, b\} \subseteq\{-1,0,1,2,3,4\},(a, b) \in\left\{(x, y) \mid x^2+y^2 \leq 4\right\}$ ，则 $(a, b)$ 可能的取值的个数为 （ ）
+已知 $\{a, b\} \subseteq\{-1,0,1,2,3,4\},(a, b) \in\left\{(x, y) \mid x^2+y^2 \leq 4\right\}$ ，则 $(a, b)$ 可能的取值的个数为 $\bigl(\qquad\bigr)$
 
 **A.** 5 个
 

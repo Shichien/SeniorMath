@@ -5,7 +5,7 @@
 
 如图，$\triangle ABC$，$D,E,F$分别为$AB,BC,AC$的中点，则有如下结论成立：
 
-(1)$DF\parallel \parallel BC,DF=\frac{1}{2}BC$
+(1)$DF\parallel BC,DF=\frac{1}{2}BC$
 
 (2)四边形$ADEF,BEFE,CEDF$均为平行四边形
 
@@ -18,9 +18,9 @@
 `````{admonition} 推论
 :class: note
 
-如图，$\triangle ABC$，$D$为$AB$中点，$DF \parallel \parallel BC$交$AC$于$F$，则$F$也为$AC$中点。
+如图，$\triangle ABC$，$D$为$AB$中点，$DF \parallel BC$交$AC$于$F$，则$F$也为$AC$中点。
 
-证明：在$AC$上取中点$F'$，则$DF'\parallel \parallel BC$，又$DF\parallel \parallel BC$。所以$F'$与$F$重合(过直线外一点有且只有一条直线与已知直线平行)。
+证明：在$AC$上取中点$F'$，则$DF'\parallel BC$，又$DF\parallel BC$。所以$F'$与$F$重合(过直线外一点有且只有一条直线与已知直线平行)。
 
 `````
 
@@ -31,9 +31,9 @@
 `````{admonition} 定理
 :class: important
 
-如图，梯形$ABCD,AD\parallel \parallel BC$，$E$为$AB$中点，$F$为$CD$中点，则有如下结论成立：
+如图，梯形$ABCD,AD\parallel BC$，$E$为$AB$中点，$F$为$CD$中点，则有如下结论成立：
 
-(1) $AD \parallel \parallel EF \parallel \parallel BC$
+(1) $AD \parallel EF \parallel BC$
 
 (2) $EF=\frac{1}{2}(AD+BC)$
 
@@ -68,7 +68,7 @@
 `````{admonition} 定义
 :class: important
 
-如图，梯形$ABCD$中，$BC>AD,AD\parallel \parallel BC$，$EF$为梯形中位线，交$AC,BD$于$M,N$两点，有如下结论成立：
+如图，梯形$ABCD$中，$BC>AD,AD\parallel BC$，$EF$为梯形中位线，交$AC,BD$于$M,N$两点，有如下结论成立：
 
 (1)$M$为$BD$中点，$N$为$AC$中点
 
@@ -105,7 +105,7 @@
 `````{admonition} 习题 117
 :class: note
 
-如图，已知梯形$ABCD,AB\parallel \parallel CD$，以$AC,AD$为边作平行四边形$ACED,DC$延长线交$BE$于$F$.
+如图，已知梯形$ABCD,AB\parallel CD$，以$AC,AD$为边作平行四边形$ACED,DC$延长线交$BE$于$F$.
 
 (1)求证：$EF=FB$
 
@@ -175,7 +175,7 @@
 `````{admonition} 习题 123
 :class: note
 
-如图，边长为1的正方形$EFGH$在边长为3的正方形$ABCD$所在的平面上移动，且始终满足$EF\parallel \parallel AB$，若$M,N$分别为线段$CF,DH$的中点，求线段$MN$的长度。
+如图，边长为1的正方形$EFGH$在边长为3的正方形$ABCD$所在的平面上移动，且始终满足$EF\parallel AB$，若$M,N$分别为线段$CF,DH$的中点，求线段$MN$的长度。
 
 `````
 

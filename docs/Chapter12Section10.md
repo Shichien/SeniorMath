@@ -20,11 +20,17 @@
 
 证明：作$\angle BAE=\angle CAD$交$BD$于$E$，易证$\triangle ABE\sim \triangle ACD,\triangle ABC \sim \triangle AED$.
 
-$\triangle ABE \sim \triangle ACD \Rightarrow \frac{AB}{AC}=\frac{BE}{CD}=\frac{AE}{AD} \Rightarrow AB\cdot CD=AC\cdot BE$
+$$
+\triangle ABE \sim \triangle ACD \Rightarrow \frac{AB}{AC}=\frac{BE}{CD}=\frac{AE}{AD} \Rightarrow AB\cdot CD=AC\cdot BE
+$$
 
-$\triangle ABC \sim \triangle AED \Rightarrow \frac{AB}{AE}=\frac{BC}{ED}=\frac{AC}{AD} \Rightarrow AD\cdot BC=AC\cdot ED$
+$$
+\triangle ABC \sim \triangle AED \Rightarrow \frac{AB}{AE}=\frac{BC}{ED}=\frac{AC}{AD} \Rightarrow AD\cdot BC=AC\cdot ED
+$$
 
-$AB\cdot CD+AD\cdot BC=AC(BE+ED)=AC\cdot BD$
+$$
+AB\cdot CD+AD\cdot BC=AC(BE+ED)=AC\cdot BD
+$$
 
 `````
 

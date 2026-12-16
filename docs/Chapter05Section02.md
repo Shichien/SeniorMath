@@ -9,9 +9,9 @@
 
 向下平移后的解析式为$y=kx+b-a$
 
-向左平移后的解析式为$y=k(x+\frac{b}{k}+a)$，即$y=kx+b+ak$
+向左平移后的解析式为$y=k\left(x+\frac{b}{k}+a\right)$，即$y=kx+b+ak$
 
-向右平移后的解析式为$y=k(x+\frac{b}{k}-a)$，即$y=kx+b-ak$
+向右平移后的解析式为$y=k\left(x+\frac{b}{k}-a\right)$，即$y=kx+b-ak$
 
 口诀：左加右减，上加下减。
 
@@ -41,6 +41,6 @@
 `````{admonition} 习题 4
 :class: note
 
-将一次函数$y=-3x+4$向下平移$1$个单位相当于向＿＿＿＿(填左或右)平移＿＿＿＿个单位。
+将一次函数$y=-3x+4$向下平移$1$个单位相当于向$\underline{\qquad\qquad}$(填左或右)平移$\underline{\qquad\qquad}$个单位。
 
 `````

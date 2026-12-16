@@ -205,13 +205,13 @@ $P(\text{两人都未命中}) = P(\bar{A} \cap \bar{B})$。
 
 **抛物线的标准方程:**
 
-1. $y^2 = 2px$ ($p>0$)：焦点 $F(\frac{p}{2}, 0)$，准线 $x = -\frac{p}{2}$。
+1. $y^2 = 2px$ ($p>0$)：焦点 $F\left(\frac{p}{2}, 0\right)$，准线 $x = -\frac{p}{2}$。
 
-1. $y^2 = -2px$ ($p>0$)：焦点 $F(-\frac{p}{2}, 0)$，准线 $x = \frac{p}{2}$。
+1. $y^2 = -2px$ ($p>0$)：焦点 $F\left(-\frac{p}{2}, 0\right)$，准线 $x = \frac{p}{2}$。
 
-1. $x^2 = 2py$ ($p>0$)：焦点 $F(0, \frac{p}{2})$，准线 $y = -\frac{p}{2}$。
+1. $x^2 = 2py$ ($p>0$)：焦点 $F\left(0, \frac{p}{2}\right)$，准线 $y = -\frac{p}{2}$。
 
-1. $x^2 = -2py$ ($p>0$)：焦点 $F(0, -\frac{p}{2})$，准线 $y = \frac{p}{2}$。
+1. $x^2 = -2py$ ($p>0$)：焦点 $F\left(0, -\frac{p}{2}\right)$，准线 $y = \frac{p}{2}$。
 
 **弦长相关性质:**
 
@@ -299,7 +299,7 @@ $P(\text{两人都未命中}) = P(\bar{A} \cap \bar{B})$。
 `````{admonition} 例题 23
 :class: note
 
-已知曲线 $y = f(x)$ 在 $x = 5$ 处的切线方程是 $y = - 2x + 8$，则 $f(5) + f'(5)$ 的值为（ ）
+已知曲线 $y = f(x)$ 在 $x = 5$ 处的切线方程是 $y = - 2x + 8$，则 $f(5) + f'(5)$ 的值为$\bigl(\qquad\bigr)$
 
 **A.** $- 4$
 
@@ -314,7 +314,7 @@ $P(\text{两人都未命中}) = P(\bar{A} \cap \bar{B})$。
 `````{admonition} 例题 24
 :class: note
 
-已知函数 $f(x) = 1 - 2x - \sin x$，则曲线 $y = f(x)$ 在点 $(0,f(0))$ 处的切线方程为（ ）
+已知函数 $f(x) = 1 - 2x - \sin x$，则曲线 $y = f(x)$ 在点 $(0,f(0))$ 处的切线方程为$\bigl(\qquad\bigr)$
 
 **A.** $3x + y - 1 = 0$
 
@@ -330,35 +330,35 @@ $P(\text{两人都未命中}) = P(\bar{A} \cap \bar{B})$。
 :class: note
 
 曲线 $f(x)=\frac{\ln x}{x^2}+\frac{1}{x+1}$ 在 $(1, f(1))$ 处的切线方程为
-$\qquad$ ．
+$\underline{\qquad\qquad}$ ．
 
 `````
 
 `````{admonition} 例题 26
 :class: note
 
-曲线 $y=\left(x^2-2\right) \ln x+x$ 在点 $(1,1)$ 处的切线方程为 $\qquad$ ．
+曲线 $y=\left(x^2-2\right) \ln x+x$ 在点 $(1,1)$ 处的切线方程为 $\underline{\qquad\qquad}$ ．
 
 `````
 
 `````{admonition} 例题 27
 :class: note
 
-已知 $f(x)$ 为偶函数，曲线 $y = f(x)$ 在点 $(2,f(2))$ 处的切线与直线 $4x - y - 3 = 0$ 垂直，设 $f(x)$ 的导函数为 $f'(x)$，则 $f'(-2) = \underline{ }$.
+已知 $f(x)$ 为偶函数，曲线 $y = f(x)$ 在点 $(2,f(2))$ 处的切线与直线 $4x - y - 3 = 0$ 垂直，设 $f(x)$ 的导函数为 $f'(x)$，则 $f'(-2) = \underline{\qquad\qquad}$.
 
 `````
 
 `````{admonition} 例题 28
 :class: note
 
-已知直线 $y=a x$ 是曲线 $y=\ln x$ 的切线，则实数 $a=$ $\qquad$.
+已知直线 $y=a x$ 是曲线 $y=\ln x$ 的切线，则实数 $a=$ $\underline{\qquad\qquad}$.
 
 `````
 
 `````{admonition} 例题 29
 :class: note
 
-已知函数 $f(x)=a x^2-2$ 的图象在点 $(\sqrt{3}, f(\sqrt{3}))$ 处的切线的倾斜角为 $\frac{\pi}{3}$ ，则曲线 $y=f(x)$ 在点 $(1, f(1))$ 处的切线的方程为（ ）
+已知函数 $f(x)=a x^2-2$ 的图象在点 $(\sqrt{3}, f\left(\sqrt{3}\right))$ 处的切线的倾斜角为 $\frac{\pi}{3}$ ，则曲线 $y=f(x)$ 在点 $(1, f(1))$ 处的切线的方程为$\bigl(\qquad\bigr)$
 
 **A.** $2 x+2 y-5=0$
 
@@ -373,7 +373,7 @@ $\qquad$ ．
 `````{admonition} 例题 30
 :class: note
 
-过点 $(1,6)$ 且与曲线 $y=2 x^3+4$ 相切的直线方程为（ ）
+过点 $(1,6)$ 且与曲线 $y=2 x^3+4$ 相切的直线方程为$\bigl(\qquad\bigr)$
 
 - $6 x-y=0$
 

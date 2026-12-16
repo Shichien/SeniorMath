@@ -113,7 +113,7 @@ $$
 `````{admonition} 例题 18
 :class: note
 
-（2014·陕西文科·1）已知集合 $M=\{x \mid x \geq 0\}, N=\left\{x \mid x^2<1, x \in R\right\}$ ，则 $M \cap N=$ （ ）
+（2014·陕西文科·1）已知集合 $M=\{x \mid x \geq 0\}, N=\left\{x \mid x^2<1, x \in R\right\}$ ，则 $M \cap N=$ $\bigl(\qquad\bigr)$
 
 **A.** $[0,1]$
 
@@ -128,7 +128,7 @@ $$
 `````{admonition} 例题 19
 :class: note
 
-（2014·山东文·2）设集合 $A=\left\{x \mid x^2-2 x<0\right\}, B=\{x \mid 1 \leq x \leq 4\}$ ，则 $A \cap B=$ （ ）
+（2014·山东文·2）设集合 $A=\left\{x \mid x^2-2 x<0\right\}, B=\{x \mid 1 \leq x \leq 4\}$ ，则 $A \cap B=$ $\bigl(\qquad\bigr)$
 
 **A.** $(0,2]$
 
@@ -143,14 +143,14 @@ $$
 `````{admonition} 例题 20
 :class: note
 
-（2014·辽宁文·1）已知全集 $U=R, A=\{x \mid x \leq 0\}, B=\{x \mid x \geq 1\}$ ，则集合 $\mathrm{C}_U(A \cup B)=$ ＿＿＿＿.
+（2014·辽宁文·1）已知全集 $U=R, A=\{x \mid x \leq 0\}, B=\{x \mid x \geq 1\}$ ，则集合 $\mathrm{C}_U(A \cup B)=$ $\underline{\qquad\qquad}$.
 
 `````
 
 `````{admonition} 例题 21
 :class: note
 
-（2015·浙江文·1）已知集合 $\mathrm{P}=\left\{x \mid x^2-2 x \geq 3\right\}, \mathrm{Q}=\{x \mid 2<x<4\}$ ，则 $\mathrm{P} \cap \mathrm{Q}=$ （ ）
+（2015·浙江文·1）已知集合 $\mathrm{P}=\left\{x \mid x^2-2 x \geq 3\right\}, \mathrm{Q}=\{x \mid 2<x<4\}$ ，则 $\mathrm{P} \cap \mathrm{Q}=$ $\bigl(\qquad\bigr)$
 
 **A.** $[3,4)$
 
@@ -165,7 +165,7 @@ $$
 `````{admonition} 例题 22
 :class: note
 
-（2015·II文·1）已知集合 $A=\{x \mid-1<x<2\}, B=\{x \mid 0<x<3\}$ ，则 $A \cup B=$ （ ）
+（2015·II文·1）已知集合 $A=\{x \mid-1<x<2\}, B=\{x \mid 0<x<3\}$ ，则 $A \cup B=$ $\bigl(\qquad\bigr)$
 
 **A.** $(-1,3)$
 

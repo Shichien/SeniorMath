@@ -62,9 +62,9 @@ $$
 
 若数轴上的两点分别表示实数 $\boldsymbol{a}, \boldsymbol{b}$ ，那么这两点之间的距离表示 $|a-b|$.
 
-1. 数轴上表示 -1 和 $x$ 的两点之间的距离是 ＿＿＿＿.
+1. 数轴上表示 -1 和 $x$ 的两点之间的距离是 $\underline{\qquad\qquad}$.
 
-1. 若数轴上一点表示 $\boldsymbol{x}$ ，则当代数式 $|x+1|+|x-1|$ 取最小值时，满足条件的整数 $\boldsymbol{x}$ 的值可以是 ＿＿＿＿.
+1. 若数轴上一点表示 $\boldsymbol{x}$ ，则当代数式 $|x+1|+|x-1|$ 取最小值时，满足条件的整数 $\boldsymbol{x}$ 的值可以是 $\underline{\qquad\qquad}$.
 
 `````
 

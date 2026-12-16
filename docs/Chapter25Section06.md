@@ -35,7 +35,7 @@
 `````{admonition} 证明
 :class: tip dropdown
 
-这里精度更高了，需要放缩成 $n^2 > n(n-\frac{1}{4})$.
+这里精度更高了，需要放缩成 $n^2 > n\left(n-\frac{1}{4}\right)$.
 
 `````
 
@@ -109,7 +109,7 @@ $$
 `````{admonition} 例题 113
 :class: note
 
-已知数列 $\left\{a_n\right\}$ 的前 $n$ 项和为 $S_n$ ，若 $a_1=19, a_2=17, S_{n+1}+S_{n-1}=2\left(S_n-1\right)(n \geq 2)$ ，则下列说法正确的是 （ ）
+已知数列 $\left\{a_n\right\}$ 的前 $n$ 项和为 $S_n$ ，若 $a_1=19, a_2=17, S_{n+1}+S_{n-1}=2\left(S_n-1\right)(n \geq 2)$ ，则下列说法正确的是 $\bigl(\qquad\bigr)$
 
 **A.** $\left\{a_n\right\}$ 是递减数列
 

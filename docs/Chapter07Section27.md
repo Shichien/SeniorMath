@@ -3,8 +3,6 @@
 `````{admonition} 定理
 :class: important
 
-$\quad$
-
 (1)既有大小又有方向的量叫做向量
 
 (2)平行向量：方向相同或相反的向量
@@ -53,7 +51,7 @@ $\quad$
 `````{admonition} 习题 128
 :class: note
 
-如图，梯形$ABCD$中，$DC\parallel \parallel AB,CE\perp AB$，且$\overrightarrow{BA}-\overrightarrow{EA}-\overrightarrow{BC}+\overrightarrow{AD}=\vec{0}$，
+如图，梯形$ABCD$中，$DC\parallel AB,CE\perp AB$，且$\overrightarrow{BA}-\overrightarrow{EA}-\overrightarrow{BC}+\overrightarrow{AD}=\vec{0}$，
 求证：梯形$ABCD$为直角梯形。
 
 `````

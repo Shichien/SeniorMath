@@ -24,13 +24,13 @@
 
 **答案：** C
 
-A．当这三个点共线时经过这三点的平面有无数个，故A错
+**A.** 当这三个点共线时经过这三点的平面有无数个，故A错
 
-B．当这两条直线是异面直线时，则根据异面直线的定义可得这对异面直线不同在任何一个平面内，故B错
+**B.** 当这两条直线是异面直线时，则根据异面直线的定义可得这对异面直线不同在任何一个平面内，故B错
 
-C．根据确定平面的公理的推论可知两条平行直线可唯一确定一个平面，故C对
+**C.** 根据确定平面的公理的推论可知两条平行直线可唯一确定一个平面，故C对
 
-D．此点在此直线上时有无数个平面经过这条直线和这个点，故D错
+**D.** 此点在此直线上时有无数个平面经过这条直线和这个点，故D错
 
 故选：C．
 
@@ -131,7 +131,9 @@ D．此点在此直线上时有无数个平面经过这条直线和这个点，�
 
 $\because E$，$G$ 分别是 $B_1B$，$C_1C$ 的中点
 
-$\therefore B_1G\parallel CE$
+$$
+\therefore B_1G\parallel CE
+$$
 
 又 $CE\subset$ 平面 $CDFE$，$B_1G\not\subset$ 平面 $CDFE$
 
@@ -168,7 +170,9 @@ $\therefore B_1G\parallel$ 平面 $CDFE$
 
 又 $\because E$ 为 $DD_1$ 的中点
 
-$\therefore OE\parallel BD_1$
+$$
+\therefore OE\parallel BD_1
+$$
 
 $\because OE\subset$ 平面 $ACE$，$BD_1\not\subset$ 平面 $ACE$
 
@@ -284,7 +288,9 @@ $\therefore FG\parallel A_1D$，$A_1F\parallel BE$
 
 $\therefore$ 四边形 $FBEA_1$ 是平行四边形
 
-$\therefore BF\parallel A_1E$
+$$
+\therefore BF\parallel A_1E
+$$
 
 $\because BG\cap FG=G$，$A_1D\cap A_1E=A_1$
 
@@ -309,7 +315,9 @@ $\therefore$ 平面 $A_1DE\parallel$ 平面 $BGF$
 
 $\because$ 在 $\triangle PBD$ 中，$BN:ND=PQ:QD$
 
-$\therefore QN\parallel PB$
+$$
+\therefore QN\parallel PB
+$$
 
 又 $QN\not\subset$ 平面 $PBC$，$PB\subset$ 平面 $PBC$
 
@@ -317,11 +325,15 @@ $\therefore QN\parallel$ 平面 $PBC$
 
 $\because$ 在 $\triangle PAD$ 中，$PM:MA=PQ:QD$
 
-$\therefore MQ\parallel AD$
+$$
+\therefore MQ\parallel AD
+$$
 
 又 $AD\parallel BC$
 
-$\therefore MQ\parallel BC$
+$$
+\therefore MQ\parallel BC
+$$
 
 又 $MQ\not\subset$ 平面 $PBC$，$BC\subset$ 平面 $PBC$
 
@@ -388,13 +400,13 @@ $\therefore$ 平面 $MNQ\parallel$ 平面 $PBC$
 
 **答案：** A
 
-A．因为直线 $AB$ 与平面 $MNQ$ 相交，所以直线 $AB$ 与平面 $MNQ$ 不平行
+**A.** 因为直线 $AB$ 与平面 $MNQ$ 相交，所以直线 $AB$ 与平面 $MNQ$ 不平行
 
-B．因为 $AB\parallel MQ$，且直线 $AB\not\subset$ 平面 $MNQ$，直线 $MQ\subset$ 平面 $MNQ$，所以直线 $AB\parallel$ 平面 $MNQ$
+**B.** 因为 $AB\parallel MQ$，且直线 $AB\not\subset$ 平面 $MNQ$，直线 $MQ\subset$ 平面 $MNQ$，所以直线 $AB\parallel$ 平面 $MNQ$
 
-C．因为 $AB\parallel MQ$，且直线 $AB\not\subset$ 平面 $MNQ$，直线 $MQ\subset$ 平面 $MNQ$，所以直线 $AB\parallel$ 平面 $MNQ$
+**C.** 因为 $AB\parallel MQ$，且直线 $AB\not\subset$ 平面 $MNQ$，直线 $MQ\subset$ 平面 $MNQ$，所以直线 $AB\parallel$ 平面 $MNQ$
 
-D．因为 $AB\parallel NQ$，且直线 $AB\not\subset$ 平面 $MNQ$，直线 $NQ\subset$ 平面 $MNQ$，所以直线 $AB\parallel$ 平面 $MNQ$
+**D.** 因为 $AB\parallel NQ$，且直线 $AB\not\subset$ 平面 $MNQ$，直线 $NQ\subset$ 平面 $MNQ$，所以直线 $AB\parallel$ 平面 $MNQ$
 
 故选：A．
 
@@ -423,9 +435,13 @@ D．因为 $AB\parallel NQ$，且直线 $AB\not\subset$ 平面 $MNQ$，直线 $N
 
 $\because$ 在平行四边形 $AA_1B_1B$ 中，$AM=2MA_1$，$BN=2NB_1$
 
-$\therefore AM\overset{\parallel }{=}BN$
+$$
+\therefore AM\overset{\parallel }{=}BN
+$$
 
-$\therefore MN\overset{\parallel }{=}AB$
+$$
+\therefore MN\overset{\parallel }{=}AB
+$$
 
 又 $MN\not\subset$ 平面 $ABC$，$AB\subset$ 平面 $ABC$
 
@@ -433,11 +449,15 @@ $\therefore MN\parallel$ 平面 $ABC$
 
 又 $MN\subset$ 平面 $MNEF$，平面 $MNEF\cap$ 平面 $ABC=EF$
 
-$\therefore MN\parallel EF$
+$$
+\therefore MN\parallel EF
+$$
 
 $\therefore EF\parallel AB$，显然在 $\triangle ABC$ 中，$EF\neq AB$
 
-$\therefore EF\neq MN$
+$$
+\therefore EF\neq MN
+$$
 
 所以四边形 $MNEF$ 为梯形
 
@@ -499,7 +519,9 @@ $\therefore MN\parallel PA$．
 ![第2讲  空间中的平行关系 · 图 297](images/fig-297.png)
 $\therefore$ 四边形 $BFOE$ 是平行四边形
 
-$\therefore BF\parallel OE$
+$$
+\therefore BF\parallel OE
+$$
 
 $\because BF\not\subset$ 平面 $AD_1E$，$OE\subset$ 平面 $AD_1E$
 
@@ -546,7 +568,9 @@ $\therefore BF\parallel$ 平面 $AD_1E$
 ![第2讲  空间中的平行关系 · 图 301](images/fig-301.png)
 $\because G$ 为 $AD$ 的中点，$AD=2$
 
-$\therefore DG=1$
+$$
+\therefore DG=1
+$$
 
 又 $AD\parallel BC$，$BC=1$
 
@@ -564,13 +588,19 @@ $\therefore BG\parallel EF$，$BG=EF$
 
 $\therefore$ 四边形 $BEFG$ 为平行四边形
 
-$\therefore GF\parallel BE$
+$$
+\therefore GF\parallel BE
+$$
 
 又在 $\triangle ADD_1$ 中，$GF$ 为其中位线
 
-$\therefore GF\parallel AD_1$
+$$
+\therefore GF\parallel AD_1
+$$
 
-$\therefore AD_1\parallel BE$
+$$
+\therefore AD_1\parallel BE
+$$
 
 又 $AD_1\not\subset$ 平面 $BEF$，$BE\subset$ 平面 $BEF$
 
@@ -582,7 +612,9 @@ $\therefore AD_1\parallel$ 平面 $BEF$
 
 $\therefore C_1D_1\parallel$ 平面 $BEF$
 
-$\because AD_1\cap C_1D_1=D_1$
+$$
+\because AD_1\cap C_1D_1=D_1
+$$
 
 $\therefore$ 面 $BEF\parallel$ 面 $AD_1C_1$
 
@@ -606,17 +638,27 @@ $\therefore$ 面 $BEF\parallel$ 面 $AD_1C_1$
 
 所以 $AB\parallel CD$
 
-$\therefore \triangle PAB\backsim\triangle PCD$
+$$
+\therefore \triangle PAB\backsim\triangle PCD
+$$
 
-$\therefore \dfrac{PA}{PC}=\dfrac{AB}{CD}$
+$$
+\therefore \dfrac{PA}{PC}=\dfrac{AB}{CD}
+$$
 
-$\therefore CD=\dfrac{8\times 15}{6}=20$
+$$
+\therefore CD=\dfrac{8\times 15}{6}=20
+$$
 
 当 $P$ 在平面 $\alpha$ 与平面 $\beta$ 之间时
 
-$\therefore \dfrac{PA}{PC}=\dfrac{AB}{CD}$
+$$
+\therefore \dfrac{PA}{PC}=\dfrac{AB}{CD}
+$$
 
-$\therefore CD=\dfrac{8\times 3}{6}=4$
+$$
+\therefore CD=\dfrac{8\times 3}{6}=4
+$$
 
 故答案为：$20$ 或 $4$．
 
@@ -793,9 +835,13 @@ $\therefore CD=\dfrac{8\times 3}{6}=4$
 
 故 $MM_1\parallel NN_1$，$\dfrac{BM}{BA_1}=\dfrac{MM_1}{AA_1}$，$\dfrac{CN}{B_1C}=\dfrac{NN_1}{BB_1}$
 
-$\because \dfrac{BM}{BA_1}=\dfrac{CN}{B_1C}$
+$$
+\because \dfrac{BM}{BA_1}=\dfrac{CN}{B_1C}
+$$
 
-$\therefore \dfrac{MM_1}{AA_1}=\dfrac{NN_1}{BB_1}$
+$$
+\therefore \dfrac{MM_1}{AA_1}=\dfrac{NN_1}{BB_1}
+$$
 
 又 $\because AA_1=BB_1$
 
@@ -803,7 +849,9 @@ $\therefore MM_1=NN_1$，$MM_1\parallel NN_1$
 
 $\therefore$ 四边形 $MNN_1M_1$ 是平行四边形
 
-$\therefore MN\parallel M_1N_1$
+$$
+\therefore MN\parallel M_1N_1
+$$
 
 可得 $M_1N_1\parallel$ 平面 $ACC_1A_1$
 
@@ -888,13 +936,13 @@ $\therefore$ 平面 $BDE\parallel$ 平面 $NCF$，故正确
 
 **答案：** B
 
-A．$EA=EB$，$BF=FC$，$CH=2HD$，$AG=2GD$，可得到 $GH\parallel AC$，$EF\parallel AC$，故得到 $AC\parallel$ 平面 $EFH$，选项正确
+**A.** $EA=EB$，$BF=FC$，$CH=2HD$，$AG=2GD$，可得到 $GH\parallel AC$，$EF\parallel AC$，故得到 $AC\parallel$ 平面 $EFH$，选项正确
 
-B．因为 $BD$ 和 $FH$ 不平行，而且两条直线在同一平面内，故得到两直线延长后相交，又 $BD\not\subset$ 平面 $EFG$，可得到 $BD$ 与平面 $EFG$ 是相交关系，选项不正确
+**B.** 因为 $BD$ 和 $FH$ 不平行，而且两条直线在同一平面内，故得到两直线延长后相交，又 $BD\not\subset$ 平面 $EFG$，可得到 $BD$ 与平面 $EFG$ 是相交关系，选项不正确
 
-C．由A选项，结合平行线的传递性得到 $GH\parallel EF$，则 $EFGH$ 四点共面，且为等腰梯形，延长 $EH$ 和 $FH$ 相交于点 $M$ 则点 $M$ 在 $FH$ 的延长线上，故在平面 $BDC$ 内，同理 $M$ 点也在平面 $ABD$ 内，故 $M$ 应该在两个平面的交线上，即直线 $BD$ 的延长线上，故得证，选项正确
+**C.** 由A选项，结合平行线的传递性得到 $GH\parallel EF$，则 $EFGH$ 四点共面，且为等腰梯形，延长 $EH$ 和 $FH$ 相交于点 $M$ 则点 $M$ 在 $FH$ 的延长线上，故在平面 $BDC$ 内，同理 $M$ 点也在平面 $ABD$ 内，故 $M$ 应该在两个平面的交线上，即直线 $BD$ 的延长线上，故得证，选项正确
 
-D．$EA=EB$，$BF=FC$，$CH=2HD$，$AG=2GD$，可得到 $GH\parallel AC$，$EF\parallel AC$，由平行线的传递性得到 $FE\parallel GH$，选项正确
+**D.** $EA=EB$，$BF=FC$，$CH=2HD$，$AG=2GD$，可得到 $GH\parallel AC$，$EF\parallel AC$，由平行线的传递性得到 $FE\parallel GH$，选项正确
 
 故选：B．
 
@@ -903,7 +951,7 @@ D．$EA=EB$，$BF=FC$，$CH=2HD$，$AG=2GD$，可得到 $GH\parallel AC$，$EF\p
 `````{admonition} 例题 52 · ★★★☆☆
 :class: note
 
-如图，在正方体 $ABCD-A_1B_1C_1D_1$ 中，$O$ 为底面 $ABCD$ 的中心，$P$ 是 $DD_1$ 的中点，设 $Q$ 是 $CC_1$ 上的点，当点 $Q$ 在（ ）位置时，平面 $D_1BQ\parallel$ 平面 $PAO$．
+如图，在正方体 $ABCD-A_1B_1C_1D_1$ 中，$O$ 为底面 $ABCD$ 的中心，$P$ 是 $DD_1$ 的中点，设 $Q$ 是 $CC_1$ 上的点，当点 $Q$ 在$\bigl(\qquad\bigr)$位置时，平面 $D_1BQ\parallel$ 平面 $PAO$．
 ![第2讲  空间中的平行关系 · 图 313](images/fig-313.png)
 
 **A.** $Q$ 与 $C$ 重合
@@ -925,15 +973,21 @@ D．$EA=EB$，$BF=FC$，$CH=2HD$，$AG=2GD$，可得到 $GH\parallel AC$，$EF\p
 
 $\because O$ 为底面 $ABCD$ 的中心，$P$ 是 $DD_1$ 的中点
 
-$\therefore PO\parallel BD_1$
+$$
+\therefore PO\parallel BD_1
+$$
 
 设 $Q$ 是 $CC_1$ 上的点，当点 $Q$ 在 $CC_1$ 的中点位置时
 
-$PQ\parallel AB$
+$$
+PQ\parallel AB
+$$
 
 $\therefore$ 四边形 $ABQP$ 是平行四边形
 
-$\therefore AP\parallel BQ$
+$$
+\therefore AP\parallel BQ
+$$
 
 $\because AP\cap PO=P$，$BQ\cap BD_1=B$，$AP$，$PO\subset$ 平面 $APO$，$BQ$，$BD_1\subset$ 平面 $BQD_1$
 

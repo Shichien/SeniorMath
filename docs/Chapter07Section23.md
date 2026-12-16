@@ -3,9 +3,9 @@
 `````{admonition} 定理
 :class: important
 
-等腰梯形$ABDC$中，$AC=BD,AB\parallel \parallel CD$，有如下结论成立：
+等腰梯形$ABDC$中，$AC=BD,AB\parallel CD$，有如下结论成立：
 
-(1)$\angle ACD=\angle BDC$  证明方式：过$B$作$BE \parallel \parallel AC$交$CD$于E
+(1)$\angle ACD=\angle BDC$  证明方式：过$B$作$BE \parallel AC$交$CD$于E
 
 (2)$\angle CAB=\angle DBA$  证明方式：两直线平行，同旁内角互补
 
@@ -47,7 +47,7 @@
 `````{admonition} 定义
 :class: important
 
-如图，等腰梯形$ABCD$，$CD\parallel \parallel AB,\angle A=60^\circ,AD=DC=CB=a$，则有如下结论成立：
+如图，等腰梯形$ABCD$，$CD\parallel AB,\angle A=60^\circ,AD=DC=CB=a$，则有如下结论成立：
 
 (1)$AB=2a$
 
@@ -118,7 +118,7 @@
 `````{admonition} 习题 110
 :class: note
 
-如图，在梯形$ABCD$中，$AD\parallel \parallel BC$，$E$是梯形内一点，$ED\perp AD$交$BC$于$F$，$\angle EBC=\angle EDC,\angle ECB=45^\circ$
+如图，在梯形$ABCD$中，$AD\parallel BC$，$E$是梯形内一点，$ED\perp AD$交$BC$于$F$，$\angle EBC=\angle EDC,\angle ECB=45^\circ$
 
 (1)求证：$BE=CD$.
 
@@ -133,7 +133,7 @@
 `````{admonition} 习题 111
 :class: note
 
-如图，在等腰梯形$ABCD$中，$AD\parallel \parallel BC,AB=CD=AD=6,BC=12,P$为$BC$上一动点，$PE\perp AB,PF\perp CD$。求$PE+PF$的值。
+如图，在等腰梯形$ABCD$中，$AD\parallel BC,AB=CD=AD=6,BC=12,P$为$BC$上一动点，$PE\perp AB,PF\perp CD$。求$PE+PF$的值。
 
 `````
 

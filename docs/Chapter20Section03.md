@@ -17,22 +17,22 @@
 `````{admonition} 例题 7
 :class: note
 
-已知 $i$ 是虚数单位，若复数 $z$ 满足 $z \mathrm{i}=1+\mathrm{i}$ ，则 $z^2=$ （ ）
+已知 $i$ 是虚数单位，若复数 $z$ 满足 $z \mathrm{i}=1+\mathrm{i}$ ，则 $z^2=$ $\bigl(\qquad\bigr)$
 
 **A.** -2 i
 
 **B.** 2 i
 
-**C.** -2
+**C.** $-2$
 
-**D.** 2
+**D.** $2$
 
 `````
 
 `````{admonition} 例题 8
 :class: note
 
-已知复数 $z$ 满足 $\mathrm{iz}+\mathrm{i}=2-\mathrm{i}$ ，则 $z=$ ＿＿＿＿.
+已知复数 $z$ 满足 $\mathrm{iz}+\mathrm{i}=2-\mathrm{i}$ ，则 $z=$ $\underline{\qquad\qquad}$.
 
 `````
 
@@ -56,7 +56,7 @@
 :class: note
 
 (2023 湖北武汉二调)
-若虚数$z$使得 $z+\frac{1}{z}$ 是实数, 则$z$满足(   )
+若虚数$z$使得 $z+\frac{1}{z}$ 是实数, 则$z$满足$\bigl(\qquad\bigr)$
 
 **A.** 实部是 $-\frac{1}{2}$
 

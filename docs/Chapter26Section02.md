@@ -35,7 +35,7 @@ $m \square+\Delta=0$ 的形式，其中 $\square$ 和 $\triangle$ 是不含 $m$ 
 `````{admonition} 例题 17
 :class: note
 
-求证：直线 $\left(2 m^2+8 m+3\right) x-\left(3 m^2+m-4\right) y+4 m^2-6 m-11=0$ ，无论m取何值，该直线恒过定点．
+求证：直线 $\left(2 m^2+8 m+3\right) x-\left(3 m^2+m-4\right) y+4 m^2-6 m-11=0$ ，无论$m$取何值，该直线恒过定点．
 
 `````
 
@@ -50,7 +50,7 @@ $m \square+\Delta=0$ 的形式，其中 $\square$ 和 $\triangle$ 是不含 $m$ 
 `````{admonition} 例题 19
 :class: note
 
-对任意的实数 $k$ ，直线 $y=k x+1$ 与圆 $x^2+y^2=2$ 的位置关系是（ ）
+对任意的实数 $k$ ，直线 $y=k x+1$ 与圆 $x^2+y^2=2$ 的位置关系是$\bigl(\qquad\bigr)$
 
 **A.** 相离
 
@@ -119,7 +119,7 @@ $$
 `````{admonition} 例题 22
 :class: note
 
-已知直线 $k x-y+2=0$ 和以 $M(3,-2), ~ N(2,5)$ 为端点的线段相交，则实数 $k$ 的取值范围为 （ ）
+已知直线 $k x-y+2=0$ 和以 $M(3,-2), ~ N(2,5)$ 为端点的线段相交，则实数 $k$ 的取值范围为 $\bigl(\qquad\bigr)$
 
 **A.** $\left(-\infty,-\frac{4}{3}\right]$
 
@@ -134,7 +134,7 @@ $$
 `````{admonition} 例题 23
 :class: note
 
-已知点 $A(-2,3), ~ B(3,-1)$ ，若直线 $l$ 过点 $P(0,-1)$ 且与线段 $A B$ 相交，则直线 $l$ 的斜率 $k$ 的取值范围是 ＿＿＿＿
+已知点 $A(-2,3), ~ B(3,-1)$ ，若直线 $l$ 过点 $P(0,-1)$ 且与线段 $A B$ 相交，则直线 $l$ 的斜率 $k$ 的取值范围是 $\underline{\qquad\qquad}$
 
 `````
 
@@ -181,7 +181,7 @@ $$
 `````{admonition} 例题 26
 :class: note
 
-曲线 $y=x^2$ 上的点到直线 $x-y-1=0$ 的最短距离是 ＿＿＿＿
+曲线 $y=x^2$ 上的点到直线 $x-y-1=0$ 的最短距离是 $\underline{\qquad\qquad}$
 
 ````{admonition} 提示
 :class: tip
@@ -250,7 +250,7 @@ $$
 | 方程组 $\left\{\begin{array}{l}A_1 x+B_1 y+C_1=0, \\ A_2 x+B_2 y+C_2=0\end{array}\right.$ 的解 | 一组 | 无数组 | 无解 |
 | --- | --- | --- | --- |
 | 直线 $l_1$ 与 $l_2$ 的公共点个数 | 1 |  | 零个 |
-| 直线 $l_1$ 与 $l_2$ 的位置关系 | $\underline{\qquad}$ | 重合 | $\underline{\qquad}$ |
+| 直线 $l_1$ 与 $l_2$ 的位置关系 | $\underline{\qquad\qquad}$ | 重合 | $\underline{\qquad\qquad}$ |
 
 `````
 
@@ -310,14 +310,14 @@ $$
 `````{admonition} 例题 33
 :class: note
 
-已知直线 $l_1: x-y+3=0$ ，直线 $l: x-y-1=0$ ，若直线 $l_1$ 关于直线 $l$ 的对称直线为 $l_2$ ，则直线 $l_2$ 的方程为 $\qquad$ ．
+已知直线 $l_1: x-y+3=0$ ，直线 $l: x-y-1=0$ ，若直线 $l_1$ 关于直线 $l$ 的对称直线为 $l_2$ ，则直线 $l_2$ 的方程为 $\underline{\qquad\qquad}$ ．
 
 `````
 
 `````{admonition} 例题 34
 :class: note
 
-若动点 $\mathrm{A}, \mathrm{B}$ 分别在直线 $l_1: x+y-7=0$ 和 $l_2: x+y-5=0$ 上移动，则 AB 的中点 M 到原点的距离的最小值为
+若动点 $\mathrm{A}, \mathrm{B}$ 分别在直线 $l_1: x+y-7=0$ 和 $l_2: x+y-5=0$ 上移动，则 AB 的中点 $M$ 到原点的距离的最小值为
 
 **A.** $3 \sqrt{2}$
 
@@ -332,7 +332,7 @@ $$
 `````{admonition} 例题 35
 :class: note
 
-直线 $x-2 y-1=0$ 关于直线 $y-x=0$ 对称的直线方程是（ ）
+直线 $x-2 y-1=0$ 关于直线 $y-x=0$ 对称的直线方程是$\bigl(\qquad\bigr)$
 
 **A.** $2 x-y+1=0$
 
@@ -358,7 +358,7 @@ $$
 `````{admonition} 例题 36
 :class: note
 
-与直线 $3 x-4 y+5=0$ 关于坐标原点对称的直线方程为 ＿＿＿＿
+与直线 $3 x-4 y+5=0$ 关于坐标原点对称的直线方程为 $\underline{\qquad\qquad}$
 
 `````
 
@@ -394,7 +394,7 @@ $$
 `````{admonition} 例题 38
 :class: note
 
-在平面直角坐标系 $x O y$ 中，动点 $M(x, y)$ 到 $A(-1,0)$、$B(1,0)$ 两点的距离的平方和为 $10$ ，则 $\frac{y+2}{x-1}$ 的取值范围为 ＿＿＿＿
+在平面直角坐标系 $x O y$ 中，动点 $M(x, y)$ 到 $A(-1,0)$、$B(1,0)$ 两点的距离的平方和为 $10$ ，则 $\frac{y+2}{x-1}$ 的取值范围为 $\underline{\qquad\qquad}$
 
 `````
 
@@ -413,7 +413,7 @@ $$
 :class: note
 
 已知点 $P$ 在直线 $x-2 y+1=0$ 上，点 $Q$ 在直线 $x-2 y+3=0$ 上，线段 $P Q$ 的中点为 $M\left(x_0, y_0\right)$ ，
-且 $-1 \leqslant x_0 \leqslant 2$ ，则 $\frac{y_0}{x_0}$ 的取值范围是 $\qquad$ ．
+且 $-1 \leqslant x_0 \leqslant 2$ ，则 $\frac{y_0}{x_0}$ 的取值范围是 $\underline{\qquad\qquad}$ ．
 
 `````
 
@@ -429,7 +429,7 @@ $$
 `````{admonition} 例题 41
 :class: note
 
-已知直线 $l: 2 x+3 y-6=0$ 与坐标轴围成的三角形面积为 ＿＿＿＿
+已知直线 $l: 2 x+3 y-6=0$ 与坐标轴围成的三角形面积为 $\underline{\qquad\qquad}$
 
 `````
 
@@ -488,7 +488,7 @@ $$
 `````{admonition} 例题 46
 :class: note
 
-若直线过点 $(-2,3)$ ，且倾斜角是直线 $3 x+4 y-5=0$ 的倾斜角的一半，则直线 l 的方程为 $\qquad$
+若直线过点 $(-2,3)$ ，且倾斜角是直线 $3 x+4 y-5=0$ 的倾斜角的一半，则直线 l 的方程为 $\underline{\qquad\qquad}$
 
 `````
 

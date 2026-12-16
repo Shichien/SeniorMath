@@ -12,7 +12,7 @@
 `````{admonition} 例题 1
 :class: note
 
-下列函数中是幂函数的是 （ ）
+下列函数中是幂函数的是 $\bigl(\qquad\bigr)$
 
 **A.** $y=\sqrt{x}$
 
@@ -27,7 +27,7 @@
 `````{admonition} 例题 2
 :class: note
 
-下列函数中，为幂函数的是 （ ）
+下列函数中，为幂函数的是 $\bigl(\qquad\bigr)$
 
 **A.** $f(x)=x^3$
 

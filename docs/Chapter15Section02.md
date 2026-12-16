@@ -5,7 +5,7 @@
 `````{admonition} 例题 15
 :class: note
 
-设全集 $U=\left\{x \mid x<10, x \in \mathbf{N}^*\right\}$ ，集合 $A, B \subseteq U$ ，若 $A \cap B=\{3\}, A \cap\left(\mathrm{C}_U B\right)=\{1,5,7\},\left(\mathrm{C}_U A\right) \cap\left(\mathrm{C}_U B\right)=\{9\}$ ，则 （ ）
+设全集 $U=\left\{x \mid x<10, x \in \mathbf{N}^*\right\}$ ，集合 $A, B \subseteq U$ ，若 $A \cap B=\{3\}, A \cap\left(\mathrm{C}_U B\right)=\{1,5,7\},\left(\mathrm{C}_U A\right) \cap\left(\mathrm{C}_U B\right)=\{9\}$ ，则 $\bigl(\qquad\bigr)$
 
 **A.** $A=\{1,3,5,7\}$
 

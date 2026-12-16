@@ -9,7 +9,7 @@
 
 证明：$\frac{S_{\triangle AOB}}{S_{\triangle COB}}=\frac{OA}{OC}=\frac{S_{\triangle COD}}{S_{\triangle COB}}=\frac{OD}{OB}$.
 
-(探究2)$\triangle ABC$中，$D$为$AB$中点，$DE\parallel \parallel BC$交$AC$于$E$，求证：$E$为$AC$中点。
+(探究2)$\triangle ABC$中，$D$为$AB$中点，$DE\parallel BC$交$AC$于$E$，求证：$E$为$AC$中点。
 
 证明：$S_{\triangle ADE}=S_{\triangle BDE}=S_{\triangle CDE}.$
 
@@ -26,7 +26,7 @@
 `````{admonition} 定义
 :class: important
 
-如图(蝴蝶定理)，梯形$ABCD$中，$AD\parallel \parallel BC,AD=a,BC=b$，有如下结论成立：
+如图(蝴蝶定理)，梯形$ABCD$中，$AD\parallel BC,AD=a,BC=b$，有如下结论成立：
 
 (1)$S_3=S_4$
 

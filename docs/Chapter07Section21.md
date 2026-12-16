@@ -7,7 +7,7 @@
 
 (1)$E$为$AD$中点
 
-(2)$EF\parallel \parallel AB \parallel \parallel CD$
+(2)$EF\parallel AB \parallel CD$
 
 (3)$\angle BEC=90^\circ$
 
@@ -76,28 +76,28 @@
 `````{admonition} 习题 88
 :class: note
 
-梯形$ABCD,AD\parallel \parallel BC,AD=2,BC=7,AB=4$，求$CD$的取值范围。
+梯形$ABCD,AD\parallel BC,AD=2,BC=7,AB=4$，求$CD$的取值范围。
 
 `````
 
 `````{admonition} 习题 89
 :class: note
 
-梯形$ABCD,AD\parallel \parallel BC,AC\perp BD,AC=3$，若梯形中位线长为2.5，求梯形的面积。
+梯形$ABCD,AD\parallel BC,AC\perp BD,AC=3$，若梯形中位线长为2.5，求梯形的面积。
 
 `````
 
 `````{admonition} 习题 90
 :class: note
 
-梯形$ABCD$中，$AD\parallel \parallel BC,\angle B=30^\circ,\angle C=75^\circ,AD=2,BC=7$，求$AB$的长。
+梯形$ABCD$中，$AD\parallel BC,\angle B=30^\circ,\angle C=75^\circ,AD=2,BC=7$，求$AB$的长。
 
 `````
 
 `````{admonition} 习题 91
 :class: note
 
-如图，梯形$ABCD,AD\parallel \parallel BC,\angle B=52^\circ,\angle C=38^\circ,AD=6,BC=10$，$E,F$分别为$AD,BC$中点，求$EF$的长。
+如图，梯形$ABCD,AD\parallel BC,\angle B=52^\circ,\angle C=38^\circ,AD=6,BC=10$，$E,F$分别为$AD,BC$中点，求$EF$的长。
 
 `````
 
@@ -108,14 +108,14 @@
 `````{admonition} 习题 92
 :class: note
 
-等腰梯形$ABCD,AD\parallel \parallel BC,AB=CD,AC\perp BD$，若梯形的中位线长为$a$，求梯形$ABCD$的面积。
+等腰梯形$ABCD,AD\parallel BC,AB=CD,AC\perp BD$，若梯形的中位线长为$a$，求梯形$ABCD$的面积。
 
 `````
 
 `````{admonition} 习题 93
 :class: note
 
-如图，$E$为梯形$ABCD$的中点，$AD\parallel \parallel BC,EF\perp AB,AB=a,EF=b$，求梯形的面积。
+如图，$E$为梯形$ABCD$的中点，$AD\parallel BC,EF\perp AB,AB=a,EF=b$，求梯形的面积。
 
 `````
 
@@ -126,7 +126,7 @@
 `````{admonition} 习题 94
 :class: note
 
-如图，梯形$ABCD$中，$AD\parallel \parallel BC,\angle BAC=90^\circ,AB=AC,BD=BC$，求$\angle BOC$的度数。
+如图，梯形$ABCD$中，$AD\parallel BC,\angle BAC=90^\circ,AB=AC,BD=BC$，求$\angle BOC$的度数。
 
 `````
 
@@ -137,7 +137,7 @@
 `````{admonition} 习题 95
 :class: note
 
-如图，梯形$ABCD$中，$AD\parallel \parallel BC,\angle B=90^\circ,AD=AB=4,BC=7$，点$E$在$BC$边上，
+如图，梯形$ABCD$中，$AD\parallel BC,\angle B=90^\circ,AD=AB=4,BC=7$，点$E$在$BC$边上，
 将$\triangle CDE$沿$DE$折叠，$C$恰好落在$AB$边上的$C'$处。
 
 (1)求$\triangle C'DE$的面积
@@ -164,7 +164,7 @@
 `````{admonition} 习题 97
 :class: note
 
-如图，在梯形$ABCD$中，$AD\parallel \parallel BC,BC=DC,CF$平分$\angle BCD,DF\parallel \parallel AB$，$BF$延长线交$DC$于$E$，求证：$AD=DE$
+如图，在梯形$ABCD$中，$AD\parallel BC,BC=DC,CF$平分$\angle BCD,DF\parallel AB$，$BF$延长线交$DC$于$E$，求证：$AD=DE$
 
 `````
 
