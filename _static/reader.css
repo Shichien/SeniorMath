@@ -3,26 +3,68 @@ html[data-theme=light] { --pst-color-primary:#00746f; }
 .bd-article h1 { font-size:1.95rem; font-weight:650; }
 .bd-article h2 { font-size:1.5rem; }
 .bd-article h3 { font-size:1.2rem; }
-.bd-article img:not([src$='.svg']) { display:block; margin:1.25rem auto; max-height:26rem; max-width:100%; object-fit:contain; background:white; border-radius:.35rem; }
-.bd-article .math, .bd-article mjx-container { max-width:100%; overflow-x:auto; overflow-y:hidden; }
-.bd-article span.math {display:inline-block; vertical-align:middle; padding:0 .1em;}
-.bd-article mjx-container[jax=SVG] {display:block; padding:.18em 0;}
-.bd-article mjx-container svg {max-width:none;}
-.bd-article .admonition { box-shadow:none; border-radius:.3rem; }
-.bd-article .admonition p.admonition-title { font-weight:600; }
 .bd-article table {font-size:.96rem;}
-@media(max-width:600px){ .bd-article {padding-inline:.65rem!important;} .bd-article h1{font-size:1.65rem;} .bd-article .admonition{margin-inline:0;} }
-.bd-article details summary { cursor:pointer; }
-.bd-article details:not([open]) summary { margin-bottom:0; }
-.bd-article details summary::after { content:'展开'; float:right; font-size:.82em; }
-.bd-article details[open] summary::after { content:'收起'; }
-/* Let the outer formula scroll once, with room for tall delimiters and tags. */
-.bd-article div.math { display:block; margin:1rem 0; padding:.25rem 0; }
-.bd-article div.math mjx-container[jax=SVG] { margin:0!important; width:max-content; min-width:100%; max-width:none; overflow:visible; }
-.bd-article span.math mjx-container[jax=SVG] { max-width:none; overflow:visible; }
-.bd-article table .math { white-space:nowrap; }
+.bd-article [id] { scroll-margin-top:5rem; }
+.bd-article .admonition { box-shadow:none; border-radius:.5rem; }
 .bd-article .admonition p { line-height:1.85; }
-@media (max-width: 520px) {
-  .bd-article div.math:has(mjx-container[width="full"]) { font-size:.80em; }
-  .bd-article .admonition > div.math { margin-inline:-1.4rem; max-width:none; }
+.bd-article .book-definition { --accent:#007969; }
+.bd-article .book-theorem { --accent:#5b4da4; }
+.bd-article :is(.book-corollary,.book-lemma) { --accent:#98510a; }
+.bd-article .book-example { --accent:#225fa6; }
+.bd-article :is(.book-problem,.book-exercise) { --accent:#526476; }
+.bd-article .book-answer { --accent:#367134; }
+html[data-theme=dark] .book-definition { --accent:#66d4c2; }
+html[data-theme=dark] .book-theorem { --accent:#c6b5ff; }
+html[data-theme=dark] :is(.book-corollary,.book-lemma) { --accent:#ffc078; }
+html[data-theme=dark] .book-example { --accent:#8cc6ff; }
+html[data-theme=dark] :is(.book-problem,.book-exercise) { --accent:#c1d0e3; }
+html[data-theme=dark] .book-answer { --accent:#a2d494; }
+.bd-article .admonition[class*='book-'] {
+  border:1px solid color-mix(in srgb,var(--accent) 25%,transparent);
+  border-left:4px solid var(--accent); padding:1rem 1.25rem; margin:1.45rem 0;
 }
+.bd-article .admonition[class*='book-'] > .admonition-title {
+  margin:-1rem -1.25rem 1rem; padding:.6rem 1.25rem; font-weight:600;
+  background:color-mix(in srgb,var(--accent) 9%,transparent); color:var(--accent);
+}
+.bd-article .admonition[class*='book-'] > .admonition-title::before {display:none;}
+.bd-article a.book-label {color:inherit; text-decoration:none; white-space:nowrap;}
+.bd-article a.book-label:hover, .bd-article a.eq-number:hover {text-decoration:underline;}
+.bd-article .admonition:target, .equation-row:has(:target) {outline:2px solid var(--pst-color-primary);outline-offset:3px;}
+.bd-article details.book-answer {margin-top:-.75rem;}
+.bd-article details summary { cursor:pointer; list-style:none; }
+.bd-article details.book-answer:not([open]) > summary.admonition-title { margin-bottom:-1rem; }
+.bd-article details summary::after { content:'展开 ＋'; float:right; font-size:.82em; }
+.bd-article details[open] summary::after { content:'收起 −'; }
+.bd-article img:not([src$='cover.svg']) {
+  display:block; margin:1.25rem auto; max-height:26rem; max-width:100%; object-fit:contain;
+  background:white; padding:.6rem; border-radius:.45rem;
+}
+.bd-article img[src*='fig-'] {width:min(100%,26rem); height:auto;}
+html[data-theme=dark] .bd-article img:not([src$='cover.svg']) {
+  filter:brightness(.81) saturate(.93); background:#f5f9fb;
+}
+.bd-article .math { max-width:100%; overflow-x:auto; overflow-y:hidden; }
+.bd-article span.math {display:inline-block; vertical-align:middle; padding:0 .1em;}
+.bd-article span.math:has([data-mml-node='mfrac']) {font-size:1.12em;}
+.bd-article mjx-container[jax=SVG] {display:block; padding:.18em 0; max-width:none; overflow:visible;}
+.bd-article mjx-container svg {max-width:none;}
+.bd-article table .math { white-space:nowrap; }
+.bd-article .equation-row { display:flex; align-items:center; flex-wrap:wrap; gap:.3rem .65rem; margin:1.15rem 0; }
+.bd-article div.math { display:block; margin:0; padding:.25rem 0; flex:1 1 max-content; min-width:0; }
+.bd-article div.math mjx-container[jax=SVG] { margin:0!important; width:max-content; min-width:100%; }
+.bd-article a.eq-number {margin-left:auto; font-size:.84em; font-variant-numeric:tabular-nums; color:var(--pst-color-text-muted);text-decoration:none;}
+.bd-article .choices {display:grid; grid-template-columns:repeat(var(--columns,1),minmax(0,1fr)); gap:.7rem 1.1rem; margin:1rem 0 .3rem;}
+.bd-article .choices p {margin:0; min-width:0;}
+.bd-article .choices strong:first-child {color:var(--accent,var(--pst-color-primary)); margin-right:.18em;}
+.bd-article .choices img {width:9rem; margin:.4rem auto;}
+.bd-article .choices.measuring p {width:max-content; white-space:nowrap;}
+@media(max-width:600px){
+  .bd-article {padding-inline:.65rem!important;}
+  .bd-article h1 {font-size:1.65rem;}
+  .bd-article .admonition {margin-inline:0;}
+  .bd-article .equation-row {font-size:.93em; gap:.1rem .5rem;}
+}
+/* The theme places a second icon over custom titles. */
+.bd-article .admonition[class*='book-'] > p.admonition-title::after {display:none!important;}
+.bd-article .book-answer > summary.admonition-title::after {position:static; font-family:inherit; color:inherit; font-weight:400;}

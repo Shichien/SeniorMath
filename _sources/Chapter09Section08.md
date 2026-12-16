@@ -31,7 +31,7 @@ $x=\frac{BC}{2}$时，即$DG$为$\triangle ABC$中位线时取得最大值，此
 
 `````
 
-![三角形内接矩形 · 图 161](images/fig-161.png)
+![三角形内接矩形 · 图 161](images/fig-161.svg)
 
 *三角形内接矩形*
 
@@ -50,6 +50,6 @@ $D,G$分别在$AB,AC$上，且$DG\parallel EF,GF\perp EF$，设$GF$长为$x$，�
 
 `````
 
-![三角形内接矩形 · 图 162](images/fig-162.png)
+![三角形内接矩形 · 图 162](images/fig-162.svg)
 
 *三角形内接矩形*

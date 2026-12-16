@@ -15,7 +15,7 @@ $$
 \begin{aligned} \overrightarrow{PA} \cdot \overrightarrow{PB} & =(\overrightarrow{PM} + \overrightarrow{MA}) \cdot (\overrightarrow{PM} + \overrightarrow{MB}) = (\overrightarrow{PM} - \overrightarrow{MB}) \cdot (\overrightarrow{PM} + \overrightarrow{MB}) \\ & = |PM|^2 - |MB|^2 = |PM|^2 - \frac{1}{4}|AB|^2 \end{aligned}
 $$
 
-![极化恒等式 · 图 461](images/fig-461.png)
+![极化恒等式 · 图 461](images/fig-461.svg)
 
 可简记为：$\text{中线}^2 - \frac{1}{4}\text{底边}^2$
 
@@ -63,7 +63,7 @@ $$
 如图，已知边长为4的正方形$ABCD$的中心与半径为$3\sqrt{2}$的圆$O$的圆心重合，点$P$是圆$O$上的一点，则$\overrightarrow{PA} \cdot \overrightarrow{PC} + \overrightarrow{PB} \cdot \overrightarrow{PD}$的值为 (
 )
 
-![极化恒等式 · 图 462](images/fig-462.png)
+![极化恒等式 · 图 462](images/fig-462.svg)
 
 **A.** $16$
 
@@ -90,7 +90,7 @@ $$
 
 **D.** $13$
 
-![极化恒等式 · 图 463](images/fig-463.png)
+![极化恒等式 · 图 463](images/fig-463.svg)
 
 `````
 
@@ -99,7 +99,7 @@ $$
 
 如图，在$\triangle ABC$中，$AB \perp AC, \angle ABC = 30^\circ, AC=1, D$是$BC$的中点，$E$是以$B$为圆心，$BD$为半径的圆上任意一点，则$\overrightarrow{AD} \cdot \overrightarrow{AE}$的值可能为$\bigl(\qquad\bigr)$
 
-![极化恒等式 · 图 464](images/fig-464.png)
+![极化恒等式 · 图 464](images/fig-464.svg)
 
 **A.** $\frac{1}{2}$
 
@@ -123,7 +123,7 @@ $$
 
 如图，已知正方形$ABCD$的边长为2，若动点$P$在以$AB$为直径的半圆$E$（正方形$ABCD$内部，含边界）上，则$\overrightarrow{PC} \cdot \overrightarrow{PD}$的取值范围为 $\underline{\qquad\qquad}$.
 
-![极化恒等式 · 图 465](images/fig-465.png)
+![极化恒等式 · 图 465](images/fig-465.svg)
 
 `````
 
@@ -132,7 +132,7 @@ $$
 
 如图，边长为2的菱形$ABCD$的对角线相交于点$O$，点$P$在线段$BO$上运动，若$\overrightarrow{AB} \cdot \overrightarrow{AO}=1$，则$\overrightarrow{PA} \cdot \overrightarrow{PB}$的最小值为 $\underline{\qquad\qquad}$.
 
-![极化恒等式 · 图 466](images/fig-466.png)
+![极化恒等式 · 图 466](images/fig-466.svg)
 
 `````
 
@@ -162,7 +162,7 @@ $$
 
 1. 在四边形$ABCD$中，$\angle B=60^\circ, AB=4, BC=8,$且$\overrightarrow{AD}=\lambda \overrightarrow{BC}, \overrightarrow{AD} \cdot \overrightarrow{AB} = -4$.
 
-![极化恒等式 · 图 467](images/fig-467.png)
+![极化恒等式 · 图 467](images/fig-467.svg)
 
 1. 求实数$\lambda$的值；
 
@@ -170,7 +170,7 @@ $$
 
 1. 如图，在$\triangle ABC$中，$D$是$BC$的中点，$E, F$是$AD$上的两个三等分点.
 
-![极化恒等式 · 图 468](images/fig-468.png)
+![极化恒等式 · 图 468](images/fig-468.svg)
 
 1. 若 $AD = 5, BC = 4$, 求 $\overrightarrow{AB} \cdot \overrightarrow{AC}$;
 

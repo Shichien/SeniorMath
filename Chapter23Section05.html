@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter23Section05';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -755,90 +755,87 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>投影<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
 <p>投影，和投影向量是不一样的。投影指的是投影下来的向量的长度（ <strong>模长</strong> ）。而投影向量是指投影下来的 <strong>向量</strong> 。</p>
-<div class="important admonition">
-<p class="admonition-title">定义</p>
+<div class="important admonition book-definition" id="definition-23-7">
+<p class="admonition-title"><a class="book-label" href="#definition-23-7">定义 23.7</a></p>
 <p>设<span class="math notranslate nohighlight">\(a, b\)</span>是两个非零向量，它们的夹角是<span class="math notranslate nohighlight">\(\theta\)</span>，<span class="math notranslate nohighlight">\(e\)</span>是与<span class="math notranslate nohighlight">\(b\)</span>方向相同的单位向量。</p>
 <p><span class="math notranslate nohighlight">\(\vec{AB}=\textbf{a}, \vec{CD} = \textbf{b}\)</span>。从起点<span class="math notranslate nohighlight">\(A\)</span>和终点<span class="math notranslate nohighlight">\(B\)</span>，分别作所在直线的垂线，垂足分别为<span class="math notranslate nohighlight">\(A1\)</span>，<span class="math notranslate nohighlight">\(B1\)</span>，得到，我们称上述变换为向量<span class="math notranslate nohighlight">\(a\)</span>向向量<span class="math notranslate nohighlight">\(b\)</span>投影，叫做向量<span class="math notranslate nohighlight">\(a\)</span>在向量<span class="math notranslate nohighlight">\(b\)</span>上的投影向量．记为：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-23-23">
 \[
 \begin{aligned} \varphi(\vec{a}) = |\vec{a}| \cos \theta \, \vec{e} = \frac{\vec{a} \cdot \vec{b}}{|\vec{b}|^2} \vec{b} \end{aligned}
-\]</div>
-<p><img alt="投影 · 图 469" src="_images/fig-469.png" /></p>
+\]</div><a class="eq-number" href="#eq-23-23">(23.23)</a></div>
+<p><img alt="投影 · 图 469" src="_images/fig-469.svg"/></p>
 <p>单独考察投影向量的题目很简单，但有一部分题会将向量的投影结合到数量积中考察，这种考题在初学时出现的比较多。</p>
 <p>下面，我们会循序渐进地介绍投影向量的性质和应用。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 27</p>
+<div class="note admonition book-example" id="example-23-27">
+<p class="admonition-title"><a class="book-label" href="#example-23-27">例题 23.27</a></p>
 <p>如图，已知 <span class="math notranslate nohighlight">\(O\)</span> 的半径为 <span class="math notranslate nohighlight">\(2\)</span>，该点的长度为 <span class="math notranslate nohighlight">\(b\)</span>，则 <span class="math notranslate nohighlight">\(AD - AB =\)</span> <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 28</p>
+<div class="note admonition book-example" id="example-23-28">
+<p class="admonition-title"><a class="book-label" href="#example-23-28">例题 23.28</a></p>
 <p>如图，在矩形 <span class="math notranslate nohighlight">\(ABCD\)</span> 中，<span class="math notranslate nohighlight">\(AB = 3\)</span>, <span class="math notranslate nohighlight">\(AD = 2\)</span>，<span class="math notranslate nohighlight">\(\Delta BCE\)</span>, <span class="math notranslate nohighlight">\(\Delta ADF\)</span> 均为边长的等边三角形，<span class="math notranslate nohighlight">\(P\)</span> 为六边形 <span class="math notranslate nohighlight">\(ABCDF\)</span> 边上的顶点（含端点），则 <span class="math notranslate nohighlight">\(AB - AB\)</span> 的取值范围为<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\([-6, 15]\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\([-5\sqrt{5}, 9 + 5\sqrt{5}]\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\([-6, 9 + 5\sqrt{5}]\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\([-5\sqrt{5}, 15]\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\([-6, 15]\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\([-5\sqrt{5}, 9 + 5\sqrt{5}]\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\([-6, 9 + 5\sqrt{5}]\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\([-5\sqrt{5}, 15]\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 29</p>
+<div class="note admonition book-example" id="example-23-29">
+<p class="admonition-title"><a class="book-label" href="#example-23-29">例题 23.29</a></p>
 <p>（最终）是顺差天池中间关于万象变化的古老经典。如图所示的是《易经》中记载的几何图形——八卦图图中正八边形代表八卦，中间的圆代表阴阳太极图。其余八卦图形相等的图形代表八卦图，已知正八边形 <span class="math notranslate nohighlight">\(ABCDEFGH\)</span> 的边长为 <span class="math notranslate nohighlight">\(4\)</span>，点 <span class="math notranslate nohighlight">\(D\)</span> 是正八边形 <span class="math notranslate nohighlight">\(ABCDEFGH\)</span> 的两面（包含边界）任一点，则 <span class="math notranslate nohighlight">\(DF - EF\)</span> 的取值范围是<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\([-8\sqrt{2}, 16 + 8\sqrt{2}]\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\([-16 - 8\sqrt{2}, 8\sqrt{2}]\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\([-16 - 8\sqrt{2}, 16 + 8\sqrt{2}]\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\([-8\sqrt{2}, 8\sqrt{2}]\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\([-8\sqrt{2}, 16 + 8\sqrt{2}]\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\([-16 - 8\sqrt{2}, 8\sqrt{2}]\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\([-16 - 8\sqrt{2}, 16 + 8\sqrt{2}]\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\([-8\sqrt{2}, 8\sqrt{2}]\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 30</p>
+<div class="note admonition book-example" id="example-23-30">
+<p class="admonition-title"><a class="book-label" href="#example-23-30">例题 23.30</a></p>
 <p>在 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 中，<span class="math notranslate nohighlight">\(AD\)</span> 为中线，<span class="math notranslate nohighlight">\(AD = 4\)</span>, <span class="math notranslate nohighlight">\(BC = 6\)</span>，作 <span class="math notranslate nohighlight">\(AH \perp AC\)</span>，则 <span class="math notranslate nohighlight">\(AH - AC\)</span> 等于<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(7\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(6\sqrt{2}\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(4\sqrt{5}\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(9\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(7\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(6\sqrt{2}\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(4\sqrt{5}\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(9\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 31</p>
+<div class="note admonition book-example" id="example-23-31">
+<p class="admonition-title"><a class="book-label" href="#example-23-31">例题 23.31</a></p>
 <p>设四边形长为 <span class="math notranslate nohighlight">\(2\)</span>，<span class="math notranslate nohighlight">\(APP\)</span> 及其内部的点构成的集合，点 <span class="math notranslate nohighlight">\(P\)</span> 是 <span class="math notranslate nohighlight">\(APP\)</span> 的中心，集合 <span class="math notranslate nohighlight">\(S = \{ P \mid PE D, | PFB |, | PFI |, i = 1, 2, 3 \}\)</span>，则 <span class="math notranslate nohighlight">\(PFB - PFI\)</span> 的取值范围为<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\([3, 15]\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\([\frac{3}{2}, -\frac{15}{2}]\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\([2, 12]\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\([1, 6]\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\([3, 15]\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\([\frac{3}{2}, -\frac{15}{2}]\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\([2, 12]\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\([1, 6]\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 32</p>
+<div class="note admonition book-example" id="example-23-32">
+<p class="admonition-title"><a class="book-label" href="#example-23-32">例题 23.32</a></p>
 <p>八卦是中国文化的基本哲学概念。如图1是八卦模型图，其平面图形应为图中由正八边形 <span class="math notranslate nohighlight">\(ABCDEFGH\)</span>，其中 <span class="math notranslate nohighlight">\(OA = 2\)</span>，则下列结论中正确的是<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(OB - OB = -\sqrt{2}\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(OA + OC = -\sqrt{2} OP\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(OA + OC = -\sqrt{2} OP\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(OA + OC = -\sqrt{2} OP\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(OB - OB = -\sqrt{2}\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(OA + OC = -\sqrt{2} OP\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(OA + OC = -\sqrt{2} OP\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(OA + OC = -\sqrt{2} OP\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 33</p>
+<div class="note admonition book-example" id="example-23-33">
+<p class="admonition-title"><a class="book-label" href="#example-23-33">例题 23.33</a></p>
 <p>若点 <span class="math notranslate nohighlight">\(P\)</span> 为正八边形边上的一个顶点，则 <span class="math notranslate nohighlight">\(DF - AF\)</span> 的取值范围为<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(RO = 2\pi R\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(RO = 2\pi R\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(RO = 2\pi R\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(RO = 2\pi R\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(RO = 2\pi R\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(RO = 2\pi R\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(RO = 2\pi R\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(RO = 2\pi R\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 34</p>
+<div class="note admonition book-example" id="example-23-34">
+<p class="admonition-title"><a class="book-label" href="#example-23-34">例题 23.34</a></p>
 <p>若点 <span class="math notranslate nohighlight">\(P\)</span> 为正八边形边上的一个顶点，则 <span class="math notranslate nohighlight">\(DF - AF\)</span> 的取值范围为<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(RO = 2\pi R\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(RO = 2\pi R\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(RO = 2\pi R\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(RO = 2\pi R\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(RO = 2\pi R\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(RO = 2\pi R\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(RO = 2\pi R\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(RO = 2\pi R\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 35</p>
+<div class="note admonition book-example" id="example-23-35">
+<p class="admonition-title"><a class="book-label" href="#example-23-35">例题 23.35</a></p>
 <p>若点 <span class="math notranslate nohighlight">\(P\)</span> 为正八边形边上的一个顶点，则 <span class="math notranslate nohighlight">\(DF - AF\)</span> 的取值范围为<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
 </div>
 </section>
-
-
-                </article>
+</article>
               
 
               

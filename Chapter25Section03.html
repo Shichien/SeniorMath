@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter25Section03';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -775,68 +775,64 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>等比数列<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
 <section id="a-n">
 <h2>等比数列的通项公式 <span class="math notranslate nohighlight">\(a_n\)</span><a class="headerlink" href="#a-n" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定义</p>
+<div class="important admonition book-definition" id="definition-25-5">
+<p class="admonition-title"><a class="book-label" href="#definition-25-5">定义 25.5</a></p>
 <p>如果一个数列从第二项起，每一项与它的前一项的比等于同一个非零常数，这个数列就叫做等比数列，这个常数叫做等比数列的公比，通常用字母 <span class="math notranslate nohighlight">\(q\)</span> 表示。</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-25-15">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-15">定理 25.15</a></p>
 <p>等比数列的通项公式为 <span class="math notranslate nohighlight">\(a_n = a_1 q^{n-1}\)</span>。</p>
 <p>推导过程使用累乘法：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-20">
 \[\begin{split}
 \begin{cases} a_n &amp; = a_{n-1} q \\ a_{n-1} &amp; = a_{n-2} q \\ \vdots \\ a_3 &amp; = a_2 q \\ a_2 &amp; = a_1 q \\ a_1 &amp; = a_1 \end{cases}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-25-20">(25.20)</a></div>
 <p>左边全部乘起来=右边全部乘起来，约掉多余的项可得：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-21">
 \[
 a_n=a_1 q^{n-1}
-\]</div>
+\]</div><a class="eq-number" href="#eq-25-21">(25.21)</a></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">习题 3</p>
+<div class="note admonition book-problem" id="problem-25-3">
+<p class="admonition-title"><a class="book-label" href="#problem-25-3">习题 25.3</a></p>
 <p>首项是 <span class="math notranslate nohighlight">\(7\)</span>，公比是 <span class="math notranslate nohighlight">\(\frac{\sqrt{2}}{3}\)</span> 的等比数列的通项公式如何表达？</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 41</p>
+<div class="note admonition book-example" id="example-25-41">
+<p class="admonition-title"><a class="book-label" href="#example-25-41">例题 25.41</a></p>
 <p>在等比数列 <span class="math notranslate nohighlight">\(\{a_n\}\)</span> 中，已知 <span class="math notranslate nohighlight">\(a_2 = 10\)</span>，<span class="math notranslate nohighlight">\(a_5 = 80\)</span>。求其前6项和 <span class="math notranslate nohighlight">\(S_6\)</span> 的值。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 42</p>
+<div class="note admonition book-example" id="example-25-42">
+<p class="admonition-title"><a class="book-label" href="#example-25-42">例题 25.42</a></p>
 <p>在各项均为正数的等比数列 <span class="math notranslate nohighlight">\(\{a_n\}\)</span> 中，若 <span class="math notranslate nohighlight">\(a_3 a_7 = 16\)</span>，则 <span class="math notranslate nohighlight">\(a_5\)</span> 的值为<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(2\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(4\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(8\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(16\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(2\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(4\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(8\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(16\)</span></p></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 43</p>
+<div class="note admonition book-example" id="example-25-43">
+<p class="admonition-title"><a class="book-label" href="#example-25-43">例题 25.43</a></p>
 <p>已知一个等比数列的前3项之和为7，前6项之和为63。求该数列的公比 <span class="math notranslate nohighlight">\(q\)</span>。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 44</p>
+<div class="note admonition book-example" id="example-25-44">
+<p class="admonition-title"><a class="book-label" href="#example-25-44">例题 25.44</a></p>
 <p>在等比数列 <span class="math notranslate nohighlight">\(\{a_n\}\)</span> 中，已知 <span class="math notranslate nohighlight">\(a_2 \cdot a_6 = 48\)</span> 且 <span class="math notranslate nohighlight">\(a_4 \cdot a_{10} = 192\)</span>。求该数列的公比 <span class="math notranslate nohighlight">\(q\)</span>。</p>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
 <p>设等比数列的首项为 <span class="math notranslate nohighlight">\(a_1\)</span>，公比为 <span class="math notranslate nohighlight">\(q\)</span>，则：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-22">
 \[\begin{split}
 \begin{aligned} a_2 \cdot a_6 &amp; = a_1q^1 \cdot a_1q^5 = a_1^2q^6 = 48 \\ a_4 \cdot a_{10} &amp; = a_1q^3 \cdot a_1q^9 = a_1^2q^{12} = 192 \end{aligned}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-25-22">(25.22)</a></div>
 <p>由上述两式相除：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-23">
 \[
 \begin{aligned} \frac{a_1^2q^{12}}{a_1^2q^6} = \frac{192}{48} \quad \Rightarrow \quad q^6 = 4 \end{aligned}
-\]</div>
+\]</div><a class="eq-number" href="#eq-25-23">(25.23)</a></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 45</p>
+<div class="note admonition book-example" id="example-25-45">
+<p class="admonition-title"><a class="book-label" href="#example-25-45">例题 25.45</a></p>
 <p>解决：</p>
 <ol class="arabic simple">
 <li><p>已知在等比数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 中，<span class="math notranslate nohighlight">\(a_3 a_{11}=4 a_7\)</span> ，数列 <span class="math notranslate nohighlight">\(\left\{b_n\right\}\)</span> 是等差数列，且 <span class="math notranslate nohighlight">\(b_7=a_7\)</span> ，求 <span class="math notranslate nohighlight">\(b_5+b_9\)</span> 的值；</p></li>
@@ -846,45 +842,42 @@ a_n=a_1 q^{n-1}
 </section>
 <section id="n-s-n">
 <h2>等比数列的前 <span class="math notranslate nohighlight">\(n\)</span> 项和 <span class="math notranslate nohighlight">\(S_n\)</span><a class="headerlink" href="#n-s-n" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定义</p>
+<div class="important admonition book-definition" id="definition-25-6">
+<p class="admonition-title"><a class="book-label" href="#definition-25-6">定义 25.6</a></p>
 <p>等比数列的前 <span class="math notranslate nohighlight">\(n\)</span> 项和</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-24">
 \[\begin{split}
 S_n = \begin{cases} na_1, &amp; \text{当 } q=1 \text{ 时} \\ \\ \frac{a_1(1-q^n)}{1-q}, &amp; \text{当 } q \neq 1 \text{ 时} \end{cases}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-25-24">(25.24)</a></div>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-25-16">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-16">定理 25.16</a></p>
 <p>其前 <span class="math notranslate nohighlight">\(n\)</span> 项和 <span class="math notranslate nohighlight">\(S_n\)</span> 为：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="series-1">
 \[
-S_n = a_1 + a_1q + a_1q^2 + \dots + a_1q^{n-1} \tag{1}
-\]</div>
+S_n = a_1 + a_1q + a_1q^2 + \dots + a_1q^{n-1}
+\]</div><a class="eq-number" href="#series-1">(25.25)</a></div>
 <p>使用“错位相减法”来推导其求和公式。</p>
-<p>将等式 (1) 的两边同时乘以公比 <span class="math notranslate nohighlight">\(q\)</span>，得到一个新的等式：</p>
-<div class="math notranslate nohighlight">
+<p>将等式<a class="reference internal" href="#series-1">（25.25）</a> 的两边同时乘以公比 <span class="math notranslate nohighlight">\(q\)</span>，得到一个新的等式：</p>
+<div class="equation-row"><div class="math notranslate nohighlight" id="series-2">
 \[
-qS_n = a_1q + a_1q^2 + a_1q^3 + \dots + a_1q^n \tag{2}
-\]</div>
-<p>现在，我们将等式 (1) 与等式 (2) 相减，即执行操作 <span class="math notranslate nohighlight">\((1) - (2)\)</span>，可得：</p>
-<div class="math notranslate nohighlight">
+qS_n = a_1q + a_1q^2 + a_1q^3 + \dots + a_1q^n
+\]</div><a class="eq-number" href="#series-2">(25.26)</a></div>
+<p>现在，我们将等式<a class="reference internal" href="#series-1">（25.25）</a> 与等式<a class="reference internal" href="#series-2">（25.26）</a> 相减，可得：</p>
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-27">
 \[
 (1-q)S_n = a_1 - a_1q^n \quad \Rightarrow \quad S_n = \frac{a_1(1-q^n)}{1-q} , \quad \text{此时假设了} q \neq 1
-\]</div>
+\]</div><a class="eq-number" href="#eq-25-27">(25.27)</a></div>
 <p>当公比 <span class="math notranslate nohighlight">\(q=1\)</span> 时，数列的每一项都等于首项 <span class="math notranslate nohighlight">\(a_1\)</span>。此时，前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(n\)</span> 个 <span class="math notranslate nohighlight">\(a_1\)</span> 相加：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-28">
 \[
 S_n = \underbrace{a_1 + a_1 + \dots + a_1}_{n \text{ 个}} = na_1
-\]</div>
+\]</div><a class="eq-number" href="#eq-25-28">(25.28)</a></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 46</p>
+<div class="note admonition book-example" id="example-25-46">
+<p class="admonition-title"><a class="book-label" href="#example-25-46">例题 25.46</a></p>
 <p>已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的首项为 1 ，前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(S_n\)</span> ，且 <span class="math notranslate nohighlight">\(a_{n+1}=2 S_n\)</span> ，则 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> 数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 是等比数列</p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\left\{S_n\right\}\)</span> 是等比数列</p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(a_5=54\)</span></p>
-<p><strong>D.</strong> 数列 <span class="math notranslate nohighlight">\(\left\{\log _3 S_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(\frac{n(n-1)}{2}\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> 数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 是等比数列</p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(\left\{S_n\right\}\)</span> 是等比数列</p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(a_5=54\)</span></p><p role="listitem"><strong>D.</strong> 数列 <span class="math notranslate nohighlight">\(\left\{\log _3 S_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(\frac{n(n-1)}{2}\)</span></p></div>
 </div>
 <div class="tip admonition">
 <p class="admonition-title">提示</p>
@@ -893,114 +886,105 @@ S_n = \underbrace{a_1 + a_1 + \dots + a_1}_{n \text{ 个}} = na_1
 </section>
 <section id="id2">
 <h2>无穷等比数列各项的和<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理 · 无穷等比数列各项的和</p>
+<div class="important admonition book-theorem" id="theorem-25-17">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-17">定理 25.17</a> · 无穷等比数列各项的和</p>
 <p>如果一个等比数列的公比 <span class="math notranslate nohighlight">\(q\)</span> 满足 <span class="math notranslate nohighlight">\(|q| &lt; 1\)</span>，则该数列的各项和为：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-29">
 \[
 S = \frac{a_1}{1-q}
-\]</div>
+\]</div><a class="eq-number" href="#eq-25-29">(25.29)</a></div>
 <p>其中，<span class="math notranslate nohighlight">\(a_1\)</span> 是该等比数列的首项。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 47</p>
+<div class="note admonition book-example" id="example-25-47">
+<p class="admonition-title"><a class="book-label" href="#example-25-47">例题 25.47</a></p>
 <p>在各项均为正数的等比数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 中，前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(S_n\)</span> ，满足 <span class="math notranslate nohighlight">\(\lim _{n \rightarrow+\infty} S_n=\frac{2}{a_1}\)</span> ，那么 <span class="math notranslate nohighlight">\(a_1\)</span> 的取值范围是 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 48</p>
+<div class="note admonition book-example" id="example-25-48">
+<p class="admonition-title"><a class="book-label" href="#example-25-48">例题 25.48</a></p>
 <p>已知无穷数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 满足 <span class="math notranslate nohighlight">\(a_{n+1}=\frac{1}{2} a_n\)</span>（ <span class="math notranslate nohighlight">\(n\)</span> 为正整数），且 <span class="math notranslate nohighlight">\(a_1=2\)</span> ，则 <span class="math notranslate nohighlight">\(\sum_{i=1}^{+\infty} a_i=\)</span> <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span></p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 49</p>
+<div class="note admonition book-example" id="example-25-49">
+<p class="admonition-title"><a class="book-label" href="#example-25-49">例题 25.49</a></p>
 <p>无穷等比数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 满足：<span class="math notranslate nohighlight">\(a_1+a_2=1, ~ a_3+a_4=\frac{1}{4}\)</span> ，则 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的各项和为 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span></p>
 </div>
 </section>
 <section id="id3">
 <h2>等比数列的下标和性质<a class="headerlink" href="#id3" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理 · 等比数列下标和</p>
+<div class="important admonition book-theorem" id="theorem-25-18">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-18">定理 25.18</a> · 等比数列下标和</p>
 <p>若 <span class="math notranslate nohighlight">\(m+n=p+q\)</span>，则 <span class="math notranslate nohighlight">\(a_m \cdot a_n = a_p \cdot a_q\)</span>。</p>
 <p><strong>证明：</strong>
 根据等比数列通项公式：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-30">
 \[\begin{split}
 \begin{aligned} a_m \cdot a_n &amp; = [a_1 q^{m-1}] \cdot [a_1 q^{n-1}] \\ &amp; = a_1^2 \cdot q^{m+n-2} \end{aligned}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-25-30">(25.30)</a></div>
 <p>同理：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-31">
 \[\begin{split}
 \begin{aligned} a_p \cdot a_q &amp; = [a_1 q^{p-1}] \cdot [a_1 q^{q-1}] \\ &amp; = a_1^2 \cdot q^{p+q-2} \end{aligned}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-25-31">(25.31)</a></div>
 <p>由于 <span class="math notranslate nohighlight">\(m+n=p+q\)</span>，所以 <span class="math notranslate nohighlight">\(a_m \cdot a_n = a_p \cdot a_q\)</span>。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 50</p>
+<div class="note admonition book-example" id="example-25-50">
+<p class="admonition-title"><a class="book-label" href="#example-25-50">例题 25.50</a></p>
 <p>在等比数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 中，<span class="math notranslate nohighlight">\(a_3, a_{15}\)</span> 是方程 <span class="math notranslate nohighlight">\(2 x^2+11 x+8=0\)</span> 的两根，则 <span class="math notranslate nohighlight">\(\frac{a_2 a_{16}}{a_9}\)</span> 的值为 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(-4\)</span></p>
-<p><strong>B.</strong> -2 或 2</p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(-2\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(2\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(-4\)</span></p><p role="listitem"><strong>B.</strong> -2 或 2</p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(-2\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(2\)</span></p></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 51</p>
+<div class="note admonition book-example" id="example-25-51">
+<p class="admonition-title"><a class="book-label" href="#example-25-51">例题 25.51</a></p>
 <p>在各项均为正数的等比数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 中，若 <span class="math notranslate nohighlight">\(a_5 a_6=9\)</span> ，求 <span class="math notranslate nohighlight">\(\log _3 a_1+\log _3 a_2+\cdots+\log _3 a_{10}\)</span> 的值.</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 52</p>
+<div class="note admonition book-example" id="example-25-52">
+<p class="admonition-title"><a class="book-label" href="#example-25-52">例题 25.52</a></p>
 <p>在正项等比数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 中，<span class="math notranslate nohighlight">\(a_5^2+2 a_2 a_{12}+a_9^2=100\)</span> ，则 <span class="math notranslate nohighlight">\(a_5+a_9=\)</span> <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>．</p>
 </div>
 </section>
 <section id="id4">
 <h2>等比中项<a class="headerlink" href="#id4" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定义</p>
+<div class="important admonition book-definition" id="definition-25-7">
+<p class="admonition-title"><a class="book-label" href="#definition-25-7">定义 25.7</a></p>
 <p>在三个正数 <span class="math notranslate nohighlight">\(a\)</span>, <span class="math notranslate nohighlight">\(b\)</span>, <span class="math notranslate nohighlight">\(c\)</span> 之间，如果 <span class="math notranslate nohighlight">\(b^2 = ac\)</span>，则称 <span class="math notranslate nohighlight">\(b\)</span> 是 <span class="math notranslate nohighlight">\(a\)</span> 和 <span class="math notranslate nohighlight">\(c\)</span> 的等比中项。</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-25-19">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-19">定理 25.19</a></p>
 <p>若 <span class="math notranslate nohighlight">\(a\)</span>, <span class="math notranslate nohighlight">\(b\)</span>, <span class="math notranslate nohighlight">\(c\)</span> 成等比数列，则 <span class="math notranslate nohighlight">\(b^2 = ac\)</span>。</p>
 <p>若 <span class="math notranslate nohighlight">\(a\)</span>, <span class="math notranslate nohighlight">\(b_1\)</span>, <span class="math notranslate nohighlight">\(b_2\)</span>, <span class="math notranslate nohighlight">\(\ldots\)</span>, <span class="math notranslate nohighlight">\(b_n\)</span>, <span class="math notranslate nohighlight">\(c\)</span> 成等比数列，则有：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-32">
 \[
 \begin{aligned} b_1 \cdot b_2 \cdot \ldots \cdot b_n = (ac)^{\frac{n}{2}} \end{aligned}
-\]</div>
+\]</div><a class="eq-number" href="#eq-25-32">(25.32)</a></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 53</p>
+<div class="note admonition book-example" id="example-25-53">
+<p class="admonition-title"><a class="book-label" href="#example-25-53">例题 25.53</a></p>
 <p>在等比数列 <span class="math notranslate nohighlight">\(\{a_n\}\)</span> 中，<span class="math notranslate nohighlight">\(a_3 = 4\)</span>，<span class="math notranslate nohighlight">\(a_7 = 64\)</span>。求 <span class="math notranslate nohighlight">\(a_5\)</span> 的值。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 54</p>
+<div class="note admonition book-example" id="example-25-54">
+<p class="admonition-title"><a class="book-label" href="#example-25-54">例题 25.54</a></p>
 <p>已知正数 <span class="math notranslate nohighlight">\(x\)</span>, <span class="math notranslate nohighlight">\(y\)</span>, <span class="math notranslate nohighlight">\(z\)</span> 成等比数列，且 <span class="math notranslate nohighlight">\(x + z = 5\)</span>, <span class="math notranslate nohighlight">\(y = 2\)</span>。求 <span class="math notranslate nohighlight">\(x\)</span> 和 <span class="math notranslate nohighlight">\(z\)</span> 的值。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 55</p>
+<div class="note admonition book-example" id="example-25-55">
+<p class="admonition-title"><a class="book-label" href="#example-25-55">例题 25.55</a></p>
 <p>在各项均为正数的等比数列 <span class="math notranslate nohighlight">\(\{a_n\}\)</span> 中，若 <span class="math notranslate nohighlight">\(a_3 a_7 = 16\)</span>，则 <span class="math notranslate nohighlight">\(a_5\)</span> 的值为<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(2\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(4\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(8\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(16\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(2\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(4\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(8\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(16\)</span></p></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 56</p>
+<div class="note admonition book-example" id="example-25-56">
+<p class="admonition-title"><a class="book-label" href="#example-25-56">例题 25.56</a></p>
 <p>已知正项等差数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 满足 <span class="math notranslate nohighlight">\(3 a_n=a_{3 n}\)</span> ，且 <span class="math notranslate nohighlight">\(a_4\)</span> 是 <span class="math notranslate nohighlight">\(a_3-3\)</span> 与 <span class="math notranslate nohighlight">\(a_8\)</span> 的等比中项，则 <span class="math notranslate nohighlight">\(a_3=\)</span> <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(3\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(6\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(9\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(12\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(3\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(6\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(9\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(12\)</span></p></div>
 </div>
 </section>
 <section id="id5">
 <h2>证明一个数列是等比数列<a class="headerlink" href="#id5" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-25-20">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-20">定理 25.20</a></p>
 <ul class="simple">
 <li><p>需要严格证明后一项和前一项的比为定值，这才是等比数列的基础概念。</p></li>
 <li><p>或者证明等比中项的式子 <span class="math notranslate nohighlight">\(a_{n+1}^2 = a_n a_{n+2}\)</span></p></li>
 </ul>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 57</p>
+<div class="note admonition book-example" id="example-25-57">
+<p class="admonition-title"><a class="book-label" href="#example-25-57">例题 25.57</a></p>
 <p>（2016•新课标III，理 17）已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和 <span class="math notranslate nohighlight">\(S_n=1+\lambda a_n\)</span> ，其中 <span class="math notranslate nohighlight">\(\lambda \neq 0\)</span> ．</p>
 <p>证明 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 是等比数列，并求其通项公式；</p>
 </div>
@@ -1042,17 +1026,17 @@ S = \frac{a_1}{1-q}
 </tbody>
 </table>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 58</p>
+<div class="note admonition book-example" id="example-25-58">
+<p class="admonition-title"><a class="book-label" href="#example-25-58">例题 25.58</a></p>
 <p>（2020·浙江·20）</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-33">
 \[
 a_1=b_1=c_1=1, c_n=a_{n+1}-a_n, c_{n+1}=\frac{b_n}{b_{n+2}} \cdot c_n\left(n \in \mathbf{N}^*\right)
-\]</div>
+\]</div><a class="eq-number" href="#eq-25-33">(25.33)</a></div>
 <p>若数列 <span class="math notranslate nohighlight">\(\left\{b_n\right\}\)</span> 为等比数列，且公比 <span class="math notranslate nohighlight">\(q&gt;0\)</span> ，且 <span class="math notranslate nohighlight">\(b_1+b_2=6 b_3\)</span> ，求 <span class="math notranslate nohighlight">\(q\)</span> 与 <span class="math notranslate nohighlight">\(a_n\)</span> 的通项公式；</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 59</p>
+<div class="note admonition book-example" id="example-25-59">
+<p class="admonition-title"><a class="book-label" href="#example-25-59">例题 25.59</a></p>
 <p>（2020·天津•19）已知 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 为等差数列，<span class="math notranslate nohighlight">\(\left\{b_n\right\}\)</span> 为等比数列，<span class="math notranslate nohighlight">\(a_1=b_1=1, a_5=5\left(a_4-a_3\right), b_5=4\left(b_4-b_3\right)\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>求 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 和 <span class="math notranslate nohighlight">\(\left\{b_n\right\}\)</span> 的通项公式；</p></li>
@@ -1061,9 +1045,7 @@ a_1=b_1=c_1=1, c_n=a_{n+1}-a_n, c_{n+1}=\frac{b_n}{b_{n+2}} \cdot c_n\left(n \in
 </div>
 </section>
 </section>
-
-
-                </article>
+</article>
               
 
               

@@ -11,8 +11,8 @@ $$
 
 ## 六边形记忆法
 
-![平方关系 · 图 539](images/fig-539.png)
+![平方关系 · 图 539](images/fig-539.svg)
 
-![平方关系 · 图 540](images/fig-540.png)
+![平方关系 · 图 540](images/fig-540.svg)
 
-![平方关系 · 图 541](images/fig-541.png)
+![平方关系 · 图 541](images/fig-541.svg)

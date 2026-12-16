@@ -8,7 +8,7 @@
 :class: note
 
 如图所示，正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为 $1$，则点 $B_1$ 的坐标是
-![第5讲  向量法解立体几何 · 图 365](images/fig-365.png)
+![第5讲  向量法解立体几何 · 图 365](images/fig-365.svg)
 
 **A.** $(1,0,0)$
 
@@ -71,7 +71,7 @@ $\therefore$ 点 $B_1$ 在 $x$ 轴上的射影点为 $A(1,0,0)$，可得 $B_1$ �
 :class: note
 
 如图所示，在空间直角坐标系中，有一棱长为 $a$ 的正方体 $ABCD-A'B'C'D'$，$A'C$ 的中点 $E$ 与 $AB$ 的中点 $F$ 的距离为
-![第5讲  向量法解立体几何 · 图 366](images/fig-366.png)
+![第5讲  向量法解立体几何 · 图 366](images/fig-366.svg)
 
 **A.** $\sqrt{2}a$
 
@@ -197,7 +197,7 @@ $$
 **答案：** C
 
 如图
-![第5讲  向量法解立体几何 · 图 367](images/fig-367.png)
+![第5讲  向量法解立体几何 · 图 367](images/fig-367.svg)
 
 $$
 \overrightarrow{AE}=\overrightarrow{AA_1}+\overrightarrow{A_1E}=\overrightarrow{AA_1}+\dfrac{1}{2}\overrightarrow{A_1C_1}=\overrightarrow{AA_1}+\dfrac{1}{2}\left(\overrightarrow{AB}+\overrightarrow{AD}\right)
@@ -502,7 +502,7 @@ $\therefore$ 点 $Q(3,4,5)$ 到直线 $m$ 的距离是 $\left|\overrightarrow{OQ
 **答案：** D
 
 如图，以 $D_1$ 为坐标原点，以 $D_1A_1$，$D_1C_1$，$D_1D$ 分别为 $x$，$y$，$z$ 轴，建立空间直角坐标系
-![第5讲  向量法解立体几何 · 图 368](images/fig-368.png)
+![第5讲  向量法解立体几何 · 图 368](images/fig-368.svg)
 
 设正方体的边长为 $a$，$a>0$
 
@@ -547,7 +547,7 @@ $\therefore$ 直线 $A_1C$ 与 $BD$ 所成角为 $90^{\circ}$
 **答案：** D
 
 以 $D$ 为原点，$DA$，$DC$，$DP$ 所在直线分别为 $x$ 轴，$y$ 轴，$z$ 轴，建立空间直角坐标系，如图所示
-![第5讲  向量法解立体几何 · 图 369](images/fig-369.png)
+![第5讲  向量法解立体几何 · 图 369](images/fig-369.svg)
 
 由题可得 $P(0,0,2)$，$A(1,0,0)$，$B(1,1,0)$，$D(0,0,0)$
 
@@ -586,7 +586,7 @@ $$
 **答案：** C
 
 建立坐标系如图所示：设正方体棱长为 $1$
-![第5讲  向量法解立体几何 · 图 370](images/fig-370.png)
+![第5讲  向量法解立体几何 · 图 370](images/fig-370.svg)
 
 则 $\overrightarrow{DB_1}=(1,1,1)$，$\overrightarrow{BB_1}=(0,0,1)$，$\overrightarrow{AC}=(-1,1,0)$，$\overrightarrow{AD_1}=(-1,0,1)$
 
@@ -629,7 +629,7 @@ $\therefore BB_1$ 与平面 $ACD_1$ 所成角的正切值为 $\dfrac{1}{\sqrt{2}
 设 $AB=1$，则 $AA_1=2$
 
 分别以 $\overrightarrow{D_1A_1}$，$\overrightarrow{D_1C_1}$，$\overrightarrow{D_1D}$ 的方向为 $x$ 轴、$y$ 轴、$z$ 轴的正方向建立空间直角坐标系
-![第5讲  向量法解立体几何 · 图 371](images/fig-371.png)
+![第5讲  向量法解立体几何 · 图 371](images/fig-371.svg)
 
 则 $D(0,0,2)$，$C_1(0,1,0)$，$B(1,1,2)$，$C(0,1,2)$
 
@@ -659,7 +659,7 @@ $$
 :class: note
 
 过正方形 $ABCD$ 的顶点 $A$，作 $PA\perp$ 平面 $ABCD$，若 $PA=BA$，则平面 $ABP$ 和平面 $CDP$ 所成的锐二面角的大小是
-![第5讲  向量法解立体几何 · 图 372](images/fig-372.png)
+![第5讲  向量法解立体几何 · 图 372](images/fig-372.svg)
 
 **A.** $30^{\circ}$
 
@@ -679,7 +679,7 @@ $$
 以 $A$ 为原点，$AB$ 为 $x$ 轴，$AD$ 为 $y$ 轴，$AP$ 为 $z$ 轴
 
 建立空间直角坐标系
-![第5讲  向量法解立体几何 · 图 373](images/fig-373.png)
+![第5讲  向量法解立体几何 · 图 373](images/fig-373.svg)
 
 设 $PA=BA=1$
 
@@ -717,7 +717,7 @@ $\therefore$ 平面 $ABP$ 和平面 $CDP$ 所成的锐二面角的大小为 $45^
 :class: note
 
 四边形 $ABCD$ 是正方形，$MD\perp$ 平面 $ABCD$，$NB\perp$ 平面 $ABCD$，且 $MD=NB=AB$．则二面角 $A-MN-C$ 的余弦值为
-![第5讲  向量法解立体几何 · 图 374](images/fig-374.png)
+![第5讲  向量法解立体几何 · 图 374](images/fig-374.svg)
 
 **A.** $\dfrac{\sqrt{6}}{3}$
 
@@ -739,7 +739,7 @@ $\therefore$ 平面 $ABP$ 和平面 $CDP$ 所成的锐二面角的大小为 $45^
 且 $MD=NB=AB$
 
 将已知的几何体补成正方体 $ABCD-ENFM$，如下图所示：
-![第5讲  向量法解立体几何 · 图 375](images/fig-375.png)
+![第5讲  向量法解立体几何 · 图 375](images/fig-375.svg)
 
 设正方体 $ABCD-ENFM$ 的边长为 $1$
 
@@ -786,7 +786,7 @@ $$
 $\because$ 正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为 $a$
 
 $\therefore$ 以 $D$ 为原点，$DA$ 为 $x$ 轴，$DC$ 为 $y$ 轴，$DD_1$ 为 $z$ 轴，建立空间直角坐标系
-![第5讲  向量法解立体几何 · 图 376](images/fig-376.png)
+![第5讲  向量法解立体几何 · 图 376](images/fig-376.svg)
 
 $A(a,0,0)$，$C_1(0,a,a)$，$B(a,a,0)$，$D(0,0,0)$
 
@@ -890,7 +890,7 @@ $$
 :class: note
 
 四棱锥 $P-ABCD$ 中，底面 $ABCD$ 是边长为 $2$ 的菱形，$\angle DAB=\dfrac{2\pi}{3}$，$AC\cap BD=O$，且 $PO\perp$ 平面 $ABCD$，$PO=\sqrt{3}$，点 $F$，$G$ 分别是线段 $PB$，$PD$ 上的中点，$E$ 在 $PA$ 上，且 $PA=3PE$．求直线 $AB$ 与平面 $EFG$ 所成角的正弦值．
-![第5讲  向量法解立体几何 · 图 377](images/fig-377.png)
+![第5讲  向量法解立体几何 · 图 377](images/fig-377.svg)
 
 `````
 
@@ -908,7 +908,7 @@ $\because PO\perp$ 平面 $ABCD$
 $\therefore PO\perp OA$，$PO\perp OB$
 
 如图，以 $O$ 为原点，$OA$，$OB$，$OP$ 分别为 $x$，$y$，$z$ 轴，建立空间直角坐标系
-![第5讲  向量法解立体几何 · 图 378](images/fig-378.png)
+![第5讲  向量法解立体几何 · 图 378](images/fig-378.svg)
 
 又 $\because \angle DAB=\dfrac{2\pi}{3}$
 
@@ -955,7 +955,7 @@ $\therefore$ 直线 $AB$ 与平面 $EFG$ 的成角的正弦值为 $\dfrac{\sqrt{
 **答案：** B
 
 以 $A$ 为坐标原点，$AB$ 方向为 $x$ 轴、$AD$ 方向为 $y$ 轴、$AA_1$ 方向为 $z$ 轴建立空间直角坐标系，则
-![第5讲  向量法解立体几何 · 图 379](images/fig-379.png)
+![第5讲  向量法解立体几何 · 图 379](images/fig-379.svg)
 
 $$
 \overrightarrow{AP}=\dfrac{1}{4}\times(1,0,0)+\dfrac{1}{3}\times(0,1,0)+\dfrac{1}{2}\times(0,0,1)=\left(\dfrac{1}{4},\dfrac{1}{3},\dfrac{1}{2}\right)
@@ -981,7 +981,7 @@ $$
 :class: note
 
 如图，在直三棱柱 $ABC-A_1B_1C_1$ 中，底面 $\triangle ABC$ 是边长为 $2$ 的等边三角形，$D$ 为 $BC$ 的中点，侧棱 $AA_1=3$，点 $E$ 在 $BB_1$ 上，点 $F$ 在 $CC_1$ 上，且 $BE=1$，$CF=2$．求二面角 $F-AD-E$ 的余弦值．
-![第5讲  向量法解立体几何 · 图 380](images/fig-380.png)
+![第5讲  向量法解立体几何 · 图 380](images/fig-380.svg)
 
 `````
 
@@ -989,7 +989,7 @@ $$
 :class: tip dropdown
 
 如图建立空间直角坐标系 $D-xyz$
-![第5讲  向量法解立体几何 · 图 381](images/fig-381.png)
+![第5讲  向量法解立体几何 · 图 381](images/fig-381.svg)
 
 则 $A\left(\sqrt{3},0,0\right)$，$F(0,-1,2)$，$E(0,1,1)$
 

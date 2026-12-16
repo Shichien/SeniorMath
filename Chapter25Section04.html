@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter25Section04';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -780,34 +780,33 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>数列的求和<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
 <section id="id2">
 <h2>裂项相消<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定义 · 裂项</p>
+<div class="important admonition book-definition" id="definition-25-8">
+<p class="admonition-title"><a class="book-label" href="#definition-25-8">定义 25.8</a> · 裂项</p>
 <p>裂项其实就是通分的逆运算.</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理 · 裂项相消法</p>
+<div class="important admonition book-theorem" id="theorem-25-21">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-21">定理 25.21</a> · 裂项相消法</p>
 <p>若数列 <span class="math notranslate nohighlight">\(\{a_n\}\)</span> 中的每一项可以表示为 <span class="math notranslate nohighlight">\(a_n = b_{n+1} - b_n\)</span> 的形式（其中 <span class="math notranslate nohighlight">\(\{b_n\}\)</span> 为某数列），则数列 <span class="math notranslate nohighlight">\(\{a_n\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和可以通过以下公式求得：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-34">
 \[
 S_n = \sum_{i=1}^{n} a_i = \sum_{i=1}^{n} (b_{i+1} - b_i) = b_{n+1} - b_1
-\]</div>
+\]</div><a class="eq-number" href="#eq-25-34">(25.34)</a></div>
 <p>这种方法称为裂项相消法。裂项相消的核心思想是将求和式中的各项写成相邻两项的差，从而使中间项相互抵消，最终结果只剩下首尾两项。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 60</p>
+<div class="note admonition book-example" id="example-25-60">
+<p class="admonition-title"><a class="book-label" href="#example-25-60">例题 25.60</a></p>
 <p>请对下面的式子进行裂项：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-35">
 \[\begin{split}
 \begin{aligned} &amp; a_n=\frac{1}{n(n+1)} \\ &amp; a_n=\frac{1}{n(n+2)} \\ &amp; a_n=\frac{1}{(2 n-1)(2 n+1)} \end{aligned}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-25-35">(25.35)</a></div>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理 · 常用的裂项公式</p>
+<div class="important admonition book-theorem" id="theorem-25-22">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-22">定理 25.22</a> · 常用的裂项公式</p>
 <ol class="arabic simple">
 <li><p><span class="math notranslate nohighlight">\(\frac{1}{n(n+1)}=\frac{1}{n}-\frac{1}{n+1}, \quad \quad \frac{1}{n(n+k)}=\frac{1}{k}\left(\frac{1}{n}-\frac{1}{n+k}\right), \quad \quad \frac{1}{(2n-1)(2n+1)}=\frac{1}{2}\left(\frac{1}{2n-1}-\frac{1}{2n+1}\right)\)</span></p></li>
 <li><p>带有平方的裂项：<span class="math notranslate nohighlight">\(\frac{2n+1}{n^2(n+1)^2}=\frac{1}{n^2}-\frac{1}{(n+1)^2}\)</span></p></li>
@@ -815,53 +814,53 @@ S_n = \sum_{i=1}^{n} a_i = \sum_{i=1}^{n} (b_{i+1} - b_i) = b_{n+1} - b_1
 <li><p>带对数的裂项：<span class="math notranslate nohighlight">\(\log_a\left(1+\frac{1}{n}\right)=\log_a(n+1)-\log_a n\)</span></p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 61</p>
+<div class="note admonition book-example" id="example-25-61">
+<p class="admonition-title"><a class="book-label" href="#example-25-61">例题 25.61</a></p>
 <p>求数列 <span class="math notranslate nohighlight">\(\{a_n\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和 <span class="math notranslate nohighlight">\(S_n\)</span>，其中 <span class="math notranslate nohighlight">\(a_n = \frac{1}{n(n+1)}\)</span>。</p>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
 <p>观察到 <span class="math notranslate nohighlight">\(\frac{1}{n(n+1)} = \frac{1}{n} - \frac{1}{n+1}\)</span>，即 <span class="math notranslate nohighlight">\(a_n = b_n - b_{n+1}\)</span>，其中 <span class="math notranslate nohighlight">\(b_n = \frac{1}{n}\)</span>。</p>
 <p>因此，根据裂项相消法：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-36">
 \[\begin{split}
 \begin{aligned} S_n &amp; = \sum_{i=1}^{n} a_i = \sum_{i=1}^{n} \left(\frac{1}{i} - \frac{1}{i+1}\right) \\ &amp; = \left(\frac{1}{1} - \frac{1}{2}\right) + \left(\frac{1}{2} - \frac{1}{3}\right) + \cdots + \left(\frac{1}{n} - \frac{1}{n+1}\right) \\ &amp; = \frac{1}{1} - \frac{1}{n+1} = 1 - \frac{1}{n+1} = \frac{n}{n+1} \end{aligned}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-25-36">(25.36)</a></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 62</p>
+<div class="note admonition book-example" id="example-25-62">
+<p class="admonition-title"><a class="book-label" href="#example-25-62">例题 25.62</a></p>
 <p>已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和 <span class="math notranslate nohighlight">\(S_n=n^2\)</span> ，其中 <span class="math notranslate nohighlight">\(n \in \mathbf{N}^*\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>求数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的通项公式；</p></li>
 <li><p>若 <span class="math notranslate nohighlight">\(b_n=\frac{1}{a_n a_{n+1}}\)</span> ，求数列 <span class="math notranslate nohighlight">\(\left\{b_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和 <span class="math notranslate nohighlight">\(T_n\)</span> ．</p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 63</p>
+<div class="note admonition book-example" id="example-25-63">
+<p class="admonition-title"><a class="book-label" href="#example-25-63">例题 25.63</a></p>
 <p>已知公差不为 0 的等差数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的首项 <span class="math notranslate nohighlight">\(a_1=2\)</span> ，且 <span class="math notranslate nohighlight">\(a_1+1, a_2+1, a_4+1\)</span> 成等比数列．</p>
 <ol class="arabic simple">
 <li><p>求数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的通项公式；</p></li>
 <li><p>设 <span class="math notranslate nohighlight">\(b_n=\frac{1}{a_n a_{n+1}}, n \in \mathbf{N}^*, S_n\)</span> 是数列 <span class="math notranslate nohighlight">\(\left\{b_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和，求使 <span class="math notranslate nohighlight">\(S_n&lt;\frac{3}{19}\)</span> 成立的最大的正整数 <span class="math notranslate nohighlight">\(n\)</span> ．</p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 64</p>
+<div class="note admonition book-example" id="example-25-64">
+<p class="admonition-title"><a class="book-label" href="#example-25-64">例题 25.64</a></p>
 <p>记数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(S_n\)</span> ，已知 <span class="math notranslate nohighlight">\(S_n=n a_n-\frac{n(n-1)}{2}\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>证明：<span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 是等差数列；</p></li>
 <li><p>若 <span class="math notranslate nohighlight">\(a_1=2\)</span> ，证明：<span class="math notranslate nohighlight">\(\frac{1}{S_1}+\frac{1}{S_2}+\cdots+\frac{1}{S_n}&lt;\frac{11}{9}\)</span> ．</p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 65</p>
+<div class="note admonition book-example" id="example-25-65">
+<p class="admonition-title"><a class="book-label" href="#example-25-65">例题 25.65</a></p>
 <p>设等差数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(S_n\)</span> ，若 <span class="math notranslate nohighlight">\(S_8=64, ~ S_{16}=256\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>求 <span class="math notranslate nohighlight">\(S_{24}\)</span> ；</p></li>
 <li><p>设 <span class="math notranslate nohighlight">\(T_n=\frac{1}{a_1 a_2}+\frac{1}{a_2 a_3}+\cdots+\frac{1}{a_n a_{n+1}}\)</span> ，比较 <span class="math notranslate nohighlight">\(T_n\)</span> 与 <span class="math notranslate nohighlight">\(\log _2 \sqrt{3}\)</span> 的大小．</p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 66</p>
+<div class="note admonition book-example" id="example-25-66">
+<p class="admonition-title"><a class="book-label" href="#example-25-66">例题 25.66</a></p>
 <p>已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和 <span class="math notranslate nohighlight">\(S_n=2 a_n-2\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>求数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的通项公式；</p></li>
@@ -870,32 +869,32 @@ S_n = \sum_{i=1}^{n} a_i = \sum_{i=1}^{n} (b_{i+1} - b_i) = b_{n+1} - b_1
 <li><p>（ii）若对任意的 <span class="math notranslate nohighlight">\(n \in \mathrm{~N}^*, ~ T_n+\frac{1}{k a_n}&lt;1\)</span> ，求 <span class="math notranslate nohighlight">\(k\)</span> 的取值范围．</p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 67</p>
+<div class="note admonition book-example" id="example-25-67">
+<p class="admonition-title"><a class="book-label" href="#example-25-67">例题 25.67</a></p>
 <p>求证：<span class="math notranslate nohighlight">\(\frac{1}{2^2-1}+\frac{1}{3^2-1}+\cdots+\frac{1}{n^2-1}&lt;\frac{3}{4}\)</span> ．</p>
 </div>
 <div class="tip admonition">
 <p class="admonition-title">提示</p>
 <p>使用平方差公式进行裂项.</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 68</p>
+<div class="note admonition book-example" id="example-25-68">
+<p class="admonition-title"><a class="book-label" href="#example-25-68">例题 25.68</a></p>
 <p>已知等比数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(S_n\left(n \in \mathbf{N}^*\right)\)</span> ，满足 <span class="math notranslate nohighlight">\(S_4=2 a_4-1, S_3=2 a_3-1\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>求 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的通项公式；</p></li>
 <li><p>记 <span class="math notranslate nohighlight">\(b_n=\log _2\left(a_n \cdot a_{n+1}\right)\left(n \in \mathbf{N}^*\right)\)</span> ，数列 <span class="math notranslate nohighlight">\(\left\{b_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(T_n\)</span> ，求证：<span class="math notranslate nohighlight">\(\frac{1}{T_1}+\frac{1}{T_2}+\cdots+\frac{1}{T_n}&lt;2\)</span> ．</p></li>
 </ol>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理 · 隔项相消的裂项</p>
+<div class="important admonition book-theorem" id="theorem-25-23">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-23">定理 25.23</a> · 隔项相消的裂项</p>
 <p>裂项时，可能无法连着消，有可能会导致隔几项才能消掉的。</p>
 <div class="tip admonition">
 <p class="admonition-title">提示</p>
 <p>此时前面无法消的项和后面无法消的项位置是一致的。（正着数和倒着数）</p>
 </div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 69</p>
+<div class="note admonition book-example" id="example-25-69">
+<p class="admonition-title"><a class="book-label" href="#example-25-69">例题 25.69</a></p>
 <p>已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 为等比数列，数列 <span class="math notranslate nohighlight">\(\left\{b_n\right\}\)</span> 为等差数列，且 <span class="math notranslate nohighlight">\(b_1=a_1=1, b_2=a_1+a_2, a_3=2 b_3-6\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>求数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\},\left\{b_n\right\}\)</span> 的通项公式；</p></li>
@@ -904,41 +903,41 @@ S_n = \sum_{i=1}^{n} a_i = \sum_{i=1}^{n} (b_{i+1} - b_i) = b_{n+1} - b_1
 </div>
 <section id="id3">
 <h3>非常规的裂项方法<a class="headerlink" href="#id3" title="Link to this heading">#</a></h3>
-<div class="important admonition">
-<p class="admonition-title">定理 · 非常规的裂项方法</p>
+<div class="important admonition book-theorem" id="theorem-25-24">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-24">定理 25.24</a> · 非常规的裂项方法</p>
 <ol class="arabic simple">
 <li><p>三个相乘的裂项：</p></li>
 </ol>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-37">
 \[
 \frac{1}{n(n+1)(n+2)}=\frac{1}{2}\left[\frac{1}{n(n+1)}-\frac{1}{(n+1)(n+2)}\right]
-\]</div>
+\]</div><a class="eq-number" href="#eq-25-37">(25.37)</a></div>
 <ol class="arabic simple">
 <li><p>带幂次方的裂项：</p></li>
 </ol>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-38">
 \[
 \frac{2^n}{\left(2^n+1\right)\left(2^{n+1}+1\right)}=\frac{1}{2^n+1}-\frac{1}{2^{n+1}+1}, \quad \quad \frac{2^{n-k}}{\left(2^n+1\right)\left(2^{n+1}+1\right)}=\frac{1}{2^k}\left(\frac{1}{2^n+1}-\frac{1}{2^{n+1}+1}\right)
-\]</div>
+\]</div><a class="eq-number" href="#eq-25-38">(25.38)</a></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 70</p>
+<div class="note admonition book-example" id="example-25-70">
+<p class="admonition-title"><a class="book-label" href="#example-25-70">例题 25.70</a></p>
 <p>请为下面的这几个式子裂项：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-39">
 \[\begin{split}
 \begin{aligned} &amp; a_n=\frac{2^n}{\left(2^n-1\right)\left(2^{n+1}-1\right)} \\ &amp; a_n=\frac{n+2}{n(n+1) \cdot 2^{n+1}} \\ &amp; a_n=\frac{1}{\sqrt{n+k}+\sqrt{n}} \end{aligned}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-25-39">(25.39)</a></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 71</p>
+<div class="note admonition book-example" id="example-25-71">
+<p class="admonition-title"><a class="book-label" href="#example-25-71">例题 25.71</a></p>
 <p>已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(S_n, a_1=\frac{3}{2}, 2 S_n=(n+1) a_n+1(n \geqslant 2)\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>求 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的通项公式；</p></li>
 <li><p>设 <span class="math notranslate nohighlight">\(b_n=\frac{1}{\left(a_n+1\right)^2}\left(n \in \mathbf{N}^*\right)\)</span> ，数列 <span class="math notranslate nohighlight">\(\left\{b_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(T_n\)</span> ，证明：<span class="math notranslate nohighlight">\(T_n&lt;\frac{7}{10}\left(n \in \mathbf{N}^*\right)\)</span> ．</p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 72</p>
+<div class="note admonition book-example" id="example-25-72">
+<p class="admonition-title"><a class="book-label" href="#example-25-72">例题 25.72</a></p>
 <p>已知等比数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的各项均为正数， <span class="math notranslate nohighlight">\(2 a_5, a_4, 4 a_6\)</span> 成等差数列，且满足 <span class="math notranslate nohighlight">\(a_4=4 a_3^2\)</span> ，等差数列 <span class="math notranslate nohighlight">\(\left\{b_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和 <span class="math notranslate nohighlight">\(S_n, b_2+b_4=6, S_4=10\)</span>．</p>
 <ol class="arabic simple">
 <li><p>求数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 和 <span class="math notranslate nohighlight">\(\left\{b_n\right\}\)</span> 的通项公式；</p></li>
@@ -949,12 +948,12 @@ S_n = \sum_{i=1}^{n} a_i = \sum_{i=1}^{n} (b_{i+1} - b_i) = b_{n+1} - b_1
 </section>
 <section id="id4">
 <h2>错位相减法<a class="headerlink" href="#id4" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定义 · 错位相减法</p>
+<div class="important admonition book-definition" id="definition-25-9">
+<p class="admonition-title"><a class="book-label" href="#definition-25-9">定义 25.9</a> · 错位相减法</p>
 <p>错位相减法是用以求等差数列和等比数列相乘的前 <span class="math notranslate nohighlight">\(n\)</span> 项和的一种方法。</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-25-25">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-25">定理 25.25</a></p>
 <p>如果出现了类似 <span class="math notranslate nohighlight">\(b_n = (114n-514)666^n\)</span> 类似的数列求和，一定是用错位相减。</p>
 <ul class="simple">
 <li><p>把前 <span class="math notranslate nohighlight">\(n\)</span> 项和先表达出来，作为（1）式</p></li>
@@ -963,46 +962,46 @@ S_n = \sum_{i=1}^{n} a_i = \sum_{i=1}^{n} (b_{i+1} - b_i) = b_{n+1} - b_1
 <li><p>整理式子即可</p></li>
 </ul>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 73</p>
+<div class="note admonition book-example" id="example-25-73">
+<p class="admonition-title"><a class="book-label" href="#example-25-73">例题 25.73</a></p>
 <p>（2012 · 浙江文科高考） 已知 <span class="math notranslate nohighlight">\(C_n=(4 n-1) \cdot 2^{n-1}\)</span> ，求 <span class="math notranslate nohighlight">\(\left\{C_n\right\}\)</span> 的前 n 项和 <span class="math notranslate nohighlight">\(S_n\)</span> ．</p>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-40">
 \[
 \mathrm{S}_{\mathrm{n}}=\mathrm{C}_1+\mathrm{C}_2+\mathrm{C}_3+\mathrm{C}_4+\ldots \ldots+\mathrm{C}_{\mathrm{n}}
-\]</div>
+\]</div><a class="eq-number" href="#eq-25-40">(25.40)</a></div>
 <p>相减：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-41">
 \[\begin{split}
 \left\{\begin{array}{ll} S_n &amp; = \textcolor{red}{3 \cdot 2^0}+7 \cdot 2^1+11 \cdot 2^2+\ldots + (4 n-1) \cdot 2^{n-1} \\ 2 S_n &amp; = \textcolor{white}{0 \cdot 2^0} + \textcolor{purple}{3 \cdot 2^1+7 \cdot 2^2+\ldots + (4 n-5) \cdot 2^{n-1}} + \textcolor{red}{(4 n-1) \cdot 2^n} \\ \end{array} \right.
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-25-41">(25.41)</a></div>
 <p>两式相减可得：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-42">
 \[
 -S_n = \textcolor{red}{3 \cdot 2^0} + \textcolor{purple}{4} \underbrace{\textcolor{purple}{\left(2^1+2^2+2^3 \ldots \ldots+2^{n-1}\right)}}_{\text{等比数列前 $n-1$ 项和}} - \textcolor{red}{(4n-1) \cdot 2^n}
-\]</div>
+\]</div><a class="eq-number" href="#eq-25-42">(25.42)</a></div>
 <p>化简这个结果：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-43">
 \[
 -S_n=\textcolor{red}{3}+4 \cdot \frac{2 \cdot\left(1-2^{n-1}\right)}{1-2}-\textcolor{red}{(4 n-1) \cdot 2^n}
-\]</div>
-<div class="math notranslate nohighlight">
+\]</div><a class="eq-number" href="#eq-25-43">(25.43)</a></div>
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-44">
 \[
 S_n=(4 n-5) \cdot 2^n+5
-\]</div>
+\]</div><a class="eq-number" href="#eq-25-44">(25.44)</a></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 74</p>
+<div class="note admonition book-example" id="example-25-74">
+<p class="admonition-title"><a class="book-label" href="#example-25-74">例题 25.74</a></p>
 <p>已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(S_n\)</span> ，且满足 <span class="math notranslate nohighlight">\(a_1=1,3 a_n=2 S_n+1\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>证明数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 为等比数列，并求它的通项公式；</p></li>
 <li><p>设 <span class="math notranslate nohighlight">\(b_n=n \cdot a_n\)</span> ，求数列 <span class="math notranslate nohighlight">\(\left\{b_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和 <span class="math notranslate nohighlight">\(T_n\)</span> ．</p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 75</p>
+<div class="note admonition book-example" id="example-25-75">
+<p class="admonition-title"><a class="book-label" href="#example-25-75">例题 25.75</a></p>
 <p>已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和 <span class="math notranslate nohighlight">\(S_n=\frac{n^2+2 n}{2}\)</span> ，数列 <span class="math notranslate nohighlight">\(\left\{b_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和 <span class="math notranslate nohighlight">\(T_n=2^n-1\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>求 <span class="math notranslate nohighlight">\(\left\{a_n\right\}, ~\left\{b_n\right\}\)</span> 的通项公式；</p></li>
@@ -1013,24 +1012,24 @@ S_n=(4 n-5) \cdot 2^n+5
 <section id="id5">
 <h2>苹果公式<a class="headerlink" href="#id5" title="Link to this heading">#</a></h2>
 <p>苹果公式是解决错位相减的一种快速方法。</p>
-<div class="important admonition">
-<p class="admonition-title">定理 · 苹果公式</p>
+<div class="important admonition book-theorem" id="theorem-25-26">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-26">定理 25.26</a> · 苹果公式</p>
 <p>若 <span class="math notranslate nohighlight">\(a_n=(a n+b) \cdot q^{n-1}\)</span> ，则 <span class="math notranslate nohighlight">\(a_n\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和 <span class="math notranslate nohighlight">\(S_n=(A n+B) \cdot q^n-B\)</span>，其中：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-45">
 \[
 A=\frac{a}{q-1}, B=\frac{b-A}{q-1}
-\]</div>
+\]</div><a class="eq-number" href="#eq-25-45">(25.45)</a></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 76</p>
+<div class="note admonition book-example" id="example-25-76">
+<p class="admonition-title"><a class="book-label" href="#example-25-76">例题 25.76</a></p>
 <p>设 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 是首项为 1 的等比数列，数列 <span class="math notranslate nohighlight">\(\left\{b_n\right\}\)</span> 满足 <span class="math notranslate nohighlight">\(b_n=\frac{n a_n}{3}\)</span> ，已知 <span class="math notranslate nohighlight">\(a_1, 3 a_2, 9 a_3\)</span> 成等差数列．</p>
 <ol class="arabic simple">
 <li><p>（I）求 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 和 <span class="math notranslate nohighlight">\(\left\{b_n\right\}\)</span> 的通项公式；</p></li>
 <li><p>（II）记 <span class="math notranslate nohighlight">\(S_n\)</span> 和 <span class="math notranslate nohighlight">\(T_n\)</span> 分别为 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 和 <span class="math notranslate nohighlight">\(\left\{b_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和．证明：<span class="math notranslate nohighlight">\(T_n&lt;\frac{S_n}{2}\)</span> ．</p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 77</p>
+<div class="note admonition book-example" id="example-25-77">
+<p class="admonition-title"><a class="book-label" href="#example-25-77">例题 25.77</a></p>
 <p>（2021·浙江·20）已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(S_n, a_1=-\frac{9}{4}\)</span> ，且 <span class="math notranslate nohighlight">\(4 S_{n+1}=3 S_n-91\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>求数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的通项；</p></li>
@@ -1041,24 +1040,24 @@ A=\frac{a}{q-1}, B=\frac{b-A}{q-1}
 <p class="admonition-title">提示</p>
 <p>如果后面的不等式不会解也没事，先把 <span class="math notranslate nohighlight">\(T_n\)</span> 求出来，这就是错位相减而已。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 78</p>
+<div class="note admonition book-example" id="example-25-78">
+<p class="admonition-title"><a class="book-label" href="#example-25-78">例题 25.78</a></p>
 <p>（2024·全国）已知等比数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(S_n\)</span> ，且 <span class="math notranslate nohighlight">\(2 S_n=3 a_{n+1}-3\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>求 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的通项公式；</p></li>
 <li><p>求数列 <span class="math notranslate nohighlight">\(\left\{S_n\right\}\)</span> 的通项公式．</p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 79</p>
+<div class="note admonition book-example" id="example-25-79">
+<p class="admonition-title"><a class="book-label" href="#example-25-79">例题 25.79</a></p>
 <p>（2024·全国）记 <span class="math notranslate nohighlight">\(S_n\)</span> 为数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和，且 <span class="math notranslate nohighlight">\(4 S_n=3 a_n+4\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>求 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的通项公式；</p></li>
 <li><p>设 <span class="math notranslate nohighlight">\(b_n=(-1)^{n-1} n a_n\)</span> ，求数列 <span class="math notranslate nohighlight">\(\left\{b_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(T_n\)</span> ．</p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 80</p>
+<div class="note admonition book-example" id="example-25-80">
+<p class="admonition-title"><a class="book-label" href="#example-25-80">例题 25.80</a></p>
 <p>已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 是首项为 <span class="math notranslate nohighlight">\(a_1=\frac{1}{4}\)</span> ，公比 <span class="math notranslate nohighlight">\(q=\frac{1}{4}\)</span> 的等比数列，设 <span class="math notranslate nohighlight">\(b_n+2=3 \log _{\frac{1}{4}} a_n\left(n \in \mathbf{N}^*\right)\)</span> ，数列 <span class="math notranslate nohighlight">\(\left\{c_n\right\}\)</span> 满足 <span class="math notranslate nohighlight">\(c_n=a_n \cdot b_n\)</span>.</p>
 <ol class="arabic simple">
 <li><p>求数列 <span class="math notranslate nohighlight">\(\left\{b_n\right\}\)</span> 的通项公式；</p></li>
@@ -1069,31 +1068,31 @@ A=\frac{a}{q-1}, B=\frac{b-A}{q-1}
 </section>
 <section id="id6">
 <h2>分组求和法<a class="headerlink" href="#id6" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定义 · 分组求和法</p>
+<div class="important admonition book-definition" id="definition-25-10">
+<p class="admonition-title"><a class="book-label" href="#definition-25-10">定义 25.10</a> · 分组求和法</p>
 <p>该方法的核心思想是将复杂的求和问题转化为几个简单求和的组合。</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理 · 分组求和法</p>
+<div class="important admonition book-theorem" id="theorem-25-27">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-27">定理 25.27</a> · 分组求和法</p>
 <ol class="arabic simple">
 <li><p>将数列分解为更简单的数列之和：<span class="math notranslate nohighlight">\(a_n = b_n + c_n\)</span></p></li>
 <li><p>分别计算各部分的和：<span class="math notranslate nohighlight">\(S_1 = \sum_{i=1}^n b_i\)</span>，<span class="math notranslate nohighlight">\(S_2 = \sum_{i=1}^n c_i\)</span></p></li>
 <li><p>合并结果：<span class="math notranslate nohighlight">\(S = S_1 + S_2\)</span></p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 81</p>
+<div class="note admonition book-example" id="example-25-81">
+<p class="admonition-title"><a class="book-label" href="#example-25-81">例题 25.81</a></p>
 <p>若 <span class="math notranslate nohighlight">\(a_n = 2n + 3^n\)</span>，求 <span class="math notranslate nohighlight">\(S_n\)</span>.</p>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-46">
 \[
 S_n = \sum_{i=1}^n (2i + 3^i) = \sum_{i=1}^n 2i + \sum_{i=1}^n 3^i = n(n+1) + \frac{3(3^n-1)}{2}
-\]</div>
+\]</div><a class="eq-number" href="#eq-25-46">(25.46)</a></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 82</p>
+<div class="note admonition book-example" id="example-25-82">
+<p class="admonition-title"><a class="book-label" href="#example-25-82">例题 25.82</a></p>
 <p>已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的通项公式为 <span class="math notranslate nohighlight">\(a_n=\frac{3^n-1}{3^n}\)</span> ，前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(S_n\)</span> ，则下列结论正确的是 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
 <p><strong>A.</strong> <span class="math notranslate nohighlight">\(S_n&gt;n-\frac{1}{2}\)</span></p>
 </div>
@@ -1102,16 +1101,16 @@ S_n = \sum_{i=1}^n (2i + 3^i) = \sum_{i=1}^n 2i + \sum_{i=1}^n 3^i = n(n+1) + \f
 <h2>数列分奇偶项<a class="headerlink" href="#id7" title="Link to this heading">#</a></h2>
 <section id="id8">
 <h3>跳跃等差数列<a class="headerlink" href="#id8" title="Link to this heading">#</a></h3>
-<div class="note admonition">
-<p class="admonition-title">例题 83</p>
+<div class="note admonition book-example" id="example-25-83">
+<p class="admonition-title"><a class="book-label" href="#example-25-83">例题 25.83</a></p>
 <p>（2023·II 卷·18）已知 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 为等差数列，<span class="math notranslate nohighlight">\(b_n=\left\{\begin{array}{l}a_n-6, n \text{ 为奇数 } \\ 2 a_n, n \text{ 为偶数 }\end{array}\right.\)</span> ，记 <span class="math notranslate nohighlight">\(S_n, T_n\)</span> 分别为数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}, ~\left\{b_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和，<span class="math notranslate nohighlight">\(S_4=32, T_3=16\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>求 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的通项公式；</p></li>
 <li><p>证明：当 <span class="math notranslate nohighlight">\(n&gt;5\)</span> 时，<span class="math notranslate nohighlight">\(T_n&gt;S_n\)</span> ．</p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 84</p>
+<div class="note admonition book-example" id="example-25-84">
+<p class="admonition-title"><a class="book-label" href="#example-25-84">例题 25.84</a></p>
 <p>（2021·I卷·17）已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 满足 <span class="math notranslate nohighlight">\(a_1=1, a_{n+1}=\left\{\begin{array}{l}a_n+1, n \text{ 为奇数，} \\ a_n+2, n \text{ 为偶数．}\end{array}\right.\)</span></p>
 <ol class="arabic simple">
 <li><p>记 <span class="math notranslate nohighlight">\(b_n=a_{2 n}\)</span> ，写出 <span class="math notranslate nohighlight">\(b_1, b_2\)</span> ，并求数列 <span class="math notranslate nohighlight">\(\left\{b_n\right\}\)</span> 的通项公式；</p></li>
@@ -1122,32 +1121,32 @@ S_n = \sum_{i=1}^n (2i + 3^i) = \sum_{i=1}^n 2i + \sum_{i=1}^n 3^i = n(n+1) + \f
 </section>
 <section id="n">
 <h2>含绝对值的前 <span class="math notranslate nohighlight">\(n\)</span> 项和<a class="headerlink" href="#n" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理 · 等差数列中含绝对值的前 <span class="math notranslate nohighlight">\(n\)</span> 项和</p>
+<div class="important admonition book-theorem" id="theorem-25-28">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-28">定理 25.28</a> · 等差数列中含绝对值的前 <span class="math notranslate nohighlight">\(n\)</span> 项和</p>
 <p>数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 为等差，前 <span class="math notranslate nohighlight">\(n\)</span> 项和 <span class="math notranslate nohighlight">\({ }^{+}\)</span>为 <span class="math notranslate nohighlight">\(S_n\)</span> ，数列 <span class="math notranslate nohighlight">\(\left\{\left|a_n\right|\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(T_n\)</span> ：</p>
 <ul class="simple">
 <li><p>（1）找出 <span class="math notranslate nohighlight">\(a_n&gt;0\)</span> 和 <span class="math notranslate nohighlight">\(a_n&lt;0\)</span> 分界点 <span class="math notranslate nohighlight">\(n \leq k\)</span> 和 <span class="math notranslate nohighlight">\(n \geq k+1\)</span></p></li>
 <li><p>（2）若公差 <span class="math notranslate nohighlight">\(\mathrm{d}&lt;0, \quad T_n=\left\{\begin{array}{l}S_n ;(n \leq k) \\ 2 S_k-S_n ;(n \geq k+1)\end{array}\right.\)</span>若公差 <span class="math notranslate nohighlight">\(\mathrm{d}&gt;0, \quad T_n=\left\{\begin{array}{l}-S_n ;(n \leq k) \\ S_n-2 S_k ;(n \geq k+1)\end{array}\right.\)</span></p></li>
 </ul>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 85</p>
+<div class="note admonition book-example" id="example-25-85">
+<p class="admonition-title"><a class="book-label" href="#example-25-85">例题 25.85</a></p>
 <p>已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 中，<span class="math notranslate nohighlight">\(a_1=-\frac{1}{5}, a_{n+1}=\frac{a_n}{2 a_n+1}\)</span> ，记 <span class="math notranslate nohighlight">\(b_n=\frac{1}{a_n}\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>求证：数列 <span class="math notranslate nohighlight">\(\left\{b_n\right\}\)</span> 是等差数列，并求出 <span class="math notranslate nohighlight">\(b_n\)</span> ；</p></li>
 <li><p>设 <span class="math notranslate nohighlight">\(T_n=\left|b_1\right|+\left|b_2\right|+\cdots+\left|b_n\right|\)</span> ，求 <span class="math notranslate nohighlight">\(T_n\)</span> ．</p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 86</p>
+<div class="note admonition book-example" id="example-25-86">
+<p class="admonition-title"><a class="book-label" href="#example-25-86">例题 25.86</a></p>
 <p>已知正项数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(S_n\)</span> ，且 <span class="math notranslate nohighlight">\(a_n\)</span> 和 <span class="math notranslate nohighlight">\(S_n\)</span> 满足： <span class="math notranslate nohighlight">\(4 S_n=\left(a_n+1\right)^2(n=1,2,3 \cdots)\)</span> ，</p>
 <ol class="arabic simple">
 <li><p>求证：数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 是等差数列；</p></li>
 <li><p>设 <span class="math notranslate nohighlight">\(b_n=12-a_n\)</span> ，记 <span class="math notranslate nohighlight">\(T_n=\left|b_1\right|+\left|b_2\right|+\left|b_3\right|+\ldots+\left|b_n\right|\)</span> ，求 <span class="math notranslate nohighlight">\(T_3\)</span> 和 <span class="math notranslate nohighlight">\(T_{30}\)</span> 的值．</p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 87</p>
+<div class="note admonition book-example" id="example-25-87">
+<p class="admonition-title"><a class="book-label" href="#example-25-87">例题 25.87</a></p>
 <p>已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和 <span class="math notranslate nohighlight">\(S_n=n^2-7 n-8\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>求 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的通项公式；</p></li>
@@ -1156,9 +1155,7 @@ S_n = \sum_{i=1}^n (2i + 3^i) = \sum_{i=1}^n 2i + \sum_{i=1}^n 3^i = n(n+1) + \f
 </div>
 </section>
 </section>
-
-
-                </article>
+</article>
               
 
               

@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter33Section04';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -769,13 +769,12 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>利用导数的几何意义求解问题<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
 <section id="id2">
 <h2>曲线上的点到直线距离的最小值<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理 · 曲线到直线距离的最小值</p>
+<div class="important admonition book-theorem" id="theorem-33-9">
+<p class="admonition-title"><a class="book-label" href="#theorem-33-9">定理 33.9</a> · 曲线到直线距离的最小值</p>
 <p>先判断曲线与直线是否相交，若相交，最小距离就是 <span class="math notranslate nohighlight">\(0\)</span>．若不相交，且直线 <span class="math notranslate nohighlight">\(l\)</span> 的斜率存在，曲线 <span class="math notranslate nohighlight">\(y=f(x)\)</span> 在区间内部可导，则在内点取得最小距离时，曲线在该点的切线与 <span class="math notranslate nohighlight">\(l\)</span> 平行．</p>
 <ol class="arabic simple">
 <li><p>设切点 <span class="math notranslate nohighlight">\(P_0(x_0, y_0)\)</span>，求出导函数 <span class="math notranslate nohighlight">\(f'(x)\)</span>。</p></li>
@@ -784,26 +783,26 @@
 <li><p>用点到直线的距离公式求出各候选点的距离，结合单调性、端点及区间边界附近的变化，判断最小值是否存在并求出最小值．</p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 25</p>
+<div class="note admonition book-example" id="example-33-25">
+<p class="admonition-title"><a class="book-label" href="#example-33-25">例题 33.25</a></p>
 <p>已知点 <span class="math notranslate nohighlight">\(P\)</span> 是曲线 <span class="math notranslate nohighlight">\(y = x^{2} - 3\ln x\)</span> 上任一点，则 <span class="math notranslate nohighlight">\(P\)</span> 到直线 <span class="math notranslate nohighlight">\(x + y + \frac{3}{2} = 0\)</span> 的距离的最小值是<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{7}{4}\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{7\sqrt{2}}{4}\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{3\sqrt{2}}{2}\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{7}{8}\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{7}{4}\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{7\sqrt{2}}{4}\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{3\sqrt{2}}{2}\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{7}{8}\)</span></p></div>
+
+
+
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
 <p>设 <span class="math notranslate nohighlight">\(P(x,x^2-3\ln x)\)</span>，则 <span class="math notranslate nohighlight">\(x&gt;0\)</span>．由点到直线的距离公式，</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-33-6">
 \[
 d=\frac{|x^2+x-3\ln x+\frac32|}{\sqrt2}.
-\]</div>
+\]</div><a class="eq-number" href="#eq-33-6">(33.6)</a></div>
 <p>绝对值能直接去掉吗？令 <span class="math notranslate nohighlight">\(g(x)=x^2+x-3\ln x+\dfrac32\)</span>，则</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-33-7">
 \[
 g'(x)=2x+1-\frac3x=\frac{(2x+3)(x-1)}x.
-\]</div>
+\]</div><a class="eq-number" href="#eq-33-7">(33.7)</a></div>
 <p>故 <span class="math notranslate nohighlight">\(g\)</span> 在 <span class="math notranslate nohighlight">\((0,1)\)</span> 上递减，在 <span class="math notranslate nohighlight">\((1,+\infty)\)</span> 上递增，<span class="math notranslate nohighlight">\(g(x)\geq g(1)=\dfrac72&gt;0\)</span>．于是当 <span class="math notranslate nohighlight">\(P(1,1)\)</span> 时，<span class="math notranslate nohighlight">\(d_{\min}=\dfrac{7\sqrt2}{4}\)</span>，选 B．</p>
 </div>
 <div class="tip admonition">
@@ -812,9 +811,7 @@ g'(x)=2x+1-\frac3x=\frac{(2x+3)(x-1)}x.
 </div>
 </section>
 </section>
-
-
-                </article>
+</article>
               
 
               

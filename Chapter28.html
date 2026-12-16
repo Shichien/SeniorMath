@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter28';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -776,36 +776,35 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>椭圆曲线<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
 <section id="id2">
 <h2>什么是圆锥曲线<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定义</p>
+<div class="important admonition book-definition" id="definition-28-1">
+<p class="admonition-title"><a class="book-label" href="#definition-28-1">定义 28.1</a></p>
 <p>圆锥曲线是通过平切圆锥（严格为一个正圆锥面和一个平面完整相切）得到的曲线，包括椭圆，抛物线，双曲线及其他一些退化类型。</p>
 </div>
 <p>下面是圆锥曲线的分类：</p>
-<p><img alt="椭圆曲线 · 图 246" src="_images/fig-246.png" /></p>
+<p><img alt="椭圆曲线 · 图 246" src="_images/fig-246.svg"/></p>
 <p><em>被斜切得到的三种曲线</em></p>
 </section>
 <section id="id3">
 <h2>求曲线的交点<a class="headerlink" href="#id3" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-28-1">
+<p class="admonition-title"><a class="book-label" href="#theorem-28-1">定理 28.1</a></p>
 <p>在求直线和直线的交点时，我们将两条直线联立了起来：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-28-1">
 \[\begin{split}
 \begin{cases} A_1x + B_1y + C_1 = 0 \\ A_2x + B_2y + C_2 = 0 \end{cases}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-28-1">(28.1)</a></div>
 <p>求曲线的交点时也是一样的做法：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-28-2">
 \[\begin{split}
 \begin{cases} f_1(x,y) = 0 \\ f_2(x,y) = 0 \end{cases}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-28-2">(28.2)</a></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 1</p>
+<div class="note admonition book-example" id="example-28-1">
+<p class="admonition-title"><a class="book-label" href="#example-28-1">例题 28.1</a></p>
 <p>曲线 <span class="math notranslate nohighlight">\(x^2+x y-y-3=0\)</span> 与直线 <span class="math notranslate nohighlight">\(y=x\)</span> 交于 <span class="math notranslate nohighlight">\(A\)</span>、<span class="math notranslate nohighlight">\(B\)</span> 两点，则线段 <span class="math notranslate nohighlight">\(A B\)</span> 的长度为 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p>
 </div>
 </section>
@@ -813,12 +812,12 @@
 <h2>求轨迹方程<a class="headerlink" href="#id4" title="Link to this heading">#</a></h2>
 <section id="id5">
 <h3>直译法<a class="headerlink" href="#id5" title="Link to this heading">#</a></h3>
-<div class="important admonition">
-<p class="admonition-title">定义</p>
+<div class="important admonition book-definition" id="definition-28-2">
+<p class="admonition-title"><a class="book-label" href="#definition-28-2">定义 28.2</a></p>
 <p>轨迹问题最重要的是根据题目要求，根据定义或题目中已知的条件关系，列出对应的方程。</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-28-2">
+<p class="admonition-title"><a class="book-label" href="#theorem-28-2">定理 28.2</a></p>
 <p>常用到的有：</p>
 <ol class="arabic simple">
 <li><p>斜率构造：已知 <span class="math notranslate nohighlight">\(A(x_1,y_1), B(x_2,y_2), P(x,y)\)</span>，且 <span class="math notranslate nohighlight">\(k_{PA} \cdot k_{PB} = C\)</span>，其中 <span class="math notranslate nohighlight">\(C\)</span> 为常数。</p></li>
@@ -826,59 +825,59 @@
 <li><p>斜率之积、斜率之和等。</p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 2</p>
+<div class="note admonition book-example" id="example-28-2">
+<p class="admonition-title"><a class="book-label" href="#example-28-2">例题 28.2</a></p>
 <p>点 <span class="math notranslate nohighlight">\(M\)</span> 与定点 <span class="math notranslate nohighlight">\(F(2,0)\)</span> 的距离和它到定直线 <span class="math notranslate nohighlight">\(x=8\)</span> 的距离之比为 <span class="math notranslate nohighlight">\(1: 2\)</span> ，则 <span class="math notranslate nohighlight">\(M\)</span> 的轨迹方程是</p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(y^2=8 x\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(y^2=-8(x-4)\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{x^2}{4}-\frac{y^2}{3}=1\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{x^2}{16}+\frac{y^2}{12}=1\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(y^2=8 x\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(y^2=-8(x-4)\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{x^2}{4}-\frac{y^2}{3}=1\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{x^2}{16}+\frac{y^2}{12}=1\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 3</p>
+<div class="note admonition book-example" id="example-28-3">
+<p class="admonition-title"><a class="book-label" href="#example-28-3">例题 28.3</a></p>
 <p>动点 <span class="math notranslate nohighlight">\(P(x, y)\)</span> 到两定点 <span class="math notranslate nohighlight">\(A(-3,0)\)</span> 和 <span class="math notranslate nohighlight">\(B(3,0)\)</span> 的距离的比等于 2 ，求动点 <span class="math notranslate nohighlight">\(P\)</span> 的轨迹方程．</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理 · 阿氏圆</p>
+<div class="important admonition book-theorem" id="theorem-28-3">
+<p class="admonition-title"><a class="book-label" href="#theorem-28-3">定理 28.3</a> · 阿氏圆</p>
 <p>设点 <span class="math notranslate nohighlight">\(P\)</span> 在平面内运动，<span class="math notranslate nohighlight">\(A, B\)</span> 是平面内的两定点，满足 <span class="math notranslate nohighlight">\(\frac{|PA|}{|PB|} = k\)</span>，则点 <span class="math notranslate nohighlight">\(P\)</span> 的轨迹是一个圆。</p>
 </div>
 </section>
 <section id="id6">
 <h3>相关点法<a class="headerlink" href="#id6" title="Link to this heading">#</a></h3>
-<div class="note admonition">
-<p class="admonition-title">例题 4</p>
+<div class="note admonition book-example" id="example-28-4">
+<p class="admonition-title"><a class="book-label" href="#example-28-4">例题 28.4</a></p>
 <p>点 <span class="math notranslate nohighlight">\(P\)</span> 在椭圆 <span class="math notranslate nohighlight">\(\frac{x^2}{9} + \frac{y^2}{5} = 1\)</span> 上运动，设 <span class="math notranslate nohighlight">\(O\)</span> 为坐标原点，则线段 <span class="math notranslate nohighlight">\(OP\)</span> 的中点 <span class="math notranslate nohighlight">\(M\)</span> 的轨迹方程是</p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{x^2}{9/4} + \frac{y^2}{5/4} = 1\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{x^2}{9/2} + \frac{y^2}{5/2} = 1\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{x^2}{36} + \frac{y^2}{20} = 1\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{x^2}{9} + \frac{y^2}{5} = 4\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{x^2}{9/4} + \frac{y^2}{5/4} = 1\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{x^2}{9/2} + \frac{y^2}{5/2} = 1\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{x^2}{36} + \frac{y^2}{20} = 1\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{x^2}{9} + \frac{y^2}{5} = 4\)</span></p></div>
+
+
+
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
 <p>设点 <span class="math notranslate nohighlight">\(P\)</span> 的坐标为 <span class="math notranslate nohighlight">\((x_0, y_0)\)</span>，满足 <span class="math notranslate nohighlight">\(\frac{x_0^2}{9} + \frac{y_0^2}{5} = 1\)</span>。动点 <span class="math notranslate nohighlight">\(M\)</span> 的坐标为 <span class="math notranslate nohighlight">\((x, y)\)</span>。</p>
 <p>根据中点坐标公式，可得：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-28-3">
 \[
 x = \frac{x_0+0}{2} = \frac{x_0}{2}
-\]</div>
-<div class="math notranslate nohighlight">
+\]</div><a class="eq-number" href="#eq-28-3">(28.3)</a></div>
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-28-4">
 \[
 y = \frac{y_0+0}{2} = \frac{y_0}{2}
-\]</div>
+\]</div><a class="eq-number" href="#eq-28-4">(28.4)</a></div>
 <p>从上述关系中，我们可以表示出 <span class="math notranslate nohighlight">\(x_0\)</span> 和 <span class="math notranslate nohighlight">\(y_0\)</span> 与 <span class="math notranslate nohighlight">\(x, y\)</span> 的关系：<span class="math notranslate nohighlight">\(x_0 = 2x\)</span>, <span class="math notranslate nohighlight">\(y_0 = 2y\)</span></p>
 <p>将 <span class="math notranslate nohighlight">\(x_0 = 2x\)</span> 和 <span class="math notranslate nohighlight">\(y_0 = 2y\)</span> 代入点 <span class="math notranslate nohighlight">\(P\)</span> 所满足的椭圆方程 <span class="math notranslate nohighlight">\(\frac{x_0^2}{9} + \frac{y_0^2}{5} = 1\)</span> 中，得到点 <span class="math notranslate nohighlight">\(M\)</span> 的坐标 <span class="math notranslate nohighlight">\((x,y)\)</span> 所满足的方程：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-28-5">
 \[
 \frac{(2x)^2}{9} + \frac{(2y)^2}{5} = 1
-\]</div>
+\]</div><a class="eq-number" href="#eq-28-5">(28.5)</a></div>
 <p>整理，得到点 <span class="math notranslate nohighlight">\(M\)</span> 的轨迹方程：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-28-6">
 \[
 \frac{x^2}{9/4} + \frac{y^2}{5/4} = 1
-\]</div>
+\]</div><a class="eq-number" href="#eq-28-6">(28.6)</a></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 5</p>
+<div class="note admonition book-example" id="example-28-5">
+<p class="admonition-title"><a class="book-label" href="#example-28-5">例题 28.5</a></p>
 <p>若 <span class="math notranslate nohighlight">\(Q\)</span> 是 <span class="math notranslate nohighlight">\(x^2-y^2=2\)</span> 上任一点，<span class="math notranslate nohighlight">\(F\)</span> 是右焦点，点 <span class="math notranslate nohighlight">\(P\)</span> 在 <span class="math notranslate nohighlight">\(F Q\)</span> 的延长线上，且 <span class="math notranslate nohighlight">\(\overrightarrow{P Q}=2 \overrightarrow{Q F}\)</span> ，则 <span class="math notranslate nohighlight">\(P\)</span> 点的轨迹方程是 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>．</p>
 </div>
 <div class="tip dropdown admonition">
@@ -888,27 +887,25 @@ y = \frac{y_0+0}{2} = \frac{y_0}{2}
 <p><span class="math notranslate nohighlight">\(\therefore\left\{\begin{array}{l}x_0-x=4-2 x_0 \\ y_0-y=-2 y_0\end{array}, \therefore\left\{\begin{array}{l}x_0=\frac{4+x}{3} \\ y_0=\frac{y}{3}\end{array}\right.\right.\)</span> ．又点 <span class="math notranslate nohighlight">\(Q\)</span> 在双曲线上，<span class="math notranslate nohighlight">\(\therefore x_0^2-y_0^2=2\)</span></p>
 <p><span class="math notranslate nohighlight">\(\therefore\left(\frac{4+x}{3}\right)^2-\left(\frac{y}{3}\right)^2=2\)</span> ，整理得 <span class="math notranslate nohighlight">\((x+4)^2-y^2=18\)</span></p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 6</p>
+<div class="note admonition book-example" id="example-28-6">
+<p class="admonition-title"><a class="book-label" href="#example-28-6">例题 28.6</a></p>
 <p>椭圆 <span class="math notranslate nohighlight">\(C\)</span> 的方程为 <span class="math notranslate nohighlight">\(\frac{x^2}{16} + \frac{y^2}{4} = 1\)</span>。点 <span class="math notranslate nohighlight">\(A\)</span> 为椭圆上任意一点，<span class="math notranslate nohighlight">\(Q(2, 1)\)</span> 为定点。求线段 <span class="math notranslate nohighlight">\(AQ\)</span> 中点 <span class="math notranslate nohighlight">\(N\)</span> 的轨迹方程。</p>
 </div>
 </section>
 </section>
 <section id="id7">
 <h2>求特殊曲线<a class="headerlink" href="#id7" title="Link to this heading">#</a></h2>
-<div class="note admonition">
-<p class="admonition-title">例题 7</p>
+<div class="note admonition book-example" id="example-28-7">
+<p class="admonition-title"><a class="book-label" href="#example-28-7">例题 28.7</a></p>
 <p>已知星形线：<span class="math notranslate nohighlight">\(C: x^{\frac{2}{3}}+y^{\frac{2}{3}}=8^{\frac{2}{3}}=4\)</span> ，下列说法正确的是 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
 <p><strong>A.</strong> 点 <span class="math notranslate nohighlight">\((1,5)\)</span> 在曲线外</p>
 <p><strong>B.</strong> 曲线围成的面积小于 128</p>
 <p><strong>C.</strong> 直线 <span class="math notranslate nohighlight">\(x+y-4 \sqrt{3}=0\)</span> 与曲线有三个交点</p>
-<p><img alt="椭圆曲线 · 图 247" src="_images/fig-247.png" /></p>
+<p><img alt="椭圆曲线 · 图 247" src="_images/fig-247.svg"/></p>
 </div>
 </section>
 </section>
-
-
-                </article>
+</article>
               
 
               

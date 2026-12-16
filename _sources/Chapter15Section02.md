@@ -1,6 +1,6 @@
 # 集合的韦恩图
 
-![集合的韦恩图 · 图 412](images/fig-412.png)
+![集合的韦恩图 · 图 412](images/fig-412.svg)
 
 `````{admonition} 例题 15
 :class: note
@@ -18,7 +18,7 @@
 `````{admonition} 解答
 :class: tip dropdown
 
-![集合的韦恩图 · 图 221](images/fig-221.png)
+![集合的韦恩图 · 图 221](images/fig-221.svg)
 
 `````
 
@@ -29,4 +29,4 @@
 
 `````
 
-![集合的韦恩图 · 图 413](images/fig-413.png)
+![集合的韦恩图 · 图 413](images/fig-413.svg)

@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter22Section01';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -773,137 +773,136 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>正弦定理与余弦定理<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
-<div class="important admonition">
-<p class="admonition-title">定理 · 正弦定理</p>
+<div class="important admonition book-theorem" id="theorem-22-1">
+<p class="admonition-title"><a class="book-label" href="#theorem-22-1">定理 22.1</a> · 正弦定理</p>
 <p>在一个三角形中，各边和它所对角的正弦值的比值相等，且等于其外接圆的直径。</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-22-1">
 \[
 \frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C} = 2R
-\]</div>
+\]</div><a class="eq-number" href="#eq-22-1">(22.1)</a></div>
 <p>其中 <span class="math notranslate nohighlight">\(R\)</span> 是 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 外接圆的半径。</p>
 <ul class="simple">
 <li><p><strong>应用场景：</strong>  已知两角和任意一边（AAS, ASA）；已知两边和其中一边的对角（SSA）。</p></li>
-<li><p><strong>变形：</strong>  <span class="math notranslate nohighlight">\(a = 2R \sin A\)</span>, <span class="math notranslate nohighlight">\(b = 2R \sin B\)</span>, <span class="math notranslate nohighlight">\(c = 2R \sin C\)</span>。边长比等于正弦比：<span class="math notranslate nohighlight">\(a:b:c = \sin A : \sin B : \sin C\)</span>。</p></li>
+<li><p><strong>变形：</strong> <span class="math notranslate nohighlight">\(a = 2R \sin A\)</span>, <span class="math notranslate nohighlight">\(b = 2R \sin B\)</span>, <span class="math notranslate nohighlight">\(c = 2R \sin C\)</span>。边长比等于正弦比：<span class="math notranslate nohighlight">\(a:b:c = \sin A : \sin B : \sin C\)</span>。</p></li>
 </ul>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 1</p>
+<div class="note admonition book-example" id="example-22-1">
+<p class="admonition-title"><a class="book-label" href="#example-22-1">例题 22.1</a></p>
 <p>在 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 中，已知 <span class="math notranslate nohighlight">\(A=45^\circ\)</span>, <span class="math notranslate nohighlight">\(B=60^\circ\)</span>, <span class="math notranslate nohighlight">\(a=6\)</span>，求边 <span class="math notranslate nohighlight">\(b\)</span> 的长度。</p>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
 <p>根据正弦定理 <span class="math notranslate nohighlight">\(\frac{a}{\sin A} = \frac{b}{\sin B}\)</span>，我们有：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-22-2">
 \[
 \frac{6}{\sin 45^\circ} = \frac{b}{\sin 60^\circ}
-\]</div>
+\]</div><a class="eq-number" href="#eq-22-2">(22.2)</a></div>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理 · 大边对大角</p>
+<div class="important admonition book-theorem" id="theorem-22-2">
+<p class="admonition-title"><a class="book-label" href="#theorem-22-2">定理 22.2</a> · 大边对大角</p>
 <p>当<span class="math notranslate nohighlight">\(\angle A\)</span>和<span class="math notranslate nohighlight">\(\angle B\)</span>都是锐角</p>
-<p><img alt="正弦定理与余弦定理 · 图 445" src="_images/fig-445.png" /></p>
-<div class="math notranslate nohighlight">
+<p><img alt="正弦定理与余弦定理 · 图 445" src="_images/fig-445.svg"/></p>
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-22-3">
 \[
 \frac{a}{\sin A} = \frac{b}{\sin B}
-\]</div>
+\]</div><a class="eq-number" href="#eq-22-3">(22.3)</a></div>
 <p>在 <span class="math notranslate nohighlight">\([0, \frac{\pi}{2}]\)</span> 上 <span class="math notranslate nohighlight">\(\sin x\)</span> 单增，<span class="math notranslate nohighlight">\(\therefore a &lt; b\)</span></p>
 <p>当<span class="math notranslate nohighlight">\(\angle A\)</span>是锐角，<span class="math notranslate nohighlight">\(\angle B\)</span>是直角</p>
-<p><img alt="正弦定理与余弦定理 · 图 446" src="_images/fig-446.png" /></p>
+<p><img alt="正弦定理与余弦定理 · 图 446" src="_images/fig-446.svg"/></p>
 <p>直角边小于斜边，所以<span class="math notranslate nohighlight">\(a &lt; b\)</span></p>
 <p>当<span class="math notranslate nohighlight">\(\angle A\)</span>是锐角，<span class="math notranslate nohighlight">\(\angle B\)</span>是钝角</p>
-<p><img alt="正弦定理与余弦定理 · 图 447" src="_images/fig-447.png" /></p>
+<p><img alt="正弦定理与余弦定理 · 图 447" src="_images/fig-447.svg"/></p>
 <p>过B点作BC的垂线BD，则：</p>
 <p><span class="math notranslate nohighlight">\(|BC| &lt; |DC| &lt; |AC|\)</span>，即得 <span class="math notranslate nohighlight">\(a &lt; b\)</span></p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 2</p>
+<div class="note admonition book-example" id="example-22-2">
+<p class="admonition-title"><a class="book-label" href="#example-22-2">例题 22.2</a></p>
 <p>在 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 中，若 <span class="math notranslate nohighlight">\(a=2\sqrt{3}\)</span>, <span class="math notranslate nohighlight">\(b=2\sqrt{2}\)</span>, <span class="math notranslate nohighlight">\(B=45^\circ\)</span>，求角 <span class="math notranslate nohighlight">\(A\)</span> 的大小。</p>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
 <p>根据正弦定理 <span class="math notranslate nohighlight">\(\frac{a}{\sin A} = \frac{b}{\sin B}\)</span>，我们有：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-22-4">
 \[
 \frac{2\sqrt{3}}{\sin A} = \frac{2\sqrt{2}}{\sin 45^\circ}
-\]</div>
+\]</div><a class="eq-number" href="#eq-22-4">(22.4)</a></div>
 <p>所以 <span class="math notranslate nohighlight">\(\sin A = \frac{\sqrt{3}}{2}\)</span>。
 因为 <span class="math notranslate nohighlight">\(a=2\sqrt{3} \approx 3.46\)</span> 且 <span class="math notranslate nohighlight">\(b=2\sqrt{2} \approx 2.82\)</span>，所以 <span class="math notranslate nohighlight">\(a &gt; b\)</span>。</p>
 <p>根据大边对大角的原则，应有 <span class="math notranslate nohighlight">\(A &gt; B\)</span>。
 所以 <span class="math notranslate nohighlight">\(A\)</span> 可能为 <span class="math notranslate nohighlight">\(60^\circ\)</span> 或 <span class="math notranslate nohighlight">\(120^\circ\)</span>。两种情况都满足 <span class="math notranslate nohighlight">\(A &gt; 45^\circ\)</span>。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 3</p>
+<div class="note admonition book-example" id="example-22-3">
+<p class="admonition-title"><a class="book-label" href="#example-22-3">例题 22.3</a></p>
 <p>在 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 中，已知 <span class="math notranslate nohighlight">\(B=30^\circ\)</span>，<span class="math notranslate nohighlight">\(b=\sqrt{2}\)</span>，<span class="math notranslate nohighlight">\(c=2\)</span>，解这个三角形的三边和三角.</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理 · 余弦定理</p>
+<div class="important admonition book-theorem" id="cosine-law">
+<p class="admonition-title"><a class="book-label" href="#cosine-law">定理 22.3</a> · 余弦定理</p>
 <p>三角形任何一边的平方，等于其他两边平方的和减去这两边与它们夹角的余弦的积的两倍。</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-22-5">
 \[\begin{split}
 \begin{cases} a^2 = b^2 + c^2 - 2bc \cos A \\ b^2 = a^2 + c^2 - 2ac \cos B \\ c^2 = a^2 + b^2 - 2ab \cos C \end{cases}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-22-5">(22.5)</a></div>
 <ul class="simple">
 <li><p><strong>应用场景：</strong>  已知三边（SSS）；已知两边及其夹角（SAS）。</p></li>
 <li><p><strong>推论（用于求角）：</strong></p></li>
 </ul>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-22-6">
 \[
 \cos A = \frac{b^2 + c^2 - a^2}{2bc}, \quad 2bc \cos A = b^2 + c^2 - a^2
-\]</div>
+\]</div><a class="eq-number" href="#eq-22-6">(22.6)</a></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 4</p>
+<div class="note admonition book-example" id="example-22-4">
+<p class="admonition-title"><a class="book-label" href="#example-22-4">例题 22.4</a></p>
 <p>在 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 中，<span class="math notranslate nohighlight">\(a=7, b=5, C=60^\circ\)</span>，求边 <span class="math notranslate nohighlight">\(c\)</span> 的长度和 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 的面积 <span class="math notranslate nohighlight">\(S\)</span>。</p>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
 <p>根据余弦定理：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-22-7">
 \[
 c^2 = 7^2 + 5^2 - 2 \times 7 \times 5 \times \cos 60^\circ = 39
-\]</div>
+\]</div><a class="eq-number" href="#eq-22-7">(22.7)</a></div>
 <p>所以 <span class="math notranslate nohighlight">\(c = \sqrt{39}\)</span>。
 三角形面积公式 <span class="math notranslate nohighlight">\(S = \frac{1}{2}ab \sin C\)</span>：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-22-8">
 \[
 S = \frac{1}{2} \times 7 \times 5 \times \sin 60^\circ = \frac{1}{2} \times 35 \times \frac{\sqrt{3}}{2} = \frac{35\sqrt{3}}{4}
-\]</div>
+\]</div><a class="eq-number" href="#eq-22-8">(22.8)</a></div>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理 · 三角形面积公式</p>
+<div class="important admonition book-theorem" id="theorem-22-4">
+<p class="admonition-title"><a class="book-label" href="#theorem-22-4">定理 22.4</a> · 三角形面积公式</p>
 <p>三角形的面积 <span class="math notranslate nohighlight">\(S\)</span> 中，<span class="math notranslate nohighlight">\(a, b\)</span> 是两边，<span class="math notranslate nohighlight">\(C\)</span> 是它们夹角。</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-22-9">
 \[
 S = \frac{1}{2}ab \sin C, \quad S = \frac{1}{2}bc \sin A, \quad S = \frac{1}{2}ac \sin B.
-\]</div>
+\]</div><a class="eq-number" href="#eq-22-9">(22.9)</a></div>
 </div>
 <section id="id2">
 <h2>余弦定理判断三角形的形状<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
 <section id="id3">
 <h3>利用最大角判断三角形形状<a class="headerlink" href="#id3" title="Link to this heading">#</a></h3>
-<div class="note admonition">
-<p class="admonition-title">例题 5</p>
+<div class="note admonition book-example" id="example-22-5">
+<p class="admonition-title"><a class="book-label" href="#example-22-5">例题 22.5</a></p>
 <p>在 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 中，<span class="math notranslate nohighlight">\(a=5, b=7, c=8\)</span>，判断 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 的形状。</p>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
 <p>由于 <span class="math notranslate nohighlight">\(c\)</span> 是最长边，我们计算最大角 <span class="math notranslate nohighlight">\(C\)</span> 的余弦值来判断三角形的形状。
 根据余弦定理的推论：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-22-10">
 \[
 \cos C = \frac{a^2 + b^2 - c^2}{2ab} = \frac{5^2 + 7^2 - 8^2}{2 \times 5 \times 7} = \frac{25 + 49 - 64}{70} = \frac{10}{70} = \frac{1}{7}
-\]</div>
+\]</div><a class="eq-number" href="#eq-22-10">(22.10)</a></div>
 <p>因为 <span class="math notranslate nohighlight">\(\cos C &gt; 0\)</span>，所以角 <span class="math notranslate nohighlight">\(C\)</span> 是一个锐角。
 由于最大角 <span class="math notranslate nohighlight">\(C\)</span> 是锐角，所以 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 是一个锐角三角形。</p>
 </div>
 </section>
 <section id="id4">
 <h3>三角形边长关系与形状判定<a class="headerlink" href="#id4" title="Link to this heading">#</a></h3>
-<div class="important admonition">
-<p class="admonition-title">定理 · 三角形边长关系</p>
+<div class="important admonition book-theorem" id="theorem-22-5">
+<p class="admonition-title"><a class="book-label" href="#theorem-22-5">定理 22.5</a> · 三角形边长关系</p>
 <p>在 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 中，三边长 <span class="math notranslate nohighlight">\(a, b, c\)</span> 满足以下关系：</p>
 <ul class="simple">
 <li><p>若 <span class="math notranslate nohighlight">\(a^2+b^2&gt;c^2\)</span>，则 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 为锐角三角形</p></li>
@@ -916,10 +915,10 @@ S = \frac{1}{2}ab \sin C, \quad S = \frac{1}{2}bc \sin A, \quad S = \frac{1}{2}a
 <div class="tip dropdown admonition">
 <p class="admonition-title">证明</p>
 <p>根据余弦定理：<span class="math notranslate nohighlight">\(c^2 = a^2 + b^2 - 2ab\cos C\)</span>。整理可得：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-22-11">
 \[
 a^2 + b^2 - c^2 = 2ab\cos C
-\]</div>
+\]</div><a class="eq-number" href="#eq-22-11">(22.11)</a></div>
 <p>由于 <span class="math notranslate nohighlight">\(a, b\)</span> 为正值（三角形边长），因此：</p>
 <ul class="simple">
 <li><p>当 <span class="math notranslate nohighlight">\(a^2+b^2&gt;c^2\)</span> 时，<span class="math notranslate nohighlight">\(\cos C &gt; 0\)</span>，所以 <span class="math notranslate nohighlight">\(C &lt; 90^\circ\)</span>，为锐角三角形</p></li>
@@ -927,13 +926,13 @@ a^2 + b^2 - c^2 = 2ab\cos C
 <li><p>当 <span class="math notranslate nohighlight">\(a^2+b^2&lt;c^2\)</span> 时，<span class="math notranslate nohighlight">\(\cos C &lt; 0\)</span>，所以 <span class="math notranslate nohighlight">\(C &gt; 90^\circ\)</span>，为钝角三角形</p></li>
 </ul>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 6</p>
+<div class="note admonition book-example" id="example-22-6">
+<p class="admonition-title"><a class="book-label" href="#example-22-6">例题 22.6</a></p>
 <p>在 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 中，若 <span class="math notranslate nohighlight">\(a=3, b=4, c=6\)</span>，则：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-22-12">
 \[
 a^2+b^2 = 3^2+4^2 = 9+16 = 25, \quad c^2 = 6^2 = 36
-\]</div>
+\]</div><a class="eq-number" href="#eq-22-12">(22.12)</a></div>
 <p>由于 <span class="math notranslate nohighlight">\(a^2+b^2 &lt; c^2\)</span>，所以 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 是钝角三角形。</p>
 </div>
 <div class="tip admonition">
@@ -943,9 +942,7 @@ a^2+b^2 = 3^2+4^2 = 9+16 = 25, \quad c^2 = 6^2 = 36
 </section>
 </section>
 </section>
-
-
-                </article>
+</article>
               
 
               

@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter09Section10';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -755,60 +755,57 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>三角形的重心<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-9-8">
+<p class="admonition-title"><a class="book-label" href="#theorem-9-8">定理 9.8</a></p>
 <p>三角形三条中线交于一点，一定在三角形内部，称此交点为重心。</p>
 <p>如图，<span class="math notranslate nohighlight">\(\triangle ABC\)</span>的三条中线<span class="math notranslate nohighlight">\(AD,BE,CF\)</span>交于点<span class="math notranslate nohighlight">\(G\)</span>，有如下结论成立：</p>
 <p>(1)重心到顶点的距离等于重心到对边中点距离的2倍，即<span class="math notranslate nohighlight">\(AG=2GD,BG=2GE,CG=2GF\)</span>.</p>
 <p>(2)<span class="math notranslate nohighlight">\(S_{\triangle AFG}=S_{\triangle BFG}=S_{\triangle BDG}=S_{\triangle CDG}=S_{\triangle CEG}=S_{\triangle AEG}\)</span></p>
 <p>现证明三条中线交于一点和结论(1)：</p>
 <p>先令中线<span class="math notranslate nohighlight">\(BE,CF\)</span>交于点<span class="math notranslate nohighlight">\(G\)</span>，延长<span class="math notranslate nohighlight">\(AG\)</span>交<span class="math notranslate nohighlight">\(BC\)</span>于点<span class="math notranslate nohighlight">\(D\)</span>，设<span class="math notranslate nohighlight">\(EF\)</span>与<span class="math notranslate nohighlight">\(AD\)</span>交于<span class="math notranslate nohighlight">\(H\)</span></p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-9-7">
 \[
 EF\parallel BC,EF=\frac{1}{2}BC \rightarrow BG=2GE,CG=2GF.
-\]</div>
-<div class="math notranslate nohighlight">
+\]</div><a class="eq-number" href="#eq-9-7">(9.7)</a></div>
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-9-8">
 \[
 HE\parallel BD,BG=2GE \rightarrow BD=2HE.
-\]</div>
-<div class="math notranslate nohighlight">
+\]</div><a class="eq-number" href="#eq-9-8">(9.8)</a></div>
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-9-9">
 \[
 HE\parallel CD,AC=2AE \rightarrow CD=2HE.
-\]</div>
+\]</div><a class="eq-number" href="#eq-9-9">(9.9)</a></div>
 <p><span class="math notranslate nohighlight">\(BD=2HE=CD\)</span>，故<span class="math notranslate nohighlight">\(D\)</span>也为<span class="math notranslate nohighlight">\(BC\)</span>中点，命题得证。</p>
 </div>
-<p><img alt="三角形的重心 · 图 165" src="_images/fig-165.png" /></p>
+<p><img alt="三角形的重心 · 图 165" src="_images/fig-165.svg"/></p>
 <p><em>三角形的重心</em></p>
-<div class="note admonition">
-<p class="admonition-title">习题 17</p>
+<div class="note admonition book-problem" id="problem-9-17">
+<p class="admonition-title"><a class="book-label" href="#problem-9-17">习题 9.17</a></p>
 <p>下列结论中，正确的有：</p>
 <p>如图(A)，若<span class="math notranslate nohighlight">\(G\)</span>为重心，<span class="math notranslate nohighlight">\(DE\parallel BC\)</span>，则<span class="math notranslate nohighlight">\(DE=\frac{2}{3}BC\)</span>.</p>
 <p>如图(B)，若<span class="math notranslate nohighlight">\(G\)</span>为重心，则<span class="math notranslate nohighlight">\(S_{\triangle GBC}:S_{\triangle ABC}=1:9\)</span>.</p>
 <p>如图(C)，若<span class="math notranslate nohighlight">\(G\)</span>为重心，<span class="math notranslate nohighlight">\(GE\perp BC,AF\perp BC\)</span>，则<span class="math notranslate nohighlight">\(GE:AF=1:3\)</span>.</p>
 <p>如图(D)，若<span class="math notranslate nohighlight">\(G\)</span>为重心，<span class="math notranslate nohighlight">\(\triangle ABC\)</span>为等腰直角三角形，<span class="math notranslate nohighlight">\(GD\parallel AB\)</span>，则<span class="math notranslate nohighlight">\(DG:AB=1:3\)</span>.</p>
 </div>
-<p><img alt="三角形的重心 · 图 166" src="_images/fig-166.png" /></p>
+<p><img alt="三角形的重心 · 图 166" src="_images/fig-166.svg"/></p>
 <p><em>练习图</em></p>
-<div class="note admonition">
-<p class="admonition-title">习题 18</p>
+<div class="note admonition book-problem" id="problem-9-18">
+<p class="admonition-title"><a class="book-label" href="#problem-9-18">习题 9.18</a></p>
 <p>如图，<span class="math notranslate nohighlight">\(\triangle ABC\)</span>中，<span class="math notranslate nohighlight">\(\angle C=90^\circ,BC=6,AC=9\)</span>，平移<span class="math notranslate nohighlight">\(\triangle ABC\)</span>使其顶点<span class="math notranslate nohighlight">\(C\)</span>位于<span class="math notranslate nohighlight">\(\triangle ABC\)</span>的重心<span class="math notranslate nohighlight">\(G\)</span>，
 求平移后所得三角形与原三角形重叠部分的面积。</p>
 </div>
-<p><img alt="三角形的重心 · 图 167" src="_images/fig-167.png" /></p>
+<p><img alt="三角形的重心 · 图 167" src="_images/fig-167.svg"/></p>
 <p><em>练习图</em></p>
-<div class="note admonition">
-<p class="admonition-title">习题 19</p>
+<div class="note admonition book-problem" id="problem-9-19">
+<p class="admonition-title"><a class="book-label" href="#problem-9-19">习题 9.19</a></p>
 <p>新定义：我们把两条中线互相垂直的三角形称为”中垂三角形”。如图，<span class="math notranslate nohighlight">\(\triangle ABC\)</span>为中垂三角形，<span class="math notranslate nohighlight">\(AF,BE\)</span>为中线，若<span class="math notranslate nohighlight">\(\angle ABE=30^\circ,AB=4\)</span>，求<span class="math notranslate nohighlight">\(AC\)</span>的长。</p>
 </div>
-<p><img alt="三角形的重心 · 图 168" src="_images/fig-168.png" /></p>
+<p><img alt="三角形的重心 · 图 168" src="_images/fig-168.svg"/></p>
 <p><em>练习图</em></p>
 </section>
-
-
-                </article>
+</article>
               
 
               

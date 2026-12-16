@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter29Section13';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -755,42 +755,39 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>三角换元在椭圆中的应用<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
-<div class="important admonition">
-<p class="admonition-title">定义</p>
+<div class="important admonition book-definition" id="definition-29-11">
+<p class="admonition-title"><a class="book-label" href="#definition-29-11">定义 29.11</a></p>
 <p>三角换元求值域，本质是在使用三角函数的有界性来求解问题。</p>
 <p>1．已知 <span class="math notranslate nohighlight">\(x^2+y^2=r^2\)</span> ，求 <span class="math notranslate nohighlight">\((m x+n y)_{\text{max}}\)</span> ．联想到 <span class="math notranslate nohighlight">\(\sin ^2 \theta+\cos ^2 \theta=1\)</span> ，通过观察不难设出 <span class="math notranslate nohighlight">\(x=r \cos \theta\)</span>、<span class="math notranslate nohighlight">\(y=r \sin \theta\)</span> ，易得 <span class="math notranslate nohighlight">\(m x+n y=\sqrt{m^2 r^2+n^2 r^2} \sin (\theta+\varphi)\)</span> ，即可求得答案。</p>
 <p>2．已知 <span class="math notranslate nohighlight">\(\left(\frac{x}{a}\right)^2+\left(\frac{y}{b}\right)^2=1\)</span> ，求 <span class="math notranslate nohighlight">\((m x+n y)_{\text{max }}\)</span> ，同上可设 <span class="math notranslate nohighlight">\(x=a \cos \theta\)</span> 、 <span class="math notranslate nohighlight">\(y=b \sin \theta\)</span> 。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 59</p>
+<div class="note admonition book-example" id="example-29-59">
+<p class="admonition-title"><a class="book-label" href="#example-29-59">例题 29.59</a></p>
 <p>点 <span class="math notranslate nohighlight">\(P(x, y)\)</span> 在椭圆 <span class="math notranslate nohighlight">\(\frac{x^2}{4}+y^2=1\)</span> 上移动，求 <span class="math notranslate nohighlight">\(u = 2x + 3y\)</span> 的最大值和最小值.</p>
 </div>
 <div class="tip admonition">
 <p class="admonition-title">提示</p>
 <p>如果要求 <span class="math notranslate nohighlight">\(u=x^2+2 x y+4 y^2+x+2 y\)</span> 的最大值呢？</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 60</p>
+<div class="note admonition book-example" id="example-29-60">
+<p class="admonition-title"><a class="book-label" href="#example-29-60">例题 29.60</a></p>
 <p>求椭圆 <span class="math notranslate nohighlight">\(\frac{x^2}{4}+y^2=1\)</span> 上点 <span class="math notranslate nohighlight">\(P\)</span> 到点 <span class="math notranslate nohighlight">\(Q(1, 2)\)</span> 的距离的最大值和最小值.</p>
 </div>
 <div class="tip admonition">
 <p class="admonition-title">提示</p>
 <p>可以尝试用三角换元做一下。回忆：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-23">
 \[
 y=a \sin x \pm b \cos x=\sqrt{a^2+b^2} \sin (x \pm \varphi)
-\]</div>
+\]</div><a class="eq-number" href="#eq-29-23">(29.23)</a></div>
 <p>其中 <span class="math notranslate nohighlight">\(\varphi\)</span> 为锐角， <span class="math notranslate nohighlight">\(\tan \varphi=\frac{b}{a}\)</span></p>
 <p>为了避免一些符号上的错误，因此我们约定：
 1． <span class="math notranslate nohighlight">\(\sin\)</span> 在前； <span class="math notranslate nohighlight">\(2 . \sin\)</span> 的系数为正； <span class="math notranslate nohighlight">\(3 . \varphi\)</span> 为锐角．</p>
 </div>
 </section>
-
-
-                </article>
+</article>
               
 
               

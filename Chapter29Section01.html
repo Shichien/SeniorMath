@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter29Section01';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -755,63 +755,62 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>椭圆的推导<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
-<div class="important admonition">
-<p class="admonition-title">定义 · 第一定义</p>
+<div class="important admonition book-definition" id="ellipse-definition">
+<p class="admonition-title"><a class="book-label" href="#ellipse-definition">定义 29.1</a> · 第一定义</p>
 <p><strong>椭圆</strong> 是平面内一动点 <span class="math notranslate nohighlight">\(P\)</span> 与两定点 <span class="math notranslate nohighlight">\(F_1, F_2\)</span> 距离之和为常数（大于 <span class="math notranslate nohighlight">\(|F_1F_2|\)</span>）的轨迹。</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理 · 椭圆方程的推导过程</p>
+<div class="important admonition book-theorem" id="theorem-29-1">
+<p class="admonition-title"><a class="book-label" href="#theorem-29-1">定理 29.1</a> · 椭圆方程的推导过程</p>
 <p>已知两定点 <span class="math notranslate nohighlight">\((c,0)\)</span> 和 <span class="math notranslate nohighlight">\((-c,0)\)</span>，动点 <span class="math notranslate nohighlight">\(A(x,y)\)</span> 到这两点的距离之和为 <span class="math notranslate nohighlight">\(2a\)</span>，其中 <span class="math notranslate nohighlight">\(a&gt;c\)</span>。求点 <span class="math notranslate nohighlight">\(A\)</span> 的轨迹方程。</p>
 <p>根据题意，得到下面方程：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="ellipse-1">
 \[
-\sqrt{(x-c)^2+y^2}+\sqrt{(x+c)^2+y^2}=2a \tag{1}
-\]</div>
-<p>将式（1）两边同时乘以</p>
-<div class="math notranslate nohighlight">
+\sqrt{(x-c)^2+y^2}+\sqrt{(x+c)^2+y^2}=2a
+\]</div><a class="eq-number" href="#ellipse-1">(29.1)</a></div>
+<p>将式<a class="reference internal" href="#ellipse-1">（29.1）</a>两边同时乘以</p>
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-2">
 \[
 \sqrt{(x+c)^2+y^2}-\sqrt{(x-c)^2+y^2}
-\]</div>
+\]</div><a class="eq-number" href="#eq-29-2">(29.2)</a></div>
 <p>利用平方差公式化简，得：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="ellipse-2">
 \[
-\frac{2cx}{a}=\sqrt{(x+c)^2+y^2}-\sqrt{(x-c)^2+y^2} \tag{2}
-\]</div>
-<p>将式（1）与式（2）相加，得：</p>
-<div class="math notranslate nohighlight">
+\frac{2cx}{a}=\sqrt{(x+c)^2+y^2}-\sqrt{(x-c)^2+y^2}
+\]</div><a class="eq-number" href="#ellipse-2">(29.3)</a></div>
+<p>将式<a class="reference internal" href="#ellipse-1">（29.1）</a>与式<a class="reference internal" href="#ellipse-2">（29.3）</a>相加，得：</p>
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-4">
 \[
 2 a+\frac{2 c x}{a}=2 \sqrt{(x+c)^2+y^2}
-\]</div>
+\]</div><a class="eq-number" href="#eq-29-4">(29.4)</a></div>
 <p>两侧平方，得：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-5">
 \[
 a^2+2 c x+\frac{x^2 c^2}{a^2}=(x+c)^2+y^2
-\]</div>
+\]</div><a class="eq-number" href="#eq-29-5">(29.5)</a></div>
 <p>记 <span class="math notranslate nohighlight">\(b^2=a^2-c^2\)</span>，移项后得到：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-6">
 \[
 \frac{x^2}{a^2}+\frac{y^2}{b^2}=1\qquad \bigl(a&gt;b&gt;0\bigr)
-\]</div>
+\]</div><a class="eq-number" href="#eq-29-6">(29.6)</a></div>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定义 · 椭圆的焦点</p>
+<div class="important admonition book-definition" id="definition-29-2">
+<p class="admonition-title"><a class="book-label" href="#definition-29-2">定义 29.2</a> · 椭圆的焦点</p>
 <p>椭圆定义中的两个定点称为椭圆的<strong>焦点</strong>。设椭圆的方程为</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-7">
 \[
 \frac{x^2}{a^2}+\frac{y^2}{b^2}=1\qquad \bigl(a&gt;b&gt;0\bigr)
-\]</div>
+\]</div><a class="eq-number" href="#eq-29-7">(29.7)</a></div>
 <p>则焦点坐标为 <span class="math notranslate nohighlight">\((\pm c, 0)\)</span>，其中 <span class="math notranslate nohighlight">\(c=\sqrt{a^2-b^2}\)</span>。</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理 · 椭圆的图像</p>
-<p><img alt="椭圆的推导 · 图 512" src="_images/fig-512.png" /></p>
-<p><img alt="椭圆的推导 · 图 513" src="_images/fig-513.png" /></p>
+<div class="important admonition book-theorem" id="theorem-29-2">
+<p class="admonition-title"><a class="book-label" href="#theorem-29-2">定理 29.2</a> · 椭圆的图像</p>
+<p><img alt="椭圆的推导 · 图 512" src="_images/fig-512.svg"/></p>
+<p><img alt="椭圆的推导 · 图 513" src="_images/fig-513.svg"/></p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 1</p>
+<div class="note admonition book-example" id="example-29-1">
+<p class="admonition-title"><a class="book-label" href="#example-29-1">例题 29.1</a></p>
 <p>分别写出满足下列条件的动点 <span class="math notranslate nohighlight">\(P\)</span> 的轨迹方程：</p>
 <ol class="arabic simple">
 <li><p>点 <span class="math notranslate nohighlight">\(P\)</span> 到点 <span class="math notranslate nohighlight">\(F_1(-3,0)\)</span>、<span class="math notranslate nohighlight">\(F_2(3,0)\)</span> 的距离之和为 <span class="math notranslate nohighlight">\(10\)</span>；</p></li>
@@ -819,22 +818,17 @@ a^2+2 c x+\frac{x^2 c^2}{a^2}=(x+c)^2+y^2
 <li><p>点 <span class="math notranslate nohighlight">\(P\)</span> 到点 <span class="math notranslate nohighlight">\(F_1(-4,0)\)</span>、<span class="math notranslate nohighlight">\(F_2(4,0)\)</span> 的距离之和为 <span class="math notranslate nohighlight">\(8\)</span>。</p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 2</p>
+<div class="note admonition book-example" id="example-29-2">
+<p class="admonition-title"><a class="book-label" href="#example-29-2">例题 29.2</a></p>
 <p>（判断正误）方程 <span class="math notranslate nohighlight">\(\frac{x^2}{m}+\frac{y^2}{n}=1\;\bigl(m&gt;0, n&gt;0\bigr)\)</span> 不一定表示椭圆 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span>．</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 3</p>
+<div class="note admonition book-example" id="example-29-3">
+<p class="admonition-title"><a class="book-label" href="#example-29-3">例题 29.3</a></p>
 <p>从集合 <span class="math notranslate nohighlight">\(\{3,5,7,9,11\}\)</span> 任取两个数作为 <span class="math notranslate nohighlight">\(a, b\)</span>，可以得到不同的焦点在 <span class="math notranslate nohighlight">\(x\)</span> 轴上的椭圆方程 <span class="math notranslate nohighlight">\(\frac{x^2}{a^2}+\frac{y^2}{b^2}=1\)</span> 的个数为 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(25\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(20\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(10\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(16\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(25\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(20\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(10\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(16\)</span></p></div>
 </div>
 </section>
-
-
-                </article>
+</article>
               
 
               

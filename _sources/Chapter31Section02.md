@@ -14,9 +14,9 @@
 
 `````
 
-![抛物线的单点设法 · 图 518](images/fig-518.png)
+![抛物线的单点设法 · 图 518](images/fig-518.svg)
 
-![抛物线的单点设法 · 图 519](images/fig-519.png)
+![抛物线的单点设法 · 图 519](images/fig-519.svg)
 
 `````{admonition} 习题 1
 :class: note

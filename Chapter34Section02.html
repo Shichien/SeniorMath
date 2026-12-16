@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter34Section02';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -770,47 +770,46 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>概率计算<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
 <section id="id2">
 <h2>正难则反思想<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
-<div class="note admonition">
-<p class="admonition-title">例题 5</p>
+<div class="note admonition book-example" id="example-34-5">
+<p class="admonition-title"><a class="book-label" href="#example-34-5">例题 34.5</a></p>
 <p>一个系统如图所示， <span class="math notranslate nohighlight">\(\mathrm{A}, B, C, D, E, F\)</span> 为 6 个部件，其正常工作的概率都是 <span class="math notranslate nohighlight">\(\frac{1}{2}\)</span> ，且是否正常工作是相互独立的，当 <span class="math notranslate nohighlight">\(\mathrm{A}, B\)</span> 都正常工作或 <span class="math notranslate nohighlight">\(C\)</span> 正常工作，或 <span class="math notranslate nohighlight">\(D\)</span> 正常工作，或 <span class="math notranslate nohighlight">\(E\)</span> ， <span class="math notranslate nohighlight">\(F\)</span> 都正常工作时，系统就能正常工作，则系统正常工作的概率是</p>
-<p><img alt="概率计算 · 图 257" src="_images/fig-257.png" /></p>
+<p><img alt="概率计算 · 图 257" src="_images/fig-257.svg"/></p>
 <p><em>本题 的系统图</em></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{55}{64}\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{1}{64}\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{1}{8}\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{9}{64}\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{55}{64}\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{1}{64}\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{1}{8}\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{9}{64}\)</span></p></div>
+
+
+
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
 <p>四条支路只要有一条通，系统就能正常工作．如果直接数，还得考虑同时有两条、三条支路通的情况．反过来，系统不能正常工作，就只有一种要求：四条支路全都不通．</p>
 <p><span class="math notranslate nohighlight">\(A,B\)</span> 串联，两个部件都正常这一条支路才通，所以它不通的概率是 <span class="math notranslate nohighlight">\(1-\dfrac12\times\dfrac12=\dfrac34\)</span>．<span class="math notranslate nohighlight">\(E,F\)</span> 所在支路同理．四条支路用到的部件互不重复，且各部件相互独立，故系统正常工作的概率为</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-34-5">
 \[
 1-\frac34\times\frac12\times\frac12\times\frac34=\frac{55}{64}.
-\]</div>
+\]</div><a class="eq-number" href="#eq-34-5">(34.5)</a></div>
 <p>故选 A．</p>
 </div>
 </section>
 <section id="id3">
 <h2>二项分布<a class="headerlink" href="#id3" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定义 · 二项分布</p>
+<div class="important admonition book-definition" id="definition-34-3">
+<p class="admonition-title"><a class="book-label" href="#definition-34-3">定义 34.3</a> · 二项分布</p>
 <p>独立重复做 <span class="math notranslate nohighlight">\(n\)</span> 次试验，每次事件 <span class="math notranslate nohighlight">\(A\)</span> 发生的概率均为 <span class="math notranslate nohighlight">\(p\)</span>（<span class="math notranslate nohighlight">\(0&lt;p&lt;1\)</span>）．记 <span class="math notranslate nohighlight">\(X\)</span> 为 <span class="math notranslate nohighlight">\(A\)</span> 发生的次数，则称 <span class="math notranslate nohighlight">\(X\)</span> 服从二项分布，记作 <span class="math notranslate nohighlight">\(X\sim B(n,p)\)</span>．</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-34-6">
 \[
 P(X=k)=\mathrm{C}_n^k p^k(1-p)^{n-k},\qquad k=0,1,\ldots,n.
-\]</div>
+\]</div><a class="eq-number" href="#eq-34-6">(34.6)</a></div>
 </div>
 <p>举个例子，连续投篮三次，每次投中的概率都是 <span class="math notranslate nohighlight">\(p\)</span>，且各次投篮相互独立．恰好投中两次，是哪两次呢？</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-34-7">
 \[
 \underbrace{\text{中、中、不中}}_{p^2(1-p)}\qquad \underbrace{\text{中、不中、中}}_{p(1-p)p}\qquad \underbrace{\text{不中、中、中}}_{(1-p)p^2}
-\]</div>
+\]</div><a class="eq-number" href="#eq-34-7">(34.7)</a></div>
 <p>这三种情况互斥，概率又相等，加起来就是 <span class="math notranslate nohighlight">\(3p^2(1-p)\)</span>．公式中的 <span class="math notranslate nohighlight">\(\mathrm{C}_n^k\)</span>，数的就是从 <span class="math notranslate nohighlight">\(n\)</span> 次中挑出哪 <span class="math notranslate nohighlight">\(k\)</span> 次发生．</p>
 <div class="tip admonition">
 <p class="admonition-title">提示</p>
@@ -819,34 +818,34 @@ P(X=k)=\mathrm{C}_n^k p^k(1-p)^{n-k},\qquad k=0,1,\ldots,n.
 <ol class="arabic simple">
 <li><p>小刚参与一种答题游戏，需要解答 <span class="math notranslate nohighlight">\(A, B, C\)</span> 三道题．已知他答对这三道题的概率分别为 <span class="math notranslate nohighlight">\(a, a, \frac{1}{2}\)</span> ，且各题答对与否互不影响，若他恰好能答对两道题的概率为 <span class="math notranslate nohighlight">\(\frac{1}{4}\)</span> ，则他三道题都答错的概率为</p></li>
 </ol>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{1}{2}\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{1}{3}\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{1}{4}\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{1}{6}\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{1}{2}\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{1}{3}\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{1}{4}\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{1}{6}\)</span></p></div>
+
+
+
 <ol class="arabic simple">
 <li><p>学生李明上学要经过 4 个路口，前三个路口遇到红灯的概率均为 <span class="math notranslate nohighlight">\(\frac{1}{2}\)</span> ，第四个路口遇到红灯的概率为 <span class="math notranslate nohighlight">\(\frac{1}{3}\)</span> ，设在各个路口是否遇到红灯互不影响，则李明从家到学校恰好遇到一次红灯的概率为</p></li>
 </ol>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{7}{24}\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{1}{4}\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{1}{24}\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{1}{8}\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{7}{24}\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{1}{4}\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{1}{24}\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{1}{8}\)</span></p></div>
+
+
+
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
 <p>第 1 题，按 <span class="math notranslate nohighlight">\(C\)</span> 答错、答对分类，分别要求前两题全对、恰好对一道，故</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-34-8">
 \[
 a^2\times\frac12+2a(1-a)\times\frac12=\frac14,\quad\text{即}\quad (1-a)^2=\frac12.
-\]</div>
+\]</div><a class="eq-number" href="#eq-34-8">(34.8)</a></div>
 <p>要不要把 <span class="math notranslate nohighlight">\(a\)</span> 解出来？不必，三道都错的概率正好是 <span class="math notranslate nohighlight">\((1-a)^2\times\dfrac12=\dfrac14\)</span>，选 C．</p>
 <p>第 2 题，若第四个路口是红灯，前三个就都不能是红灯；若第四个不是红灯，前三个就要恰好有一个是红灯．故所求概率为</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-34-9">
 \[
 \left(\frac12\right)^3\times\frac13+3\left(\frac12\right)^3\times\frac23=\frac7{24}.
-\]</div>
+\]</div><a class="eq-number" href="#eq-34-9">(34.9)</a></div>
 <p>故选 A．</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 6</p>
+<div class="note admonition book-example" id="example-34-6">
+<p class="admonition-title"><a class="book-label" href="#example-34-6">例题 34.6</a></p>
 <p>有一种摸奖游戏，在一个口袋中有红球 4 个，黑球 2 个，小球除颜色外没有任何区别．
 规定：摸到红球记 1 分，摸到黑球记 -1 分．抽奖人从中一次摸 1 个球，摸 3 个球为一次抽奖，总分记为 <span class="math notranslate nohighlight">\(X\)</span> ，若 <span class="math notranslate nohighlight">\(X \geq 0\)</span> ，则获奖．</p>
 <ol class="arabic simple">
@@ -858,28 +857,26 @@ a^2\times\frac12+2a(1-a)\times\frac12=\frac14,\quad\text{即}\quad (1-a)^2=\frac
 <p class="admonition-title">解答</p>
 <p>设三次共摸到 <span class="math notranslate nohighlight">\(Y\)</span> 个红球，则黑球有 <span class="math notranslate nohighlight">\(3-Y\)</span> 个，故 <span class="math notranslate nohighlight">\(X=Y-(3-Y)=2Y-3\)</span>．要获奖，至少得摸到两个红球．</p>
 <p>（1）不放回．把六个球分别编号，从中任选三个，有 <span class="math notranslate nohighlight">\(\mathrm{C}_6^3\)</span> 种等可能的选法．获奖可以是两红一黑，也可以是三红，故</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-34-10">
 \[
 P(X\geq 0)=\frac{\mathrm{C}_4^2\mathrm{C}_2^1+\mathrm{C}_4^3}{\mathrm{C}_6^3}=\frac45.
-\]</div>
+\]</div><a class="eq-number" href="#eq-34-10">(34.10)</a></div>
 <p>为什么这里不能直接套二项分布？第一次若摸到红球，第二次摸到红球的概率就变成了 <span class="math notranslate nohighlight">\(\dfrac35\)</span>；第一次若摸到黑球，这个概率又变成了 <span class="math notranslate nohighlight">\(\dfrac45\)</span>．</p>
 <p>（2）放回并混匀后再摸，每次摸到红球的概率都是 <span class="math notranslate nohighlight">\(\dfrac23\)</span>，且各次相互独立，所以 <span class="math notranslate nohighlight">\(Y\sim B\left(3,\dfrac23\right)\)</span>．注意，题目要的是得分 <span class="math notranslate nohighlight">\(X\)</span> 的分布列．例如</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-34-11">
 \[
 P(X=1)=P(Y=2)=\mathrm{C}_3^2\left(\frac23\right)^2\frac13=\frac49.
-\]</div>
+\]</div><a class="eq-number" href="#eq-34-11">(34.11)</a></div>
 <p>同理可得 <span class="math notranslate nohighlight">\(X\)</span> 的分布列：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-34-12">
 \[\begin{split}
 \begin{array}{c|cccc} X &amp; -3 &amp; -1 &amp; 1 &amp; 3 \\ \hline P &amp; 1/27 &amp; 2/9 &amp; 4/9 &amp; 8/27 \end{array}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-34-12">(34.12)</a></div>
 <p>故 <span class="math notranslate nohighlight">\(E(X)=-3\times\dfrac1{27}-\dfrac29+\dfrac49+3\times\dfrac8{27}=1\)</span>．</p>
 </div>
 </section>
 </section>
-
-
-                </article>
+</article>
               
 
               

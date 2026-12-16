@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter27Section03';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -777,48 +777,47 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>直线和圆的位置关系<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
 <section id="id2">
 <h2>直线和圆的联立<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-27-21">
+<p class="admonition-title"><a class="book-label" href="#theorem-27-21">定理 27.21</a></p>
 <p>令两交点坐标为 <span class="math notranslate nohighlight">\(A(x_1, y_1)\)</span> 和 <span class="math notranslate nohighlight">\(B(x_2, y_2)\)</span>，则可利用韦达定理得到 <span class="math notranslate nohighlight">\(x_1 + x_2\)</span> 和 <span class="math notranslate nohighlight">\(x_1 \cdot x_2\)</span>.</p>
 <p>通过联立方程，可以消去 <span class="math notranslate nohighlight">\(y\)</span>，得到关于 <span class="math notranslate nohighlight">\(x\)</span> 的一元二次方程 <span class="math notranslate nohighlight">\(ax^2 + bx + c = 0\)</span>，则有：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-27-8">
 \[
 x_1 + x_2 = -\frac{b}{a} \quad x_1 \cdot x_2 = \frac{c}{a}
-\]</div>
+\]</div><a class="eq-number" href="#eq-27-8">(27.8)</a></div>
 <p>类似地，也可以得到 <span class="math notranslate nohighlight">\(y_1 + y_2\)</span> 和 <span class="math notranslate nohighlight">\(y_1 \cdot y_2\)</span>。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 50</p>
+<div class="note admonition book-example" id="example-27-50">
+<p class="admonition-title"><a class="book-label" href="#example-27-50">例题 27.50</a></p>
 <p>联立直线 <span class="math notranslate nohighlight">\(y = kx + b\)</span> 与圆 <span class="math notranslate nohighlight">\((x-a)^2 + (y-c)^2 = r^2\)</span> 的方程：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-27-9">
 \[\begin{split}
 \begin{aligned} \begin{cases} y = kx + b \\ (x-a)^2 + (y-c)^2 = r^2 \end{cases} \end{aligned}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-27-9">(27.9)</a></div>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
 <p>将直线方程代入圆的方程：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-27-10">
 \[
 \begin{aligned} (x-a)^2 + (kx+b-c)^2 - r^2 &amp; = 0 \end{aligned}
-\]</div>
+\]</div><a class="eq-number" href="#eq-27-10">(27.10)</a></div>
 <p>展开得到关于 <span class="math notranslate nohighlight">\(x\)</span> 的一元二次方程：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-27-11">
 \[
 \begin{aligned} (1+k^2)x^2 + 2(-a+k(b-c))x + (a^2+(b-c)^2-r^2) &amp; = 0 \end{aligned}
-\]</div>
-<p><img alt="直线和圆的位置关系 · 图 508" src="_images/fig-508.png" /></p>
+\]</div><a class="eq-number" href="#eq-27-11">(27.11)</a></div>
+<p><img alt="直线和圆的位置关系 · 图 508" src="_images/fig-508.svg"/></p>
 </div>
 </section>
 <section id="id3">
 <h2>直线和圆的交点个数<a class="headerlink" href="#id3" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理 · 直线和圆的交点个数</p>
+<div class="important admonition book-theorem" id="theorem-27-22">
+<p class="admonition-title"><a class="book-label" href="#theorem-27-22">定理 27.22</a> · 直线和圆的交点个数</p>
 <p>直线 <span class="math notranslate nohighlight">\(A x+B y+C=0\)</span> 与圆 <span class="math notranslate nohighlight">\((x-a)^2+(y-b)^2=r^2\)</span> 的位置关系有三种：</p>
 <ul class="simple">
 <li><p><span class="math notranslate nohighlight">\(d&gt;r \Leftrightarrow\)</span> 相离 <span class="math notranslate nohighlight">\(\Leftrightarrow \Delta&lt;0\)</span> ；</p></li>
@@ -826,37 +825,37 @@ x_1 + x_2 = -\frac{b}{a} \quad x_1 \cdot x_2 = \frac{c}{a}
 <li><p><span class="math notranslate nohighlight">\(d&lt;r \Leftrightarrow\)</span> 相交 <span class="math notranslate nohighlight">\(\Leftrightarrow \Delta&gt;0\)</span> ．</p></li>
 </ul>
 <p>其中：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-27-12">
 \[
 d=\frac{|A a+B b+C|}{\sqrt{A^2+B^2}}
-\]</div>
+\]</div><a class="eq-number" href="#eq-27-12">(27.12)</a></div>
 </div>
 </section>
 <section id="id4">
 <h2>向量式<a class="headerlink" href="#id4" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理 · 向量式</p>
+<div class="important admonition book-theorem" id="theorem-27-23">
+<p class="admonition-title"><a class="book-label" href="#theorem-27-23">定理 27.23</a> · 向量式</p>
 <p>联立利用韦达定理求出两交点横坐标之积 <span class="math notranslate nohighlight">\(x_M x_N\)</span>，再结合向量点积的坐标表示 <span class="math notranslate nohighlight">\(\overrightarrow{O M} \cdot \overrightarrow{O N} = x_M x_N + y_M y_N\)</span> 求解。</p>
 <div class="warning admonition">
 <p class="admonition-title">注意</p>
 <p>求出 <span class="math notranslate nohighlight">\(y_M y_N\)</span> 和 <span class="math notranslate nohighlight">\(y_M + y_N\)</span> 的方法是代入直线中，相乘和相加即可：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-27-13">
 \[\begin{split}
 \begin{cases} y_M = kx_M + b \\ y_N = kx_N + b \end{cases}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-27-13">(27.13)</a></div>
 </div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 51</p>
+<div class="note admonition book-example" id="example-27-51">
+<p class="admonition-title"><a class="book-label" href="#example-27-51">例题 27.51</a></p>
 <p>直线 <span class="math notranslate nohighlight">\(y=k x\)</span> 与圆 <span class="math notranslate nohighlight">\((x-1)^2+(y-1)^2=1\)</span> 交于 <span class="math notranslate nohighlight">\(M 、 N\)</span> 两点，<span class="math notranslate nohighlight">\(O\)</span> 为坐标原点，则 <span class="math notranslate nohighlight">\(\overrightarrow{O M} \cdot \overrightarrow{O N}=\)</span>（
 ）</p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{1}{1+k^2}\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{k^2}{1+k^2}\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(1\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(2\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{1}{1+k^2}\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{k^2}{1+k^2}\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(1\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(2\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 52</p>
+<div class="note admonition book-example" id="example-27-52">
+<p class="admonition-title"><a class="book-label" href="#example-27-52">例题 27.52</a></p>
 <p>已知圆 <span class="math notranslate nohighlight">\(C\)</span> 的半径为 2 ，圆心在 <span class="math notranslate nohighlight">\(x\)</span> 轴正半轴上，直线 <span class="math notranslate nohighlight">\(3 x-4 y+4=0\)</span> 与圆 <span class="math notranslate nohighlight">\(C\)</span> 相切．</p>
 <ol class="arabic simple">
 <li><p>求圆 <span class="math notranslate nohighlight">\(C\)</span> 的方程；<span class="math notranslate nohighlight">\((x-2)^2+y^2=4\)</span></p></li>
@@ -866,30 +865,30 @@ d=\frac{|A a+B b+C|}{\sqrt{A^2+B^2}}
 </section>
 <section id="id5">
 <h2>弦长公式<a class="headerlink" href="#id5" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理 · 弦长公式</p>
+<div class="important admonition book-theorem" id="theorem-27-24">
+<p class="admonition-title"><a class="book-label" href="#theorem-27-24">定理 27.24</a> · 弦长公式</p>
 <p>设直线和圆的两个交点为 <span class="math notranslate nohighlight">\(A(x_1, y_1), B(x_2, y_2)\)</span>，圆心为 <span class="math notranslate nohighlight">\(O\)</span>，则弦长 <span class="math notranslate nohighlight">\(L\)</span> 满足</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-27-14">
 \[
 L = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}
-\]</div>
+\]</div><a class="eq-number" href="#eq-27-14">(27.14)</a></div>
 <p>设这条直线的斜率是 <span class="math notranslate nohighlight">\(k\)</span>，则：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-27-15">
 \[
 L = \sqrt{1+k^2}|x_1-x_2| = \sqrt{1+k^2}\sqrt{(x_1+x_2)^2-4x_1x_2}
-\]</div>
+\]</div><a class="eq-number" href="#eq-27-15">(27.15)</a></div>
 <p>如果联立时采用的是 <span class="math notranslate nohighlight">\(y_1\)</span> 和 <span class="math notranslate nohighlight">\(y_2\)</span>，则：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-27-16">
 \[
 L = \sqrt{1+\frac{1}{k^2}}|y_1-y_2| = \sqrt{1+\frac{1}{k^2}}\sqrt{(y_1 + y_2)^2 - 4y_1y_2}
-\]</div>
+\]</div><a class="eq-number" href="#eq-27-16">(27.16)</a></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 53</p>
+<div class="note admonition book-example" id="example-27-53">
+<p class="admonition-title"><a class="book-label" href="#example-27-53">例题 27.53</a></p>
 <p><span class="math notranslate nohighlight">\(y=x+4\)</span> 与 <span class="math notranslate nohighlight">\(C:(x-1)^2+(y-3)^2=8\)</span> 交于 <span class="math notranslate nohighlight">\(M, ~ N\)</span>，<span class="math notranslate nohighlight">\(O\)</span> 为原点，则 <span class="math notranslate nohighlight">\(|M N|=\)</span> <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span> , <span class="math notranslate nohighlight">\(\overrightarrow{O M} \cdot \overrightarrow{O N}=\)</span> <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span></p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 54</p>
+<div class="note admonition book-example" id="example-27-54">
+<p class="admonition-title"><a class="book-label" href="#example-27-54">例题 27.54</a></p>
 <p>已知直线 <span class="math notranslate nohighlight">\(l: k x-y+5=0\)</span> ，圆 <span class="math notranslate nohighlight">\(C: x^2+y^2-6 x-4 y-12=0\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>当 <span class="math notranslate nohighlight">\(k=2\)</span> 时，判断直线 <span class="math notranslate nohighlight">\(l\)</span> 与圆 <span class="math notranslate nohighlight">\(C\)</span> 的位置关系；</p></li>
@@ -899,22 +898,22 @@ L = \sqrt{1+\frac{1}{k^2}}|y_1-y_2| = \sqrt{1+\frac{1}{k^2}}\sqrt{(y_1 + y_2)^2 
 </section>
 <section id="id6">
 <h2>联立训练<a class="headerlink" href="#id6" title="Link to this heading">#</a></h2>
-<div class="note admonition">
-<p class="admonition-title">例题 55</p>
+<div class="note admonition book-example" id="example-27-55">
+<p class="admonition-title"><a class="book-label" href="#example-27-55">例题 27.55</a></p>
 <p>已知过点 <span class="math notranslate nohighlight">\(A(0,1)\)</span> 且斜率为 <span class="math notranslate nohighlight">\(k\)</span> 的直线 <span class="math notranslate nohighlight">\(l\)</span> 与圆 <span class="math notranslate nohighlight">\(C:(x-2)^2+(y-3)^2=1\)</span> 交于点 <span class="math notranslate nohighlight">\(M\)</span>、<span class="math notranslate nohighlight">\(N\)</span> 两点．</p>
 <ol class="arabic simple">
 <li><p>求 <span class="math notranslate nohighlight">\(k\)</span> 的取值范围；</p></li>
 <li><p>若 <span class="math notranslate nohighlight">\(\overrightarrow{O M} \cdot \overrightarrow{O N}=12\)</span> ，其中 <span class="math notranslate nohighlight">\(O\)</span> 为坐标原点，求 <span class="math notranslate nohighlight">\(|M N|\)</span> ．</p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 56</p>
+<div class="note admonition book-example" id="example-27-56">
+<p class="admonition-title"><a class="book-label" href="#example-27-56">例题 27.56</a></p>
 <p>设 <span class="math notranslate nohighlight">\(O\)</span> 是坐标原点，直线 <span class="math notranslate nohighlight">\(x+2 y-3=0\)</span> 与圆 <span class="math notranslate nohighlight">\(C: x^2+y^2+x-6 y+m=0\)</span> 交于 <span class="math notranslate nohighlight">\(P, Q\)</span> 两点．</p>
 <p>（1）  求线段 <span class="math notranslate nohighlight">\(P Q\)</span> 中点 <span class="math notranslate nohighlight">\(M\)</span> 的坐标；</p>
 <p>（2）  若 <span class="math notranslate nohighlight">\(O P \perp O Q\)</span> ，求该圆的面积．</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 57</p>
+<div class="note admonition book-example" id="example-27-57">
+<p class="admonition-title"><a class="book-label" href="#example-27-57">例题 27.57</a></p>
 <p>已知斜率为 <span class="math notranslate nohighlight">\(k\left(k \neq-\frac{1}{2}\right)\)</span> 的直线 <span class="math notranslate nohighlight">\(l\)</span> 过点 <span class="math notranslate nohighlight">\(B(-2,0)\)</span> ，圆 <span class="math notranslate nohighlight">\(A:(x+1)^2+(y-2)^2=20\)</span> 与 <span class="math notranslate nohighlight">\(l\)</span> 交于 <span class="math notranslate nohighlight">\(M, N\)</span> 两点，线段 <span class="math notranslate nohighlight">\(M N\)</span> 中点是 <span class="math notranslate nohighlight">\(Q\)</span>.</p>
 <p>（1）  若 <span class="math notranslate nohighlight">\(k=1\)</span> ，求 <span class="math notranslate nohighlight">\(Q\)</span> 坐标</p>
 <p>（2）  若直线 <span class="math notranslate nohighlight">\(l_1: x+2 y+7=0\)</span> 与直线 <span class="math notranslate nohighlight">\(l\)</span> 交点是 <span class="math notranslate nohighlight">\(P\)</span> ，那么 <span class="math notranslate nohighlight">\(\overrightarrow{B P} \cdot \overrightarrow{B Q}\)</span> 是否为定值？如果是，求出定值；如果不是，说明理由．</p>
@@ -923,13 +922,13 @@ L = \sqrt{1+\frac{1}{k^2}}|y_1-y_2| = \sqrt{1+\frac{1}{k^2}}\sqrt{(y_1 + y_2)^2 
 <p class="admonition-title">提示</p>
 <p>因为 Q 是中点，根据垂径定理，可以拆成 <span class="math notranslate nohighlight">\(\overrightarrow{BQ}= \overrightarrow{BA}+\overrightarrow{AQ}\)</span>，然后利用垂直就变了 <span class="math notranslate nohighlight">\(\overrightarrow{BA} \cdot \overrightarrow{BP}\)</span>.</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理 · 以 AB 为直径的圆过某点</p>
+<div class="important admonition book-theorem" id="theorem-27-25">
+<p class="admonition-title"><a class="book-label" href="#theorem-27-25">定理 27.25</a> · 以 AB 为直径的圆过某点</p>
 <p>设圆上一点为 <span class="math notranslate nohighlight">\(K\)</span>，则有 <span class="math notranslate nohighlight">\(\overrightarrow{KM} \cdot \overrightarrow{KN} = 0\)</span>（直径所对的圆周角是直角）.</p>
-<p><img alt="直线和圆的位置关系 · 图 509" src="_images/fig-509.png" /></p>
+<p><img alt="直线和圆的位置关系 · 图 509" src="_images/fig-509.svg"/></p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 58</p>
+<div class="note admonition book-example" id="example-27-58">
+<p class="admonition-title"><a class="book-label" href="#example-27-58">例题 27.58</a></p>
 <p>已知圆 <span class="math notranslate nohighlight">\(C\)</span> 经过 <span class="math notranslate nohighlight">\(P(4,-2), Q(-1,3)\)</span> 两点，且圆心 <span class="math notranslate nohighlight">\(C\)</span> 在直线 <span class="math notranslate nohighlight">\(x+y-1=0\)</span> 上．</p>
 <p>（1）  求圆 <span class="math notranslate nohighlight">\(C\)</span> 的方程；</p>
 <p>（2）  若直线 <span class="math notranslate nohighlight">\(l: y=-x+m\)</span> 与圆 <span class="math notranslate nohighlight">\(C\)</span> 交于点 <span class="math notranslate nohighlight">\(A, B\)</span> ，且以线段 <span class="math notranslate nohighlight">\(A B\)</span> 为直径的圆经过坐标原点，求直线 <span class="math notranslate nohighlight">\(l\)</span> 的方程．</p>
@@ -937,55 +936,55 @@ L = \sqrt{1+\frac{1}{k^2}}|y_1-y_2| = \sqrt{1+\frac{1}{k^2}}\sqrt{(y_1 + y_2)^2 
 </section>
 <section id="id7">
 <h2>直线与圆的交点弦长取值范围<a class="headerlink" href="#id7" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理 · 直线与圆的交点的弦长取值范围</p>
+<div class="important admonition book-theorem" id="theorem-27-26">
+<p class="admonition-title"><a class="book-label" href="#theorem-27-26">定理 27.26</a> · 直线与圆的交点的弦长取值范围</p>
 <p>然后利用圆心到直线的距离 <span class="math notranslate nohighlight">\(d\)</span>、半径 <span class="math notranslate nohighlight">\(r\)</span> 和弦长 <span class="math notranslate nohighlight">\(L\)</span> 之间的关系 <span class="math notranslate nohighlight">\(L=2\sqrt{r^2-d^2}\)</span>。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 59</p>
+<div class="note admonition book-example" id="example-27-59">
+<p class="admonition-title"><a class="book-label" href="#example-27-59">例题 27.59</a></p>
 <p>已知直线 <span class="math notranslate nohighlight">\(l:(m-1) x+2 y+3-m=0\)</span> 与圆 <span class="math notranslate nohighlight">\(C: x^2+y^2-6 x+6 y=0\)</span> 交于 <span class="math notranslate nohighlight">\(A, B\)</span> 两点，则线段 <span class="math notranslate nohighlight">\(A B\)</span> 的长度的取值范围是（
 ）</p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\([\sqrt{10}, 3 \sqrt{2}]\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\([2 \sqrt{10}, 6 \sqrt{2}]\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\([2 \sqrt{10}, 4 \sqrt{2}]\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\([\sqrt{10}, 6 \sqrt{2}]\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\([\sqrt{10}, 3 \sqrt{2}]\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\([2 \sqrt{10}, 6 \sqrt{2}]\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\([2 \sqrt{10}, 4 \sqrt{2}]\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\([\sqrt{10}, 6 \sqrt{2}]\)</span></p></div>
+
+
+
 </div>
 </section>
 <section id="id8">
 <h2>直线与圆的距离最值<a class="headerlink" href="#id8" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理 · 点到直线的距离与圆的几何性质</p>
+<div class="important admonition book-theorem" id="theorem-27-27">
+<p class="admonition-title"><a class="book-label" href="#theorem-27-27">定理 27.27</a> · 点到直线的距离与圆的几何性质</p>
 <p>求圆上动点与固定两点构成三角形面积的最值问题，通常转化为求圆上动点到该固定两点所在直线的距离的最值问题。其最小（大）距离等于圆心到直线的距离减（加）去半径。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 60</p>
+<div class="note admonition book-example" id="example-27-60">
+<p class="admonition-title"><a class="book-label" href="#example-27-60">例题 27.60</a></p>
 <p>已知两点 <span class="math notranslate nohighlight">\(A(-1,0), ~ B(0,2)\)</span> ，点 <span class="math notranslate nohighlight">\(P\)</span> 是圆 <span class="math notranslate nohighlight">\((x-2)^2+y^2=1\)</span> 上任意一点，则 <span class="math notranslate nohighlight">\(\triangle P A B\)</span> 面积的最小值是（
 ）</p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\sqrt{5}\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(2\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(3+\frac{\sqrt{5}}{2}\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(3-\frac{\sqrt{5}}{2}\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(\sqrt{5}\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(2\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(3+\frac{\sqrt{5}}{2}\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(3-\frac{\sqrt{5}}{2}\)</span></p></div>
+
+
+
 </div>
 </section>
 <section id="id9">
 <h2>半圆<a class="headerlink" href="#id9" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-27-28">
+<p class="admonition-title"><a class="book-label" href="#theorem-27-28">定理 27.28</a></p>
 <p>如果一个圆的方程中出现了根号，需要注意定义域，此时的圆可能是一个半圆。</p>
 <p>例如，<span class="math notranslate nohighlight">\(y = \sqrt{1-x^2}\)</span> 表示的是半径为 1 的半圆，其中 <span class="math notranslate nohighlight">\(x \in [-1, 1]\)</span>，<span class="math notranslate nohighlight">\(y \geq 0\)</span>。</p>
 <p>同理，<span class="math notranslate nohighlight">\(y = -\sqrt{1-x^2}\)</span> 表示下半圆，<span class="math notranslate nohighlight">\(x = \sqrt{1-y^2}\)</span> 表示右半圆，<span class="math notranslate nohighlight">\(x = -\sqrt{1-y^2}\)</span> 表示左半圆。</p>
-<p><img alt="直线和圆的位置关系 · 图 510" src="_images/fig-510.png" /></p>
+<p><img alt="直线和圆的位置关系 · 图 510" src="_images/fig-510.svg"/></p>
 <p>在处理含有根号的圆方程时，必须考虑其定义域限制，并确定图形是完整的圆还是部分圆弧。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 61</p>
+<div class="note admonition book-example" id="example-27-61">
+<p class="admonition-title"><a class="book-label" href="#example-27-61">例题 27.61</a></p>
 <ol class="arabic simple">
 <li><p>已知过 <span class="math notranslate nohighlight">\((-3,0)\)</span> 的直线与曲线 <span class="math notranslate nohighlight">\(y=\sqrt{1-x^2}\)</span> 相切，求该直线的方程。</p></li>
 <li><p>求满足曲线 <span class="math notranslate nohighlight">\(y=\sqrt{1-x^2}\)</span> 上的点 <span class="math notranslate nohighlight">\((x,y)\)</span> 与 <span class="math notranslate nohighlight">\((4,0)\)</span> 点形成的斜率的取值范围。</p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 62</p>
+<div class="note admonition book-example" id="example-27-62">
+<p class="admonition-title"><a class="book-label" href="#example-27-62">例题 27.62</a></p>
 <p>已知直线 <span class="math notranslate nohighlight">\(l: x+2 y+t=0\)</span> ，曲线 <span class="math notranslate nohighlight">\(C: y=\sqrt{4-x^2}\)</span> ，则＂<span class="math notranslate nohighlight">\(l\)</span> 与 <span class="math notranslate nohighlight">\(C\)</span> 相切＂是＂<span class="math notranslate nohighlight">\(t=2 \sqrt{5}\)</span>＂的 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
 <ul class="simple">
 <li><p>充分不必要条件</p></li>
@@ -997,21 +996,21 @@ L = \sqrt{1+\frac{1}{k^2}}|y_1-y_2| = \sqrt{1+\frac{1}{k^2}}\sqrt{(y_1 + y_2)^2 
 </section>
 <section id="id10">
 <h2>圆上有几个点到直线的距离<a class="headerlink" href="#id10" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-27-29">
+<p class="admonition-title"><a class="book-label" href="#theorem-27-29">定理 27.29</a></p>
 <p>需要分为直线和圆是否相交、相切、相离三种情况来讨论。</p>
-<p><img alt="直线和圆的位置关系 · 图 511" src="_images/fig-511.png" /></p>
+<p><img alt="直线和圆的位置关系 · 图 511" src="_images/fig-511.svg"/></p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 63</p>
+<div class="note admonition book-example" id="example-27-63">
+<p class="admonition-title"><a class="book-label" href="#example-27-63">例题 27.63</a></p>
 <p>已知圆 <span class="math notranslate nohighlight">\(C:(x+1)^2+y^2=4\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>过点 <span class="math notranslate nohighlight">\(P(1,3)\)</span> 作圆的切线，求切线 <span class="math notranslate nohighlight">\(l\)</span> 的方程；</p></li>
 <li><p>已知圆 <span class="math notranslate nohighlight">\(C^{\prime}:(x+1)^2+y^2=r^2\)</span> 上只有 2 个点到直线 <span class="math notranslate nohighlight">\(l^{\prime}: 4 x-3 y-6=0\)</span> 的距离为 1 ，求 <span class="math notranslate nohighlight">\(r\)</span> 的取值范围．</p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 64</p>
+<div class="note admonition book-example" id="example-27-64">
+<p class="admonition-title"><a class="book-label" href="#example-27-64">例题 27.64</a></p>
 <p>＂<span class="math notranslate nohighlight">\(3&lt;r&lt;6\)</span>＂是＂圆 <span class="math notranslate nohighlight">\(C:(x+1)^2+(y-2)^2=r^2(r&gt;0)\)</span> 上
 恰有 2 个点到直线 <span class="math notranslate nohighlight">\(l: 3 x+4 y+15=0\)</span> 的距离为 1 ＂的<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span>条件（填是否充分必要）</p>
 </div>
@@ -1020,31 +1019,31 @@ L = \sqrt{1+\frac{1}{k^2}}|y_1-y_2| = \sqrt{1+\frac{1}{k^2}}\sqrt{(y_1 + y_2)^2 
 <ul class="simple">
 <li><p>已知圆 <span class="math notranslate nohighlight">\(C: x^2-4 x+y^2=0\)</span> 直线 <span class="math notranslate nohighlight">\(l:(m+1) x+2 y-3-m=0,(m \in \mathbf{R})\)</span> ，则 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p></li>
 </ul>
-<p><strong>A.</strong> 直线恒过定点 <span class="math notranslate nohighlight">\((1,1)\)</span></p>
-<p><strong>B.</strong> 存在实数 <span class="math notranslate nohighlight">\(m\)</span> ，使得直线 <span class="math notranslate nohighlight">\(l\)</span> 与圆 <span class="math notranslate nohighlight">\(C\)</span> 没有公共点</p>
-<p><strong>C.</strong> 当 <span class="math notranslate nohighlight">\(m=-3\)</span> 时，圆 <span class="math notranslate nohighlight">\(C\)</span> 上恰有两个点到直线 <span class="math notranslate nohighlight">\(r\)</span> 的距离等于 1</p>
-<p><strong>D.</strong> 圆 <span class="math notranslate nohighlight">\(C\)</span> 与圆 <span class="math notranslate nohighlight">\(x^2+y^2-2 x+8 y+1=0\)</span> 只有一条公切线</p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> 直线恒过定点 <span class="math notranslate nohighlight">\((1,1)\)</span></p><p role="listitem"><strong>B.</strong> 存在实数 <span class="math notranslate nohighlight">\(m\)</span> ，使得直线 <span class="math notranslate nohighlight">\(l\)</span> 与圆 <span class="math notranslate nohighlight">\(C\)</span> 没有公共点</p><p role="listitem"><strong>C.</strong> 当 <span class="math notranslate nohighlight">\(m=-3\)</span> 时，圆 <span class="math notranslate nohighlight">\(C\)</span> 上恰有两个点到直线 <span class="math notranslate nohighlight">\(r\)</span> 的距离等于 1</p><p role="listitem"><strong>D.</strong> 圆 <span class="math notranslate nohighlight">\(C\)</span> 与圆 <span class="math notranslate nohighlight">\(x^2+y^2-2 x+8 y+1=0\)</span> 只有一条公切线</p></div>
+
+
+
 <ul class="simple">
 <li><p>圆 <span class="math notranslate nohighlight">\(C: x^2+y^2-2 x=0\)</span> 和圆 <span class="math notranslate nohighlight">\(D: x^2+y^2+2 x-4 y=0\)</span> 的交点为 <span class="math notranslate nohighlight">\(A, B\)</span> ，则有 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p></li>
 </ul>
-<p><strong>A.</strong> 公共弦 <span class="math notranslate nohighlight">\(A B\)</span> 所在直线方程为 <span class="math notranslate nohighlight">\(x-y=0\)</span></p>
-<p><strong>B.</strong> 过直线 <span class="math notranslate nohighlight">\(A B\)</span> 上任意一点 <span class="math notranslate nohighlight">\(P\)</span> 作圆 <span class="math notranslate nohighlight">\((x+3)^2+(y-1)^2=1\)</span> 的切线，切于点 <span class="math notranslate nohighlight">\(Q\)</span> ，则<span class="math notranslate nohighlight">\(|P Q|\)</span> 的最小值为 <span class="math notranslate nohighlight">\(\sqrt{7}\)</span></p>
-<p><strong>C.</strong> 公共弦 <span class="math notranslate nohighlight">\(A B\)</span> 的长为 <span class="math notranslate nohighlight">\(\frac{\sqrt{2}}{2}\)</span></p>
-<p><strong>D.</strong> 圆 <span class="math notranslate nohighlight">\(N\)</span> ：<span class="math notranslate nohighlight">\((x+1)^2+(y-2)^2=1\)</span> 与圆 <span class="math notranslate nohighlight">\(C\)</span> 关于直线 <span class="math notranslate nohighlight">\(x-y+1=0\)</span> 对称</p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> 公共弦 <span class="math notranslate nohighlight">\(A B\)</span> 所在直线方程为 <span class="math notranslate nohighlight">\(x-y=0\)</span></p><p role="listitem"><strong>B.</strong> 过直线 <span class="math notranslate nohighlight">\(A B\)</span> 上任意一点 <span class="math notranslate nohighlight">\(P\)</span> 作圆 <span class="math notranslate nohighlight">\((x+3)^2+(y-1)^2=1\)</span> 的切线，切于点 <span class="math notranslate nohighlight">\(Q\)</span> ，则<span class="math notranslate nohighlight">\(|P Q|\)</span> 的最小值为 <span class="math notranslate nohighlight">\(\sqrt{7}\)</span></p><p role="listitem"><strong>C.</strong> 公共弦 <span class="math notranslate nohighlight">\(A B\)</span> 的长为 <span class="math notranslate nohighlight">\(\frac{\sqrt{2}}{2}\)</span></p><p role="listitem"><strong>D.</strong> 圆 <span class="math notranslate nohighlight">\(N\)</span> ：<span class="math notranslate nohighlight">\((x+1)^2+(y-2)^2=1\)</span> 与圆 <span class="math notranslate nohighlight">\(C\)</span> 关于直线 <span class="math notranslate nohighlight">\(x-y+1=0\)</span> 对称</p></div>
+
+
+
 <ul class="simple">
 <li><p>已知直线 <span class="math notranslate nohighlight">\(l:(2+t) x-(1+t) y-12-8 t=0, ~ Q\)</span> 是圆 <span class="math notranslate nohighlight">\(O: x^2+y^2=4\)</span> 上的一动点，则点 <span class="math notranslate nohighlight">\(Q\)</span> 到直线 <span class="math notranslate nohighlight">\(l\)</span> 的距离 <span class="math notranslate nohighlight">\(d\)</span> 的取值范围为 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p></li>
 </ul>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\([0,4 \sqrt{2}-2]\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\([0,4 \sqrt{2}+2)\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\([0,4 \sqrt{2}+2]\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\([1,4 \sqrt{2}-2)\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\([0,4 \sqrt{2}-2]\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\([0,4 \sqrt{2}+2)\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\([0,4 \sqrt{2}+2]\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\([1,4 \sqrt{2}-2)\)</span></p></div>
+
+
+
 <ul class="simple">
 <li><p>已知圆 <span class="math notranslate nohighlight">\(C_1: x^2+y^2-2 x-4 y-7=0\)</span> 和圆 <span class="math notranslate nohighlight">\(C_2:(x+3)^2+(y+1)^2=12\)</span> 交于两点，点 <span class="math notranslate nohighlight">\(P\)</span> 在圆 <span class="math notranslate nohighlight">\(C_1\)</span> 上运动，点 <span class="math notranslate nohighlight">\(Q\)</span> 在圆 <span class="math notranslate nohighlight">\(C_2\)</span> 上运动，则下列说法正确的是 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p></li>
 </ul>
-<p><strong>A.</strong> 圆 <span class="math notranslate nohighlight">\(C_1\)</span> 和圆 <span class="math notranslate nohighlight">\(C_2\)</span> 关于直线 <span class="math notranslate nohighlight">\(8 x+6 y-5=0\)</span> 对称</p>
-<p><strong>B.</strong> 圆 <span class="math notranslate nohighlight">\(C_1\)</span> 和圆 <span class="math notranslate nohighlight">\(C_2\)</span> 的公共弦长为 <span class="math notranslate nohighlight">\(2 \sqrt{23}\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(|P Q|\)</span> 的取值范围为 <span class="math notranslate nohighlight">\([0,5+2 \sqrt{3}]\)</span></p>
-<p><strong>D.</strong> 若 <span class="math notranslate nohighlight">\(M\)</span> 为直线 <span class="math notranslate nohighlight">\(x-y+8=0\)</span> 上的动点，则 <span class="math notranslate nohighlight">\(|P M|+|M Q|\)</span> 的最小值为 <span class="math notranslate nohighlight">\(\sqrt{109}-4 \sqrt{3}\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> 圆 <span class="math notranslate nohighlight">\(C_1\)</span> 和圆 <span class="math notranslate nohighlight">\(C_2\)</span> 关于直线 <span class="math notranslate nohighlight">\(8 x+6 y-5=0\)</span> 对称</p><p role="listitem"><strong>B.</strong> 圆 <span class="math notranslate nohighlight">\(C_1\)</span> 和圆 <span class="math notranslate nohighlight">\(C_2\)</span> 的公共弦长为 <span class="math notranslate nohighlight">\(2 \sqrt{23}\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(|P Q|\)</span> 的取值范围为 <span class="math notranslate nohighlight">\([0,5+2 \sqrt{3}]\)</span></p><p role="listitem"><strong>D.</strong> 若 <span class="math notranslate nohighlight">\(M\)</span> 为直线 <span class="math notranslate nohighlight">\(x-y+8=0\)</span> 上的动点，则 <span class="math notranslate nohighlight">\(|P M|+|M Q|\)</span> 的最小值为 <span class="math notranslate nohighlight">\(\sqrt{109}-4 \sqrt{3}\)</span></p></div>
+
+
+
 <ul class="simple">
 <li><p><span class="math notranslate nohighlight">\(M\)</span> 是抛物线 <span class="math notranslate nohighlight">\(y^2=x\)</span> 上一点，<span class="math notranslate nohighlight">\(N\)</span> 是圆 <span class="math notranslate nohighlight">\(C:(x+1)^2+(y-4)^2=1\)</span> 关于直线 <span class="math notranslate nohighlight">\(x-y+1=0\)</span> 的对称圆 <span class="math notranslate nohighlight">\(C\)</span> 上的一点，则 <span class="math notranslate nohighlight">\(|M N|\)</span> 的最小值是 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p></li>
 </ul>
@@ -1070,10 +1069,10 @@ L = \sqrt{1+\frac{1}{k^2}}|y_1-y_2| = \sqrt{1+\frac{1}{k^2}}\sqrt{(y_1 + y_2)^2 
 <li><p>对于D，判断两圆半径是否相同，圆心是否关于直线对称即可．</p></li>
 <li><p>选B. 直线 <span class="math notranslate nohighlight">\(l:(2+t) x-(1+t) y-12-8 t=0\)</span> ，可化为：</p></li>
 </ol>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-27-17">
 \[
 (x-y-8) t+2 x-y-12=0
-\]</div>
+\]</div><a class="eq-number" href="#eq-27-17">(27.17)</a></div>
 <p>由 <span class="math notranslate nohighlight">\(\left\{\begin{array}{c}2 x-y-12=0 \\ x-y-8=0\end{array}\right.\)</span> ，解得 <span class="math notranslate nohighlight">\(x=4, ~ y=-4\)</span> ，所以 <span class="math notranslate nohighlight">\(l\)</span> 过定点 <span class="math notranslate nohighlight">\(P(4,-4)\)</span> ，</p>
 <p>又因为点 <span class="math notranslate nohighlight">\(Q\)</span> 在圆 <span class="math notranslate nohighlight">\(O\)</span> 上，且 <span class="math notranslate nohighlight">\(|O P|=4 \sqrt{2}\)</span> ，圆 <span class="math notranslate nohighlight">\(O\)</span> 的圆心为 <span class="math notranslate nohighlight">\(O(0,0)\)</span> ，半径 <span class="math notranslate nohighlight">\(r=2\)</span>，</p>
 <p>所以当 <span class="math notranslate nohighlight">\(O P \perp l\)</span> ，且 <span class="math notranslate nohighlight">\(Q, ~ O, ~ P\)</span> 三点共线时，点 <span class="math notranslate nohighlight">\(Q\)</span> 到直线 <span class="math notranslate nohighlight">\(l\)</span> 的距离 <span class="math notranslate nohighlight">\(d\)</span> 最大，最大为 <span class="math notranslate nohighlight">\(4 \sqrt{2}+2\)</span> ，此时 <span class="math notranslate nohighlight">\(k_{O P}=\frac{-4-0}{4-0}=-1\)</span> ，所以直线 <span class="math notranslate nohighlight">\(l\)</span> 的斜率为 1 ，即 <span class="math notranslate nohighlight">\(2+t=1+t\)</span> ，无解，</p>
@@ -1094,17 +1093,15 @@ L = \sqrt{1+\frac{1}{k^2}}|y_1-y_2| = \sqrt{1+\frac{1}{k^2}}\sqrt{(y_1 + y_2)^2 
 <p>则 <span class="math notranslate nohighlight">\(\left\{\begin{array}{c}\frac{2-n}{1-m}=-1, \\ \frac{m+1}{2}-\frac{n+2}{2}+8=0,\end{array}\right.\)</span> 解得 <span class="math notranslate nohighlight">\(\left\{\begin{array}{c}m=-6, \\ n=9,\end{array}\right.\)</span></p>
 <p>即 <span class="math notranslate nohighlight">\(C_1\)</span> 关于直线 <span class="math notranslate nohighlight">\(x-y+8=0\)</span> 对称点为 <span class="math notranslate nohighlight">\(A(-6,9)\)</span> ，
 连接 <span class="math notranslate nohighlight">\(A C_2\)</span> 交直线于点 <span class="math notranslate nohighlight">\(M\)</span> ，此时 <span class="math notranslate nohighlight">\(|P M|+|M Q|\)</span> 最小，</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-27-18">
 \[
 |P M|+|M Q| \geq\left|M C_1\right|+\left|M C_2\right|-4 \sqrt{3}=\left|C_2 A\right|-4 \sqrt{3}=\sqrt{(-6+3)^2+(9+1)^2}-4 \sqrt{3}=\sqrt{109}-4 \sqrt{3},
-\]</div>
+\]</div><a class="eq-number" href="#eq-27-18">(27.18)</a></div>
 <p>即 <span class="math notranslate nohighlight">\(|P M|+|M Q|\)</span> 的最小值为 <span class="math notranslate nohighlight">\(\sqrt{109}-4 \sqrt{3}\)</span> ，D正确．</p>
 </div>
 </section>
 </section>
-
-
-                </article>
+</article>
               
 
               

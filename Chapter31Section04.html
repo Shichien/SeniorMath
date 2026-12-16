@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter31Section04';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -770,54 +770,53 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>二级结论<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
 <section id="id2">
 <h2>阿基米德三角形<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定义</p>
+<div class="important admonition book-definition" id="definition-31-2">
+<p class="admonition-title"><a class="book-label" href="#definition-31-2">定义 31.2</a></p>
 <p>如图，<span class="math notranslate nohighlight">\(\triangle A H B\)</span> 称为阿基米德三角形。</p>
 <p>设：<span class="math notranslate nohighlight">\(A\left(x_1, y_1\right) 、 B\left(x_2, y_2\right), A B\)</span> 中点 <span class="math notranslate nohighlight">\(G\left(x_0, y_0\right)\)</span> ，直线 <span class="math notranslate nohighlight">\(A B: x=t y+\frac{p}{2}\)</span> ．则：</p>
 </div>
-<p><img alt="二级结论 · 图 256" src="_images/fig-256.png" /></p>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<p><img alt="二级结论 · 图 256" src="_images/fig-256.svg"/></p>
+<div class="important admonition book-theorem" id="theorem-31-2">
+<p class="admonition-title"><a class="book-label" href="#theorem-31-2">定理 31.2</a></p>
 <p>（1）第一焦半径公式：<span class="math notranslate nohighlight">\(|A F|=|A N|=x_1+\frac{p}{2}\)</span> ，即：<span class="math notranslate nohighlight">\(|A F|=x_1+\frac{p}{2}\)</span> ，同理有：<span class="math notranslate nohighlight">\(|B F|=x_2+\frac{p}{2}\)</span>.</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-31-3">
 \[
 |A B|=|A F|+|B F|=x_1+x_2+p=2\left(x_0+\frac{p}{2}\right)
-\]</div>
+\]</div><a class="eq-number" href="#eq-31-3">(31.3)</a></div>
 <p>（2）第二焦半径公式：设直线 <span class="math notranslate nohighlight">\(A B\)</span> 的倾斜角为 <span class="math notranslate nohighlight">\(\alpha\)</span> ，则有：<span class="math notranslate nohighlight">\(|A F|=\frac{p}{1-\cos \alpha}\)</span>、<span class="math notranslate nohighlight">\(|B F|=\frac{p}{1+\cos \alpha}\)</span>（长减短加）</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-31-4">
 \[
 |A B|=|A F|+|B F|=\frac{2 p}{1-\cos ^2 \alpha}=\frac{2 p}{\sin ^2 \alpha}
-\]</div>
+\]</div><a class="eq-number" href="#eq-31-4">(31.4)</a></div>
 <p>另外，这两条焦半径的长度还可以得到倒数关系：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-31-5">
 \[
 \frac{1}{|F A|}+\frac{1}{|F B|}=\frac{1-\cos \alpha}{p}+\frac{1+\cos \alpha}{p}=\frac{2}{p}
-\]</div>
+\]</div><a class="eq-number" href="#eq-31-5">(31.5)</a></div>
 <p>（3）抛物线的坐标平均性：<span class="math notranslate nohighlight">\(\left\{\begin{array}{l}x=t y+\frac{p}{2} \\ y^2=2 p x\end{array} \Longrightarrow y^2-2 p t y-p^2=0 \Longrightarrow\left\{\begin{array}{l}y_1 y_2=-p^2 \\ x_1 x_2=\frac{p^2}{4}\end{array}\right.\right.\)</span></p>
 <p>（4）<span class="math notranslate nohighlight">\(\because G\)</span> 到准线距离 <span class="math notranslate nohighlight">\(d=x_0+\frac{p}{2}=\frac{1}{2}|A B|\)</span> ，可知：以 <span class="math notranslate nohighlight">\(A B\)</span> 为直径的圆与准线 <span class="math notranslate nohighlight">\(l\)</span> 相切</p>
 <p>（5）<span class="math notranslate nohighlight">\(\angle H A G=\angle A H G \Longrightarrow\left\{\begin{array}{l}\triangle A N H \cong \triangle A H F \Longrightarrow F H \perp A B \\ G H / / A N / / S B / / x \text{ 轴 }\end{array}\right.\)</span></p>
 <p>（6）<span class="math notranslate nohighlight">\(H A\)</span>、<span class="math notranslate nohighlight">\(H B\)</span> 为抛物线的两条切线</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 11</p>
+<div class="note admonition book-example" id="example-31-11">
+<p class="admonition-title"><a class="book-label" href="#example-31-11">例题 31.11</a></p>
 <p>点 <span class="math notranslate nohighlight">\(F\)</span> 为抛物线 <span class="math notranslate nohighlight">\(C: y^2=4 x\)</span> 的焦点，过 <span class="math notranslate nohighlight">\(F\)</span> 的直线 <span class="math notranslate nohighlight">\(l\)</span> 与 <span class="math notranslate nohighlight">\(C\)</span> 交于 <span class="math notranslate nohighlight">\(A, B\)</span> 两点，则 <span class="math notranslate nohighlight">\(|A F|+2|B F|\)</span> 的最小值为（
 ）</p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(2 \sqrt{2}\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(4\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(3+2 \sqrt{2}\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(6\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(2 \sqrt{2}\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(4\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(3+2 \sqrt{2}\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(6\)</span></p></div>
+
+
+
 </div>
 </section>
 <section id="id3">
 <h2>焦点定值<a class="headerlink" href="#id3" title="Link to this heading">#</a></h2>
 <p>根据 <span class="math notranslate nohighlight">\(y_1 y_2 = - p^2\)</span> 和 <span class="math notranslate nohighlight">\(x_1 x_2 = \frac{p^2}{4}\)</span>，可以得到一些特殊关系。</p>
-<div class="important admonition">
-<p class="admonition-title">定理 · 斜率和点乘定值</p>
+<div class="important admonition book-theorem" id="theorem-31-3">
+<p class="admonition-title"><a class="book-label" href="#theorem-31-3">定理 31.3</a> · 斜率和点乘定值</p>
 <ol class="arabic simple">
 <li><p><span class="math notranslate nohighlight">\(k_{OA} \times k_{OB} = -4\)</span></p></li>
 <li><p><span class="math notranslate nohighlight">\(\overrightarrow{OA} \cdot \overrightarrow{OB} = -\frac34p^2\)</span></p></li>
@@ -825,23 +824,21 @@
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">证明</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-31-6">
 \[
 \overrightarrow{OA} \cdot \overrightarrow{OB} = x_1 x_2 + y_1 y_2 = -\frac34p^2
-\]</div>
+\]</div><a class="eq-number" href="#eq-31-6">(31.6)</a></div>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">证明</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-31-7">
 \[
 k_{OA} \times k_{OB} = \frac{y_1}{x_1} \times \frac{y_2}{x_2} = \frac{y_1 y_2}{x_1 x_2} = \frac{-p^2}{\frac{p^2}{4}} = -4
-\]</div>
+\]</div><a class="eq-number" href="#eq-31-7">(31.7)</a></div>
 </div>
 </section>
 </section>
-
-
-                </article>
+</article>
               
 
               

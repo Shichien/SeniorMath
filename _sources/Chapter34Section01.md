@@ -16,7 +16,7 @@
 
 我们把第一次取出的数放在横轴上，第二次取出的数放在纵轴上．每取两次，就得到图中的一个点．
 
-![概率模型 · 图 535](images/fig-535.png)
+![概率模型 · 图 535](images/fig-535.svg)
 
 看蓝色虚线，和为 $1$ 有 $\left(\dfrac14,\dfrac34\right),\left(\dfrac12,\dfrac12\right),\left(\dfrac34,\dfrac14\right)$ 三种取法，而和为 $\dfrac32$ 只有一种取法．所以这五个和出现的可能性并不相同．
 
@@ -115,7 +115,7 @@ $$
 
 故选 D．
 
-![概率模型 · 图 536](images/fig-536.png)
+![概率模型 · 图 536](images/fig-536.svg)
 
 `````
 
@@ -130,7 +130,7 @@ $$
 
 1. 如图（2），$\triangle ABC$ 是一个小型花园，阴影部分为与三边相切的圆形水池，$AB=10\,\mathrm{m}, AC=8\,\mathrm{m}, BC=6\,\mathrm{m}$．若一片树叶在花园内的落点均匀分布，则落入水池的概率为 $\underline{\qquad\qquad}$．（$\pi$ 取 $3$）
 
-![概率模型 · 图 537](images/fig-537.png)
+![概率模型 · 图 537](images/fig-537.svg)
 
 `````{admonition} 解答
 :class: tip dropdown

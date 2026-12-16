@@ -77,19 +77,19 @@ $$
 幂函数的性质取决于$k$的取值。
 $k=0$ 和 $k$ 为正整数：
 
-![幂函数 · 图 425](images/fig-425.png)
+![幂函数 · 图 425](images/fig-425.svg)
 
 *$y=1$ ($k=0$)*
 
-![幂函数 · 图 426](images/fig-426.png)
+![幂函数 · 图 426](images/fig-426.svg)
 
 *$k$ 为正整数*
 
-![幂函数 · 图 427](images/fig-427.png)
+![幂函数 · 图 427](images/fig-427.svg)
 
 *$k$ 为负整数*
 
-![幂函数 · 图 428](images/fig-428.png)
+![幂函数 · 图 428](images/fig-428.svg)
 
 *$k$ 为分数*
 

@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter25Section01';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -777,85 +777,84 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>数列的基本概念<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-25-1">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-1">定理 25.1</a></p>
 <p>按照一定次序排列的一列数称为数列 (Sequence).</p>
 <p>数列中的每一个数都叫做这个数列的项 (Term)．记作 <span class="math notranslate nohighlight">\(\{a_n\}\)</span>，其中 <span class="math notranslate nohighlight">\(a_n\)</span> 称为数列的通项。</p>
 </div>
 <section id="id2">
 <h2>数列的通项公式<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定义</p>
+<div class="important admonition book-definition" id="definition-25-1">
+<p class="admonition-title"><a class="book-label" href="#definition-25-1">定义 25.1</a></p>
 <p>数列 <span class="math notranslate nohighlight">\(\{a_n\}\)</span> 的通项公式是一个函数 <span class="math notranslate nohighlight">\(f(n)\)</span>，使得对于每个正整数 <span class="math notranslate nohighlight">\(n\)</span>，都有 <span class="math notranslate nohighlight">\(a_n = f(n)\)</span>。</p>
 <p>数列实际上就是一个函数中，只取了正整数的部分，这些离散的点组合起来，称为数列。</p>
-<p><img alt="数列的基本概念 · 图 480" src="_images/fig-480.png" /></p>
+<p><img alt="数列的基本概念 · 图 480" src="_images/fig-480.svg"/></p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 1</p>
+<div class="note admonition book-example" id="example-25-1">
+<p class="admonition-title"><a class="book-label" href="#example-25-1">例题 25.1</a></p>
 <p>数列 <span class="math notranslate nohighlight">\(1, \frac{1}{2}, \frac{1}{3}, \frac{1}{4}, \dots\)</span> 的通项公式可以表示为 <span class="math notranslate nohighlight">\(a_n = \frac{1}{n}\)</span>。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">习题 1</p>
+<div class="note admonition book-problem" id="problem-25-1">
+<p class="admonition-title"><a class="book-label" href="#problem-25-1">习题 25.1</a></p>
 <p>数列 <span class="math notranslate nohighlight">\(1,4,9,16,25,...\)</span> 的通项公式如何表示？</p>
 </div>
 <section id="id3">
 <h3>数列的正整数性<a class="headerlink" href="#id3" title="Link to this heading">#</a></h3>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-25-2">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-2">定理 25.2</a></p>
 <p>数列中的 <span class="math notranslate nohighlight">\(a_n\)</span> 一定是满足 <span class="math notranslate nohighlight">\(n \in \mathbf{N}^*\)</span> 的条件，即 <span class="math notranslate nohighlight">\(n\)</span> 是正整数。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 2</p>
+<div class="note admonition book-example" id="example-25-2">
+<p class="admonition-title"><a class="book-label" href="#example-25-2">例题 25.2</a></p>
 <p>求数列 <span class="math notranslate nohighlight">\(a_n = n + \frac{5}{n}\)</span> 的最小项是第几项？</p>
 </div>
 </section>
 </section>
 <section id="n">
 <h2>数列的前 <span class="math notranslate nohighlight">\(n\)</span> 项和<a class="headerlink" href="#n" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定义</p>
+<div class="important admonition book-definition" id="definition-25-2">
+<p class="admonition-title"><a class="book-label" href="#definition-25-2">定义 25.2</a></p>
 <p>数列 <span class="math notranslate nohighlight">\(\{a_n\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和记作 <span class="math notranslate nohighlight">\(S_n = a_1 + a_2 + \cdots + a_n\)</span>，其中 <span class="math notranslate nohighlight">\(n\)</span> 是正整数。</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-25-3">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-3">定理 25.3</a></p>
 <p>数列 <span class="math notranslate nohighlight">\(\{a_n\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和 <span class="math notranslate nohighlight">\(S_n\)</span> 的通项公式可以使用 Sum 符号表示。为：<span class="math notranslate nohighlight">\(S_n = \sum_{k=1}^{n} a_k\)</span>。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">习题 2</p>
+<div class="note admonition book-problem" id="problem-25-2">
+<p class="admonition-title"><a class="book-label" href="#problem-25-2">习题 25.2</a></p>
 <p>数列 <span class="math notranslate nohighlight">\(1,4,9,16,25,...\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和是多少？</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理 · 平方和公式和立方和公式</p>
-<div class="math notranslate nohighlight">
+<div class="important admonition book-theorem" id="theorem-25-4">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-4">定理 25.4</a> · 平方和公式和立方和公式</p>
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-1">
 \[
 1^2 + 2^2 + 3^2 + \dots + n^2
-\]</div>
+\]</div><a class="eq-number" href="#eq-25-1">(25.1)</a></div>
 <p>其求和公式为：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-2">
 \[
 \sum_{i=1}^{n} i^2 = \frac{n(n+1)(2n+1)}{6}
-\]</div>
-<div class="math notranslate nohighlight">
+\]</div><a class="eq-number" href="#eq-25-2">(25.2)</a></div>
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-3">
 \[
 1^3 + 2^3 + 3^3 + \dots + n^3
-\]</div>
+\]</div><a class="eq-number" href="#eq-25-3">(25.3)</a></div>
 <p>其求和公式为：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-4">
 \[
 \sum_{i=1}^{n} i^3 = \left[ \frac{n(n+1)}{2} \right]^2
-\]</div>
+\]</div><a class="eq-number" href="#eq-25-4">(25.4)</a></div>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">证明</p>
 <p>我们使用草垛法证明。对于不同的 <span class="math notranslate nohighlight">\(n \times n\)</span> 的正方形，可以取：</p>
-<p><img alt="数列的基本概念 · 图 481" src="_images/fig-481.png" /></p>
+<p><img alt="数列的基本概念 · 图 481" src="_images/fig-481.svg"/></p>
 <p>我们把它复制成三份，则有 <span class="math notranslate nohighlight">\(3(1^2+2^2+3^2+\cdots+n^2)\)</span>.</p>
-<p><img alt="数列示意图" src="_images/sequence-diagram-01.png" />
+<p><img alt="数列示意图" src="_images/sequence-diagram-01.png"/>
 复制成三份</p>
-<p><img alt="数列示意图" src="_images/sequence-diagram-03.png" />
+<p><img alt="数列示意图" src="_images/sequence-diagram-03.png"/>
 补全成立体形状</p>
 <p>再把顶层的一半补全到剩下的位置，就会有高为 <span class="math notranslate nohighlight">\(n+\frac{1}{2}\)</span>.
 乘起来除以 <span class="math notranslate nohighlight">\(3\)</span> 即可得到正确结果。</p>
@@ -867,22 +866,22 @@
 </section>
 <section id="s-n-a-n">
 <h2><span class="math notranslate nohighlight">\(S_n\)</span> 与 <span class="math notranslate nohighlight">\(a_n\)</span> 的关系<a class="headerlink" href="#s-n-a-n" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-25-5">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-5">定理 25.5</a></p>
 <p>对于任意数列 <span class="math notranslate nohighlight">\(\{a_n\}\)</span>，其前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(S_n = a_1 + a_2 + \dots + a_n\)</span>。
 其通项 <span class="math notranslate nohighlight">\(a_n\)</span> 与前 <span class="math notranslate nohighlight">\(n\)</span> 项和 <span class="math notranslate nohighlight">\(S_n\)</span> 存在如下关系：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-5">
 \[\begin{split}
 a_n = \begin{cases} S_1 &amp; n=1 \\ S_n - S_{n-1} &amp; n \geq 2 \end{cases}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-25-5">(25.5)</a></div>
 <p>此关系对任意数列都成立，是求通项公式的重要方法。使用后务必检验 <span class="math notranslate nohighlight">\(n=1\)</span> 是否符合 <span class="math notranslate nohighlight">\(n \geq 2\)</span> 的表达式。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 3</p>
+<div class="note admonition book-example" id="example-25-3">
+<p class="admonition-title"><a class="book-label" href="#example-25-3">例题 25.3</a></p>
 <p>已知数列 <span class="math notranslate nohighlight">\(\{a_n\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和 <span class="math notranslate nohighlight">\(S_n = 2n^2 - n\)</span>，则其通项公式 <span class="math notranslate nohighlight">\(a_n\)</span> 为 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span></p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 4</p>
+<div class="note admonition book-example" id="example-25-4">
+<p class="admonition-title"><a class="book-label" href="#example-25-4">例题 25.4</a></p>
 <p>设数列 <span class="math notranslate nohighlight">\(\{a_n\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(S_n = n^2 + 3n + 1\)</span>。求数列的通项公式 <span class="math notranslate nohighlight">\(a_n\)</span>。</p>
 </div>
 <div class="warning admonition">
@@ -890,15 +889,15 @@ a_n = \begin{cases} S_1 &amp; n=1 \\ S_n - S_{n-1} &amp; n \geq 2 \end{cases}
 <p>数列中一旦一个式子里同时出现了 <span class="math notranslate nohighlight">\(a_n\)</span> 和 <span class="math notranslate nohighlight">\(S_n\)</span>，都是要把 <span class="math notranslate nohighlight">\(S_n\)</span> 消掉的！这样才能完整地得到 <span class="math notranslate nohighlight">\(a_n\)</span> 的关系！</p>
 <p>方法是令 <span class="math notranslate nohighlight">\(n = n-1\)</span></p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 5</p>
+<div class="note admonition book-example" id="example-25-5">
+<p class="admonition-title"><a class="book-label" href="#example-25-5">例题 25.5</a></p>
 <p>（2023·甲卷·理 17）设 <span class="math notranslate nohighlight">\(S_n\)</span> 为数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和，已知 <span class="math notranslate nohighlight">\(a_2=1,2 S_n=n a_n\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>求 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的通项公式；</p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 6</p>
+<div class="note admonition book-example" id="example-25-6">
+<p class="admonition-title"><a class="book-label" href="#example-25-6">例题 25.6</a></p>
 <p>（2021·浙江·20）已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(S_n, a_1=-\frac{9}{4}\)</span> ，且 <span class="math notranslate nohighlight">\(4 S_{n+1}=3 S_n-91\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>（1）求数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的通项；</p></li>
@@ -907,24 +906,24 @@ a_n = \begin{cases} S_1 &amp; n=1 \\ S_n - S_{n-1} &amp; n \geq 2 \end{cases}
 </section>
 <section id="id4">
 <h2>数列的单调性<a class="headerlink" href="#id4" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-25-6">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-6">定理 25.6</a></p>
 <p>严格增数列和严格减数列应该分别满足：</p>
 <ul class="simple">
 <li><p>严格增数列：对于任意的正整数 <span class="math notranslate nohighlight">\(n\)</span>，都有 <span class="math notranslate nohighlight">\(a_n &lt; a_{n+1}\)</span>。</p></li>
 <li><p>严格减数列：对于任意的正整数 <span class="math notranslate nohighlight">\(n\)</span>，都有 <span class="math notranslate nohighlight">\(a_n &gt; a_{n+1}\)</span>。</p></li>
 </ul>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 7</p>
+<div class="note admonition book-example" id="example-25-7">
+<p class="admonition-title"><a class="book-label" href="#example-25-7">例题 25.7</a></p>
 <p>已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的通项公式为 <span class="math notranslate nohighlight">\(a_n=\frac{k-n}{3^n}\)</span> ，若 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 是递增数列，则 <span class="math notranslate nohighlight">\(k\)</span> 的取值范围为 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\((-\infty, 1)\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\((1,+\infty)\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\left(-\infty, \frac{1}{2}\right)\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\left(\frac{1}{2},+\infty\right)\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\((-\infty, 1)\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\((1,+\infty)\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(\left(-\infty, \frac{1}{2}\right)\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(\left(\frac{1}{2},+\infty\right)\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 8</p>
+<div class="note admonition book-example" id="example-25-8">
+<p class="admonition-title"><a class="book-label" href="#example-25-8">例题 25.8</a></p>
 <p>已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 是严格增数列且 <span class="math notranslate nohighlight">\(a_n=n^2+k n+2\)</span>（ <span class="math notranslate nohighlight">\(n\)</span> 为正整数），则实数 <span class="math notranslate nohighlight">\(k\)</span> 的取值范围为 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p>
 </div>
 <div class="tip dropdown admonition">
@@ -934,63 +933,63 @@ a_n = \begin{cases} S_1 &amp; n=1 \\ S_n - S_{n-1} &amp; n \geq 2 \end{cases}
 <p>显然数列 <span class="math notranslate nohighlight">\(\{-2 n-1\}\)</span> 为递减数列，故 <span class="math notranslate nohighlight">\(k&gt;(-2 n-1)_{\max }=-3\)</span></p>
 <p>因此，实数 <span class="math notranslate nohighlight">\(k\)</span> 的取值范围是 <span class="math notranslate nohighlight">\((-3,+\infty)\)</span>.</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 9</p>
+<div class="note admonition book-example" id="example-25-9">
+<p class="admonition-title"><a class="book-label" href="#example-25-9">例题 25.9</a></p>
 <p>已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的通项公式为 <span class="math notranslate nohighlight">\(a_n=\frac{3^n-1}{3^n}\)</span> ，前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(S_n\)</span> ，则下列结论正确的是 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span>（ <strong>D 留到之后做</strong> ）</p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(a_1=\frac{2}{3}\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 是递减数列</p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(a_n \geq \frac{2}{3}\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(S_n&gt;n-\frac{1}{2}\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(a_1=\frac{2}{3}\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 是递减数列</p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(a_n \geq \frac{2}{3}\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(S_n&gt;n-\frac{1}{2}\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 10</p>
+<div class="note admonition book-example" id="example-25-10">
+<p class="admonition-title"><a class="book-label" href="#example-25-10">例题 25.10</a></p>
 <p>已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和 <span class="math notranslate nohighlight">\(S_n=9 n-n^2\)</span> ，则下列说法正确的是 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(S_n\)</span> 的最大值为 20</p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(a_1, a_7, a_4\)</span> 成等比数列</p>
-<p><strong>C.</strong> 数列 <span class="math notranslate nohighlight">\(\left\{\frac{S_n}{n}\right\}\)</span> 是递减数列</p>
-<p><strong>D.</strong> 数列 <span class="math notranslate nohighlight">\(\left\{\frac{a_n}{n}\right\}\)</span> 是递增数列</p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(S_n\)</span> 的最大值为 20</p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(a_1, a_7, a_4\)</span> 成等比数列</p><p role="listitem"><strong>C.</strong> 数列 <span class="math notranslate nohighlight">\(\left\{\frac{S_n}{n}\right\}\)</span> 是递减数列</p><p role="listitem"><strong>D.</strong> 数列 <span class="math notranslate nohighlight">\(\left\{\frac{a_n}{n}\right\}\)</span> 是递增数列</p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 11</p>
+<div class="note admonition book-example" id="example-25-11">
+<p class="admonition-title"><a class="book-label" href="#example-25-11">例题 25.11</a></p>
 <p>已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 不是递增数列，且 <span class="math notranslate nohighlight">\(a_n=\left\{\begin{array}{l}3, n=1 \\ 2 k n-k+1, n \geq 2\end{array}\right.\)</span> ，则 <span class="math notranslate nohighlight">\(k\)</span> 的取值范围为  <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p>
 </div>
 <div class="tip admonition">
 <p class="admonition-title">提示</p>
 <p>请分为 <span class="math notranslate nohighlight">\(k &gt; 0\)</span> 和 <span class="math notranslate nohighlight">\(k &lt; 0\)</span> 两种情况来做。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 12</p>
+<div class="note admonition book-example" id="example-25-12">
+<p class="admonition-title"><a class="book-label" href="#example-25-12">例题 25.12</a></p>
 <p>已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 满足 <span class="math notranslate nohighlight">\(a_n=\left\{\begin{array}{l}(1-3 a) n+15 a, n \leq 4 \\ 4 a^{n-3}+4, n \geq 5\end{array}\right.\)</span> ，若 <span class="math notranslate nohighlight">\(\forall n \in \mathbf{N}^*, a_{n+1}&lt;a_n\)</span> 恒成立，则实数 <span class="math notranslate nohighlight">\(a\)</span> 的取值范围是 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\left(0, \frac{3}{4}\right)\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\left(\frac{1}{3},+\infty\right)\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\left(\frac{1}{3}, \frac{3}{4}\right)\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\left(\frac{1}{3}, \frac{3}{4}\right]\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(\left(0, \frac{3}{4}\right)\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(\left(\frac{1}{3},+\infty\right)\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(\left(\frac{1}{3}, \frac{3}{4}\right)\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(\left(\frac{1}{3}, \frac{3}{4}\right]\)</span></p></div>
+
+
+
 </div>
 <div class="tip admonition">
 <p class="admonition-title">提示</p>
 <p>回顾必修一单调性的知识即可。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 13</p>
+<div class="note admonition book-example" id="example-25-13">
+<p class="admonition-title"><a class="book-label" href="#example-25-13">例题 25.13</a></p>
 <p>已知函数 <span class="math notranslate nohighlight">\(f(x)=\left\{\begin{array}{c}x^2+a x+5, x \leq 1 \\ -\frac{a}{x}, x&gt;1\end{array}\right.\)</span> 是 <span class="math notranslate nohighlight">\(\mathbf{R}\)</span> 上的减函数，则实数 <span class="math notranslate nohighlight">\(a\)</span> 的取值范围是 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(-3 \leq a \leq-2\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(-3 \leq a \leq 0\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(a \leq-2\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(a&lt;0\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(-3 \leq a \leq-2\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(-3 \leq a \leq 0\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(a \leq-2\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(a&lt;0\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 14</p>
+<div class="note admonition book-example" id="example-25-14">
+<p class="admonition-title"><a class="book-label" href="#example-25-14">例题 25.14</a></p>
 <p>已知函数 <span class="math notranslate nohighlight">\(f(x)=\left\{\begin{array}{l}-x^2-a x-5, x \leq 1 \\ \frac{a}{x}, x&gt;1\end{array}\right.\)</span> 是 R 上的增函数，则 <span class="math notranslate nohighlight">\(a\)</span> 的取值范围是 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(-3 \leq a \leq-2\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(a \leq-2\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(-3 \leq a \leq 0\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(a \leq 0\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(-3 \leq a \leq-2\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(a \leq-2\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(-3 \leq a \leq 0\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(a \leq 0\)</span></p></div>
+
+
+
 </div>
 </section>
 <section id="id5">
 <h2>周期数列<a class="headerlink" href="#id5" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-25-7">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-7">定理 25.7</a></p>
 <p>如果数列 <span class="math notranslate nohighlight">\(\{a_n\}\)</span> 存在正整数 <span class="math notranslate nohighlight">\(p\)</span> 使得对于任意的正整数 <span class="math notranslate nohighlight">\(n\)</span>，都有 <span class="math notranslate nohighlight">\(a_{n+p} = a_n\)</span>，则称 <span class="math notranslate nohighlight">\(\{a_n\}\)</span> 为周期数列，<span class="math notranslate nohighlight">\(p\)</span> 称为周期。</p>
 </div>
 <div class="tip admonition">
@@ -998,17 +997,17 @@ a_n = \begin{cases} S_1 &amp; n=1 \\ S_n - S_{n-1} &amp; n \geq 2 \end{cases}
 <p>并不是所有的数列都能简单地看出周期是多少。</p>
 <p>在处理周期数列时，可以通过观察数列的前几项来猜测周期。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 15</p>
+<div class="note admonition book-example" id="example-25-15">
+<p class="admonition-title"><a class="book-label" href="#example-25-15">例题 25.15</a></p>
 <p>数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 满足 <span class="math notranslate nohighlight">\(a_{n+1}=\left\{\begin{array}{l}2 a_n, 0 \leq a_n \leq 1 \\ a_n-1,\left(a_n&gt;1\right)\end{array}\right.\)</span> ，且 <span class="math notranslate nohighlight">\(a_1=\frac{6}{7}\)</span> ，则 <span class="math notranslate nohighlight">\(a_{2017}=\)</span> <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 16</p>
+<div class="note admonition book-example" id="example-25-16">
+<p class="admonition-title"><a class="book-label" href="#example-25-16">例题 25.16</a></p>
 <p>在数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 中，已知 <span class="math notranslate nohighlight">\(a_1=6, ~ a_2=3, ~ a_{n+1}=a_{n+2}+a_n\)</span> ，则 <span class="math notranslate nohighlight">\(a_{2025}=\)</span> <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(3\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(-3\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(6\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(-6\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(3\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(-3\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(6\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(-6\)</span></p></div>
+
+
+
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
@@ -1016,30 +1015,28 @@ a_n = \begin{cases} S_1 &amp; n=1 \\ S_n - S_{n-1} &amp; n \geq 2 \end{cases}
 <p><span class="math notranslate nohighlight">\(~ a_{n+2}=a_{n+3}+a_{n+1}\)</span> ，所以 <span class="math notranslate nohighlight">\(a_{n+3}=-a_n\)</span> ，所以 <span class="math notranslate nohighlight">\(a_{n+6}=-a_{n+3}=a_n\)</span></p>
 <p>因此数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 是周期数列，周期为 6 ，所以 <span class="math notranslate nohighlight">\(a_{2025}=a_{337 \times 6+3}=a_3=-3\)</span></p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 17</p>
+<div class="note admonition book-example" id="example-25-17">
+<p class="admonition-title"><a class="book-label" href="#example-25-17">例题 25.17</a></p>
 <p>已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 满足 <span class="math notranslate nohighlight">\(a_1=1, a_{n+1}=2-\frac{4}{a_n}\)</span> ，则 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 2025 项和为 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(2024\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(2025\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(2026\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(2027\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(2024\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(2025\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(2026\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(2027\)</span></p></div>
+
+
+
 </div>
 </section>
 <section id="id6">
 <h2>数列求和<a class="headerlink" href="#id6" title="Link to this heading">#</a></h2>
-<div class="note admonition">
-<p class="admonition-title">例题 18</p>
+<div class="note admonition book-example" id="example-25-18">
+<p class="admonition-title"><a class="book-label" href="#example-25-18">例题 25.18</a></p>
 <p>（2020·浙江·11）已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 满足 <span class="math notranslate nohighlight">\(a_n=\frac{n(n+1)}{2}\)</span> ，则 <span class="math notranslate nohighlight">\(S_3=\)</span> <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span> ．</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 19</p>
+<div class="note admonition book-example" id="example-25-19">
+<p class="admonition-title"><a class="book-label" href="#example-25-19">例题 25.19</a></p>
 <p>（2019·上海·8）已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(S_n\)</span> ，且满足 <span class="math notranslate nohighlight">\(S_n+a_n=2\)</span> ，则 <span class="math notranslate nohighlight">\(S_5=\)</span> <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span> ．</p>
 </div>
 </section>
 </section>
-
-
-                </article>
+</article>
               
 
               

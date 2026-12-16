@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter19Section10';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -755,11 +755,10 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>分段函数<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
-<div class="note admonition">
-<p class="admonition-title">例题 21</p>
+<div class="note admonition book-example" id="example-19-21">
+<p class="admonition-title"><a class="book-label" href="#example-19-21">例题 19.21</a></p>
 <p>设 <span class="math notranslate nohighlight">\(f(x)=\left\{\begin{array}{ll}x, &amp; x \geq 1, \\ \mathrm{e}^x, &amp; x&lt;1,\end{array} g(x)=\left\{\begin{array}{ll}x^2-1, &amp; x \geq 0, \\ x+2, &amp; x&lt;0,\end{array}\right.\right.\)</span>, 求 <span class="math notranslate nohighlight">\(f[g(x)]\)</span>.</p>
 </div>
 <div class="tip dropdown admonition">
@@ -767,50 +766,48 @@
 <ol class="arabic simple">
 <li><p>首先，将 <span class="math notranslate nohighlight">\(f(x)\)</span> 中的 <span class="math notranslate nohighlight">\(x\)</span> 替换为 <span class="math notranslate nohighlight">\(g(x)\)</span>。</p></li>
 </ol>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-19-16">
 \[\begin{split}
 f[g(x)] = \begin{cases} g(x), &amp; g(x) \ge 1 \\ e^{g(x)}, &amp; g(x) &lt; 1 \end{cases}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-19-16">(19.16)</a></div>
 <ol class="arabic simple">
 <li><p>接下来，根据 <span class="math notranslate nohighlight">\(g(x)\)</span> 的表达式，确定 <span class="math notranslate nohighlight">\(g(x) \ge 1\)</span> 和 <span class="math notranslate nohighlight">\(g(x) &lt; 1\)</span> 对应的 <span class="math notranslate nohighlight">\(x\)</span> 范围。</p></li>
 </ol>
 <ul class="simple">
 <li><p>当 <span class="math notranslate nohighlight">\(g(x) \ge 1\)</span> 时:</p></li>
 </ul>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-19-17">
 \[\begin{split}
 \begin{cases} x^2-1 \ge 1, &amp; x \ge 0 \\ x+2 \ge 1, &amp; x &lt; 0 \end{cases}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-19-17">(19.17)</a></div>
 <p>对于第一种情况：<span class="math notranslate nohighlight">\(x^2-1 \ge 1 \implies x^2 \ge 2 \implies x \ge \sqrt{2}\)</span> (因为 <span class="math notranslate nohighlight">\(x \ge 0\)</span>)</p>
 <p>对于第二种情况：<span class="math notranslate nohighlight">\(x+2 \ge 1 \implies x \ge -1\)</span>. 结合 <span class="math notranslate nohighlight">\(x &lt; 0\)</span>，得到 <span class="math notranslate nohighlight">\(-1 \le x &lt; 0\)</span>.</p>
 <p>综上，当 <span class="math notranslate nohighlight">\(x \ge \sqrt{2}\)</span> 或 <span class="math notranslate nohighlight">\(-1 \le x &lt; 0\)</span> 时，<span class="math notranslate nohighlight">\(f[g(x)]=g(x)\)</span>。</p>
 <ul class="simple">
 <li><p>当 <span class="math notranslate nohighlight">\(g(x) &lt; 1\)</span> 时:</p></li>
 </ul>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-19-18">
 \[\begin{split}
 \begin{cases} x^2-1 &lt; 1, &amp; x \ge 0 \\ x+2 &lt; 1, &amp; x &lt; 0 \end{cases}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-19-18">(19.18)</a></div>
 <p>对于第一种情况：<span class="math notranslate nohighlight">\(x^2-1 &lt; 1 \implies x^2 &lt; 2 \implies -\sqrt{2} &lt; x &lt; \sqrt{2}\)</span>. 结合 <span class="math notranslate nohighlight">\(x \ge 0\)</span>，得到 <span class="math notranslate nohighlight">\(0 \le x &lt; \sqrt{2}\)</span>.</p>
 <p>对于第二种情况：<span class="math notranslate nohighlight">\(x+2 &lt; 1 \implies x &lt; -1\)</span>. 结合 <span class="math notranslate nohighlight">\(x &lt; 0\)</span>，得到 <span class="math notranslate nohighlight">\(x &lt; -1\)</span>.</p>
 <p>综上，当 <span class="math notranslate nohighlight">\(0 \le x &lt; \sqrt{2}\)</span> 或 <span class="math notranslate nohighlight">\(x &lt; -1\)</span> 时，<span class="math notranslate nohighlight">\(f[g(x)]=e^{g(x)}\)</span>。</p>
 <ol class="arabic simple">
 <li><p>最后，根据上述分类，将 <span class="math notranslate nohighlight">\(g(x)\)</span> 的具体表达式代入。</p></li>
 </ol>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-19-19">
 \[\begin{split}
 f[g(x)] = \begin{cases} g(x), &amp; x \in [-1, 0) \cup [\sqrt{2}, +\infty) \\ e^{g(x)}, &amp; x \in (-\infty, -1) \cup [0, \sqrt{2}) \end{cases}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-19-19">(19.19)</a></div>
 <p>即</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-19-20">
 \[\begin{split}
 f[g(x)] = \begin{cases} x+2, &amp; -1 \le x &lt; 0 \\ x^2-1, &amp; x \ge \sqrt{2} \\ e^{x+2}, &amp; x &lt; -1 \\ e^{x^2-1}, &amp; 0 \le x &lt; \sqrt{2} \end{cases}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-19-20">(19.20)</a></div>
 </div>
 </section>
-
-
-                </article>
+</article>
               
 
               

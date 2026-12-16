@@ -304,7 +304,7 @@ $$
 \neg (p \land q) \iff \neg p \lor \neg q
 $$
 
-![集合 · 图 411](images/fig-411.png)
+![集合 · 图 411](images/fig-411.svg)
 
 *定理韦恩图可视化*
 

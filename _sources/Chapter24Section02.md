@@ -21,7 +21,7 @@ $$
 
 ## 长方体及其切割体模型
 
-![外接球 · 图 227](images/fig-227.png)
+![外接球 · 图 227](images/fig-227.svg)
 
 *三棱锥的外接球就是长方体的外接球*
 
@@ -95,7 +95,7 @@ $$
 
 除了最明显的三垂直之外，还有可能出现类似这样的模型：
 
-![外接球 · 图 228](images/fig-228.png)
+![外接球 · 图 228](images/fig-228.svg)
 
 `````{admonition} 例题 5
 :class: note
@@ -131,7 +131,7 @@ $V - ABC, \ V A \perp \text{平面}ABC, \ AB \perp BC, \ E, F \text{分别在棱
 若$VA = 4$, 则三棱锥$V - AEF$外接球的体积为 (
 )
 
-![外接球 · 图 229](images/fig-229.png)
+![外接球 · 图 229](images/fig-229.svg)
 
 **A.** $\frac{16}{3} \pi$
 
@@ -162,7 +162,7 @@ $$
 V_{\text{球}} = \frac{4}{3}\pi R^3 = \frac{4}{3}\pi \left( \frac{\sqrt{3}}{2} \right)^3 = \frac{\sqrt{3}\pi}{2}.
 $$
 
-![外接球 · 图 230](images/fig-230.png)
+![外接球 · 图 230](images/fig-230.svg)
 
 `````
 
@@ -277,7 +277,7 @@ $$
 R^2 = r^2 + \frac{h^2}{4}.
 $$
 
-![外接球 · 图 231](images/fig-231.png)
+![外接球 · 图 231](images/fig-231.svg)
 
 `````
 

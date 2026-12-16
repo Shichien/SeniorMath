@@ -1,6 +1,6 @@
 # $y=\sin x$ 的图像与性质
 
-![$y=\sin x$ 的图像与性质 · 图 441](images/fig-441.png)
+![$y=\sin x$ 的图像与性质 · 图 441](images/fig-441.svg)
 
 *$y=\sin x$ 的函数图像*
 

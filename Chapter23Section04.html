@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter23Section04';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -772,117 +772,116 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>极化恒等式<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
 <p>当出现向量点乘（如 <span class="math notranslate nohighlight">\(\overrightarrow{PA} \cdot \overrightarrow{PB}\)</span> 时），我们最简单想到 <span class="math notranslate nohighlight">\(\overrightarrow{PA} \cdot \overrightarrow{PB} = |\overrightarrow{PA}| \cdot |\overrightarrow{PB}| \cdot \cos(\theta)\)</span>，然而，当 <span class="math notranslate nohighlight">\(P\)</span> 点为动点时，<span class="math notranslate nohighlight">\(\overrightarrow{PA}\)</span> 和 <span class="math notranslate nohighlight">\(\overrightarrow{PB}\)</span> 的模长是变化的，<span class="math notranslate nohighlight">\(\theta\)</span> 也在变化，这样就很难处理了。此时极化恒等式应运而生，它是为了消除 <span class="math notranslate nohighlight">\(\theta\)</span> 的影响，变为仅与模长有关的式子。</p>
 <section id="id2">
 <h2>极化恒等式的定义<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定义</p>
+<div class="important admonition book-definition" id="definition-23-6">
+<p class="admonition-title"><a class="book-label" href="#definition-23-6">定义 23.6</a></p>
 <p>我们不妨取 <span class="math notranslate nohighlight">\(AB\)</span> 的中点 <span class="math notranslate nohighlight">\(M\)</span>，可得 <span class="math notranslate nohighlight">\(\overrightarrow{PA} = \overrightarrow{PM} + \overrightarrow{MA}\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{PB} = \overrightarrow{PM} + \overrightarrow{MB}\)</span>.</p>
 <p>根据中点，有 <span class="math notranslate nohighlight">\(\overrightarrow{MA} = -\overrightarrow{MB}\)</span>，则可以得到以下式子：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-23-21">
 \[\begin{split}
 \begin{aligned} \overrightarrow{PA} \cdot \overrightarrow{PB} &amp; =(\overrightarrow{PM} + \overrightarrow{MA}) \cdot (\overrightarrow{PM} + \overrightarrow{MB}) = (\overrightarrow{PM} - \overrightarrow{MB}) \cdot (\overrightarrow{PM} + \overrightarrow{MB}) \\ &amp; = |PM|^2 - |MB|^2 = |PM|^2 - \frac{1}{4}|AB|^2 \end{aligned}
-\end{split}\]</div>
-<p><img alt="极化恒等式 · 图 461" src="_images/fig-461.png" /></p>
+\end{split}\]</div><a class="eq-number" href="#eq-23-21">(23.21)</a></div>
+<p><img alt="极化恒等式 · 图 461" src="_images/fig-461.svg"/></p>
 <p>可简记为：<span class="math notranslate nohighlight">\(\text{中线}^2 - \frac{1}{4}\text{底边}^2\)</span></p>
 <p>注意上面提到的内容， <strong>极化恒等式在动点问题中运用的是最频繁的</strong> 。</p>
 </div>
 </section>
 <section id="id3">
 <h2>三角形极化恒等式的运用<a class="headerlink" href="#id3" title="Link to this heading">#</a></h2>
-<div class="note admonition">
-<p class="admonition-title">例题 17</p>
+<div class="note admonition book-example" id="example-23-17">
+<p class="admonition-title"><a class="book-label" href="#example-23-17">例题 23.17</a></p>
 <p>在Rt <span class="math notranslate nohighlight">\(\triangle ABC\)</span>中，角<span class="math notranslate nohighlight">\(A, B, C\)</span>所对应的边为<span class="math notranslate nohighlight">\(a, b, c, A = \frac{\pi}{6}, C = \frac{\pi}{2}, c=2, P\)</span>是<span class="math notranslate nohighlight">\(\triangle ABC\)</span>外接圆上一点，则<span class="math notranslate nohighlight">\(\overrightarrow{PC} \cdot (\overrightarrow{PA} + \overrightarrow{PB})\)</span>的最大值是 (
 )</p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(4\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(2+\sqrt{10}\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(3\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(1+\sqrt{10}\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(4\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(2+\sqrt{10}\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(3\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(1+\sqrt{10}\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 18</p>
+<div class="note admonition book-example" id="example-23-18">
+<p class="admonition-title"><a class="book-label" href="#example-23-18">例题 23.18</a></p>
 <p>在矩形<span class="math notranslate nohighlight">\(ABCD\)</span>中，<span class="math notranslate nohighlight">\(AB=2, AD=3, P\)</span>为矩形<span class="math notranslate nohighlight">\(ABCD\)</span>所在平面内的动点，且<span class="math notranslate nohighlight">\(PA=1\)</span>，则<span class="math notranslate nohighlight">\(\overrightarrow{PB} \cdot \overrightarrow{PC}\)</span>的最大值是 (
 )</p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(9\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(10\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(11\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(12\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(9\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(10\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(11\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(12\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 19</p>
+<div class="note admonition book-example" id="example-23-19">
+<p class="admonition-title"><a class="book-label" href="#example-23-19">例题 23.19</a></p>
 <p>如图，已知边长为4的正方形<span class="math notranslate nohighlight">\(ABCD\)</span>的中心与半径为<span class="math notranslate nohighlight">\(3\sqrt{2}\)</span>的圆<span class="math notranslate nohighlight">\(O\)</span>的圆心重合，点<span class="math notranslate nohighlight">\(P\)</span>是圆<span class="math notranslate nohighlight">\(O\)</span>上的一点，则<span class="math notranslate nohighlight">\(\overrightarrow{PA} \cdot \overrightarrow{PC} + \overrightarrow{PB} \cdot \overrightarrow{PD}\)</span>的值为 (
 )</p>
-<p><img alt="极化恒等式 · 图 462" src="_images/fig-462.png" /></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(16\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(20\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(28\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(32\)</span></p>
+<p><img alt="极化恒等式 · 图 462" src="_images/fig-462.svg"/></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(16\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(20\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(28\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(32\)</span></p></div>
+
+
+
 </div>
 </section>
 <section id="id4">
 <h2>多选取值范围问题<a class="headerlink" href="#id4" title="Link to this heading">#</a></h2>
-<div class="note admonition">
-<p class="admonition-title">例题 20</p>
+<div class="note admonition book-example" id="example-23-20">
+<p class="admonition-title"><a class="book-label" href="#example-23-20">例题 23.20</a></p>
 <p>如图，<span class="math notranslate nohighlight">\(\triangle ABC\)</span>是边长为<span class="math notranslate nohighlight">\(2\sqrt{3}\)</span>的正三角形，<span class="math notranslate nohighlight">\(P\)</span>是以<span class="math notranslate nohighlight">\(C\)</span>为圆心，半径为<span class="math notranslate nohighlight">\(1\)</span>的圆上任意一点，则<span class="math notranslate nohighlight">\(\overrightarrow{PA} \cdot \overrightarrow{PB}\)</span>的取值可能是<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(0\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(1\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(6\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(13\)</span></p>
-<p><img alt="极化恒等式 · 图 463" src="_images/fig-463.png" /></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(0\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(1\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(6\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(13\)</span></p></div>
+
+
+
+<p><img alt="极化恒等式 · 图 463" src="_images/fig-463.svg"/></p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 21</p>
+<div class="note admonition book-example" id="example-23-21">
+<p class="admonition-title"><a class="book-label" href="#example-23-21">例题 23.21</a></p>
 <p>如图，在<span class="math notranslate nohighlight">\(\triangle ABC\)</span>中，<span class="math notranslate nohighlight">\(AB \perp AC, \angle ABC = 30^\circ, AC=1, D\)</span>是<span class="math notranslate nohighlight">\(BC\)</span>的中点，<span class="math notranslate nohighlight">\(E\)</span>是以<span class="math notranslate nohighlight">\(B\)</span>为圆心，<span class="math notranslate nohighlight">\(BD\)</span>为半径的圆上任意一点，则<span class="math notranslate nohighlight">\(\overrightarrow{AD} \cdot \overrightarrow{AE}\)</span>的值可能为<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><img alt="极化恒等式 · 图 464" src="_images/fig-464.png" /></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{1}{2}\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(1\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{5}{2}\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(3\)</span></p>
+<p><img alt="极化恒等式 · 图 464" src="_images/fig-464.svg"/></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{1}{2}\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(1\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{5}{2}\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(3\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 22</p>
+<div class="note admonition book-example" id="example-23-22">
+<p class="admonition-title"><a class="book-label" href="#example-23-22">例题 23.22</a></p>
 <p>已知正六边形<span class="math notranslate nohighlight">\(ABCDEF\)</span>的边长为4，<span class="math notranslate nohighlight">\(P\)</span>为正六边形所在平面内一点，则<span class="math notranslate nohighlight">\(\overrightarrow{PA} \cdot (\overrightarrow{PC} + \overrightarrow{PE})\)</span>的最小值为 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 23</p>
+<div class="note admonition book-example" id="example-23-23">
+<p class="admonition-title"><a class="book-label" href="#example-23-23">例题 23.23</a></p>
 <p>如图，已知正方形<span class="math notranslate nohighlight">\(ABCD\)</span>的边长为2，若动点<span class="math notranslate nohighlight">\(P\)</span>在以<span class="math notranslate nohighlight">\(AB\)</span>为直径的半圆<span class="math notranslate nohighlight">\(E\)</span>（正方形<span class="math notranslate nohighlight">\(ABCD\)</span>内部，含边界）上，则<span class="math notranslate nohighlight">\(\overrightarrow{PC} \cdot \overrightarrow{PD}\)</span>的取值范围为 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p>
-<p><img alt="极化恒等式 · 图 465" src="_images/fig-465.png" /></p>
+<p><img alt="极化恒等式 · 图 465" src="_images/fig-465.svg"/></p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 24</p>
+<div class="note admonition book-example" id="example-23-24">
+<p class="admonition-title"><a class="book-label" href="#example-23-24">例题 23.24</a></p>
 <p>如图，边长为2的菱形<span class="math notranslate nohighlight">\(ABCD\)</span>的对角线相交于点<span class="math notranslate nohighlight">\(O\)</span>，点<span class="math notranslate nohighlight">\(P\)</span>在线段<span class="math notranslate nohighlight">\(BO\)</span>上运动，若<span class="math notranslate nohighlight">\(\overrightarrow{AB} \cdot \overrightarrow{AO}=1\)</span>，则<span class="math notranslate nohighlight">\(\overrightarrow{PA} \cdot \overrightarrow{PB}\)</span>的最小值为 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p>
-<p><img alt="极化恒等式 · 图 466" src="_images/fig-466.png" /></p>
+<p><img alt="极化恒等式 · 图 466" src="_images/fig-466.svg"/></p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 25</p>
+<div class="note admonition book-example" id="example-23-25">
+<p class="admonition-title"><a class="book-label" href="#example-23-25">例题 23.25</a></p>
 <p>已知正<span class="math notranslate nohighlight">\(\triangle ABC\)</span>的边长为2，点<span class="math notranslate nohighlight">\(P\)</span>为<span class="math notranslate nohighlight">\(\triangle ABC\)</span>所在平面内的动点，且<span class="math notranslate nohighlight">\(PC=1\)</span>，则<span class="math notranslate nohighlight">\(\overrightarrow{PA} \cdot \overrightarrow{PB}\)</span>的取值范围为 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 26</p>
+<div class="note admonition book-example" id="example-23-26">
+<p class="admonition-title"><a class="book-label" href="#example-23-26">例题 23.26</a></p>
 <p>已知圆<span class="math notranslate nohighlight">\(O\)</span>的半径为2，<span class="math notranslate nohighlight">\(AB\)</span>为圆<span class="math notranslate nohighlight">\(O\)</span>的弦，弦长<span class="math notranslate nohighlight">\(AB=2, C\)</span>为圆<span class="math notranslate nohighlight">\(O\)</span>上任意一动点，则<span class="math notranslate nohighlight">\(\overrightarrow{AC} \cdot \overrightarrow{BC}\)</span>的取值范围是 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p>
 </div>
 </section>
 <section id="id5">
 <h2>大题的书写<a class="headerlink" href="#id5" title="Link to this heading">#</a></h2>
 <p>由于这是一个二级结论，在有用到极化恒等式的大题时，不能直接写</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-23-22">
 \[
 = |PM|^2 - \frac{1}{4}|AB|^2
-\]</div>
+\]</div><a class="eq-number" href="#eq-23-22">(23.22)</a></div>
 <p>我们需要熟背证明过程，照搬到答题卡上。</p>
 <ol class="arabic simple">
 <li><p>在四边形<span class="math notranslate nohighlight">\(ABCD\)</span>中，<span class="math notranslate nohighlight">\(\angle B=60^\circ, AB=4, BC=8,\)</span>且<span class="math notranslate nohighlight">\(\overrightarrow{AD}=\lambda \overrightarrow{BC}, \overrightarrow{AD} \cdot \overrightarrow{AB} = -4\)</span>.</p></li>
 </ol>
-<p><img alt="极化恒等式 · 图 467" src="_images/fig-467.png" /></p>
+<p><img alt="极化恒等式 · 图 467" src="_images/fig-467.svg"/></p>
 <ol class="arabic simple">
 <li><p>求实数<span class="math notranslate nohighlight">\(\lambda\)</span>的值；</p></li>
 <li><p>若<span class="math notranslate nohighlight">\(M, N\)</span>是线段<span class="math notranslate nohighlight">\(BC\)</span>上的动点，且<span class="math notranslate nohighlight">\(|\overrightarrow{MN}|=2\)</span>，求<span class="math notranslate nohighlight">\(\overrightarrow{DM} \cdot \overrightarrow{DN}\)</span>的最小值.</p></li>
 <li><p>如图，在<span class="math notranslate nohighlight">\(\triangle ABC\)</span>中，<span class="math notranslate nohighlight">\(D\)</span>是<span class="math notranslate nohighlight">\(BC\)</span>的中点，<span class="math notranslate nohighlight">\(E, F\)</span>是<span class="math notranslate nohighlight">\(AD\)</span>上的两个三等分点.</p></li>
 </ol>
-<p><img alt="极化恒等式 · 图 468" src="_images/fig-468.png" /></p>
+<p><img alt="极化恒等式 · 图 468" src="_images/fig-468.svg"/></p>
 <ol class="arabic simple">
 <li><p>若 <span class="math notranslate nohighlight">\(AD = 5, BC = 4\)</span>, 求 <span class="math notranslate nohighlight">\(\overrightarrow{AB} \cdot \overrightarrow{AC}\)</span>;</p></li>
 <li><p>若 <span class="math notranslate nohighlight">\(\overrightarrow{AB} \cdot \overrightarrow{AC} = 4, \overrightarrow{FB} \cdot \overrightarrow{FC} = -1\)</span>, 求 <span class="math notranslate nohighlight">\(\overrightarrow{EB} \cdot \overrightarrow{EC}\)</span>;</p></li>
@@ -893,9 +892,7 @@
 </div>
 </section>
 </section>
-
-
-                </article>
+</article>
               
 
               

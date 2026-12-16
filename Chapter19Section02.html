@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter19Section02';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -771,13 +771,12 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>指数函数<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
 <section id="id2">
 <h2>指数函数的定义<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定义 · 指数函数</p>
+<div class="important admonition book-definition" id="definition-19-2">
+<p class="admonition-title"><a class="book-label" href="#definition-19-2">定义 19.2</a> · 指数函数</p>
 <p>形如<span class="math notranslate nohighlight">\(f(x)=a^x\)</span>（其中<span class="math notranslate nohighlight">\(a&gt;0\)</span>为常数）的函数称为指数函数。</p>
 </div>
 </section>
@@ -785,17 +784,17 @@
 <h2>指数函数的图像<a class="headerlink" href="#id3" title="Link to this heading">#</a></h2>
 <p>指数函数的图像较为简单，不考虑<span class="math notranslate nohighlight">\(a=1\)</span>这种非平凡情况。</p>
 <p>当<span class="math notranslate nohighlight">\(a&gt;1\)</span>时，函数单调增：</p>
-<p><img alt="指数函数 · 图 429" src="_images/fig-429.png" /></p>
+<p><img alt="指数函数 · 图 429" src="_images/fig-429.svg"/></p>
 <p><em><span class="math notranslate nohighlight">\(a&gt;1\)</span>，函数单调增</em></p>
-<p><img alt="指数函数 · 图 430" src="_images/fig-430.png" /></p>
+<p><img alt="指数函数 · 图 430" src="_images/fig-430.svg"/></p>
 <p><em><span class="math notranslate nohighlight">\(a&lt;1\)</span>，函数单调减</em></p>
 <p><em>指数函数 <span class="math notranslate nohighlight">\(y=a^x\)</span> 的图像</em></p>
-<div class="important admonition">
-<p class="admonition-title">定理 · 指数函数运算性质</p>
-<div class="math notranslate nohighlight">
+<div class="important admonition book-theorem" id="theorem-19-1">
+<p class="admonition-title"><a class="book-label" href="#theorem-19-1">定理 19.1</a> · 指数函数运算性质</p>
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-19-2">
 \[
 (a&gt;0, b&gt;0, r, s \in \mathbf{R})
-\]</div>
+\]</div><a class="eq-number" href="#eq-19-2">(19.2)</a></div>
 <ol class="arabic simple">
 <li><p><span class="math notranslate nohighlight">\(a^r a^s=a^{r+s}, \frac{a^r}{a^s}=a^{r-s}\)</span> ；</p></li>
 <li><p><span class="math notranslate nohighlight">\(\left(a^s\right)^r=a^{r s}=\left(a^r\right)^s(a&gt;0)\)</span> ；</p></li>
@@ -804,61 +803,59 @@
 <li><p>当 <span class="math notranslate nohighlight">\(n\)</span> 为奇数时，<span class="math notranslate nohighlight">\(\sqrt[n]{a^n}=a\)</span> ；当 <span class="math notranslate nohighlight">\(n\)</span> 为偶数时，<span class="math notranslate nohighlight">\(\sqrt[n]{a^n}=|a|\)</span> ．</p></li>
 </ol>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理 · 指数函数的极限</p>
-<div class="math notranslate nohighlight">
+<div class="important admonition book-theorem" id="theorem-19-2">
+<p class="admonition-title"><a class="book-label" href="#theorem-19-2">定理 19.2</a> · 指数函数的极限</p>
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-19-3">
 \[\begin{split}
 \begin{aligned} &amp; \lim _{x \rightarrow+\infty} e^x=+\infty \\ &amp; \lim _{x \rightarrow-\infty} e^x=0 \end{aligned}
-\end{split}\]</div>
-<div class="math notranslate nohighlight">
+\end{split}\]</div><a class="eq-number" href="#eq-19-3">(19.3)</a></div>
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-19-4">
 \[\begin{split}
 \begin{aligned} &amp; \lim _{x \rightarrow 0^{+}} e^{\left(\frac{1}{x}\right)}=+\infty \\ &amp; \lim _{x \rightarrow 0^{-}} e^{\left(\frac{1}{x}\right)}=0 . \end{aligned}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-19-4">(19.4)</a></div>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理 · 指数函数恒过定点</p>
+<div class="important admonition book-theorem" id="theorem-19-3">
+<p class="admonition-title"><a class="book-label" href="#theorem-19-3">定理 19.3</a> · 指数函数恒过定点</p>
 <p>指数函数<span class="math notranslate nohighlight">\(y=a^x\)</span>（其中<span class="math notranslate nohighlight">\(a&gt;0\)</span> 且 <span class="math notranslate nohighlight">\(a \neq 1\)</span>）恒过点<span class="math notranslate nohighlight">\((0,1)\)</span>。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 4</p>
+<div class="note admonition book-example" id="example-19-4">
+<p class="admonition-title"><a class="book-label" href="#example-19-4">例题 19.4</a></p>
 <p>已知函数 <span class="math notranslate nohighlight">\(f(x)=2+a^{2 x-4}(a&gt;0\)</span> 且 <span class="math notranslate nohighlight">\(a \neq 1)\)</span> 的图象恒过定点 <span class="math notranslate nohighlight">\(P\)</span> ，则 <span class="math notranslate nohighlight">\(P\)</span> 点的坐标为 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\((0,2)\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\((2,3)\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\((2,4)\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\((4,0)\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\((0,2)\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\((2,3)\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\((2,4)\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\((4,0)\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 5</p>
+<div class="note admonition book-example" id="example-19-5">
+<p class="admonition-title"><a class="book-label" href="#example-19-5">例题 19.5</a></p>
 <p>若函数 <span class="math notranslate nohighlight">\(f(x)=a^{x^2-x+b}+m(a&gt;0\)</span> 且 <span class="math notranslate nohighlight">\(a \neq 1)\)</span> 的图象恒过点 <span class="math notranslate nohighlight">\((3,5)\)</span> ，则 <span class="math notranslate nohighlight">\(b=\)</span> <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>，<span class="math notranslate nohighlight">\(m=\)</span> <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>；此时该图象所过的另外一个定点是 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 6</p>
+<div class="note admonition book-example" id="example-19-6">
+<p class="admonition-title"><a class="book-label" href="#example-19-6">例题 19.6</a></p>
 <p>幂函数 <span class="math notranslate nohighlight">\(f(x)=\left(m^2-m-1\right) x^m\)</span> 在 <span class="math notranslate nohighlight">\((0,+\infty)\)</span> 上单调递增，则 <span class="math notranslate nohighlight">\(g(x)=a^{r-m}+1(a&gt;0, a \neq 1)\)</span> 的图象过定点 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p>
 </div>
 </section>
 <section id="id4">
 <h2>指数函数的单调性<a class="headerlink" href="#id4" title="Link to this heading">#</a></h2>
-<div class="note admonition">
-<p class="admonition-title">例题 7</p>
+<div class="note admonition book-example" id="example-19-7">
+<p class="admonition-title"><a class="book-label" href="#example-19-7">例题 19.7</a></p>
 <p>已知幂函数 <span class="math notranslate nohighlight">\(f(x)\)</span> 的图象过点 <span class="math notranslate nohighlight">\(\left(\frac{1}{2}, 4\right)\)</span> ，函数 <span class="math notranslate nohighlight">\(g(x)=\left\{\begin{array}{c}a \cdot 4^x+5, x&lt;2 \\ f(x), x \geq 2\end{array}\right.\)</span> ，则＂<span class="math notranslate nohighlight">\(\forall x_1 \neq x_2, \frac{g\left(x_1\right)-g\left(x_2\right)}{x_1-x_2}&lt;0\)</span>＂的一个必要不充分条件为 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(a \in\left(-\frac{1}{9}, 0\right)\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(a \in\left[-\frac{19}{65}, 0\right)\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(a \in\left(-\frac{1}{2}, 0\right)\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(a \in\left(0, \frac{21}{64}\right]\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(a \in\left(-\frac{1}{9}, 0\right)\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(a \in\left[-\frac{19}{65}, 0\right)\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(a \in\left(-\frac{1}{2}, 0\right)\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(a \in\left(0, \frac{21}{64}\right]\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 8</p>
+<div class="note admonition book-example" id="example-19-8">
+<p class="admonition-title"><a class="book-label" href="#example-19-8">例题 19.8</a></p>
 <p>已知函数 <span class="math notranslate nohighlight">\(f(x)=\mathrm{e}^x-\frac{m}{\mathrm{e}^x}-2 x\)</span> 是定义在 <span class="math notranslate nohighlight">\(\mathbf{R}\)</span> 上的奇函数（其中 e 是自然对数的底数），如果对任意 <span class="math notranslate nohighlight">\(x \in \mathbf{R}\)</span> ，不等式 <span class="math notranslate nohighlight">\(f\left(2 a+\cos ^2 x\right)+f\left(4 \sin x-\sqrt{2 a-1}-7\right)&lt;0\)</span> 恒成立，则实数 <span class="math notranslate nohighlight">\(a\)</span> 的取值范围是 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\left[\frac{1}{2}, \frac{3}{2}\right]\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\left[\frac{1}{2}, \frac{3}{2}\right)\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\left[\frac{1}{2}, \frac{5}{2}\right)\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\left[\frac{1}{2}, \frac{5}{2}\right]\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(\left[\frac{1}{2}, \frac{3}{2}\right]\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(\left[\frac{1}{2}, \frac{3}{2}\right)\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(\left[\frac{1}{2}, \frac{5}{2}\right)\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(\left[\frac{1}{2}, \frac{5}{2}\right]\)</span></p></div>
+
+
+
 </div>
 </section>
 </section>
-
-
-                </article>
+</article>
               
 
               

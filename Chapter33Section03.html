@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter33Section03';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -772,40 +772,39 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>导数的计算<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
 <section id="id2">
 <h2>导数的示例推导<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理 · 二项式定理展开</p>
+<div class="important admonition book-theorem" id="theorem-33-6">
+<p class="admonition-title"><a class="book-label" href="#theorem-33-6">定理 33.6</a> · 二项式定理展开</p>
 <p>对于任意正整数 <span class="math notranslate nohighlight">\(n\)</span>，二项式定理表示为：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-33-1">
 \[
 (a+b)^n = C_n^0 a^n + C_n^1 a^{n-1}b + C_n^2 a^{n-2}b^2 + \dots + C_n^k a^{n-k}b^k + \dots + C_n^n b^n
-\]</div>
+\]</div><a class="eq-number" href="#eq-33-1">(33.1)</a></div>
 <p>同理，我们将 <span class="math notranslate nohighlight">\(a=x\)</span>, <span class="math notranslate nohighlight">\(b=h\)</span> 代入二项式定理，得到 <span class="math notranslate nohighlight">\((x+h)^n\)</span> 的展开式：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-33-2">
 \[
 (x+h)^n = x^n + C_n^1 x^{n-1}h + C_n^2 x^{n-2}h^2 + \dots + C_n^n h^n
-\]</div>
-<div class="math notranslate nohighlight">
+\]</div><a class="eq-number" href="#eq-33-2">(33.2)</a></div>
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-33-3">
 \[
 (x+h)^n = x^n + nx^{n-1}h + \frac{n(n-1)}{2}x^{n-2}h^2 + \dots + h^n
-\]</div>
+\]</div><a class="eq-number" href="#eq-33-3">(33.3)</a></div>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
 <p>根据导数的定义 <span class="math notranslate nohighlight">\(f'(x) = \lim_{h \to 0} \frac{f(x + h) - f(x)}{h}\)</span>：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-33-4">
 \[\begin{split}
 \begin{aligned} f'(x) &amp; = \lim_{h \to 0} \frac{(x + h)^n - x^n}{h} \\ &amp; = \lim_{h \to 0} \frac{\left( x^n + nx^{n-1}h + C_n^2 x^{n-2}h^2 + \dots + h^n \right) - x^n}{h} \\ &amp; = \lim_{h \to 0} \frac{nx^{n-1}h + C_n^2 x^{n-2}h^2 + \dots + h^n}{h} \end{aligned}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-33-4">(33.4)</a></div>
 <p>因为 <span class="math notranslate nohighlight">\(h \to 0\)</span> 但 <span class="math notranslate nohighlight">\(h \ne 0\)</span>，我们可以将分子中的 <span class="math notranslate nohighlight">\(h\)</span> 因子提出来，并与分母的 <span class="math notranslate nohighlight">\(h\)</span> 消去：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-33-5">
 \[
 \begin{aligned} &amp; = \lim_{h \to 0} \left( nx^{n-1} + C_n^2 x^{n-2}h + \dots + h^{n-1} \right) \end{aligned}
-\]</div>
+\]</div><a class="eq-number" href="#eq-33-5">(33.5)</a></div>
 <p>因此，当 <span class="math notranslate nohighlight">\(h \to 0\)</span> 时，我们得到：<span class="math notranslate nohighlight">\(f'(x) = nx^{n-1}\)</span></p>
 </div>
 </section>
@@ -902,8 +901,8 @@
 </tbody>
 </table>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 10</p>
+<div class="note admonition book-example" id="example-33-10">
+<p class="admonition-title"><a class="book-label" href="#example-33-10">例题 33.10</a></p>
 <p>下列函数求导正确的是<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
 <ul class="simple">
 <li><p>已知 <span class="math notranslate nohighlight">\(f(x)=x \ln x+x\)</span> ，则 <span class="math notranslate nohighlight">\(f^{\prime}(x)=2+\ln x\)</span></p></li>
@@ -912,8 +911,8 @@
 <li><p>已知 <span class="math notranslate nohighlight">\(f(x)=x^3+\sin x\)</span> ，则 <span class="math notranslate nohighlight">\(f^{\prime}(x)=3 x^2+\cos x\)</span></p></li>
 </ul>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 11</p>
+<div class="note admonition book-example" id="example-33-11">
+<p class="admonition-title"><a class="book-label" href="#example-33-11">例题 33.11</a></p>
 <p>下列函数的导数计算正确的是<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
 <ul class="simple">
 <li><p><span class="math notranslate nohighlight">\(f(x)=x \mathrm{e}^x, f^{\prime}(x)=(x+1) \mathrm{e}^x\)</span></p></li>
@@ -925,90 +924,90 @@
 </section>
 <section id="id4">
 <h2>含有导数值的函数求导<a class="headerlink" href="#id4" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-33-7">
+<p class="admonition-title"><a class="book-label" href="#theorem-33-7">定理 33.7</a></p>
 <p>只要将导数看成一个常数即可，后续解方程即可。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 12</p>
+<div class="note admonition book-example" id="example-33-12">
+<p class="admonition-title"><a class="book-label" href="#example-33-12">例题 33.12</a></p>
 <p>若函数 <span class="math notranslate nohighlight">\(f(x) = 6x^{3} - 2f'(1)x\)</span>，则 <span class="math notranslate nohighlight">\(f'(1) =\)</span> <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(3\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(6\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(- 6\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(- 3\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(3\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(6\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(- 6\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(- 3\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 13</p>
+<div class="note admonition book-example" id="example-33-13">
+<p class="admonition-title"><a class="book-label" href="#example-33-13">例题 33.13</a></p>
 <p>已知函数 <span class="math notranslate nohighlight">\(f(x)=3 \ln (x-1)-x^2 f^{\prime}(2)\)</span> ，则 <span class="math notranslate nohighlight">\(f^{\prime}(2)=\)</span> <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span> ．</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 14</p>
+<div class="note admonition book-example" id="example-33-14">
+<p class="admonition-title"><a class="book-label" href="#example-33-14">例题 33.14</a></p>
 <p>已知函数 <span class="math notranslate nohighlight">\(f(x)=\frac{1}{2} f^{\prime}(1) x^2+\ln x+\frac{f(1)}{3 x}\)</span> ，则 <span class="math notranslate nohighlight">\(f^{\prime}(2)=\)</span> <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span> ．</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">习题 1</p>
+<div class="note admonition book-problem" id="problem-33-1">
+<p class="admonition-title"><a class="book-label" href="#problem-33-1">习题 33.1</a></p>
 <p>如果要把上一题的系数 <span class="math notranslate nohighlight">\(\frac{1}{2}\)</span> 改为 <span class="math notranslate nohighlight">\(1\)</span> 呢？</p>
 </div>
 </section>
 <section id="id5">
 <h2>利用导数求切线方程<a class="headerlink" href="#id5" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-33-8">
+<p class="admonition-title"><a class="book-label" href="#theorem-33-8">定理 33.8</a></p>
 <p><strong>求切线方程</strong> :</p>
 <ul class="simple">
 <li><p><strong>在点 <span class="math notranslate nohighlight">\(P(x_0, y_0)\)</span> 处的切线</strong> : P在曲线上，斜率为 <span class="math notranslate nohighlight">\(k=f'(x_0)\)</span>，使用点斜式 <span class="math notranslate nohighlight">\(y-y_0 = k(x-x_0)\)</span>。</p></li>
 <li><p><strong>过点 <span class="math notranslate nohighlight">\(P(x_0, y_0)\)</span> 的切线</strong> : P不在曲线上，需设切点为 <span class="math notranslate nohighlight">\((x_1, f(x_1))\)</span>，表示出切线方程，再将点P坐标代入求解。</p></li>
 </ul>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 15</p>
+<div class="note admonition book-example" id="example-33-15">
+<p class="admonition-title"><a class="book-label" href="#example-33-15">例题 33.15</a></p>
 <p>已知函数 <span class="math notranslate nohighlight">\(f(x) = x^{2}\)</span>.</p>
 <p>(1)  求曲线 <span class="math notranslate nohighlight">\(y = f(x)\)</span> 在点 <span class="math notranslate nohighlight">\((2,f(2))\)</span> 处的切线方程；</p>
 <p>(2)  求曲线 <span class="math notranslate nohighlight">\(y = f(x)\)</span> 过点 <span class="math notranslate nohighlight">\((2,0)\)</span> 的切线方程.</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 16</p>
+<div class="note admonition book-example" id="example-33-16">
+<p class="admonition-title"><a class="book-label" href="#example-33-16">例题 33.16</a></p>
 <p>已知曲线 <span class="math notranslate nohighlight">\(y = f(x)\)</span> 在 <span class="math notranslate nohighlight">\(x = 5\)</span> 处的切线方程是 <span class="math notranslate nohighlight">\(y = - 2x + 8\)</span>，则 <span class="math notranslate nohighlight">\(f(5) + f'(5)\)</span> 的值为<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(- 4\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(- 2\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(2\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(4\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(- 4\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(- 2\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(2\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(4\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 17</p>
+<div class="note admonition book-example" id="example-33-17">
+<p class="admonition-title"><a class="book-label" href="#example-33-17">例题 33.17</a></p>
 <p>已知函数 <span class="math notranslate nohighlight">\(f(x) = 1 - 2x - \sin x\)</span>，则曲线 <span class="math notranslate nohighlight">\(y = f(x)\)</span> 在点 <span class="math notranslate nohighlight">\((0,f(0))\)</span> 处的切线方程为<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(3x + y - 1 = 0\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(2x - y + 1 = 0\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(3x - y + 1 = 0\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(2x + y - 1 = 0\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(3x + y - 1 = 0\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(2x - y + 1 = 0\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(3x - y + 1 = 0\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(2x + y - 1 = 0\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 18</p>
+<div class="note admonition book-example" id="example-33-18">
+<p class="admonition-title"><a class="book-label" href="#example-33-18">例题 33.18</a></p>
 <p>曲线 <span class="math notranslate nohighlight">\(f(x)=\frac{\ln x}{x^2}+\frac{1}{x+1}\)</span> 在 <span class="math notranslate nohighlight">\((1, f(1))\)</span> 处的切线方程为
 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span> ．</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 19</p>
+<div class="note admonition book-example" id="example-33-19">
+<p class="admonition-title"><a class="book-label" href="#example-33-19">例题 33.19</a></p>
 <p>曲线 <span class="math notranslate nohighlight">\(y=\left(x^2-2\right) \ln x+x\)</span> 在点 <span class="math notranslate nohighlight">\((1,1)\)</span> 处的切线方程为 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span> ．</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 20</p>
+<div class="note admonition book-example" id="example-33-20">
+<p class="admonition-title"><a class="book-label" href="#example-33-20">例题 33.20</a></p>
 <p>已知 <span class="math notranslate nohighlight">\(f(x)\)</span> 为偶函数，曲线 <span class="math notranslate nohighlight">\(y = f(x)\)</span> 在点 <span class="math notranslate nohighlight">\((2,f(2))\)</span> 处的切线与直线 <span class="math notranslate nohighlight">\(4x - y - 3 = 0\)</span> 垂直，设 <span class="math notranslate nohighlight">\(f(x)\)</span> 的导函数为 <span class="math notranslate nohighlight">\(f'(x)\)</span>，则 <span class="math notranslate nohighlight">\(f'(-2) = \underline{\qquad\qquad}\)</span>.</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 21</p>
+<div class="note admonition book-example" id="example-33-21">
+<p class="admonition-title"><a class="book-label" href="#example-33-21">例题 33.21</a></p>
 <p>已知直线 <span class="math notranslate nohighlight">\(y=a x\)</span> 是曲线 <span class="math notranslate nohighlight">\(y=\ln x\)</span> 的切线，则实数 <span class="math notranslate nohighlight">\(a=\)</span> <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 22</p>
+<div class="note admonition book-example" id="example-33-22">
+<p class="admonition-title"><a class="book-label" href="#example-33-22">例题 33.22</a></p>
 <p>已知函数 <span class="math notranslate nohighlight">\(f(x)=a x^2-2\)</span> 的图象在点 <span class="math notranslate nohighlight">\((\sqrt{3}, f\left(\sqrt{3}\right))\)</span> 处的切线的倾斜角为 <span class="math notranslate nohighlight">\(\frac{\pi}{3}\)</span> ，则曲线 <span class="math notranslate nohighlight">\(y=f(x)\)</span> 在点 <span class="math notranslate nohighlight">\((1, f(1))\)</span> 处的切线的方程为<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(2 x+2 y-5=0\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(2 x-2 y-5=0\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(2 x-2 y+1=0\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(2 x+2 y+1=0\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(2 x+2 y-5=0\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(2 x-2 y-5=0\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(2 x-2 y+1=0\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(2 x+2 y+1=0\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 23</p>
+<div class="note admonition book-example" id="example-33-23">
+<p class="admonition-title"><a class="book-label" href="#example-33-23">例题 33.23</a></p>
 <p>过点 <span class="math notranslate nohighlight">\((1,6)\)</span> 且与曲线 <span class="math notranslate nohighlight">\(y=2 x^3+4\)</span> 相切的直线方程为<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
 <ul class="simple">
 <li><p><span class="math notranslate nohighlight">\(6 x-y=0\)</span></p></li>
@@ -1017,17 +1016,15 @@
 <li><p><span class="math notranslate nohighlight">\(9 x-y-3=0\)</span> 或 <span class="math notranslate nohighlight">\(3 x+2 y-15=0\)</span></p></li>
 </ul>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 24</p>
+<div class="note admonition book-example" id="example-33-24">
+<p class="admonition-title"><a class="book-label" href="#example-33-24">例题 33.24</a></p>
 <p>已知函数 <span class="math notranslate nohighlight">\(f(x) = x^{3} + x - 16\)</span>.</p>
 <p>(1)  直线 <span class="math notranslate nohighlight">\(l\)</span> 为曲线 <span class="math notranslate nohighlight">\(y = f(x)\)</span> 在点 <span class="math notranslate nohighlight">\((2, -6)\)</span> 处的切线，求直线 <span class="math notranslate nohighlight">\(l\)</span> 的方程；</p>
 <p>(2)  求过原点且与曲线 <span class="math notranslate nohighlight">\(y = f(x)\)</span> 相切的切线方程及切点坐标．</p>
 </div>
 </section>
 </section>
-
-
-                </article>
+</article>
               
 
               

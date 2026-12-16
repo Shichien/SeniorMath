@@ -31,7 +31,7 @@ $$
 
 方法二：
 
-![基本不等式 · 图 422](images/fig-422.png)
+![基本不等式 · 图 422](images/fig-422.svg)
 
 如图所示，在$\triangle ABC$的外接圆$\odot O$中，作$CH\perp AB$。如果设$BH=b,AH=a$，那么显然有外接圆半径
 
@@ -75,7 +75,7 @@ $$
 
 它的图像为：
 
-![基本不等式 · 图 423](images/fig-423.png)
+![基本不等式 · 图 423](images/fig-423.svg)
 
 *$y=x+1/x$*
 

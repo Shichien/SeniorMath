@@ -53,7 +53,7 @@
 **答案：** C
 
 由题意可知几何体的直观图如图
-![第7讲  中档检测卷 · 图 386](images/fig-386.png)
+![第7讲  中档检测卷 · 图 386](images/fig-386.svg)
 
 旋转体是底面半径为 $1$，高为 $2$ 的圆柱
 
@@ -101,7 +101,7 @@
 :class: note
 
 如图，在正方体 $ABCD-A_1B_1C_1D_1$ 中，$E$，$F$ 分别为 $BC$，$BB_1$ 的中点，则下列直线中与直线 $EF$ 相交的是
-![第7讲  中档检测卷 · 图 387](images/fig-387.png)
+![第7讲  中档检测卷 · 图 387](images/fig-387.svg)
 
 **A.** 直线 $AA_1$
 
@@ -132,7 +132,7 @@ $\therefore$ 直线 $B_1C_1$ 和直线 $EF$ 相交，即选项D正确
 :class: note
 
 如图，在正四棱柱 $ABCD-A_1B_1C_1D_1$ 中，$E$，$F$ 分别是 $AB_1$，$BC_1$ 的中点，则以下结论中不成立的是
-![第7讲  中档检测卷 · 图 388](images/fig-388.png)
+![第7讲  中档检测卷 · 图 388](images/fig-388.svg)
 
 **A.** $EF$ 与 $BB_1$ 垂直
 
@@ -150,7 +150,7 @@ $\therefore$ 直线 $B_1C_1$ 和直线 $EF$ 相交，即选项D正确
 **答案：** D
 
 连接 $B_1C$，$AC$
-![第7讲  中档检测卷 · 图 389](images/fig-389.png)
+![第7讲  中档检测卷 · 图 389](images/fig-389.svg)
 
 则 $B_1C$ 交 $BC_1$ 于 $F$ 且 $F$ 为 $BC_1$ 中点
 
@@ -202,7 +202,7 @@ $$
 :class: note
 
 如图，正方体 $ABCD-A_1B_1C_1D_1$ 中，$AB=2$，点 $E$ 为 $AD$ 的中点，点 $F$ 在 $CD$ 上，若 $EF\parallel$ 平面 $AB_1C$，则线段 $EF$ 的长度等于
-![第7讲  中档检测卷 · 图 390](images/fig-390.png)
+![第7讲  中档检测卷 · 图 390](images/fig-390.svg)
 
 `````
 
@@ -212,7 +212,7 @@ $$
 **答案：** $\sqrt{2}$
 
 $\because EF\parallel$ 平面 $AB_1C$，$EF\subset$ 平面 $ABCD$，平面 $AB_1C\cap$ 平面 $ABCD=AC$
-![第7讲  中档检测卷 · 图 391](images/fig-391.png)
+![第7讲  中档检测卷 · 图 391](images/fig-391.svg)
 
 $$
 \therefore EF\parallel AC
@@ -295,7 +295,7 @@ $\therefore p_1\wedge p_4$ 为真命题，$p_1\wedge p_2$ 为假命题，$\neg p
 
 (3)  求直线 $BC$ 与平面 $A_1CD$ 所成角的正弦值．
 
-![第7讲  中档检测卷 · 图 392](images/fig-392.png)
+![第7讲  中档检测卷 · 图 392](images/fig-392.svg)
 
 `````
 
@@ -361,6 +361,6 @@ $\therefore BG\perp$ 平面 $A_1CD$
 在直角 $\triangle BGC$ 中，$\sin\angle BCG=\dfrac{BG}{BC}=\dfrac{\sqrt{5}}{5}$
 
 $\therefore$ 直线 $BC$ 与平面 $A_1CD$ 所成角的正弦值 $\dfrac{\sqrt{5}}{5}$
-![第7讲  中档检测卷 · 图 393](images/fig-393.png)
+![第7讲  中档检测卷 · 图 393](images/fig-393.svg)
 
 `````

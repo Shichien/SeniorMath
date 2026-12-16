@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter17';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -772,26 +772,25 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>命题逻辑<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
 <section id="id2">
 <h2>命题的逆和否<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定义 · 否命题</p>
+<div class="important admonition book-definition" id="definition-17-1">
+<p class="admonition-title"><a class="book-label" href="#definition-17-1">定义 17.1</a> · 否命题</p>
 <p>命题<span class="math notranslate nohighlight">\(p\)</span>的否为<span class="math notranslate nohighlight">\(\neg p\)</span>；命题<span class="math notranslate nohighlight">\(p\implies q\)</span>的否为<span class="math notranslate nohighlight">\(\neg p \implies \neg q\)</span>。</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定义 · 逆命题</p>
+<div class="important admonition book-definition" id="definition-17-2">
+<p class="admonition-title"><a class="book-label" href="#definition-17-2">定义 17.2</a> · 逆命题</p>
 <p>命题<span class="math notranslate nohighlight">\(p\implies q\)</span>的逆为<span class="math notranslate nohighlight">\(q \implies p\)</span>。</p>
 </div>
 <p>同时进行逆和否的操作得到的即为 <strong>逆否命题</strong> 。</p>
-<div class="important admonition">
-<p class="admonition-title">定义 · 逆否命题</p>
+<div class="important admonition book-definition" id="definition-17-3">
+<p class="admonition-title"><a class="book-label" href="#definition-17-3">定义 17.3</a> · 逆否命题</p>
 <p>命题<span class="math notranslate nohighlight">\(p\implies q\)</span>的逆否为<span class="math notranslate nohighlight">\(\neg q \implies \neg p\)</span>。-</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">练习 1 · 逆否命题的真假</p>
+<div class="note admonition book-exercise" id="exercise-17-1">
+<p class="admonition-title"><a class="book-label" href="#exercise-17-1">练习 17.1</a> · 逆否命题的真假</p>
 <p>逆否命题和原命题为等价命题，也即他们同时为真或者同时为假。</p>
 </div>
 <div class="tip dropdown admonition">
@@ -803,74 +802,72 @@
 <section id="id3">
 <h2>充分条件和必要条件<a class="headerlink" href="#id3" title="Link to this heading">#</a></h2>
 <p>充分条件和必要条件是逻辑蕴涵关系中对命题的叫法。</p>
-<div class="important admonition">
-<p class="admonition-title">定义 · 充分条件和必要条件</p>
+<div class="important admonition book-definition" id="definition-17-4">
+<p class="admonition-title"><a class="book-label" href="#definition-17-4">定义 17.4</a> · 充分条件和必要条件</p>
 <p>在逻辑蕴含关系<span class="math notranslate nohighlight">\(p\implies q\)</span>中，<span class="math notranslate nohighlight">\(p\)</span>是<span class="math notranslate nohighlight">\(q\)</span>的充分条件，<span class="math notranslate nohighlight">\(q\)</span>是<span class="math notranslate nohighlight">\(p\)</span>的必要条件。</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定义 · 充要条件</p>
+<div class="important admonition book-definition" id="definition-17-5">
+<p class="admonition-title"><a class="book-label" href="#definition-17-5">定义 17.5</a> · 充要条件</p>
 <p>如果<span class="math notranslate nohighlight">\(p\)</span>既是<span class="math notranslate nohighlight">\(q\)</span>的充分条件，又是必要条件，那么称为充分必要条件，记作</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-17-1">
 \[
 p\iff q
-\]</div>
+\]</div><a class="eq-number" href="#eq-17-1">(17.1)</a></div>
 <p>也称这两个命题等价。</p>
 </div>
 </section>
 <section id="id4">
 <h2>逻辑量词<a class="headerlink" href="#id4" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定义 · 存在和任意</p>
+<div class="important admonition book-definition" id="definition-17-6">
+<p class="admonition-title"><a class="book-label" href="#definition-17-6">定义 17.6</a> · 存在和任意</p>
 <p>存在量词“存在”的意思是有一个满足条件即可，符号为<span class="math notranslate nohighlight">\(\exists\)</span>，全称量词“任意”的意思是对于所有考虑的对象都满足条件，符号为<span class="math notranslate nohighlight">\(\forall\)</span>。他们都是对命题的修饰，是逻辑量词的一种。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">练习 2 · 逻辑量词的否定</p>
-<div class="math notranslate nohighlight">
+<div class="note admonition book-exercise" id="exercise-17-2">
+<p class="admonition-title"><a class="book-label" href="#exercise-17-2">练习 17.2</a> · 逻辑量词的否定</p>
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-17-2">
 \[
 \forall x \in \mathbb{R}, \exists y \in \mathbb{R} \quad x+y=0
-\]</div>
+\]</div><a class="eq-number" href="#eq-17-2">(17.2)</a></div>
 <p>写出这一命题的否定形式。</p>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-17-3">
 \[
 \exists x \in \mathbb{R}, \forall y \in \mathbb{R} \quad x+y=0
-\]</div>
+\]</div><a class="eq-number" href="#eq-17-3">(17.3)</a></div>
 <p>做否命题的时候，存在量词要改为全称量词，全称量词要改为存在量词。</p>
 </div>
 </section>
 <section id="id5">
 <h2>否命题和命题的否定<a class="headerlink" href="#id5" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定义 · 命题的否定</p>
+<div class="important admonition book-definition" id="definition-17-7">
+<p class="admonition-title"><a class="book-label" href="#definition-17-7">定义 17.7</a> · 命题的否定</p>
 <p>原命题：<span class="math notranslate nohighlight">\(\forall x \leq 0, ~ x \leq 1\)</span></p>
 <ol class="arabic simple">
 <li><p>否定：<span class="math notranslate nohighlight">\(\exists x \leq 0, x&gt;1\)</span></p></li>
 <li><p>否命题：<span class="math notranslate nohighlight">\(\forall x&gt;0, x&gt;1\)</span></p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 1</p>
+<div class="note admonition book-example" id="example-17-1">
+<p class="admonition-title"><a class="book-label" href="#example-17-1">例题 17.1</a></p>
 <p>设命题 <span class="math notranslate nohighlight">\(p: \forall m \in Z, m^2&gt;2 m-3\)</span> ，则 <span class="math notranslate nohighlight">\(\neg p\)</span> 为 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\forall m \in \mathrm{Z}, m^2 \leq 2 m-3\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\exists m \in \mathrm{Z}, m^2 \leq 2 m-3\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\exists m_0 \notin Z, m_0^2&gt;2 m_0-3\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\forall m \notin \mathrm{Z}, m^2 \leq 2 m-3\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(\forall m \in \mathrm{Z}, m^2 \leq 2 m-3\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(\exists m \in \mathrm{Z}, m^2 \leq 2 m-3\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(\exists m_0 \notin Z, m_0^2&gt;2 m_0-3\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(\forall m \notin \mathrm{Z}, m^2 \leq 2 m-3\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 2</p>
+<div class="note admonition book-example" id="example-17-2">
+<p class="admonition-title"><a class="book-label" href="#example-17-2">例题 17.2</a></p>
 <p>命题＂<span class="math notranslate nohighlight">\(\forall x \in \mathrm{R}, \exists n \in \mathrm{~N}^*\)</span> ，使得 <span class="math notranslate nohighlight">\(n \geq x^2\)</span>＂的否定形式是 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\forall x \in \mathrm{R}, \exists n \in \mathrm{~N}^*\)</span> ，使得 <span class="math notranslate nohighlight">\(n&lt;x^2\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\forall x \in \mathrm{R}, \forall n \in \mathrm{~N}^*\)</span> ，使得 <span class="math notranslate nohighlight">\(n&lt;x^2\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\exists x \in \mathrm{R}, \exists n \in \mathrm{~N}^*\)</span> ，使得 <span class="math notranslate nohighlight">\(n&lt;x^2\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\exists x_0 \in \mathrm{R}, \forall n \in \mathrm{~N}^*\)</span> ，使得 <span class="math notranslate nohighlight">\(n&lt;x_0^2\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(\forall x \in \mathrm{R}, \exists n \in \mathrm{~N}^*\)</span> ，使得 <span class="math notranslate nohighlight">\(n&lt;x^2\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(\forall x \in \mathrm{R}, \forall n \in \mathrm{~N}^*\)</span> ，使得 <span class="math notranslate nohighlight">\(n&lt;x^2\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(\exists x \in \mathrm{R}, \exists n \in \mathrm{~N}^*\)</span> ，使得 <span class="math notranslate nohighlight">\(n&lt;x^2\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(\exists x_0 \in \mathrm{R}, \forall n \in \mathrm{~N}^*\)</span> ，使得 <span class="math notranslate nohighlight">\(n&lt;x_0^2\)</span></p></div>
+
+
+
 </div>
 </section>
 </section>
-
-
-                </article>
+</article>
               
 
               

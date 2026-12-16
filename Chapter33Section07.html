@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter33Section07';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -755,68 +755,65 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>对数糖水不等式<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
-<div class="important admonition">
-<p class="admonition-title">定理 · 糖水不等式</p>
+<div class="important admonition book-theorem" id="theorem-33-17">
+<p class="admonition-title"><a class="book-label" href="#theorem-33-17">定理 33.17</a> · 糖水不等式</p>
 <p>若 <span class="math notranslate nohighlight">\(a&gt;b&gt;0, m&gt;0\)</span> ，则一定有 <span class="math notranslate nohighlight">\(\frac{b+m}{a+m}&gt;\frac{b}{a}\)</span>.</p>
 <p>通俗的理解就是 <span class="math notranslate nohighlight">\(a\)</span> 克的不饱和糖水里含有 <span class="math notranslate nohighlight">\(b\)</span> 克糖，往糖水里面加入 <span class="math notranslate nohighlight">\(m\)</span> 克糖，则糖水更甜；</p>
 <div class="tip dropdown admonition">
 <p class="admonition-title">证明</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-33-29">
 \[
 \frac{b+m}{a+m}-\frac{b}{a}=\frac{a b+a m-a b-b m}{a^2+a m}=\frac{(a-b) m}{a^2+a m}&gt;0
-\]</div>
+\]</div><a class="eq-number" href="#eq-33-29">(33.29)</a></div>
 </div>
 <div class="warning admonition">
 <p class="admonition-title">注意</p>
 <p>特例：<span class="math notranslate nohighlight">\(\frac{1}{2}&lt;\frac{2}{3}&lt;\frac{3}{4}&lt;\frac{4}{5}&lt;\cdots \cdots\)</span></p>
 </div>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理 · 倒数形式的糖水不等式</p>
+<div class="important admonition book-theorem" id="theorem-33-18">
+<p class="admonition-title"><a class="book-label" href="#theorem-33-18">定理 33.18</a> · 倒数形式的糖水不等式</p>
 <p>设 <span class="math notranslate nohighlight">\(a&gt;b&gt;0, m&gt;0\)</span> ，则有：<span class="math notranslate nohighlight">\(\frac{a}{b}&gt;\frac{a+m}{b+m}\)</span></p>
 <div class="warning admonition">
 <p class="admonition-title">注意</p>
 <p>特例：<span class="math notranslate nohighlight">\(\frac{2}{1}&gt;\frac{3}{2}&gt;\frac{4}{3}&gt;\frac{5}{4}&gt;\ldots \ldots\)</span> ．</p>
 </div>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理 · 对数糖水不等式</p>
+<div class="important admonition book-theorem" id="theorem-33-19">
+<p class="admonition-title"><a class="book-label" href="#theorem-33-19">定理 33.19</a> · 对数糖水不等式</p>
 <p>（1）<span class="math notranslate nohighlight">\(n \in N_{+}\)</span>且 <span class="math notranslate nohighlight">\(n&gt;1\)</span> ，则有 <span class="math notranslate nohighlight">\(\log _{n+1} n&lt;\log _{n+2}(n+1)\)</span>：</p>
 <div class="tip dropdown admonition">
 <p class="admonition-title">证明</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-33-30">
 \[\begin{split}
 \begin{aligned} &amp; \log _{n+1} n=\frac{\lg n}{\lg (n+1)}&lt;\frac{\lg n+\lg \frac{n+2}{n+1}}{\lg (n+1)+\lg \frac{n+2}{n+1}}=\frac{\lg \frac{n^2+2 n}{n+1}}{\lg (n+2)} \\ &amp; &lt;\frac{\lg \frac{(n+1)^2}{n+1}}{\lg (n+2)}=\frac{\lg (n+1)}{\lg (n+2)}=\log _{n+2}(n+1) \end{aligned}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-33-30">(33.30)</a></div>
 </div>
 <p>（2）设 <span class="math notranslate nohighlight">\(a&gt;b&gt;1, m&gt;0\)</span> ，则有 <span class="math notranslate nohighlight">\(\log _a b&lt;\log _{a+m}(b+m)\)</span> 。</p>
 <div class="tip dropdown admonition">
 <p class="admonition-title">证明</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-33-31">
 \[\begin{split}
 \begin{gathered} \log _a b=\frac{\lg b}{\lg a}&lt;\frac{\lg b+\lg \frac{a+m}{a}}{\lg a+\lg \frac{a+m}{a}}=\frac{\lg \frac{a b+b m}{a}}{\lg (a+m)} \\ &lt;\frac{\lg \frac{a b+a m}{a}}{\lg (a+m)}=\frac{\lg (b+m)}{\lg (a+m)}=\log _{a+m}(b+m) \end{gathered}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-33-31">(33.31)</a></div>
 </div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 65</p>
+<div class="note admonition book-example" id="example-33-65">
+<p class="admonition-title"><a class="book-label" href="#example-33-65">例题 33.65</a></p>
 <p>若 <span class="math notranslate nohighlight">\(a=\log _3 2, b=\log _4 3, c=e^{-0.2}\)</span> ，则 <span class="math notranslate nohighlight">\(a, b, c\)</span> 的大小关系为<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(a&lt;b&lt;c\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(a&lt;c&lt;b\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(c&lt;b&lt;a\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(b&lt;a&lt;c\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(a&lt;b&lt;c\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(a&lt;c&lt;b\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(c&lt;b&lt;a\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(b&lt;a&lt;c\)</span></p></div>
+
+
+
 </div>
 <div class="tip admonition">
 <p class="admonition-title">提示</p>
 <p>之后需要比较 <span class="math notranslate nohighlight">\(\log _4 3\)</span> 和 <span class="math notranslate nohighlight">\(0.8\)</span> 的大小关系。</p>
 </div>
 </section>
-
-
-                </article>
+</article>
               
 
               

@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter29Section14';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -770,99 +770,98 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>圆锥曲线中的大题解法<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
 <section id="id2">
 <h2>椭圆硬解定理<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理 · 硬解定理</p>
+<div class="important admonition book-theorem" id="theorem-29-19">
+<p class="admonition-title"><a class="book-label" href="#theorem-29-19">定理 29.19</a> · 硬解定理</p>
 <p>直线 <span class="math notranslate nohighlight">\(y=k x+m\)</span> 与椭圆 <span class="math notranslate nohighlight">\(\frac{x^2}{a^2}+\frac{y^2}{b^2}=1(a&gt;b&gt;0)\)</span> 交于 <span class="math notranslate nohighlight">\(A\left(x_1, y_1\right), B\left(x_2, y_2\right)\)</span> 两点，那么：
 从几何角度看，直线和椭圆相交，可以通过联立方程求解：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-24">
 \[\begin{split}
 \begin{cases} \frac{x^2}{a^2}+\frac{y^2}{b^2}=1 \\ y=kx+m \end{cases}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-29-24">(29.24)</a></div>
 <p>将第二个方程代入第一个方程，得到关于 <span class="math notranslate nohighlight">\(x\)</span> 的一元二次方程：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-25">
 \[
 \frac{x^2}{a^2}+\frac{(kx+m)^2}{b^2}=1
-\]</div>
+\]</div><a class="eq-number" href="#eq-29-25">(29.25)</a></div>
 <p>整理可得：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-26">
 \[
 \left(\textcolor{red}{a^2 k^2+b^2}\right) x^2+2 k m \cdot a^2 x+a^2 m^2-a^2 b^2=0
-\]</div>
+\]</div><a class="eq-number" href="#eq-29-26">(29.26)</a></div>
 <p>从中可以推出一些结论性的内容：</p>
 <ul class="simple">
 <li><p>判别式：</p></li>
 </ul>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-27">
 \[
 \Delta=4 a^2 b^2\left(\textcolor{red}{a^2 k^2+b^2}-m^2\right)
-\]</div>
+\]</div><a class="eq-number" href="#eq-29-27">(29.27)</a></div>
 <ul class="simple">
 <li><p><span class="math notranslate nohighlight">\(x\)</span>坐标关系：</p></li>
 </ul>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-28">
 \[
 x_1+x_2=-\frac{2 a^2 k m}{\textcolor{red}{a^2 k^2+b^2}}
-\]</div>
-<div class="math notranslate nohighlight">
+\]</div><a class="eq-number" href="#eq-29-28">(29.28)</a></div>
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-29">
 \[
 x_1 x_2=\frac{a^2\left(m^2-b^2\right)}{\textcolor{red}{a^2 k^2+b^2}}
-\]</div>
+\]</div><a class="eq-number" href="#eq-29-29">(29.29)</a></div>
 <ul class="simple">
 <li><p><span class="math notranslate nohighlight">\(x\)</span>坐标距离：</p></li>
 </ul>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-30">
 \[
 \left|x_1-x_2\right|=\frac{2 a b \sqrt{\textcolor{red}{a^2 k^2+b^2}-m^2}}{{\textcolor{red}{a^2 k^2+b^2}}}
-\]</div>
+\]</div><a class="eq-number" href="#eq-29-30">(29.30)</a></div>
 <ul class="simple">
 <li><p>混合关系：</p></li>
 </ul>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-31">
 \[
 x_1 y_2+x_2 y_1=-\frac{2 a^2 k b^2}{\textcolor{red}{a^2 k^2+b^2}}
-\]</div>
+\]</div><a class="eq-number" href="#eq-29-31">(29.31)</a></div>
 <ul class="simple">
 <li><p><span class="math notranslate nohighlight">\(y\)</span>坐标关系：</p></li>
 </ul>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-32">
 \[
 y_1+y_2=\frac{2 m b^2}{\textcolor{red}{a^2 k^2+b^2}}
-\]</div>
-<div class="math notranslate nohighlight">
+\]</div><a class="eq-number" href="#eq-29-32">(29.32)</a></div>
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-33">
 \[
 y_1 y_2=\frac{b^2 m^2-a^2 b^2 k^2}{\textcolor{red}{a^2 k^2+b^2}}
-\]</div>
+\]</div><a class="eq-number" href="#eq-29-33">(29.33)</a></div>
 <ul class="simple">
 <li><p>弦长公式：</p></li>
 </ul>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-34">
 \[
 |AB|=\sqrt{1+k^2}\frac{\sqrt{\Delta}}{\textcolor{red}{a^2 k^2+b^2}}=\frac{2ab\sqrt{\textcolor{red}{a^2 k^2+b^2}-m^2}}{\textcolor{red}{a^2 k^2+b^2}}
-\]</div>
+\]</div><a class="eq-number" href="#eq-29-34">(29.34)</a></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 61</p>
+<div class="note admonition book-example" id="example-29-61">
+<p class="admonition-title"><a class="book-label" href="#example-29-61">例题 29.61</a></p>
 <p>斜率为 <span class="math notranslate nohighlight">\(1\)</span> 的直线 <span class="math notranslate nohighlight">\(l\)</span> 与椭圆 <span class="math notranslate nohighlight">\(\frac{x^2}{4}+y^2=1\)</span> 相交于 <span class="math notranslate nohighlight">\(A, B\)</span> 两点，则 <span class="math notranslate nohighlight">\(|A B|\)</span> 的最大值为 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(2\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{4 \sqrt{5}}{5}\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{4 \sqrt{10}}{5}\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{8 \sqrt{10}}{5}\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(2\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{4 \sqrt{5}}{5}\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{4 \sqrt{10}}{5}\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{8 \sqrt{10}}{5}\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 62</p>
+<div class="note admonition book-example" id="example-29-62">
+<p class="admonition-title"><a class="book-label" href="#example-29-62">例题 29.62</a></p>
 <p>直线 <span class="math notranslate nohighlight">\(y=2 x-1\)</span> 与椭圆 <span class="math notranslate nohighlight">\(\frac{x^2}{9}+\frac{y^2}{4}=1\)</span> 的位置关系是 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> 相交</p>
-<p><strong>B.</strong> 相切</p>
-<p><strong>C.</strong> 相离</p>
-<p><strong>D.</strong> 不确定</p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> 相交</p><p role="listitem"><strong>B.</strong> 相切</p><p role="listitem"><strong>C.</strong> 相离</p><p role="listitem"><strong>D.</strong> 不确定</p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 63</p>
+<div class="note admonition book-example" id="example-29-63">
+<p class="admonition-title"><a class="book-label" href="#example-29-63">例题 29.63</a></p>
 <p>已知椭圆 <span class="math notranslate nohighlight">\(C: \frac{x^2}{a^2}+\frac{y^2}{b^2}=1(a&gt;b&gt;0)\)</span> 的一个顶点为 <span class="math notranslate nohighlight">\(A(2,0)\)</span> ，离心率为 <span class="math notranslate nohighlight">\(\frac{\sqrt{2}}{2}\)</span> ，直线 <span class="math notranslate nohighlight">\(y=k(x-1)\)</span> 与椭圆 <span class="math notranslate nohighlight">\(C\)</span> 交于不同的两点 <span class="math notranslate nohighlight">\(M, N\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>求椭圆 <span class="math notranslate nohighlight">\(C\)</span> 的方程；<span class="math notranslate nohighlight">\(\frac{x^2}{4}+\frac{y^2}{2}=1\)</span> ．</p></li>
@@ -872,16 +871,16 @@ y_1 y_2=\frac{b^2 m^2-a^2 b^2 k^2}{\textcolor{red}{a^2 k^2+b^2}}
 </section>
 <section id="id3">
 <h2>两条直线的斜率互为相反数<a class="headerlink" href="#id3" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-29-20">
+<p class="admonition-title"><a class="book-label" href="#theorem-29-20">定理 29.20</a></p>
 <p>此时 <span class="math notranslate nohighlight">\(k_1 + k_2 = 0\)</span>，使用这个构造韦达定理。</p>
 <div class="warning admonition">
 <p class="admonition-title">注意</p>
 <p>还有一种说法：X 轴是两条直线 <span class="math notranslate nohighlight">\(l_1\)</span> 和 <span class="math notranslate nohighlight">\(l_2\)</span> 的角平分线，也满足这个式子。</p>
 </div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 64</p>
+<div class="note admonition book-example" id="example-29-64">
+<p class="admonition-title"><a class="book-label" href="#example-29-64">例题 29.64</a></p>
 <p>已知椭圆 <span class="math notranslate nohighlight">\(C: \frac{x^2}{a^2}+\frac{y^2}{b^2}=1(a&gt;b&gt;0)\)</span> 的离心率为 <span class="math notranslate nohighlight">\(\frac{1}{2}, ~\left(0, \sqrt{3}\right)\)</span> 为椭圆 <span class="math notranslate nohighlight">\(C\)</span> 上一点，已知点 <span class="math notranslate nohighlight">\(P\left(1, \frac{3}{2}\right)\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>求椭圆 <span class="math notranslate nohighlight">\(C\)</span> 的方程；</p></li>
@@ -890,9 +889,7 @@ y_1 y_2=\frac{b^2 m^2-a^2 b^2 k^2}{\textcolor{red}{a^2 k^2+b^2}}
 </div>
 </section>
 </section>
-
-
-                </article>
+</article>
               
 
               

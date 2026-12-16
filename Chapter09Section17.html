@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter09Section17';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -755,42 +755,39 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>三角形的垂心<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
-<div class="important admonition">
-<p class="admonition-title">定义</p>
+<div class="important admonition book-definition" id="definition-9-13">
+<p class="admonition-title"><a class="book-label" href="#definition-9-13">定义 9.13</a></p>
 <p>如图，<span class="math notranslate nohighlight">\(\triangle BAC\)</span>中，<span class="math notranslate nohighlight">\(AD\perp BC,BE\perp AC,CF\perp AB\)</span>，则<span class="math notranslate nohighlight">\(AD,BE,CF\)</span>三线交于一点<span class="math notranslate nohighlight">\(O\)</span>，该点被称作三角形的垂心。</p>
 <p>证明：在<span class="math notranslate nohighlight">\(\triangle BAC\)</span>中，先作<span class="math notranslate nohighlight">\(CF\perp AB\)</span>交<span class="math notranslate nohighlight">\(AB\)</span>于<span class="math notranslate nohighlight">\(F\)</span>，再作<span class="math notranslate nohighlight">\(BE\perp AC\)</span>于<span class="math notranslate nohighlight">\(E\)</span>，<span class="math notranslate nohighlight">\(CF,BE\)</span>交于<span class="math notranslate nohighlight">\(O\)</span>，延长<span class="math notranslate nohighlight">\(AO\)</span>交<span class="math notranslate nohighlight">\(BC\)</span>于<span class="math notranslate nohighlight">\(D\)</span>.</p>
 <p>易证<span class="math notranslate nohighlight">\(\triangle AFC\sim \triangle OFB\)</span>，则有<span class="math notranslate nohighlight">\(\frac{AF}{OF}=\frac{FC}{FB}.\)</span></p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-9-25">
 \[
 \frac{AF}{FC}=\frac{OF}{FB},\angle AFG=\angle CFB\rightarrow \triangle AFO \sim \triangle CFB.
-\]</div>
-<div class="math notranslate nohighlight">
+\]</div><a class="eq-number" href="#eq-9-25">(9.25)</a></div>
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-9-26">
 \[
 \angle FAO=\angle FCB, \angle FBC+\angle FCB=90^\circ \rightarrow \angle FBC+\angle FAO=90^\circ \rightarrow AD\perp BC.
-\]</div>
+\]</div><a class="eq-number" href="#eq-9-26">(9.26)</a></div>
 <p>图中有若干组相似三角形，总结如下：</p>
 <p>(1)<span class="math notranslate nohighlight">\(\triangle OEC \sim \triangle AFC \sim \triangle OFB \sim \triangle AEB\)</span></p>
 <p>(2)<span class="math notranslate nohighlight">\(\triangle ODC \sim \triangle BFC \sim \triangle OFA \sim \triangle BDA\)</span></p>
 <p>(3)<span class="math notranslate nohighlight">\(\triangle ODB \sim \triangle CEB \sim \triangle OEA \sim \triangle CDA\)</span></p>
 </div>
-<p><img alt="三角形的垂心 · 图 197" src="_images/fig-197.png" /></p>
+<p><img alt="三角形的垂心 · 图 197" src="_images/fig-197.svg"/></p>
 <p><em>三角形的垂心</em></p>
-<div class="note admonition">
-<p class="admonition-title">习题 40</p>
+<div class="note admonition book-problem" id="problem-9-40">
+<p class="admonition-title"><a class="book-label" href="#problem-9-40">习题 9.40</a></p>
 <p>如图，锐角<span class="math notranslate nohighlight">\(\triangle ABC\)</span>中，<span class="math notranslate nohighlight">\(CE\perp AB\)</span>于点<span class="math notranslate nohighlight">\(E\)</span>，点<span class="math notranslate nohighlight">\(D\)</span>在边<span class="math notranslate nohighlight">\(AC\)</span>上，联结<span class="math notranslate nohighlight">\(BD\)</span>交<span class="math notranslate nohighlight">\(CE\)</span>于<span class="math notranslate nohighlight">\(F\)</span>，且<span class="math notranslate nohighlight">\(EF\cdot FC=FB\cdot DF\)</span>.</p>
 <p>(1)求证：<span class="math notranslate nohighlight">\(BD\perp AC\)</span>;</p>
 <p>(2)联结<span class="math notranslate nohighlight">\(AC\)</span>，求证：<span class="math notranslate nohighlight">\(AF\cdot BE=BC\cdot EF\)</span>;</p>
 <p>(3)求证：<span class="math notranslate nohighlight">\(\angle AED=\angle ACB\)</span>.</p>
 </div>
-<p><img alt="三角形的垂心 · 图 198" src="_images/fig-198.png" /></p>
+<p><img alt="三角形的垂心 · 图 198" src="_images/fig-198.svg"/></p>
 <p><em>练习图</em></p>
 </section>
-
-
-                </article>
+</article>
               
 
               

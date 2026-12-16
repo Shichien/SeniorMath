@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter23Section03';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -770,60 +770,59 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>向量的坐标表示<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
 <p>直观地说，我们可以把向量放在平面直角坐标系坐标系中，在有大小方向的量和二元坐标之间建立一一对应的关系。</p>
 <p>数学上，我们有向量基本定理：</p>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-23-4">
+<p class="admonition-title"><a class="book-label" href="#theorem-23-4">定理 23.4</a></p>
 <p>如果<span class="math notranslate nohighlight">\(\overrightarrow{e_1}, \overrightarrow{e_2}\)</span>是平面内两个不共线的向量，那么该平面内任何一个向量都可以被他们俩 <strong>唯一地</strong> 线性表示：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-23-5">
 \[
 \overrightarrow{a} = x\overrightarrow{e_1} + y \overrightarrow{e_2}
-\]</div>
+\]</div><a class="eq-number" href="#eq-23-5">(23.5)</a></div>
 <p>我们称<span class="math notranslate nohighlight">\(\overrightarrow{e_1}, \overrightarrow{e_2}\)</span>是平面内的一组基。称二元组<span class="math notranslate nohighlight">\((x,y)\)</span>是<span class="math notranslate nohighlight">\(\overrightarrow{a}\)</span>在这组基下的坐标。</p>
 <p>特别地，如果它们的都是单位向量，并且夹角是<span class="math notranslate nohighlight">\(\pi / 2\)</span>，称为单位正交基。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 10</p>
+<div class="note admonition book-example" id="example-23-10">
+<p class="admonition-title"><a class="book-label" href="#example-23-10">例题 23.10</a></p>
 <p>已知向量 <span class="math notranslate nohighlight">\(\overrightarrow{a}, \overrightarrow{b}\)</span> 满足 <span class="math notranslate nohighlight">\(|\overrightarrow{a}|=1, \overrightarrow{b}=\left(-1, \sqrt{2}\right)\)</span> ，且 <span class="math notranslate nohighlight">\(\overrightarrow{a}, \overrightarrow{b}\)</span> 的夹角为 <span class="math notranslate nohighlight">\(\frac{\pi}{6}\)</span> ，则 <span class="math notranslate nohighlight">\(|2 \overrightarrow{a}-\overrightarrow{b}|=\)</span> <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\sqrt{2}\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(1\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(2\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(4\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(\sqrt{2}\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(1\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(2\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(4\)</span></p></div>
+
+
+
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理 · Cauchy不等式</p>
-<div class="math notranslate nohighlight">
+<div class="important admonition book-theorem" id="theorem-23-5">
+<p class="admonition-title"><a class="book-label" href="#theorem-23-5">定理 23.5</a> · Cauchy不等式</p>
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-23-6">
 \[
 -|\overrightarrow{a}||\overrightarrow{b}| \le \overrightarrow{a} \cdot \overrightarrow{b} \le |\overrightarrow{a}||\overrightarrow{b}|
-\]</div>
+\]</div><a class="eq-number" href="#eq-23-6">(23.6)</a></div>
 <p>使用坐标表示则是：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-23-7">
 \[
 -\sqrt{x_1^2+y_1^2}\sqrt{x_2^2+y_2^2} \le x_1x_2 + y_1y_2 \le \sqrt{x_1^2+y_1^2}\sqrt{x_2^2+y_2^2}
-\]</div>
+\]</div><a class="eq-number" href="#eq-23-7">(23.7)</a></div>
 <p>更一般的，实际上这个结论对<span class="math notranslate nohighlight">\(n\)</span>维向量都成立，这也就是我们之前证明的Cauchy不等式。</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理 · 定比分点</p>
+<div class="important admonition book-theorem" id="theorem-23-6">
+<p class="admonition-title"><a class="book-label" href="#theorem-23-6">定理 23.6</a> · 定比分点</p>
 <p>设 <span class="math notranslate nohighlight">\(A\)</span>、<span class="math notranslate nohighlight">\(B\)</span> 不重合，<span class="math notranslate nohighlight">\(C\)</span> 是直线 <span class="math notranslate nohighlight">\(AB\)</span> 上动点，并且</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-23-8">
 \[
 \frac{\overrightarrow{AC}}{\overrightarrow{AB}} = \lambda
-\]</div>
+\]</div><a class="eq-number" href="#eq-23-8">(23.8)</a></div>
 <p>那么：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-23-9">
 \[
 \overrightarrow{PC} = (1-\lambda) \overrightarrow{PA} + \lambda \overrightarrow{PB}
-\]</div>
+\]</div><a class="eq-number" href="#eq-23-9">(23.9)</a></div>
 <p>还可以改写为：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-23-10">
 \[
 \overrightarrow{PC} = \mu \overrightarrow{PA} + \lambda \overrightarrow{PB}, \quad \mu + \lambda = 1
-\]</div>
-<p><img alt="向量的坐标表示 · 图 459" src="_images/fig-459.png" /></p>
+\]</div><a class="eq-number" href="#eq-23-10">(23.10)</a></div>
+<p><img alt="向量的坐标表示 · 图 459" src="_images/fig-459.svg"/></p>
 <p><em>定比分点示意图</em></p>
 <p>这是前述的向量基本定理的一个应用。A、B不重合的条件下，PA、PB显然构成一组基，那么PC一定可以用PA、PB线性表示，而这个定理给出了该表示的坐标。</p>
 <div class="tip admonition">
@@ -833,144 +832,144 @@
 </div>
 <section id="id2">
 <h2>三点共线定理<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理 · 三点共线定理</p>
+<div class="important admonition book-theorem" id="theorem-23-7">
+<p class="admonition-title"><a class="book-label" href="#theorem-23-7">定理 23.7</a> · 三点共线定理</p>
 <p>平面向量和三点共线定理： P 是直线 AB 外一点， C 是平面 PAB 内一点，根据平面向量基本定理，有且仅有一对实数 <span class="math notranslate nohighlight">\(x, y\)</span> ，使得 <span class="math notranslate nohighlight">\(\overrightarrow{P C}=x \overrightarrow{P A}+y \overrightarrow{P B}\)</span> ，以下两个命题互为充要条件：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-23-11">
 \[
 \boldsymbol{Q} 1 \Longleftrightarrow \boldsymbol{Q} 2
-\]</div>
+\]</div><a class="eq-number" href="#eq-23-11">(23.11)</a></div>
 <ol class="arabic simple">
 <li><p>Q1：A、B、C 三点共线</p></li>
 <li><p>Q2：<span class="math notranslate nohighlight">\(x+y=1\)</span></p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 11</p>
+<div class="note admonition book-example" id="example-23-11">
+<p class="admonition-title"><a class="book-label" href="#example-23-11">例题 23.11</a></p>
 <p>设 <span class="math notranslate nohighlight">\(\vec{a}, \vec{b}\)</span> 不共线， <span class="math notranslate nohighlight">\(\overrightarrow{A B}=2 \vec{a}+p \vec{b}, \overrightarrow{B C}= \vec{a}+\vec{b}, \overrightarrow{C D}=\vec{a}-2 \vec{b}\)</span> ，若 <span class="math notranslate nohighlight">\(A, B, D\)</span> 三点共线，则实数 <span class="math notranslate nohighlight">\(p\)</span> 的值为 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 12</p>
+<div class="note admonition book-example" id="example-23-12">
+<p class="admonition-title"><a class="book-label" href="#example-23-12">例题 23.12</a></p>
 <p>如图所示，在 <span class="math notranslate nohighlight">\(\triangle \mathrm{ABC}\)</span> 中，点 <span class="math notranslate nohighlight">\(O\)</span> 是 BC 的中点，过点 <span class="math notranslate nohighlight">\(O\)</span> 的直线分别交直线 <span class="math notranslate nohighlight">\(\mathrm{AB}\)</span>、<span class="math notranslate nohighlight">\(\mathrm{AC}\)</span> 于不同的两点 <span class="math notranslate nohighlight">\(M, N\)</span> ，若 <span class="math notranslate nohighlight">\(\overrightarrow{A B}=m \overrightarrow{A M}, \overrightarrow{A C}=n \overrightarrow{A N}\)</span> ，则 <span class="math notranslate nohighlight">\(m+n\)</span> 的值为 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p>
-<p><img alt="向量的坐标表示 · 图 460" src="_images/fig-460.png" /></p>
+<p><img alt="向量的坐标表示 · 图 460" src="_images/fig-460.svg"/></p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 13</p>
+<div class="note admonition book-example" id="example-23-13">
+<p class="admonition-title"><a class="book-label" href="#example-23-13">例题 23.13</a></p>
 <p>如图，在 <span class="math notranslate nohighlight">\(\triangle A B C\)</span> 中，点 <span class="math notranslate nohighlight">\(O\)</span> 是 <span class="math notranslate nohighlight">\(B C\)</span> 的中点，过点 <span class="math notranslate nohighlight">\(O\)</span> 的直线分别交直线 <span class="math notranslate nohighlight">\(A B, ~ A C\)</span> 于不同的两点 <span class="math notranslate nohighlight">\(M, N\)</span>, 若 <span class="math notranslate nohighlight">\(\overrightarrow{A B}=m \overrightarrow{A M}, \overrightarrow{A C}=n \overrightarrow{A N}, m&gt;0, n&gt;0\)</span> ，则 <span class="math notranslate nohighlight">\(\frac{2}{m}+\frac{8}{n}\)</span> 的最小值为<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(2\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(9\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(10\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(18\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(2\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(9\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(10\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(18\)</span></p></div>
+
+
+
 </div>
-<p><img alt="向量的坐标表示 · 图 223" src="_images/fig-223.png" /></p>
-<div class="note admonition">
-<p class="admonition-title">例题 14</p>
+<p><img alt="向量的坐标表示 · 图 223" src="_images/fig-223.svg"/></p>
+<div class="note admonition book-example" id="example-23-14">
+<p class="admonition-title"><a class="book-label" href="#example-23-14">例题 23.14</a></p>
 <p>如图，正方形 <span class="math notranslate nohighlight">\(A B C D\)</span> 中， <span class="math notranslate nohighlight">\(\overrightarrow{D E}=2 \overrightarrow{E C}, ~ P\)</span> 是线段 <span class="math notranslate nohighlight">\(B E\)</span> 上的动点，且 <span class="math notranslate nohighlight">\(\overrightarrow{A P}=x \overrightarrow{A B}+y \overrightarrow{A D}(x&gt;0, y&gt;0)\)</span> ，则 <span class="math notranslate nohighlight">\(\frac{1}{x}+\frac{1}{y}\)</span> 的最小值为 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p>
 </div>
-<p><img alt="向量的坐标表示 · 图 224" src="_images/fig-224.png" /></p>
-<div class="note admonition">
-<p class="admonition-title">例题 15</p>
+<p><img alt="向量的坐标表示 · 图 224" src="_images/fig-224.svg"/></p>
+<div class="note admonition book-example" id="example-23-15">
+<p class="admonition-title"><a class="book-label" href="#example-23-15">例题 23.15</a></p>
 <p>如图，已知点 <span class="math notranslate nohighlight">\(G\)</span> 是 <span class="math notranslate nohighlight">\(\triangle A B C\)</span> 的重心，过点 <span class="math notranslate nohighlight">\(G\)</span> 作直线分别与 <span class="math notranslate nohighlight">\(A B, ~ A C\)</span> 两边交于 <span class="math notranslate nohighlight">\(M, N\)</span> 两点，设 <span class="math notranslate nohighlight">\(\overrightarrow{A B}=x \overrightarrow{A M}, \overrightarrow{A C}=y \overrightarrow{A N}\)</span> ，则 <span class="math notranslate nohighlight">\(x+y\)</span> 的值为<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
 </div>
-<p><img alt="向量的坐标表示 · 图 225" src="_images/fig-225.png" /></p>
-<div class="note admonition">
-<p class="admonition-title">例题 16</p>
+<p><img alt="向量的坐标表示 · 图 225" src="_images/fig-225.svg"/></p>
+<div class="note admonition book-example" id="example-23-16">
+<p class="admonition-title"><a class="book-label" href="#example-23-16">例题 23.16</a></p>
 <p>如图，在 <span class="math notranslate nohighlight">\(\triangle A B C\)</span> 中， <span class="math notranslate nohighlight">\(\overrightarrow{B O}=2 \overrightarrow{O C}\)</span> ，过点 <span class="math notranslate nohighlight">\(O\)</span> 的直线分别交直线 <span class="math notranslate nohighlight">\(A B, A C\)</span> 于不同的两点 <span class="math notranslate nohighlight">\(M, N\)</span> ，设 <span class="math notranslate nohighlight">\(\overrightarrow{A B}=x \overrightarrow{A M}, \overrightarrow{A C}=y \overrightarrow{A N}\)</span> ，则 <span class="math notranslate nohighlight">\(\frac{1}{x}+\frac{4}{y}\)</span> 的最小值为 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p>
 </div>
-<p><img alt="向量的坐标表示 · 图 226" src="_images/fig-226.png" /></p>
+<p><img alt="向量的坐标表示 · 图 226" src="_images/fig-226.svg"/></p>
 </section>
 <section id="id3">
 <h2>三角形五心的向量表示<a class="headerlink" href="#id3" title="Link to this heading">#</a></h2>
 <p>以下设<span class="math notranslate nohighlight">\(a,b,c\)</span>是三角形ABC的三边长。O是三角形所在平面的一点。</p>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-23-8">
+<p class="admonition-title"><a class="book-label" href="#theorem-23-8">定理 23.8</a></p>
 <p>O是外心<span class="math notranslate nohighlight">\(\iff |\overrightarrow{OA}| = |\overrightarrow{OB}| = |\overrightarrow{OC}|\)</span></p>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">证明</p>
 <p>这是显然的，OA、OB、OC就是外接圆半径，长度自然相等。</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-23-9">
+<p class="admonition-title"><a class="book-label" href="#theorem-23-9">定理 23.9</a></p>
 <p>O是重心<span class="math notranslate nohighlight">\(\iff \overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC} = \overrightarrow{0}\)</span></p>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">证明</p>
 <p>设M是AB中点，根据定比分点，<span class="math notranslate nohighlight">\(\overrightarrow{OA} + \overrightarrow{OB} = 2 \overrightarrow{OM}\)</span>，结合我们的条件也就是：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-23-12">
 \[
 2 \overrightarrow{OM} = -\overrightarrow{OC}
-\]</div>
+\]</div><a class="eq-number" href="#eq-23-12">(23.12)</a></div>
 <p>也就是说O是CM的靠近M的三等分点，这显然就是重心。</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-23-10">
+<p class="admonition-title"><a class="book-label" href="#theorem-23-10">定理 23.10</a></p>
 <p>O是垂心<span class="math notranslate nohighlight">\(\iff \overrightarrow{OA} \cdot \overrightarrow{OB} = \overrightarrow{OA} \cdot \overrightarrow{OC} = \overrightarrow{OC} \cdot \overrightarrow{OB}\)</span></p>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">证明</p>
 <p>这是显然的：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-23-13">
 \[
 \overrightarrow{OA} \cdot \overrightarrow{OB} = \overrightarrow{OA} \cdot \overrightarrow{OC} \iff \overrightarrow{OA} \cdot \overrightarrow{CB} = 0 \iff OA \perp CB
-\]</div>
+\]</div><a class="eq-number" href="#eq-23-13">(23.13)</a></div>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-23-11">
+<p class="admonition-title"><a class="book-label" href="#theorem-23-11">定理 23.11</a></p>
 <p>O是内心<span class="math notranslate nohighlight">\(\iff a\overrightarrow{OA} + b\overrightarrow{OB} + c\overrightarrow{OC} = \overrightarrow{0}\)</span></p>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">证明</p>
 <p>这是比较容易的：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-23-14">
 \[\begin{split}
 \begin{aligned} &amp; a\overrightarrow{OA} + b\overrightarrow{OB} + c\overrightarrow{OC} = \overrightarrow{0} \\ \implies &amp; (a+b+c)\overrightarrow{OA} +b\overrightarrow{AB}+c\overrightarrow{AB} = \overrightarrow{0} \\ \implies &amp; \overrightarrow{AO} = \frac{1}{a+b+c}(b\overrightarrow{AB}+c\overrightarrow{AC}) \\ \implies &amp; \overrightarrow{AO} = \frac{bc}{a+b+c}\left(\frac{1}{c}\overrightarrow{AB}+\frac{1}{b}\overrightarrow{AC}\right) \end{aligned}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-23-14">(23.14)</a></div>
 <p>其中</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-23-15">
 \[
 \frac{1}{c}\overrightarrow{AB}, \quad \frac{1}{b}\overrightarrow{AC}
-\]</div>
+\]</div><a class="eq-number" href="#eq-23-15">(23.15)</a></div>
 <p>分别是AB、AC方向的单位向量，根据平行四边形定则（这里由于都是单位向量，因此是一个菱形），它们相加得到的AO就一定在角平分线上了。</p>
 <p><span class="math notranslate nohighlight">\(\implies\)</span>：这就不那么显然了。</p>
 <p>我们首先介绍两个引理</p>
-<div class="note admonition">
-<p class="admonition-title">引理 · 角平分线</p>
+<div class="note admonition book-lemma" id="lemma-23-1">
+<p class="admonition-title"><a class="book-label" href="#lemma-23-1">引理 23.1</a> · 角平分线</p>
 <p>在三角形ABC中，D在BC上，设AD是角A的平分线，那么：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-23-16">
 \[
 \frac{DB}{DC} = \frac{c}{b}
-\]</div>
+\]</div><a class="eq-number" href="#eq-23-16">(23.16)</a></div>
 <p>此引理使用正弦定理很容易证明。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">引理 · 内心</p>
+<div class="note admonition book-lemma" id="lemma-23-2">
+<p class="admonition-title"><a class="book-label" href="#lemma-23-2">引理 23.2</a> · 内心</p>
 <p>在三角形ABC中，D在BC上，设AD是角A的平分线，O是内心那么：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-23-17">
 \[
 \frac{OD}{OA} = \frac{a}{b+c}
-\]</div>
+\]</div><a class="eq-number" href="#eq-23-17">(23.17)</a></div>
 <p>此引理使用正弦定理很容易证明。</p>
 </div>
 <p>那么我们就有</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-23-18">
 \[\begin{split}
 \begin{aligned} &amp; a\overrightarrow{OA} + b\overrightarrow{OB} + c\overrightarrow{OC} \\ \implies &amp; a\overrightarrow{OA} +b(\overrightarrow{OD}+\overrightarrow{DB})+c(\overrightarrow{OD}+\overrightarrow{DC}) \\ \implies &amp; a\overrightarrow{OA} + (b+c)\overrightarrow{OD} + b\overrightarrow{DB}+c\overrightarrow{DC} \end{aligned}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-23-18">(23.18)</a></div>
 <p>根据第一个引理：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-23-19">
 \[
 b\overrightarrow{DB}+c\overrightarrow{DC} = \overrightarrow{0}
-\]</div>
+\]</div><a class="eq-number" href="#eq-23-19">(23.19)</a></div>
 <p>根据第二个引理：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-23-20">
 \[
 a\overrightarrow{OA} + (b+c)\overrightarrow{OD} = \overrightarrow{0}
-\]</div>
+\]</div><a class="eq-number" href="#eq-23-20">(23.20)</a></div>
 <p>至此原命题证毕。</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-23-12">
+<p class="admonition-title"><a class="book-label" href="#theorem-23-12">定理 23.12</a></p>
 <p>O是关于A的旁心<span class="math notranslate nohighlight">\(\iff a\overrightarrow{OA} = b\overrightarrow{OB} + c\overrightarrow{OC}\)</span></p>
 </div>
 <div class="tip dropdown admonition">
@@ -979,9 +978,7 @@ a\overrightarrow{OA} + (b+c)\overrightarrow{OD} = \overrightarrow{0}
 </div>
 </section>
 </section>
-
-
-                </article>
+</article>
               
 
               

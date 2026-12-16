@@ -11,7 +11,7 @@ $$
 
 `````
 
-![线面平行 (Line-Plane Parallel) · 图 472](images/fig-472.png)
+![线面平行 (Line-Plane Parallel) · 图 472](images/fig-472.svg)
 
 `````{admonition} 定理
 :class: important
@@ -24,4 +24,4 @@ $$
 
 `````
 
-![线面平行 (Line-Plane Parallel) · 图 473](images/fig-473.png)
+![线面平行 (Line-Plane Parallel) · 图 473](images/fig-473.svg)

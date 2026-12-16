@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter14Section04';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -773,20 +773,19 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>绝对值<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
-<div class="important admonition">
-<p class="admonition-title">定义</p>
+<div class="important admonition book-definition" id="definition-14-6">
+<p class="admonition-title"><a class="book-label" href="#definition-14-6">定义 14.6</a></p>
 <p>绝对值的代数意义：正数的绝对值是它本身，负数的绝对值是它的相反数， 0 的绝对值是 0 ，即：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-14-11">
 \[\begin{split}
 |a|= \begin{cases}a, &amp; a&gt;0 \\ 0, &amp; a=0 \\ -a, &amp; a&lt;0\end{cases}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-14-11">(14.11)</a></div>
 <p>绝对值的几何意义：一个数的绝对值，是数轴上表示它的点到原点的距离．</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理 · 绝对值的性质</p>
+<div class="important admonition book-theorem" id="theorem-14-20">
+<p class="admonition-title"><a class="book-label" href="#theorem-14-20">定理 14.20</a> · 绝对值的性质</p>
 <ul class="simple">
 <li><p>（1）<span class="math notranslate nohighlight">\(|a| \geqslant 0, \quad|a| \geqslant a, \quad|a| \geqslant-a\)</span> ．</p></li>
 <li><p>（2）<span class="math notranslate nohighlight">\(|a|=|b| \Leftrightarrow a=b\)</span> 或 <span class="math notranslate nohighlight">\(a=-b\)</span> ．
@@ -800,44 +799,44 @@
 </div>
 <section id="id2">
 <h2>数轴上的距离<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理 · 数轴上的距离</p>
+<div class="important admonition book-theorem" id="theorem-14-21">
+<p class="admonition-title"><a class="book-label" href="#theorem-14-21">定理 14.21</a> · 数轴上的距离</p>
 <p>在数轴上，如何求实数 <span class="math notranslate nohighlight">\(a, b\)</span> 对应点 <span class="math notranslate nohighlight">\(A, B\)</span> 之间的距离 <span class="math notranslate nohighlight">\(A B\)</span> ？由于两个数的大小关系不明确，我们需要分类讨论：</p>
 <p>若 <span class="math notranslate nohighlight">\(a \geqslant b\)</span> ，则 <span class="math notranslate nohighlight">\(A B=a-b\)</span> ；若 <span class="math notranslate nohighlight">\(a&lt;b\)</span> ，则 <span class="math notranslate nohighlight">\(A B=b-a\)</span> ．所以：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-14-12">
 \[\begin{split}
 A B= \begin{cases}a-b, &amp; a \geqslant b \\ b-a, &amp; a&lt;b\end{cases}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-14-12">(14.12)</a></div>
 <p>另一方面，对于 <span class="math notranslate nohighlight">\(|a-b|\)</span> ，我们可以分情况讨论去掉绝对值符号：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-14-13">
 \[\begin{split}
 |a-b|= \begin{cases}a-b, &amp; a \geqslant b \\ b-a, &amp; a&lt;b \end{cases}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-14-13">(14.13)</a></div>
 <p>因此，在数轴上两点间的距离可以用绝对值表示：<span class="math notranslate nohighlight">\(AB = |a-b|\)</span>。</p>
-<p><img alt="绝对值 · 图 410" src="_images/fig-410.png" /></p>
+<p><img alt="绝对值 · 图 410" src="_images/fig-410.svg"/></p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 40</p>
+<div class="note admonition book-example" id="example-14-40">
+<p class="admonition-title"><a class="book-label" href="#example-14-40">例题 14.40</a></p>
 <p>若数轴上的两点分别表示实数 <span class="math notranslate nohighlight">\(\boldsymbol{a}, \boldsymbol{b}\)</span> ，那么这两点之间的距离表示 <span class="math notranslate nohighlight">\(|a-b|\)</span>.</p>
 <ol class="arabic simple">
 <li><p>数轴上表示 -1 和 <span class="math notranslate nohighlight">\(x\)</span> 的两点之间的距离是 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p></li>
 <li><p>若数轴上一点表示 <span class="math notranslate nohighlight">\(\boldsymbol{x}\)</span> ，则当代数式 <span class="math notranslate nohighlight">\(|x+1|+|x-1|\)</span> 取最小值时，满足条件的整数 <span class="math notranslate nohighlight">\(\boldsymbol{x}\)</span> 的值可以是 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p></li>
 </ol>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理 · 数轴上的中点</p>
+<div class="important admonition book-theorem" id="theorem-14-22">
+<p class="admonition-title"><a class="book-label" href="#theorem-14-22">定理 14.22</a> · 数轴上的中点</p>
 <p><span class="math notranslate nohighlight">\(\frac{a+b}{2}\)</span> 表示数轴上数 <span class="math notranslate nohighlight">\(a, b\)</span> 对应的两点的中点所对应的数．</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 41</p>
+<div class="note admonition book-example" id="example-14-41">
+<p class="admonition-title"><a class="book-label" href="#example-14-41">例题 14.41</a></p>
 <p>若在 <span class="math notranslate nohighlight">\([0,3\pi]\)</span> 上，方程 <span class="math notranslate nohighlight">\(\sin x = m (m &gt; 0)\)</span> 有四个解，分别为 <span class="math notranslate nohighlight">\(x_1, x_2, x_3, x_4\)</span>，请求 <span class="math notranslate nohighlight">\(x_1x_2x_3x_4\)</span> 的最大值。</p>
 </div>
 </section>
 <section id="id3">
 <h2>零点分段法<a class="headerlink" href="#id3" title="Link to this heading">#</a></h2>
 <p>在讨论含有绝对值的式子时，我们可以根据不同的零点来讨论：</p>
-<div class="note admonition">
-<p class="admonition-title">例题 42</p>
+<div class="note admonition book-example" id="example-14-42">
+<p class="admonition-title"><a class="book-label" href="#example-14-42">例题 14.42</a></p>
 <p>化简：<span class="math notranslate nohighlight">\(|2 x+1|-|x-3|\)</span> ．</p>
 </div>
 <div class="tip dropdown admonition">
@@ -846,45 +845,45 @@ A B= \begin{cases}a-b, &amp; a \geqslant b \\ b-a, &amp; a&lt;b\end{cases}
 <p>当 <span class="math notranslate nohighlight">\(-\frac{1}{2} \leqslant x&lt;3\)</span> 时，原式 <span class="math notranslate nohighlight">\(=(2 x+1)+(x-3)=3 x-2\)</span>；</p>
 <p>当 <span class="math notranslate nohighlight">\(x&lt;-\frac{1}{2}\)</span> 时，原式 <span class="math notranslate nohighlight">\(=-(2 x+1)+(x-3)=-x-4\)</span> ．</p>
 <p>最后我们需要写成分段函数的形式：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-14-14">
 \[\begin{split}
 |2 x+1|-|x-3|= \begin{cases} x+4, &amp; x \geqslant 3 \\ 3 x-2, &amp; -\frac{1}{2} \leqslant x&lt;3 \\ -x-4, &amp; x&lt;-\frac{1}{2} \end{cases}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-14-14">(14.14)</a></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 43</p>
+<div class="note admonition book-example" id="example-14-43">
+<p class="admonition-title"><a class="book-label" href="#example-14-43">例题 14.43</a></p>
 <p>解方程：<span class="math notranslate nohighlight">\(|x-2|+|x+1|=5\)</span></p>
 </div>
 </section>
 <section id="id4">
 <h2>讨论法解简单的绝对值不等式<a class="headerlink" href="#id4" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理 · 简单的绝对值不等式</p>
+<div class="important admonition book-theorem" id="theorem-14-23">
+<p class="admonition-title"><a class="book-label" href="#theorem-14-23">定理 14.23</a> · 简单的绝对值不等式</p>
 <p>这里采用 <span class="math notranslate nohighlight">\(|a| &lt; 5\)</span> 作示例，应该变为：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-14-15">
 \[
 -5 &lt; a &lt; 5
-\]</div>
+\]</div><a class="eq-number" href="#eq-14-15">(14.15)</a></div>
 <p>也就是 <span class="math notranslate nohighlight">\(a\)</span> 的取值范围是 <span class="math notranslate nohighlight">\((-5, 5)\)</span>.</p>
 <p>如果里面是其他的整体，一样代换即可：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-14-16">
 \[
 |2x+4| &lt; 6
-\]</div>
+\]</div><a class="eq-number" href="#eq-14-16">(14.16)</a></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 44</p>
+<div class="note admonition book-example" id="example-14-44">
+<p class="admonition-title"><a class="book-label" href="#example-14-44">例题 14.44</a></p>
 <p>求 <span class="math notranslate nohighlight">\(|x^2+4x-4| &lt; 5\)</span> 的解集.</p>
 </div>
 </section>
 <section id="id5">
 <h2>利用两边平方求解绝对值不等式<a class="headerlink" href="#id5" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理 · 两边平方解绝对值不等式</p>
+<div class="important admonition book-theorem" id="theorem-14-24">
+<p class="admonition-title"><a class="book-label" href="#theorem-14-24">定理 14.24</a> · 两边平方解绝对值不等式</p>
 <p>平方保证了绝对值的非负性，绝对值之后得到的方程是一元二次方程。恰好符合绝对值不等式有两解的情况。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 45</p>
+<div class="note admonition book-example" id="example-14-45">
+<p class="admonition-title"><a class="book-label" href="#example-14-45">例题 14.45</a></p>
 <p>求下列不等式的解集：</p>
 <ul class="simple">
 <li><p>(1) <span class="math notranslate nohighlight">\(x(x+1) \leq 2 x+12\)</span>;</p></li>
@@ -894,8 +893,8 @@ A B= \begin{cases}a-b, &amp; a \geqslant b \\ b-a, &amp; a&lt;b\end{cases}
 </section>
 <section id="id6">
 <h2>利用绝对值的解集确定参数的值<a class="headerlink" href="#id6" title="Link to this heading">#</a></h2>
-<div class="note admonition">
-<p class="admonition-title">例题 46</p>
+<div class="note admonition book-example" id="example-14-46">
+<p class="admonition-title"><a class="book-label" href="#example-14-46">例题 14.46</a></p>
 <p>已知函数 <span class="math notranslate nohighlight">\(f(x)=|x-a|-|2 x+1|, a \in \mathbf{R}\)</span> ．</p>
 <ul class="simple">
 <li><p>若 <span class="math notranslate nohighlight">\(f(x) \geq 0\)</span> 的解集为 <span class="math notranslate nohighlight">\(\left[-3, \frac{1}{3}\right]\)</span> ，求 <span class="math notranslate nohighlight">\(a\)</span> 的值；</p></li>
@@ -903,9 +902,7 @@ A B= \begin{cases}a-b, &amp; a \geqslant b \\ b-a, &amp; a&lt;b\end{cases}
 </div>
 </section>
 </section>
-
-
-                </article>
+</article>
               
 
               

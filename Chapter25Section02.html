@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter25Section02';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -777,64 +777,63 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>等差数列<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
-<div class="important admonition">
-<p class="admonition-title">定义</p>
+<div class="important admonition book-definition" id="definition-25-3">
+<p class="admonition-title"><a class="book-label" href="#definition-25-3">定义 25.3</a></p>
 <p>如果一个数列从第二项起，每一项与它的前一项的差等于同一个常数，这个数列就叫做等差数列，这个常数叫做等差数列的公差，通常用字母 <span class="math notranslate nohighlight">\(d\)</span> 表示。</p>
 <div class="tip admonition">
 <p class="admonition-title">提示</p>
 <p>设等差数列 <span class="math notranslate nohighlight">\(\{a_n\}\)</span> 的首项为 <span class="math notranslate nohighlight">\(a_1\)</span>，公差为 <span class="math notranslate nohighlight">\(d\)</span>。</p>
 <p>根据等差数列的定义，对于任何 <span class="math notranslate nohighlight">\(n \geq 2\)</span>，都有 <span class="math notranslate nohighlight">\(a_n - a_{n-1} = d\)</span>。
 由此，我们可以写下一系列等式：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-6">
 \[\begin{split}
 \begin{cases} a_n - a_{n-1} = d \\ a_{n-1} - a_{n-2} = d \\ \qquad \vdots \\ a_3 - a_2 = d \\ a_2 - a_1 = d \end{cases}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-25-6">(25.6)</a></div>
 <p>所有式子相加可得：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-7">
 \[
 (a_n - a_{n-1}) + (a_{n-1} - a_{n-2}) + \dots + (a_3 - a_2) + (a_2 - a_1) = \underbrace{d + d + \dots + d + d}_{n-1 \text{ 个}}
-\]</div>
-<div class="math notranslate nohighlight">
+\]</div><a class="eq-number" href="#eq-25-7">(25.7)</a></div>
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-8">
 \[
 a_n - a_1 = (n-1)d
-\]</div>
+\]</div><a class="eq-number" href="#eq-25-8">(25.8)</a></div>
 <p>将 <span class="math notranslate nohighlight">\(-a_1\)</span> 移项至等式右边，即可得到最终的等差数列通项公式：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-9">
 \[
 a_n = a_1 + (n-1)d
-\]</div>
+\]</div><a class="eq-number" href="#eq-25-9">(25.9)</a></div>
 </div>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-25-8">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-8">定理 25.8</a></p>
 <p>等差数列的通项公式为 <span class="math notranslate nohighlight">\(a_n = a_1 + (n-1)d\)</span>。</p>
 <p>等差数列的前 <span class="math notranslate nohighlight">\(n\)</span> 项和公式为 <span class="math notranslate nohighlight">\(S_n = \frac{n(a_1+a_n)}{2} = na_1 + \frac{n(n-1)}{2}d\)</span>。</p>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">证明</p>
 <p><strong>采用倒序相加法证明：</strong>  设等差数列 <span class="math notranslate nohighlight">\(\{a_n\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(S_n\)</span>。</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-10">
 \[\begin{split}
 \begin{aligned} S_n &amp; = a_1 + a_2 + a_3 + \cdots + a_{n-1} + a_n \\ &amp; = a_1 + [a_1 + d] + [a_1 + 2d] + \cdots + [a_1 + (n-2)d] + [a_1 + (n-1)d] \end{aligned}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-25-10">(25.10)</a></div>
 <p>将次序颠倒，得：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-11">
 \[\begin{split}
 \begin{aligned} S_n &amp; = a_n + a_{n-1} + a_{n-2} + \cdots + a_2 + a_1 \\ &amp; = [a_1 + (n-1)d] + [a_1 + (n-2)d] + \cdots + [a_1 + d] + a_1 \end{aligned}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-25-11">(25.11)</a></div>
 <p>两式相加：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-12">
 \[\begin{split}
 \begin{aligned} 2S_n &amp; = [2a_1 + (n-1)d] + [2a_1 + (n-1)d] + \cdots + [2a_1 + (n-1)d] \\ &amp; = n[2a_1 + (n-1)d] = n(a_1 + a_n) \end{aligned}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-25-12">(25.12)</a></div>
 <p>因此：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-13">
 \[
 S_n = \frac{n(a_1+a_n)}{2} = na_1 + \frac{n(n-1)}{2}d
-\]</div>
+\]</div><a class="eq-number" href="#eq-25-13">(25.13)</a></div>
 </div>
 <section id="a-s-a-1-d">
 <h2>将 <span class="math notranslate nohighlight">\(a_{?}\)</span> 和 <span class="math notranslate nohighlight">\(S_{?}\)</span> 化为 <span class="math notranslate nohighlight">\(a_1\)</span> 和 <span class="math notranslate nohighlight">\(d\)</span><a class="headerlink" href="#a-s-a-1-d" title="Link to this heading">#</a></h2>
@@ -842,59 +841,59 @@ S_n = \frac{n(a_1+a_n)}{2} = na_1 + \frac{n(n-1)}{2}d
 <p class="admonition-title">提示</p>
 <p>求出数列通项，这个数列的”解析式”就出来了。所以只要求出 <span class="math notranslate nohighlight">\(a_1\)</span> 和 <span class="math notranslate nohighlight">\(d\)</span>，就能得到 <span class="math notranslate nohighlight">\(S_n\)</span> 和 <span class="math notranslate nohighlight">\(a_n\)</span>，能够研究数列（函数）的解析式，这是非常好的！</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 20</p>
+<div class="note admonition book-example" id="example-25-20">
+<p class="admonition-title"><a class="book-label" href="#example-25-20">例题 25.20</a></p>
 <p>在等差数列 <span class="math notranslate nohighlight">\(\{a_n\}\)</span> 中，已知 <span class="math notranslate nohighlight">\(a_3 = 7\)</span>，<span class="math notranslate nohighlight">\(a_8 = 22\)</span>。则该数列的第10项 <span class="math notranslate nohighlight">\(a_{10}\)</span> 为 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span></p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 21</p>
+<div class="note admonition book-example" id="example-25-21">
+<p class="admonition-title"><a class="book-label" href="#example-25-21">例题 25.21</a></p>
 <p>已知等差数列 <span class="math notranslate nohighlight">\(\{a_n\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(S_n\)</span>，若 <span class="math notranslate nohighlight">\(a_1+a_9 = 10\)</span>，则 <span class="math notranslate nohighlight">\(S_9\)</span> 的值为<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(40\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(45\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(50\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(90\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(40\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(45\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(50\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(90\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 22</p>
+<div class="note admonition book-example" id="example-25-22">
+<p class="admonition-title"><a class="book-label" href="#example-25-22">例题 25.22</a></p>
 <p>在等差数列 <span class="math notranslate nohighlight">\(\{a_n\}\)</span> 中，已知 <span class="math notranslate nohighlight">\(a_5 = 10\)</span> 且前 7 项和 <span class="math notranslate nohighlight">\(S_7 = 49\)</span>。求该数列的公差 <span class="math notranslate nohighlight">\(d\)</span> 和首项 <span class="math notranslate nohighlight">\(a_1\)</span>。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 23</p>
+<div class="note admonition book-example" id="example-25-23">
+<p class="admonition-title"><a class="book-label" href="#example-25-23">例题 25.23</a></p>
 <p>求数列 <span class="math notranslate nohighlight">\(\{a_n\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和 <span class="math notranslate nohighlight">\(S_n\)</span>，其中 <span class="math notranslate nohighlight">\(a_n = 2n - 1\)</span>。</p>
 </div>
 </section>
 <section id="s-n">
 <h2><span class="math notranslate nohighlight">\(S_n\)</span> 公式的简单运用<a class="headerlink" href="#s-n" title="Link to this heading">#</a></h2>
-<div class="note admonition">
-<p class="admonition-title">例题 24</p>
+<div class="note admonition book-example" id="example-25-24">
+<p class="admonition-title"><a class="book-label" href="#example-25-24">例题 25.24</a></p>
 <p>已知等差数列 <span class="math notranslate nohighlight">\(\{a_n\}\)</span> 中，<span class="math notranslate nohighlight">\(a_1 + a_{100} = 202\)</span>，求 <span class="math notranslate nohighlight">\(S_{100}\)</span>。</p>
 </div>
 </section>
 <section id="id2">
 <h2>等差数列的下标和性质<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理 · 下标和性质</p>
+<div class="important admonition book-theorem" id="theorem-25-9">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-9">定理 25.9</a> · 下标和性质</p>
 <p>若 <span class="math notranslate nohighlight">\(m+n=p+q\)</span>，则 <span class="math notranslate nohighlight">\(a_m + a_n = a_p + a_q\)</span>。</p>
 <p><strong>证明：</strong>
 根据等差数列通项公式：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-14">
 \[\begin{split}
 \begin{aligned} a_m + a_n &amp; = [a_1 + (m-1)d] + [a_1 + (n-1)d] \\ &amp; = 2a_1 + (m+n-2)d \end{aligned}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-25-14">(25.14)</a></div>
 <p>同理：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-15">
 \[\begin{split}
 \begin{aligned} a_p + a_q &amp; = [a_1 + (p-1)d] + [a_1 + (q-1)d] \\ &amp; = 2a_1 + (p+q-2)d \end{aligned}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-25-15">(25.15)</a></div>
 <p>由于 <span class="math notranslate nohighlight">\(m+n=p+q\)</span>，所以 <span class="math notranslate nohighlight">\(a_m + a_n = a_p + a_q\)</span>。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 25</p>
+<div class="note admonition book-example" id="example-25-25">
+<p class="admonition-title"><a class="book-label" href="#example-25-25">例题 25.25</a></p>
 <p>已知 <span class="math notranslate nohighlight">\(S_n\)</span> 是等差数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和，且 <span class="math notranslate nohighlight">\(a_7&gt;0, ~ a_6+a_9&lt;0\)</span> ，则 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> 数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 为递减数列</p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(a_8&gt;0\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(S_n\)</span> 的最大值为 <span class="math notranslate nohighlight">\(S_7\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(S_{14}&gt;0\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> 数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 为递减数列</p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(a_8&gt;0\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(S_n\)</span> 的最大值为 <span class="math notranslate nohighlight">\(S_7\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(S_{14}&gt;0\)</span></p></div>
+
+
+
 </div>
 <div class="tip admonition">
 <p class="admonition-title">提示</p>
@@ -903,125 +902,125 @@ S_n = \frac{n(a_1+a_n)}{2} = na_1 + \frac{n(n-1)}{2}d
 </section>
 <section id="id3">
 <h2>等差数列的第三求和公式<a class="headerlink" href="#id3" title="Link to this heading">#</a></h2>
-<div class="note admonition">
-<p class="admonition-title">推论 · 等差数列的第三求和公式</p>
+<div class="note admonition book-corollary" id="corollary-25-1">
+<p class="admonition-title"><a class="book-label" href="#corollary-25-1">推论 25.1</a> · 等差数列的第三求和公式</p>
 <p>根据 <span class="math notranslate nohighlight">\(S_n=\frac{(a_1+a_n)}{2}n\)</span>，可得：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-16">
 \[
 S_{2n-1}=(2n-1)a_n
-\]</div>
+\]</div><a class="eq-number" href="#eq-25-16">(25.16)</a></div>
 <p>或者记为：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-17">
 \[
 S_n = na_{\text{中}}
-\]</div>
+\]</div><a class="eq-number" href="#eq-25-17">(25.17)</a></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 26 · 使 <span class="math notranslate nohighlight">\(a_n\)</span> 和 <span class="math notranslate nohighlight">\(S_n\)</span> 之间相互转化</p>
+<div class="note admonition book-example" id="example-25-26">
+<p class="admonition-title"><a class="book-label" href="#example-25-26">例题 25.26</a> · 使 <span class="math notranslate nohighlight">\(a_n\)</span> 和 <span class="math notranslate nohighlight">\(S_n\)</span> 之间相互转化</p>
 <p>已知 <span class="math notranslate nohighlight">\(S_{13}=13\)</span>，求 <span class="math notranslate nohighlight">\(a_7 =\)</span> <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 27</p>
+<div class="note admonition book-example" id="example-25-27">
+<p class="admonition-title"><a class="book-label" href="#example-25-27">例题 25.27</a></p>
 <p>若两个等差数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 和 <span class="math notranslate nohighlight">\(\left\{b_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和分别是 <span class="math notranslate nohighlight">\(S_n\)</span>、<span class="math notranslate nohighlight">\(T_n\)</span> ，已知 <span class="math notranslate nohighlight">\(\frac{S_n}{T_n}=\frac{3 n}{n+2}\)</span> ，则 <span class="math notranslate nohighlight">\(\frac{a_7}{b_7}=\)</span> <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p>
 </div>
 </section>
 <section id="s-n-a-n">
 <h2>等差数列 <span class="math notranslate nohighlight">\(S_n\)</span> 和 <span class="math notranslate nohighlight">\(a_n\)</span> 的图像关系<a class="headerlink" href="#s-n-a-n" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理 · <span class="math notranslate nohighlight">\(S_n\)</span> 和 <span class="math notranslate nohighlight">\(a_n\)</span> 的图像关系</p>
+<div class="important admonition book-theorem" id="theorem-25-10">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-10">定理 25.10</a> · <span class="math notranslate nohighlight">\(S_n\)</span> 和 <span class="math notranslate nohighlight">\(a_n\)</span> 的图像关系</p>
 <p>当 <span class="math notranslate nohighlight">\(a_n\)</span> 中的 <span class="math notranslate nohighlight">\(d&lt;0\)</span> 时，由于 <span class="math notranslate nohighlight">\(a_n\)</span> 可以看成一个一次函数，故在 <span class="math notranslate nohighlight">\(a_n &gt; 0\)</span> 成立的 <span class="math notranslate nohighlight">\(n\)</span> 取最大值时，<span class="math notranslate nohighlight">\(S_n\)</span> 取到最大值：</p>
-<p><img alt="等差数列 · 图 482" src="_images/fig-482.png" /></p>
+<p><img alt="等差数列 · 图 482" src="_images/fig-482.svg"/></p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 28</p>
+<div class="note admonition book-example" id="example-25-28">
+<p class="admonition-title"><a class="book-label" href="#example-25-28">例题 25.28</a></p>
 <p>（ 2022 春•上饶月考）设等差数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(S_n\)</span> ，且 <span class="math notranslate nohighlight">\(S_{4045}&gt;0, S_{4044}&lt;0\)</span> ，则当 <span class="math notranslate nohighlight">\(n=\)</span> <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span> 时，<span class="math notranslate nohighlight">\(S_n\)</span> 最小.</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 29</p>
+<div class="note admonition book-example" id="example-25-29">
+<p class="admonition-title"><a class="book-label" href="#example-25-29">例题 25.29</a></p>
 <p>若数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 为等差数列，<span class="math notranslate nohighlight">\(S_n\)</span> 为数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和，<span class="math notranslate nohighlight">\(a_4+a_9&gt;0, ~ S_{11}&lt;0\)</span> ，则 <span class="math notranslate nohighlight">\(S_n\)</span> 的最小值为 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(S_5\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(S_6\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(S_7\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(S_8\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(S_5\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(S_6\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(S_7\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(S_8\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 30</p>
+<div class="note admonition book-example" id="example-25-30">
+<p class="admonition-title"><a class="book-label" href="#example-25-30">例题 25.30</a></p>
 <p>已知 <span class="math notranslate nohighlight">\(S_n\)</span> 是等差数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和，且 <span class="math notranslate nohighlight">\(S_6&gt;S_7&gt;S_5\)</span> ，有下列四个命题，其中正确的是 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(d&gt;0\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(S_{11}&gt;0\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(S_{12}&lt;0\)</span></p>
-<p><strong>D.</strong> 数列 <span class="math notranslate nohighlight">\(\left\{S_n\right\}\)</span> 中的最大项为 <span class="math notranslate nohighlight">\(S_{11}\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(d&gt;0\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(S_{11}&gt;0\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(S_{12}&lt;0\)</span></p><p role="listitem"><strong>D.</strong> 数列 <span class="math notranslate nohighlight">\(\left\{S_n\right\}\)</span> 中的最大项为 <span class="math notranslate nohighlight">\(S_{11}\)</span></p></div>
+
+
+
 </div>
 </section>
 <section id="id4">
 <h2>等差数列 <span class="math notranslate nohighlight">\(S_n\)</span> 的特点<a class="headerlink" href="#id4" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-25-11">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-11">定理 25.11</a></p>
 <p><span class="math notranslate nohighlight">\(S_n\)</span> 实际上是一个二次函数：<span class="math notranslate nohighlight">\(S_n=An^2+Bn\)</span>，其中，<span class="math notranslate nohighlight">\(A=\frac{d}{2}\)</span>，<span class="math notranslate nohighlight">\(B=a_1-\frac{d}{2}\)</span>。</p>
 <p>所以 <span class="math notranslate nohighlight">\(S_n = k\)</span> 这样的方程，可能会有两个解。</p>
 <div class="warning admonition">
 <p class="admonition-title">注意</p>
 <p><span class="math notranslate nohighlight">\(S_n\)</span> 中因为 <span class="math notranslate nohighlight">\(n\)</span> 是正整数，所以不一定 <span class="math notranslate nohighlight">\(S_n\)</span> 的最大值就在对称轴的位置取。</p>
 </div>
-<p><img alt="等差数列 · 图 483" src="_images/fig-483.png" /></p>
+<p><img alt="等差数列 · 图 483" src="_images/fig-483.svg"/></p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 31</p>
+<div class="note admonition book-example" id="example-25-31">
+<p class="admonition-title"><a class="book-label" href="#example-25-31">例题 25.31</a></p>
 <p>已知等差数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> ，前 <span class="math notranslate nohighlight">\(n\)</span> 项和 <span class="math notranslate nohighlight">\(S_n=n^2-4 n\)</span> ，则 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(a_1=-3\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(d=-2\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(a_{10}=15\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\left\{\frac{S_n}{n}\right\}\)</span> 为公差为 -2 的等差数列</p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(a_1=-3\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(d=-2\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(a_{10}=15\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(\left\{\frac{S_n}{n}\right\}\)</span> 为公差为 -2 的等差数列</p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 32</p>
+<div class="note admonition book-example" id="example-25-32">
+<p class="admonition-title"><a class="book-label" href="#example-25-32">例题 25.32</a></p>
 <p>设等差数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(S_n\)</span> ，公差为 <span class="math notranslate nohighlight">\(d, ~ a_1&gt;0, ~ a_6+a_7&gt;0, ~ a_6 \cdot a_7&lt;0\)</span> ，下列结论正确的是 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(a_6&lt;0, a_7&gt;0\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(d&lt;0\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(S_{13}&lt;0\)</span></p>
-<p><strong>D.</strong> 当 <span class="math notranslate nohighlight">\(n=7\)</span> 时，<span class="math notranslate nohighlight">\(S_n\)</span> 最大</p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(a_6&lt;0, a_7&gt;0\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(d&lt;0\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(S_{13}&lt;0\)</span></p><p role="listitem"><strong>D.</strong> 当 <span class="math notranslate nohighlight">\(n=7\)</span> 时，<span class="math notranslate nohighlight">\(S_n\)</span> 最大</p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 33</p>
+<div class="note admonition book-example" id="example-25-33">
+<p class="admonition-title"><a class="book-label" href="#example-25-33">例题 25.33</a></p>
 <p>设等差数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(S_n\)</span> ，公差为 <span class="math notranslate nohighlight">\(d\)</span> ，若 <span class="math notranslate nohighlight">\(a_1=30, S_{12}=S_{19}\)</span> ，则 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(d=-2\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(S_n \leq S_{15}\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(a_{15}=2\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(S_{30}=0\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(d=-2\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(S_n \leq S_{15}\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(a_{15}=2\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(S_{30}=0\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 34</p>
+<div class="note admonition book-example" id="example-25-34">
+<p class="admonition-title"><a class="book-label" href="#example-25-34">例题 25.34</a></p>
 <p>已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(S_n=\frac{1}{2} n^2-\frac{13}{2} n+6\)</span> ，则下列说法正确的是 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(a_n=n-7\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{1}{a_2 a_3}+\frac{1}{a_3 a_4}+\frac{1}{a_4 a_5}+\frac{1}{a_5 a_6}=\frac{4}{5}\)</span></p>
-<p><strong>C.</strong> 使 <span class="math notranslate nohighlight">\(S_n&gt;0\)</span> 的最小正整数 <span class="math notranslate nohighlight">\(n\)</span> 为 13</p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{S_n}{n}\)</span> 的最小值为 -3</p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(a_n=n-7\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{1}{a_2 a_3}+\frac{1}{a_3 a_4}+\frac{1}{a_4 a_5}+\frac{1}{a_5 a_6}=\frac{4}{5}\)</span></p><p role="listitem"><strong>C.</strong> 使 <span class="math notranslate nohighlight">\(S_n&gt;0\)</span> 的最小正整数 <span class="math notranslate nohighlight">\(n\)</span> 为 13</p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{S_n}{n}\)</span> 的最小值为 -3</p></div>
+
+
+
 </div>
 </section>
 <section id="id5">
 <h2>等差中项<a class="headerlink" href="#id5" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定义</p>
+<div class="important admonition book-definition" id="definition-25-4">
+<p class="admonition-title"><a class="book-label" href="#definition-25-4">定义 25.4</a></p>
 <p>在三个数 <span class="math notranslate nohighlight">\(a\)</span>, <span class="math notranslate nohighlight">\(b\)</span>, <span class="math notranslate nohighlight">\(c\)</span> 之间，如果 <span class="math notranslate nohighlight">\(b = \frac{a+c}{2}\)</span>，则称 <span class="math notranslate nohighlight">\(b\)</span> 是 <span class="math notranslate nohighlight">\(a\)</span> 和 <span class="math notranslate nohighlight">\(c\)</span> 的等差中项。</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-25-12">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-12">定理 25.12</a></p>
 <p>若 <span class="math notranslate nohighlight">\(a\)</span>, <span class="math notranslate nohighlight">\(b\)</span>, <span class="math notranslate nohighlight">\(c\)</span> 成等差数列，则 <span class="math notranslate nohighlight">\(b = \frac{a+c}{2}\)</span>。</p>
 <p>若 <span class="math notranslate nohighlight">\(a\)</span>, <span class="math notranslate nohighlight">\(b_1\)</span>, <span class="math notranslate nohighlight">\(b_2\)</span>, <span class="math notranslate nohighlight">\(\ldots\)</span>, <span class="math notranslate nohighlight">\(b_n\)</span>, <span class="math notranslate nohighlight">\(c\)</span> 成等差数列，则有：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-18">
 \[
 \begin{aligned} b_1 + b_2 + \ldots + b_n = \frac{n(a+c)}{2} \end{aligned}
-\]</div>
+\]</div><a class="eq-number" href="#eq-25-18">(25.18)</a></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 35</p>
+<div class="note admonition book-example" id="example-25-35">
+<p class="admonition-title"><a class="book-label" href="#example-25-35">例题 25.35</a></p>
 <ol class="arabic simple">
 <li><p>已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(S_n=n^2+n-1,\left(n \in \mathbf{N}^*\right)\)</span> ，求该数列的通项公式 <span class="math notranslate nohighlight">\(a_n\)</span> ．</p></li>
 <li><p>已知数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 满足 <span class="math notranslate nohighlight">\(2 a_{n+1}=a_n+a_{n+2},\left(n \in \mathbf{N}^*\right)\)</span> ，且 <span class="math notranslate nohighlight">\(a_1+a_3+a_5=96, a_2+a_4+a_6=90\)</span> ，求 <span class="math notranslate nohighlight">\(a_{20}\)</span> ．</p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 36</p>
+<div class="note admonition book-example" id="example-25-36">
+<p class="admonition-title"><a class="book-label" href="#example-25-36">例题 25.36</a></p>
 <p>等差数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和记为 <span class="math notranslate nohighlight">\(S_n\)</span> ，已知 <span class="math notranslate nohighlight">\(S_3=-15\)</span> ，且 <span class="math notranslate nohighlight">\(a_1, a_3,-a_4\)</span> 成等差数列．</p>
 <ol class="arabic simple">
 <li><p>求数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的通项公式；</p></li>
@@ -1031,53 +1030,53 @@ S_n = na_{\text{中}}
 </section>
 <section id="id6">
 <h2>等差数列的公共项<a class="headerlink" href="#id6" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理 · 等差数列的公共项</p>
+<div class="important admonition book-theorem" id="theorem-25-13">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-13">定理 25.13</a> · 等差数列的公共项</p>
 <p>设数列 <span class="math notranslate nohighlight">\(a_n=an+b\)</span> 和 <span class="math notranslate nohighlight">\(b_n=cn+d\)</span> 分别为等差数列，它们的公共项组成一个新的数列。</p>
 <ol class="arabic simple">
 <li><p>公共项数列存在当且仅当 <span class="math notranslate nohighlight">\(a, c\)</span> 的最大公因数（记为 <span class="math notranslate nohighlight">\((a, c)\)</span> ）整除 <span class="math notranslate nohighlight">\(d-b\)</span> ，更简洁一点就是 <span class="math notranslate nohighlight">\((a, c) \mid d-b\)</span> 。这个可以通过 <span class="math notranslate nohighlight">\(a x+b=c y+d\)</span> 有正整数解，然后由 Bezout 定理相关结论得到。</p></li>
 <li><p>如果存在，公共项数列 <span class="math notranslate nohighlight">\(\left\{C_n\right\}\)</span> 的通项是</p></li>
 </ol>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-25-19">
 \[
 C_n=\frac{a c}{(a, c)} n+C_1-\frac{a c}{(a, c)}
-\]</div>
+\]</div><a class="eq-number" href="#eq-25-19">(25.19)</a></div>
 </div>
 <div class="tip admonition">
 <p class="admonition-title">提示</p>
 <p>当然了，最简单的应该还是直接列举出来找规律。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 37</p>
+<div class="note admonition book-example" id="example-25-37">
+<p class="admonition-title"><a class="book-label" href="#example-25-37">例题 25.37</a></p>
 <p>（2020·海南·15）将数列 <span class="math notranslate nohighlight">\(\{2 n-1\}\)</span> 与 <span class="math notranslate nohighlight">\(\{3 n-2\}\)</span> 的公共项从小到大排列得到数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> ，则 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和为 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span> ．</p>
 </div>
 </section>
 <section id="id7">
 <h2>证明一个数列是等差数列<a class="headerlink" href="#id7" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-25-14">
+<p class="admonition-title"><a class="book-label" href="#theorem-25-14">定理 25.14</a></p>
 <ul class="simple">
 <li><p>需要严格证明后一项和前一项的差为定值，这才是等差数列的基础概念。</p></li>
 <li><p>或者证明等差中项的式子 <span class="math notranslate nohighlight">\(2 a_{n+1} = a_{n} + a_{n+2}\)</span></p></li>
 </ul>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 38</p>
+<div class="note admonition book-example" id="example-25-38">
+<p class="admonition-title"><a class="book-label" href="#example-25-38">例题 25.38</a></p>
 <p>设 <span class="math notranslate nohighlight">\(S_n\)</span> 为数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和，<span class="math notranslate nohighlight">\(S_n=2 n^2-30 n\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>求 <span class="math notranslate nohighlight">\(a_n\)</span> ；</p></li>
 <li><p>证明 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 是等差数列．</p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 39</p>
+<div class="note admonition book-example" id="example-25-39">
+<p class="admonition-title"><a class="book-label" href="#example-25-39">例题 25.39</a></p>
 <p>（2022－甲卷（文））记 <span class="math notranslate nohighlight">\(S_n\)</span> 为数列 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 的前 <span class="math notranslate nohighlight">\(n\)</span> 项和．已知 <span class="math notranslate nohighlight">\(\frac{2 S_n}{n}+n=2 a_n+1\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>证明：<span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 是等差数列；</p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 40</p>
+<div class="note admonition book-example" id="example-25-40">
+<p class="admonition-title"><a class="book-label" href="#example-25-40">例题 25.40</a></p>
 <p>（2016·天津·理 18 题）
 已知 <span class="math notranslate nohighlight">\(\left\{a_n\right\}\)</span> 是各项均为正数的等差数列，公差为 <span class="math notranslate nohighlight">\(d\)</span> ．对任意的 <span class="math notranslate nohighlight">\(n \in \mathbf{N}^*, b_n\)</span> 是 <span class="math notranslate nohighlight">\(a_n\)</span> 和 <span class="math notranslate nohighlight">\(a_{n+1}\)</span> 的等比中项．</p>
 <ol class="arabic simple">
@@ -1086,9 +1085,7 @@ C_n=\frac{a c}{(a, c)} n+C_1-\frac{a c}{(a, c)}
 </div>
 </section>
 </section>
-
-
-                </article>
+</article>
               
 
               

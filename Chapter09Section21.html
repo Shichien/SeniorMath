@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter09Section21';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -755,54 +755,51 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>实数与向量相乘与向量的线性运算<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-9-10">
+<p class="admonition-title"><a class="book-label" href="#theorem-9-10">定理 9.10</a></p>
 <p>设<span class="math notranslate nohighlight">\(k\)</span>是一个实数，<span class="math notranslate nohighlight">\(\vec{a}\)</span>是向量，则<span class="math notranslate nohighlight">\(k\)</span>与<span class="math notranslate nohighlight">\(\vec{a}\)</span>相乘所得的积是一个向量，记作<span class="math notranslate nohighlight">\(k\vec{a}\)</span>.</p>
 <p>(1)若<span class="math notranslate nohighlight">\(k \ne 0\)</span>且<span class="math notranslate nohighlight">\(\vec{a}\ne \vec{0}\)</span>，则<span class="math notranslate nohighlight">\(k\vec{a}\)</span>的长度<span class="math notranslate nohighlight">\(|k\vec{a}|=|k||\vec{a}|\)</span>.
 当<span class="math notranslate nohighlight">\(k&gt;0\)</span>时<span class="math notranslate nohighlight">\(k\vec{a}\)</span>与<span class="math notranslate nohighlight">\(\vec{a}\)</span>同方向；当<span class="math notranslate nohighlight">\(k&lt;0\)</span>时<span class="math notranslate nohighlight">\(k\vec{a}\)</span>与<span class="math notranslate nohighlight">\(\vec{a}\)</span>反方向。</p>
 <p>(2)若<span class="math notranslate nohighlight">\(k = 0\)</span>或<span class="math notranslate nohighlight">\(\vec{a}=\vec{0}\)</span>，则<span class="math notranslate nohighlight">\(k\vec{a}=\vec{0}\)</span>.</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-9-11">
+<p class="admonition-title"><a class="book-label" href="#theorem-9-11">定理 9.11</a></p>
 <p>设<span class="math notranslate nohighlight">\(m,n\)</span>为实数，实数相乘满足如下运算律：</p>
 <p>(1)<span class="math notranslate nohighlight">\(m(n\vec{a})=(mn)\vec{a}\)</span></p>
 <p>(2)<span class="math notranslate nohighlight">\((m+n)\vec{a}=m\vec{a}+n\vec{a}\)</span></p>
 <p>(3)<span class="math notranslate nohighlight">\(m(\vec{a}+\vec{b})=m\vec{a}+m\vec{b}\)</span></p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-9-12">
+<p class="admonition-title"><a class="book-label" href="#theorem-9-12">定理 9.12</a></p>
 <p>若向量<span class="math notranslate nohighlight">\(\vec{b}\)</span>与非零向量<span class="math notranslate nohighlight">\(\vec{a}\)</span>平行，则存在唯一的实数<span class="math notranslate nohighlight">\(m\)</span>，使得<span class="math notranslate nohighlight">\(\vec{b}=m\vec{a}\)</span>.</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-9-13">
+<p class="admonition-title"><a class="book-label" href="#theorem-9-13">定理 9.13</a></p>
 <p>长度为1的向量叫做单位向量，设<span class="math notranslate nohighlight">\(\vec{e}\)</span>为单位向量，则<span class="math notranslate nohighlight">\(|\vec{e}|=1\)</span>.单位向量有无数个，不同的单位向量方向不同。</p>
 <p>对于任意非零向量<span class="math notranslate nohighlight">\(\vec{a}\)</span>，与它同方向的单位向量记作<span class="math notranslate nohighlight">\(\vec{a_0}\)</span>，则<span class="math notranslate nohighlight">\(\vec{a}=|\vec{a}|\vec{a_0},\vec{a_0}=\frac{1}{|\vec{a}|}\vec{a}\)</span>.</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-9-14">
+<p class="admonition-title"><a class="book-label" href="#theorem-9-14">定理 9.14</a></p>
 <p>向量加法、减法、实数与向量相乘以及它们的混合运算叫做向量的线性运算。</p>
 <p>一般来说，如果<span class="math notranslate nohighlight">\(\vec{a},\vec{b}\)</span>是两个不平行的向量，<span class="math notranslate nohighlight">\(\vec{c}\)</span>是平面内的一个向量，则<span class="math notranslate nohighlight">\(\vec{c}\)</span>可以用<span class="math notranslate nohighlight">\(\vec{c}=x\vec{a}+y\vec{b}\)</span>来表示，其中<span class="math notranslate nohighlight">\(x,y\)</span>为实数。</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-9-15">
+<p class="admonition-title"><a class="book-label" href="#theorem-9-15">定理 9.15</a></p>
 <p>如果<span class="math notranslate nohighlight">\(\vec{a},\vec{b}\)</span>是两个不平行的向量，<span class="math notranslate nohighlight">\(\vec{c}=m\vec{a}+n\vec{b}\)</span>，其中<span class="math notranslate nohighlight">\(m,n\)</span>为实数，
 则<span class="math notranslate nohighlight">\(\vec{c}\)</span>是<span class="math notranslate nohighlight">\(m\vec{a},n\vec{b}\)</span>的合成，也可以说<span class="math notranslate nohighlight">\(\vec{c}\)</span>分解为<span class="math notranslate nohighlight">\(m\vec{a},n\vec{b}\)</span>两个向量，
 此时<span class="math notranslate nohighlight">\(m\vec{a},n\vec{b}\)</span>是<span class="math notranslate nohighlight">\(\vec{c}\)</span>分别在<span class="math notranslate nohighlight">\(\vec{a},\vec{b}\)</span>方向上的分向量，<span class="math notranslate nohighlight">\(m\vec{a}+n\vec{b}\)</span>是<span class="math notranslate nohighlight">\(\vec{c}\)</span>关于<span class="math notranslate nohighlight">\(\vec{a},\vec{b}\)</span>的分解式。</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-9-16">
+<p class="admonition-title"><a class="book-label" href="#theorem-9-16">定理 9.16</a></p>
 <p>在<span class="math notranslate nohighlight">\(\triangle ABC\)</span>中，若<span class="math notranslate nohighlight">\(AD\)</span>为<span class="math notranslate nohighlight">\(\triangle ABC\)</span>中线，<span class="math notranslate nohighlight">\(G\)</span>为重心，则有如下结论成立：</p>
 <p>(1)<span class="math notranslate nohighlight">\(\overrightarrow{AD}=\frac{1}{2}\overrightarrow{AB}+\frac{1}{2}\overrightarrow{AC}\)</span></p>
 <p>(2)<span class="math notranslate nohighlight">\(\overrightarrow{AG}=\frac{1}{3}\overrightarrow{AB}+\frac{1}{3}\overrightarrow{AC}\)</span></p>
 <p>(3)<span class="math notranslate nohighlight">\(\overrightarrow{GA}+\overrightarrow{GB}+\overrightarrow{GC}=\vec{0}\)</span></p>
 </div>
 </section>
-
-
-                </article>
+</article>
               
 
               

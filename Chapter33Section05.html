@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter33Section05';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -775,13 +775,12 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>借助导数研究函数单调性与极值<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
 <section id="id2">
 <h2>导数的应用<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
-<div class="note admonition">
-<p class="admonition-title">例题 26</p>
+<div class="note admonition book-example" id="example-33-26">
+<p class="admonition-title"><a class="book-label" href="#example-33-26">例题 33.26</a></p>
 <p>已知 <span class="math notranslate nohighlight">\(f(x)=x^3-3x\)</span>．求 <span class="math notranslate nohighlight">\(f(x)\)</span> 的极值及其在 <span class="math notranslate nohighlight">\([-2,3]\)</span> 上的最值．若方程 <span class="math notranslate nohighlight">\(f(x)=a\)</span> 有三个不同的实根，求 <span class="math notranslate nohighlight">\(a\)</span> 的取值范围．</p>
 </div>
 <div class="tip dropdown admonition">
@@ -817,15 +816,15 @@
 </div>
 <p>在 <span class="math notranslate nohighlight">\(x=-1\)</span> 处，导数由正变负，故极大值为 <span class="math notranslate nohighlight">\(2\)</span>；在 <span class="math notranslate nohighlight">\(x=1\)</span> 处，导数由负变正，故极小值为 <span class="math notranslate nohighlight">\(-2\)</span>．</p>
 <p>求闭区间上的最值还要看两头．<span class="math notranslate nohighlight">\(f(-2)=-2\)</span>，<span class="math notranslate nohighlight">\(f(3)=18\)</span>，所以最大值为 <span class="math notranslate nohighlight">\(18\)</span>，最小值为 <span class="math notranslate nohighlight">\(-2\)</span>，且最小值在 <span class="math notranslate nohighlight">\(x=-2\)</span> 和 <span class="math notranslate nohighlight">\(x=1\)</span> 两处取到．</p>
-<p><img alt="借助导数研究函数单调性与极值 · 图 523" src="_images/fig-523.png" /></p>
+<p><img alt="借助导数研究函数单调性与极值 · 图 523" src="_images/fig-523.svg"/></p>
 <p>最后一问，把直线 <span class="math notranslate nohighlight">\(y=a\)</span> 上下平移．要使它与曲线有三个交点，必须在三段上各交一次，故 <span class="math notranslate nohighlight">\(-2&lt;a&lt;2\)</span>．当 <span class="math notranslate nohighlight">\(a=2\)</span> 或 <span class="math notranslate nohighlight">\(a=-2\)</span> 时，有两个交点并在了一起，只剩两个不同的实根．</p>
 </div>
 <div class="tip admonition">
 <p class="admonition-title">提示</p>
 <p>取 <span class="math notranslate nohighlight">\(a=2\)</span> 验算一下，<span class="math notranslate nohighlight">\(x^3-3x-2=(x+1)^2(x-2)\)</span>．虽然因式 <span class="math notranslate nohighlight">\(x+1\)</span> 出现了两次，<span class="math notranslate nohighlight">\(-1\)</span> 只能算一个不同的根．</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 27 · 变式</p>
+<div class="note admonition book-example" id="example-33-27">
+<p class="admonition-title"><a class="book-label" href="#example-33-27">例题 33.27</a> · 变式</p>
 <p>若把最后一问的定义域限制在 <span class="math notranslate nohighlight">\([-1,2]\)</span>，还有可能出现三个不同的实根吗？</p>
 </div>
 <div class="tip dropdown admonition">
@@ -839,12 +838,12 @@
 </section>
 <section id="id3">
 <h2>利用导数证明不等式<a class="headerlink" href="#id3" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理 · 利用导数证明不等式</p>
+<div class="important admonition book-theorem" id="theorem-33-10">
+<p class="admonition-title"><a class="book-label" href="#theorem-33-10">定理 33.10</a> · 利用导数证明不等式</p>
 <p>构造新函数，利用单调性和最值来证明不等式恒成立。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 28</p>
+<div class="note admonition book-example" id="example-33-28">
+<p class="admonition-title"><a class="book-label" href="#example-33-28">例题 33.28</a></p>
 <p>已知函数 <span class="math notranslate nohighlight">\(f(x) = \mathrm{e}^{x - 1} - 2x - 1\)</span>，其导函数为 <span class="math notranslate nohighlight">\(f'(x)\)</span>.</p>
 <p>(1)  求 <span class="math notranslate nohighlight">\(f(x)\)</span> 的单调区间；</p>
 <p>(2)  证明：<span class="math notranslate nohighlight">\(xf'(x) + x - \ln x \geq 0\)</span>.</p>
@@ -853,24 +852,24 @@
 <p class="admonition-title">解答</p>
 <p>（1）<span class="math notranslate nohighlight">\(f'(x)=\mathrm e^{x-1}-2\)</span>，故减区间为 <span class="math notranslate nohighlight">\((-\infty,1+\ln2)\)</span>，增区间为 <span class="math notranslate nohighlight">\((1+\ln2,+\infty)\)</span>．</p>
 <p>（2）<span class="math notranslate nohighlight">\(x&gt;0\)</span>，先用 <span class="math notranslate nohighlight">\(\mathrm e^{x-1}\geq x\)</span>，再用 <span class="math notranslate nohighlight">\(\ln x\leq x-1\)</span>，可得</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-33-8">
 \[
 xf'(x)+x-\ln x=x\mathrm e^{x-1}-x-\ln x\geq x^2-x-(x-1)=(x-1)^2\geq0.
-\]</div>
+\]</div><a class="eq-number" href="#eq-33-8">(33.8)</a></div>
 <p>两次放缩都在 <span class="math notranslate nohighlight">\(x=1\)</span> 时取等号．</p>
 </div>
 </section>
 <section id="id4">
 <h2>含参讨论单调性<a class="headerlink" href="#id4" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理 · 含参讨论单调性</p>
+<div class="important admonition book-theorem" id="theorem-33-11">
+<p class="admonition-title"><a class="book-label" href="#theorem-33-11">定理 33.11</a> · 含参讨论单调性</p>
 <ul class="simple">
 <li><p>如果有 <span class="math notranslate nohighlight">\(\ln x\)</span>, 一般将求导结果通分后只考虑分子的讨论（很可能是一个二次函数）</p></li>
 <li><p>如果含有 <span class="math notranslate nohighlight">\(e^x\)</span>，很可能需要配凑因式分解再讨论。</p></li>
 </ul>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 29</p>
+<div class="note admonition book-example" id="example-33-29">
+<p class="admonition-title"><a class="book-label" href="#example-33-29">例题 33.29</a></p>
 <p>讨论 <span class="math notranslate nohighlight">\(f(x)=x-(a+1)\ln x-\dfrac ax\)</span> 的单调性．</p>
 </div>
 <div class="tip dropdown admonition">
@@ -886,15 +885,15 @@ xf'(x)+x-\ln x=x\mathrm e^{x-1}-x-\ln x\geq x^2-x-(x-1)=(x-1)^2\geq0.
 </section>
 <section id="id5">
 <h2>含参恒成立问题<a class="headerlink" href="#id5" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理 · 含参恒成立问题</p>
+<div class="important admonition book-theorem" id="theorem-33-12">
+<p class="admonition-title"><a class="book-label" href="#theorem-33-12">定理 33.12</a> · 含参恒成立问题</p>
 <ul class="simple">
 <li><p><strong>带着参数求最值</strong> : 通常转化为求函数的最值问题。求出 <span class="math notranslate nohighlight">\(f(x)\)</span> 的最小值，使其大于等于0，从而解出参数 <span class="math notranslate nohighlight">\(a\)</span> 的范围。</p></li>
 <li><p><strong>参变分离求值域</strong> : 若能化为 <span class="math notranslate nohighlight">\(a\geq g(x)\)</span>，就找 <span class="math notranslate nohighlight">\(g(x)\)</span> 的最小上界；若能化为 <span class="math notranslate nohighlight">\(a\leq g(x)\)</span>，就找最大下界．分离前先判断参数系数的正负，系数为零时单独检验．</p></li>
 </ul>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 30</p>
+<div class="note admonition book-example" id="example-33-30">
+<p class="admonition-title"><a class="book-label" href="#example-33-30">例题 33.30</a></p>
 <p>已知函数 <span class="math notranslate nohighlight">\(f(x) = ax\ln x - 2x + a, a \in \mathbb{R}\)</span>.</p>
 <p>(1)  若 <span class="math notranslate nohighlight">\(a = 1\)</span>，求曲线 <span class="math notranslate nohighlight">\(y = f(x)\)</span> 在点 <span class="math notranslate nohighlight">\((1, -1)\)</span> 处的切线方程；</p>
 <p>(2)  若 <span class="math notranslate nohighlight">\(a &gt; 0\)</span>，<span class="math notranslate nohighlight">\(f(x) \geq 0\)</span> 恒成立，求 <span class="math notranslate nohighlight">\(a\)</span> 的取值范围.</p>
@@ -903,16 +902,16 @@ xf'(x)+x-\ln x=x\mathrm e^{x-1}-x-\ln x\geq x^2-x-(x-1)=(x-1)^2\geq0.
 <p class="admonition-title">解答</p>
 <p>（1）<span class="math notranslate nohighlight">\(f'(x)=a(\ln x+1)-2\)</span>，当 <span class="math notranslate nohighlight">\(a=1\)</span> 时，<span class="math notranslate nohighlight">\(f'(1)=-1\)</span>，故切线为 <span class="math notranslate nohighlight">\(y=-x\)</span>．</p>
 <p>（2）先取 <span class="math notranslate nohighlight">\(x=1\)</span>，得 <span class="math notranslate nohighlight">\(a\geq2\)</span>．反过来，令 <span class="math notranslate nohighlight">\(h(x)=x\ln x-x+1\)</span>，则 <span class="math notranslate nohighlight">\(h'(x)=\ln x\)</span>，故 <span class="math notranslate nohighlight">\(h(x)\geq h(1)=0\)</span>．于是</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-33-9">
 \[
 f(x)=ah(x)+(a-2)x\geq0.
-\]</div>
+\]</div><a class="eq-number" href="#eq-33-9">(33.9)</a></div>
 <p>所以 <span class="math notranslate nohighlight">\(a\in[2,+\infty)\)</span>．</p>
 </div>
 <section id="id6">
 <h3>含有三角函数的极值讨论<a class="headerlink" href="#id6" title="Link to this heading">#</a></h3>
-<div class="note admonition">
-<p class="admonition-title">例题 31</p>
+<div class="note admonition book-example" id="example-33-31">
+<p class="admonition-title"><a class="book-label" href="#example-33-31">例题 33.31</a></p>
 <p>已知定义在 <span class="math notranslate nohighlight">\((0,+\infty)\)</span> 上的函数 <span class="math notranslate nohighlight">\(y=f(x)\)</span> 的表达式为 <span class="math notranslate nohighlight">\(f(x)=\sin x-x \cos x\)</span></p>
 <p>求函数 <span class="math notranslate nohighlight">\(y=f(x)\)</span> 在区间 <span class="math notranslate nohighlight">\((0, \pi)\)</span> 上的值域；</p>
 </div>
@@ -923,9 +922,7 @@ f(x)=ah(x)+(a-2)x\geq0.
 </section>
 </section>
 </section>
-
-
-                </article>
+</article>
               
 
               

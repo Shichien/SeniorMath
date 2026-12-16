@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter29Section06';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -772,56 +772,55 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>求椭圆的离心率<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
 <section id="id2">
 <h2>根据等式求椭圆的离心率<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-29-10">
+<p class="admonition-title"><a class="book-label" href="#theorem-29-10">定理 29.10</a></p>
 <p>除了最基础的定义，还要知道以下形式：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-11">
 \[
 e = \sqrt{\frac{c^2}{a^2}} = \sqrt{1 - \frac{b^2}{a^2}}
-\]</div>
+\]</div><a class="eq-number" href="#eq-29-11">(29.11)</a></div>
 <p>这个式子在警示我们，一旦知道椭圆中 <span class="math notranslate nohighlight">\(a\)</span>、<span class="math notranslate nohighlight">\(b\)</span>、<span class="math notranslate nohighlight">\(c\)</span> 其中两个满足的等式关系，就能求出离心率，换言之，只要化简出：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-12">
 \[
 x_1a^{n_1} + x_2b^{n_2} + x_3b^{n_3} = 0
-\]</div>
+\]</div><a class="eq-number" href="#eq-29-12">(29.12)</a></div>
 <p>其中，<span class="math notranslate nohighlight">\(x_1\)</span>、<span class="math notranslate nohighlight">\(x_2\)</span>、<span class="math notranslate nohighlight">\(x_3\)</span> 这些都是常数，是可以取 <span class="math notranslate nohighlight">\(0\)</span> 的。这个式子不需要记，只是向你展现这三个变量可以写成一个等式，那么就能求离心率。建立起了 <span class="math notranslate nohighlight">\(a\)</span>、<span class="math notranslate nohighlight">\(b\)</span>、<span class="math notranslate nohighlight">\(c\)</span> 之间的关系，就能求出离心率的值。特别地，在等式关系里，我们可以根据定义 <span class="math notranslate nohighlight">\(e = \frac{c}{a}\)</span>，直接令 <span class="math notranslate nohighlight">\(a=1\)</span>，解出 <span class="math notranslate nohighlight">\(c\)</span> 的值，就刚好是离心率。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 30</p>
+<div class="note admonition book-example" id="example-29-30">
+<p class="admonition-title"><a class="book-label" href="#example-29-30">例题 29.30</a></p>
 <p>从椭圆 <span class="math notranslate nohighlight">\(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\)</span>（<span class="math notranslate nohighlight">\(a &gt; b &gt; 0\)</span>），上一点 <span class="math notranslate nohighlight">\(P\)</span> 向 <span class="math notranslate nohighlight">\(x\)</span> 轴作垂线，垂足恰为左焦点<span class="math notranslate nohighlight">\(F_1\)</span>，<span class="math notranslate nohighlight">\(A\)</span>是椭圆与<span class="math notranslate nohighlight">\(x\)</span>轴正半轴的交点，<span class="math notranslate nohighlight">\(B\)</span>是椭圆与<span class="math notranslate nohighlight">\(y\)</span>轴正半轴的交点，且 <span class="math notranslate nohighlight">\(AB\)</span> // <span class="math notranslate nohighlight">\(OP\)</span> （<span class="math notranslate nohighlight">\(O\)</span> 是坐标原点），则椭圆的离心率为 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p>
 </div>
 <div class="tip admonition">
 <p class="admonition-title">提示</p>
 <p>这一道题如果把通径背下来，找到 <span class="math notranslate nohighlight">\(P\)</span> 点的坐标的时间就能大大减少。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 31</p>
+<div class="note admonition book-example" id="example-29-31">
+<p class="admonition-title"><a class="book-label" href="#example-29-31">例题 29.31</a></p>
 <p>设椭圆 <span class="math notranslate nohighlight">\(\frac{x^2}{a^2}+\frac{y^2}{b^2}=1(a&gt;b&gt;0)\)</span> 的焦距为 <span class="math notranslate nohighlight">\(2 c\)</span> ，且 <span class="math notranslate nohighlight">\(2 b^2=3 a c\)</span> ，则该椭圆的离心率 <span class="math notranslate nohighlight">\(e=\)</span> <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p>
 </div>
 </section>
 <section id="id3">
 <h2>已知角度求离心率<a class="headerlink" href="#id3" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-29-11">
+<p class="admonition-title"><a class="book-label" href="#theorem-29-11">定理 29.11</a></p>
 <p>注意到离心率中 <span class="math notranslate nohighlight">\(e = \frac{c}{a}\)</span>，我们变换成 <span class="math notranslate nohighlight">\(e = \frac{2c}{2a}\)</span>，这就能把式子成和定义相关的形式：<span class="math notranslate nohighlight">\(e = \frac{|F_1F_2|}{|PF_1 PF_2|}\)</span>，使用正弦定理转换：</p>
 <p>在三角形中，<span class="math notranslate nohighlight">\(\angle PF_1F_2 = \alpha, \angle PF_2F_1 = \beta\)</span>，则椭圆的离心率为：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-13">
 \[
 e = \frac{\sin(\alpha + \beta)}{\sin \alpha + \sin \beta}
-\]</div>
+\]</div><a class="eq-number" href="#eq-29-13">(29.13)</a></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 32</p>
+<div class="note admonition book-example" id="example-29-32">
+<p class="admonition-title"><a class="book-label" href="#example-29-32">例题 29.32</a></p>
 <p>已知<span class="math notranslate nohighlight">\(F_1\)</span>、<span class="math notranslate nohighlight">\(F_2\)</span>是椭圆C的两个焦点，<span class="math notranslate nohighlight">\(P\)</span>是C上的一点，若<span class="math notranslate nohighlight">\(P F_1 \perp P F_2\)</span>，且<span class="math notranslate nohighlight">\(\angle P F_2 F_1 = 60^\circ\)</span>，则<span class="math notranslate nohighlight">\(C\)</span>的离心率为</p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(1- \dfrac{\sqrt{3}}{2}\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(2 - \sqrt{3}\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\dfrac{\sqrt{3} - 1}{2}\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\sqrt{3} - 1\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(1- \dfrac{\sqrt{3}}{2}\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(2 - \sqrt{3}\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(\dfrac{\sqrt{3} - 1}{2}\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(\sqrt{3} - 1\)</span></p></div>
+
+
+
 </div>
 </section>
 <section id="id4">
@@ -831,52 +830,50 @@ e = \frac{\sin(\alpha + \beta)}{\sin \alpha + \sin \beta}
 <p>本质是找到 <span class="math notranslate nohighlight">\(a\)</span>、<span class="math notranslate nohighlight">\(b\)</span>、<span class="math notranslate nohighlight">\(c\)</span> 的关系。</p>
 <p>一般采用余弦定理、勾股定理、相似三角形等几何关系构建等式。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 33</p>
+<div class="note admonition book-example" id="example-29-33">
+<p class="admonition-title"><a class="book-label" href="#example-29-33">例题 29.33</a></p>
 <p>已知椭圆 <span class="math notranslate nohighlight">\(C: \frac{x^{2}}{a^{2}}+\frac{y^{2}}{b^{2}}=1\;(a&gt;b&gt;0)\)</span> 的上顶点为 <span class="math notranslate nohighlight">\(A\)</span> ，左、右焦点分别为 <span class="math notranslate nohighlight">\(F_{1}, F_{2}\)</span> ，连接 <span class="math notranslate nohighlight">\(A F_{2}\)</span>并延长交椭圆 <span class="math notranslate nohighlight">\(C\)</span> 于另一点 <span class="math notranslate nohighlight">\(B\)</span> ，若 <span class="math notranslate nohighlight">\(|F_{1} B|:|A B|=4:5\)</span> ，则椭圆 <span class="math notranslate nohighlight">\(C\)</span> 的离心率为</p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{3}}{3}\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{5}}{5}\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{7}}{7}\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{1}{3}\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{3}}{3}\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{5}}{5}\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{7}}{7}\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{1}{3}\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 34</p>
+<div class="note admonition book-example" id="example-29-34">
+<p class="admonition-title"><a class="book-label" href="#example-29-34">例题 29.34</a></p>
 <p>已知 <span class="math notranslate nohighlight">\(F\)</span> 为椭圆 <span class="math notranslate nohighlight">\(C: \frac{x^{2}}{a^{2}}+\frac{y^{2}}{b^{2}}=1\;(a&gt;b&gt;0)\)</span> 的右焦点，<span class="math notranslate nohighlight">\(O\)</span> 为原点， <span class="math notranslate nohighlight">\(A\)</span> 为 <span class="math notranslate nohighlight">\(C\)</span> 上一点， <span class="math notranslate nohighlight">\(|OA|=|OF|\)</span> ，若 <span class="math notranslate nohighlight">\(|AF|=\frac{2a}{3}\)</span> ，则 <span class="math notranslate nohighlight">\(C\)</span> 的离心率为 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 35</p>
+<div class="note admonition book-example" id="example-29-35">
+<p class="admonition-title"><a class="book-label" href="#example-29-35">例题 29.35</a></p>
 <p>已知椭圆 <span class="math notranslate nohighlight">\(E: \frac{x^2}{a^2}+\frac{y^2}{b^2}=1(a&gt;b&gt;0)\)</span> 的左、右焦点分别为 <span class="math notranslate nohighlight">\(F_1\)</span>、<span class="math notranslate nohighlight">\(F_2\)</span> ，点 <span class="math notranslate nohighlight">\(P\)</span> 为椭圆 <span class="math notranslate nohighlight">\(E\)</span> 上位于第一象限内的一点，若 <span class="math notranslate nohighlight">\(\left|P F_1\right|=3\left|P F_2\right|,|O P|=\left|O F_2\right|\)</span> （ <span class="math notranslate nohighlight">\(O\)</span> 为坐标原点），则椭圆 <span class="math notranslate nohighlight">\(E\)</span> 的离心率为 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{5}}{4}\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{6}}{4}\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{2}}{2}\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{10}}{4}\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{5}}{4}\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{6}}{4}\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{2}}{2}\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{10}}{4}\)</span></p></div>
+
+
+
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 36</p>
+<div class="note admonition book-example" id="example-29-36">
+<p class="admonition-title"><a class="book-label" href="#example-29-36">例题 29.36</a></p>
 <p>已知椭圆 <span class="math notranslate nohighlight">\(C\)</span> 的左右焦点分别为 <span class="math notranslate nohighlight">\(F_1 、 F_2\)</span> ，过点 <span class="math notranslate nohighlight">\(F_2\)</span> 的直线与椭圆 <span class="math notranslate nohighlight">\(C\)</span> 交于点 <span class="math notranslate nohighlight">\(A, ~ B\)</span> ，若 <span class="math notranslate nohighlight">\(\left|A F_1\right|=|A B|=5,\left|F_1 B\right|=6\)</span> ，则椭圆 <span class="math notranslate nohighlight">\(C\)</span> 的离心率为 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span> ．</p>
 </div>
 </section>
 <section id="id5">
 <h2>代入点获得离心率<a class="headerlink" href="#id5" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-29-12">
+<p class="admonition-title"><a class="book-label" href="#theorem-29-12">定理 29.12</a></p>
 <p>知道一点的坐标，可以代入椭圆方程中，可以获得一个关系。</p>
 <p>如下题，请尝试代入点 <span class="math notranslate nohighlight">\(M\)</span> 的坐标，得到一个关于 <span class="math notranslate nohighlight">\(a\)</span>、<span class="math notranslate nohighlight">\(b\)</span>、<span class="math notranslate nohighlight">\(c\)</span> 的关系式。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">习题 1</p>
+<div class="note admonition book-problem" id="problem-29-1">
+<p class="admonition-title"><a class="book-label" href="#problem-29-1">习题 29.1</a></p>
 <p>已知 <span class="math notranslate nohighlight">\(O\)</span> 为坐标原点，椭圆 <span class="math notranslate nohighlight">\(C: \frac{x^2}{a^2}+\frac{y^2}{b^2}=1(a&gt;b&gt;0)\)</span> 的右顶点为 <span class="math notranslate nohighlight">\(A\)</span> ，以 <span class="math notranslate nohighlight">\(O A\)</span> 为直径的圆与椭圆 <span class="math notranslate nohighlight">\(C\)</span> 的三个公共点分别为 <span class="math notranslate nohighlight">\(A, ~ M, ~ N\)</span> ，若以 <span class="math notranslate nohighlight">\(O\)</span> ，<span class="math notranslate nohighlight">\(M\)</span> ，<span class="math notranslate nohighlight">\(A\)</span>，<span class="math notranslate nohighlight">\(N\)</span> 为顶点的四边形是正方形，则椭圆 <span class="math notranslate nohighlight">\(C\)</span> 的离心率为（
 ）</p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{2}{3}\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{6}}{3}\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{3}}{3}\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{-1+\sqrt{5}}{2}\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{2}{3}\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{6}}{3}\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{3}}{3}\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{-1+\sqrt{5}}{2}\)</span></p></div>
+
+
+
 </div>
 </section>
 </section>
-
-
-                </article>
+</article>
               
 
               

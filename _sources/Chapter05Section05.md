@@ -35,11 +35,11 @@ $k_1x+b_1<\frac{k_2}{x} \Leftrightarrow x<x_1$或$0<x<x_2$
 
 `````
 
-![一次函数与不等式 · 图 1](images/fig-001.png)
+![一次函数与不等式 · 图 1](images/fig-001.svg)
 
 *一次函数与反比例函数*
 
-![一次函数与不等式 · 图 2](images/fig-002.png)
+![一次函数与不等式 · 图 2](images/fig-002.svg)
 
 *习题4.5.1图*
 

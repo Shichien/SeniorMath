@@ -12,7 +12,7 @@
 `````{admonition} 定理 · 十字相乘法
 :class: important
 
-![因式分解 · 图 408](images/fig-408.png)
+![因式分解 · 图 408](images/fig-408.svg)
 
 `````
 
@@ -28,7 +28,7 @@
 
 我们需要找到两个数 $p$ 和 $q$，使得 $p+q=5$ 且 $p \cdot q=6$。
 
-![因式分解 · 图 409](images/fig-409.png)
+![因式分解 · 图 409](images/fig-409.svg)
 
 因此：
 

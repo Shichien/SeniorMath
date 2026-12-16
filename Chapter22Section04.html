@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter22Section04';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -771,22 +771,21 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>中线和角平分线模型<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
-<div class="important admonition">
-<p class="admonition-title">定理 · 中线模型</p>
+<div class="important admonition book-theorem" id="theorem-22-14">
+<p class="admonition-title"><a class="book-label" href="#theorem-22-14">定理 22.14</a> · 中线模型</p>
 <p>处理中线问题时，通常对中线分割出的两个小三角形分别使用余弦定理，利用互补角（如 <span class="math notranslate nohighlight">\(\angle ADB + \angle ADC = 180^\circ\)</span>）的余弦值互为相反数来建立联系。当然，还有一个重要的结论：</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理 · 阿波罗尼奥斯定理</p>
+<div class="important admonition book-theorem" id="theorem-22-15">
+<p class="admonition-title"><a class="book-label" href="#theorem-22-15">定理 22.15</a> · 阿波罗尼奥斯定理</p>
 <p>和中线长有关。<span class="math notranslate nohighlight">\(b^2+c^2 = 2(m_a^2 + \left(\frac{a}{2}\right)^2)\)</span>，其中 <span class="math notranslate nohighlight">\(m_a\)</span> 是边 <span class="math notranslate nohighlight">\(a\)</span> 上的中线。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 26</p>
+<div class="note admonition book-example" id="example-22-26">
+<p class="admonition-title"><a class="book-label" href="#example-22-26">例题 22.26</a></p>
 <p>在 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 中，<span class="math notranslate nohighlight">\(AB=4\)</span>, <span class="math notranslate nohighlight">\(AC=6\)</span>, <span class="math notranslate nohighlight">\(BC\)</span> 边上的中线 <span class="math notranslate nohighlight">\(AD= \sqrt{10}\)</span>，求 <span class="math notranslate nohighlight">\(BC\)</span> 的长度。</p>
 </div>
-<p><img alt="中线和角平分线模型 · 图 450" src="_images/fig-450.png" /></p>
+<p><img alt="中线和角平分线模型 · 图 450" src="_images/fig-450.svg"/></p>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
 <p>设 <span class="math notranslate nohighlight">\(D\)</span> 是 <span class="math notranslate nohighlight">\(BC\)</span> 的中点，<span class="math notranslate nohighlight">\(\angle ADB = \theta\)</span>，则 <span class="math notranslate nohighlight">\(\angle ADC = 180^\circ - \theta\)</span>。根据 <span class="math notranslate nohighlight">\(BD = DC\)</span>，分别对两个子三角形列余弦定理即可求解。下面给出用阿波罗尼奥斯定理的证明过程：</p>
@@ -794,37 +793,37 @@
 <div class="tip dropdown admonition">
 <p class="admonition-title">证明</p>
 <p>在 <span class="math notranslate nohighlight">\(\triangle ABD\)</span> 中，由余弦定理：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-22-21">
 \[
 AB^2 = AD^2 + BD^2 - 2 AD \cdot BD \cos\theta
-\]</div>
+\]</div><a class="eq-number" href="#eq-22-21">(22.21)</a></div>
 <p>在 <span class="math notranslate nohighlight">\(\triangle ACD\)</span> 中，由余弦定理：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-22-22">
 \[
 AC^2 = AD^2 + CD^2 - 2 AD \cdot CD \cos(180^\circ - \theta)
-\]</div>
+\]</div><a class="eq-number" href="#eq-22-22">(22.22)</a></div>
 <p>因为 <span class="math notranslate nohighlight">\(D\)</span> 是中点，所以 <span class="math notranslate nohighlight">\(BD=CD\)</span>。又因为 <span class="math notranslate nohighlight">\(\cos(180^\circ - \theta) = -\cos\theta\)</span>，所以第二个式子变为：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-22-23">
 \[
 AC^2 = AD^2 + BD^2 + 2 AD \cdot BD \cos\theta
-\]</div>
+\]</div><a class="eq-number" href="#eq-22-23">(22.23)</a></div>
 <p>将两个式子相加，消去含 <span class="math notranslate nohighlight">\(\cos\theta\)</span> 的项：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-22-24">
 \[
 AB^2 + AC^2 = 2(AD^2 + BD^2)
-\]</div>
+\]</div><a class="eq-number" href="#eq-22-24">(22.24)</a></div>
 <p>代入已知数据：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-22-25">
 \[
 4^2 + 6^2 = 2(\left(\sqrt{10}\right)^2 + BD^2)
-\]</div>
+\]</div><a class="eq-number" href="#eq-22-25">(22.25)</a></div>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理 · 角平分线模型</p>
+<div class="important admonition book-theorem" id="theorem-22-16">
+<p class="admonition-title"><a class="book-label" href="#theorem-22-16">定理 22.16</a> · 角平分线模型</p>
 <p>处理角平分线问题时，最常用的方法是面积法，即大三角形的面积等于角平分线分割出的两个小三角形面积之和。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 27</p>
+<div class="note admonition book-example" id="example-22-27">
+<p class="admonition-title"><a class="book-label" href="#example-22-27">例题 22.27</a></p>
 <p>在 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 中，<span class="math notranslate nohighlight">\(AB=3\)</span>, <span class="math notranslate nohighlight">\(AC=2\)</span>, <span class="math notranslate nohighlight">\(\angle BAC = 120^\circ\)</span>。若 <span class="math notranslate nohighlight">\(AD\)</span> 是 <span class="math notranslate nohighlight">\(\angle BAC\)</span> 的角平分线，求线段 <span class="math notranslate nohighlight">\(AD\)</span> 的长度。</p>
 </div>
 <div class="tip dropdown admonition">
@@ -832,35 +831,35 @@ AB^2 + AC^2 = 2(AD^2 + BD^2)
 <p>设 <span class="math notranslate nohighlight">\(AD\)</span> 的长度为 <span class="math notranslate nohighlight">\(x\)</span>。
 利用面积法：<span class="math notranslate nohighlight">\(S_{\triangle ABC} = S_{\triangle ABD} + S_{\triangle ACD}\)</span>。
 根据面积公式 <span class="math notranslate nohighlight">\(S = \frac{1}{2}ab \sin C\)</span>：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-22-26">
 \[
 S_{\triangle ABC} = \frac{1}{2} AB \cdot AC \sin 120^\circ = \frac{1}{2} AB \cdot AD \sin 60^\circ + \frac{1}{2} AC \cdot AD \sin 60^\circ.
-\]</div>
+\]</div><a class="eq-number" href="#eq-22-26">(22.26)</a></div>
 <p>所以，我们有方程：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-22-27">
 \[
 \frac{3\sqrt{3}}{2} = \frac{3\sqrt{3}}{4}x + \frac{\sqrt{3}}{2}x
-\]</div>
+\]</div><a class="eq-number" href="#eq-22-27">(22.27)</a></div>
 <p>解得线段 <span class="math notranslate nohighlight">\(AD\)</span> 的长度为 <span class="math notranslate nohighlight">\(\frac{6}{5}\)</span>。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">习题 2</p>
+<div class="note admonition book-problem" id="problem-22-2">
+<p class="admonition-title"><a class="book-label" href="#problem-22-2">习题 22.2</a></p>
 <p><span class="math notranslate nohighlight">\(\triangle A B C\)</span> 的内角 <span class="math notranslate nohighlight">\(A, B, C\)</span> 的对边分别为 <span class="math notranslate nohighlight">\(a, b, c\)</span> ，其面积为 <span class="math notranslate nohighlight">\(\frac{\sqrt{3}}{4}\left(c^2-a^2-b^2\right)\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>（1）求角 <span class="math notranslate nohighlight">\(C\)</span> ；</p></li>
 <li><p>（2）若 <span class="math notranslate nohighlight">\(C\)</span> 的角平分线交 <span class="math notranslate nohighlight">\(A B\)</span> 于点 <span class="math notranslate nohighlight">\(D\)</span> ，且 <span class="math notranslate nohighlight">\(C D=\sqrt{3}, B D=3 A D\)</span> ，求 <span class="math notranslate nohighlight">\(c\)</span> 的值．</p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">习题 3</p>
+<div class="note admonition book-problem" id="problem-22-3">
+<p class="admonition-title"><a class="book-label" href="#problem-22-3">习题 22.3</a></p>
 <p>在 <span class="math notranslate nohighlight">\(\triangle A B C\)</span> 中，内角 <span class="math notranslate nohighlight">\(A, B, C\)</span> 所对的边分别为 <span class="math notranslate nohighlight">\(a, ~ b, ~ c\)</span> ，其外接圆的半径为 <span class="math notranslate nohighlight">\(\sqrt{3}\)</span> ，且 <span class="math notranslate nohighlight">\(\sin ^2 A+\sin ^2 C=\sin ^2 B-\sin A \sin C\)</span>.</p>
 <ul class="simple">
 <li><p>（1）求 <span class="math notranslate nohighlight">\(B\)</span>；</p></li>
 <li><p>（2）若 <span class="math notranslate nohighlight">\(B\)</span> 的角平分线交 <span class="math notranslate nohighlight">\(A C\)</span> 于点 <span class="math notranslate nohighlight">\(D, ~ B D=\frac{\sqrt{3}}{2}\)</span> ，点 <span class="math notranslate nohighlight">\(E\)</span> 在线段 <span class="math notranslate nohighlight">\(A C\)</span> 上，<span class="math notranslate nohighlight">\(E C=2 E A\)</span> ，求 <span class="math notranslate nohighlight">\(\triangle B D E\)</span> 的面积．</p></li>
 </ul>
 </div>
-<div class="note admonition">
-<p class="admonition-title">习题 4</p>
+<div class="note admonition book-problem" id="problem-22-4">
+<p class="admonition-title"><a class="book-label" href="#problem-22-4">习题 22.4</a></p>
 <p>在 <span class="math notranslate nohighlight">\(\triangle A B C\)</span> 中，<span class="math notranslate nohighlight">\(a, b, c\)</span> 分别是角 <span class="math notranslate nohighlight">\(A, B, C\)</span> 的对边，<span class="math notranslate nohighlight">\(b=2 \sqrt{3},(a+c)^2-b^2=a c\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>求角 <span class="math notranslate nohighlight">\(B\)</span> 的大小；</p></li>
@@ -869,52 +868,52 @@ S_{\triangle ABC} = \frac{1}{2} AB \cdot AC \sin 120^\circ = \frac{1}{2} AB \cdo
 </div>
 <section id="id2">
 <h2>张角定理<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理 · 张角定理</p>
+<div class="important admonition book-theorem" id="theorem-22-17">
+<p class="admonition-title"><a class="book-label" href="#theorem-22-17">定理 22.17</a> · 张角定理</p>
 <p>在 <span class="math notranslate nohighlight">\(\triangle \mathrm{ABC}\)</span> 中， D 是 BC 上的一点，连结 AD ，则有：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-22-28">
 \[
 \frac{\sin \angle B A C}{A D}=\frac{\sin \angle B A D}{A C}+\frac{\sin \angle C A D}{A B}
-\]</div>
-<p><img alt="中线和角平分线模型 · 图 451" src="_images/fig-451.png" /></p>
+\]</div><a class="eq-number" href="#eq-22-28">(22.28)</a></div>
+<p><img alt="中线和角平分线模型 · 图 451" src="_images/fig-451.svg"/></p>
 </div>
 </section>
 <section id="id3">
 <h2>中线衍生出的向量模型<a class="headerlink" href="#id3" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理 · 中线向量</p>
+<div class="important admonition book-theorem" id="theorem-22-18">
+<p class="admonition-title"><a class="book-label" href="#theorem-22-18">定理 22.18</a> · 中线向量</p>
 <p>在三角形 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 中：</p>
 <ul class="simple">
 <li><p>设 <span class="math notranslate nohighlight">\(D\)</span> 是 <span class="math notranslate nohighlight">\(BC\)</span> 边的中点，则 <span class="math notranslate nohighlight">\(\overrightarrow{AD} = \frac{1}{2}(\overrightarrow{AB}+\overrightarrow{AC})\)</span></p></li>
 </ul>
 <p>这一结论可以用于求解中线长度及其与其他量之间的关系。</p>
-<p><img alt="中线和角平分线模型 · 图 452" src="_images/fig-452.png" /></p>
+<p><img alt="中线和角平分线模型 · 图 452" src="_images/fig-452.svg"/></p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 28</p>
+<div class="note admonition book-example" id="example-22-28">
+<p class="admonition-title"><a class="book-label" href="#example-22-28">例题 22.28</a></p>
 <p>已知 <span class="math notranslate nohighlight">\(B = \frac{\pi}{3}\)</span>，设 <span class="math notranslate nohighlight">\(D\)</span> 为 <span class="math notranslate nohighlight">\(A C\)</span> 的中点，<span class="math notranslate nohighlight">\(b=2\)</span> ；求 <span class="math notranslate nohighlight">\(B D\)</span> 的最大值．</p>
 </div>
 </section>
 <section id="id4">
 <h2>回顾：交叉相乘成比例<a class="headerlink" href="#id4" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理 · 三点共线定理</p>
+<div class="important admonition book-theorem" id="theorem-22-19">
+<p class="admonition-title"><a class="book-label" href="#theorem-22-19">定理 22.19</a> · 三点共线定理</p>
 <p>设 <span class="math notranslate nohighlight">\(A, B, C\)</span> 是平面上三点，对于直线 <span class="math notranslate nohighlight">\(BC\)</span> 上任意一点 <span class="math notranslate nohighlight">\(D\)</span>，若存在实数 <span class="math notranslate nohighlight">\(\lambda, \mu\)</span> 满足 <span class="math notranslate nohighlight">\(\lambda + \mu = 1\)</span>，使得 <span class="math notranslate nohighlight">\(\overrightarrow{AD} = \lambda\overrightarrow{AB} + \mu\overrightarrow{AC}\)</span>，则 <span class="math notranslate nohighlight">\(B, C, D\)</span> 三点共线。</p>
 <p>反之，若点 <span class="math notranslate nohighlight">\(D\)</span> 在直线 <span class="math notranslate nohighlight">\(BC\)</span> 上，则一定存在实数 <span class="math notranslate nohighlight">\(\lambda, \mu\)</span> 满足 <span class="math notranslate nohighlight">\(\lambda + \mu = 1\)</span>，使得 <span class="math notranslate nohighlight">\(\overrightarrow{AD} = \lambda\overrightarrow{AB} + \mu\overrightarrow{AC}\)</span>。</p>
 <p>特别地，当 <span class="math notranslate nohighlight">\(D\)</span> 是 <span class="math notranslate nohighlight">\(BC\)</span> 的中点时，有 <span class="math notranslate nohighlight">\(\overrightarrow{AD} = \frac{1}{2}\overrightarrow{AB} + \frac{1}{2}\overrightarrow{AC}\)</span>。</p>
 <p>这个定理提供了用向量表示共线点的一种方式，在三角形中点问题、线性组合问题中非常有用。</p>
-<p><img alt="中线和角平分线模型 · 图 453" src="_images/fig-453.png" /></p>
+<p><img alt="中线和角平分线模型 · 图 453" src="_images/fig-453.svg"/></p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 29</p>
+<div class="note admonition book-example" id="example-22-29">
+<p class="admonition-title"><a class="book-label" href="#example-22-29">例题 22.29</a></p>
 <p>已知 <span class="math notranslate nohighlight">\(a, ~ b, ~ c\)</span> 分别为 <span class="math notranslate nohighlight">\(\triangle A B C\)</span> 三个内角 <span class="math notranslate nohighlight">\(A, ~ B, ~ C\)</span> 的对边，<span class="math notranslate nohighlight">\((\sin B-\sin C)^2=\sin ^2(B+C)-\sin B \sin C\)</span> ，且 <span class="math notranslate nohighlight">\(\triangle A B C\)</span> 的面积为 <span class="math notranslate nohighlight">\(2 \sqrt{3}\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>求 <span class="math notranslate nohighlight">\(A\)</span> ；</p></li>
 <li><p>若点 <span class="math notranslate nohighlight">\(D\)</span> 在边 <span class="math notranslate nohighlight">\(BC\)</span> 上，且 <span class="math notranslate nohighlight">\(\overrightarrow{BD}=2 \overrightarrow{DC}\)</span> ，求 <span class="math notranslate nohighlight">\(A D\)</span> 的最小值．</p></li>
 </ol>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 30</p>
+<div class="note admonition book-example" id="example-22-30">
+<p class="admonition-title"><a class="book-label" href="#example-22-30">例题 22.30</a></p>
 <p>已知 <span class="math notranslate nohighlight">\(\triangle A B C\)</span> 中，三个内角分别为 <span class="math notranslate nohighlight">\(A, B, C, \cos A+2 \sin \left(\frac{3 \pi}{4}+A\right) \cos \left(\frac{3 \pi}{4}+A\right)=1\)</span> ，且 <span class="math notranslate nohighlight">\(A \neq \frac{\pi}{2}\)</span> ．</p>
 <ol class="arabic simple">
 <li><p>若 <span class="math notranslate nohighlight">\(B C=1\)</span> ，求 <span class="math notranslate nohighlight">\(\triangle A B C\)</span> 的外接圆面积；</p></li>
@@ -923,9 +922,7 @@ S_{\triangle ABC} = \frac{1}{2} AB \cdot AC \sin 120^\circ = \frac{1}{2} AB \cdo
 </div>
 </section>
 </section>
-
-
-                </article>
+</article>
               
 
               

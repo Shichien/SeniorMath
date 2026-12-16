@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter16Section07';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -770,56 +770,55 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>有理不等式<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
 <section id="id2">
 <h2>有理函数<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定义 · 有理函数</p>
+<div class="important admonition book-definition" id="definition-16-5">
+<p class="admonition-title"><a class="book-label" href="#definition-16-5">定义 16.5</a> · 有理函数</p>
 <p>形如：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-16-20">
 \[
 f(x) = \frac{p(x)}{q(x)}
-\]</div>
+\]</div><a class="eq-number" href="#eq-16-20">(16.20)</a></div>
 <p>其中<span class="math notranslate nohighlight">\(p(x),q(x)\)</span>都是多项式。</p>
 </div>
 <p>例如：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-16-21">
 \[
 f(x) = \frac{2x}{1-x^2}
-\]</div>
+\]</div><a class="eq-number" href="#eq-16-21">(16.21)</a></div>
 </section>
 <section id="id3">
 <h2>有理不等式的解法<a class="headerlink" href="#id3" title="Link to this heading">#</a></h2>
 <p>首先我们很容易知道：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-16-22">
 \[
 \frac{p(x)}{q(x)} &gt; 0 \iff p(x)q(x)&gt;0, \quad q(x)\ne 0
-\]</div>
+\]</div><a class="eq-number" href="#eq-16-22">(16.22)</a></div>
 <p>所以我们只需要解一个多项式不等式即可：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-16-23">
 \[
 a_0 + a_1x+\cdots+a_nx^n &gt; 0
-\]</div>
+\]</div><a class="eq-number" href="#eq-16-23">(16.23)</a></div>
 <p>解决这样的不等式需要代数基本定理：</p>
-<div class="important admonition">
-<p class="admonition-title">定理 · 代数基本定理</p>
+<div class="important admonition book-theorem" id="theorem-16-12">
+<p class="admonition-title"><a class="book-label" href="#theorem-16-12">定理 16.12</a> · 代数基本定理</p>
 <p>任何一个首一n阶多项式都可以分解成若干个一次（实系数）多项式和二次（实系数）多项式的乘积。也就是：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-16-24">
 \[
 x^n + a_1x^{n-1}+\cdots+a_{n-1}x+a_n = \prod_{i=1}^{n-2d} (x-r_i) \prod_{j=1}^d(x^2+u_jx+v_j)
-\]</div>
+\]</div><a class="eq-number" href="#eq-16-24">(16.24)</a></div>
 <p>其中<span class="math notranslate nohighlight">\(u_j,v_j\)</span>满足</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-16-25">
 \[
 u_j^2-4v_j\le 0
-\]</div>
+\]</div><a class="eq-number" href="#eq-16-25">(16.25)</a></div>
 <p>所以原多项式的（实数）零点只有<span class="math notranslate nohighlight">\(r_1,r_2\cdots r_{n-2d}\)</span></p>
 </div>
 <p>求出这些实数根后，我们只要使用 <strong>穿根法</strong> 即可求解多项式不等式了。</p>
-<div class="note admonition">
-<p class="admonition-title">练习 1</p>
+<div class="note admonition book-exercise" id="exercise-16-1">
+<p class="admonition-title"><a class="book-label" href="#exercise-16-1">练习 16.1</a></p>
 <p>验证下列因式分解：</p>
 <ol class="arabic simple">
 <li><p><span class="math notranslate nohighlight">\(x^3+1 = (x+1)(x^2-x+1)\)</span></p></li>
@@ -829,9 +828,7 @@ u_j^2-4v_j\le 0
 </div>
 </section>
 </section>
-
-
-                </article>
+</article>
               
 
               

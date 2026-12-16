@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter34Section01';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -770,45 +770,44 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>概率模型<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
 <section id="id2">
 <h2>古典概型<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
-<div class="note admonition">
-<p class="admonition-title">例题 1</p>
+<div class="note admonition book-example" id="example-34-1">
+<p class="admonition-title"><a class="book-label" href="#example-34-1">例题 34.1</a></p>
 <p>从 <span class="math notranslate nohighlight">\(\dfrac14,\dfrac12,\dfrac34\)</span> 中等可能地取一个数，记为 <span class="math notranslate nohighlight">\(x\)</span>，放回后再独立地取一次，记为 <span class="math notranslate nohighlight">\(y\)</span>．求 <span class="math notranslate nohighlight">\(x+y&lt;\dfrac32\)</span> 的概率．</p>
 </div>
 <p>先不急着算．两次取出的数的和只有 <span class="math notranslate nohighlight">\(\dfrac12,\dfrac34,1,\dfrac54,\dfrac32\)</span> 这五种可能，只有最后一种不满足要求，答案是不是 <span class="math notranslate nohighlight">\(\dfrac45\)</span> 呢？</p>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
 <p>我们把第一次取出的数放在横轴上，第二次取出的数放在纵轴上．每取两次，就得到图中的一个点．</p>
-<p><img alt="概率模型 · 图 535" src="_images/fig-535.png" /></p>
+<p><img alt="概率模型 · 图 535" src="_images/fig-535.svg"/></p>
 <p>看蓝色虚线，和为 <span class="math notranslate nohighlight">\(1\)</span> 有 <span class="math notranslate nohighlight">\(\left(\dfrac14,\dfrac34\right),\left(\dfrac12,\dfrac12\right),\left(\dfrac34,\dfrac14\right)\)</span> 三种取法，而和为 <span class="math notranslate nohighlight">\(\dfrac32\)</span> 只有一种取法．所以这五个和出现的可能性并不相同．</p>
 <p>等可能的是图中的 <span class="math notranslate nohighlight">\(9\)</span> 个点，去掉右上角的红点即可．故 <span class="math notranslate nohighlight">\(P\left(x+y&lt;\dfrac32\right)=1-\dfrac19=\dfrac89\)</span>．</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定义 · 古典概型</p>
+<div class="important admonition book-definition" id="definition-34-1">
+<p class="admonition-title"><a class="book-label" href="#definition-34-1">定义 34.1</a> · 古典概型</p>
 <p>如果一次试验的基本事件只有有限个，并且每个基本事件发生的可能性相同，则称这种概率模型为古典概型．设基本事件共有 <span class="math notranslate nohighlight">\(n\)</span> 个，事件 <span class="math notranslate nohighlight">\(A\)</span> 包含其中的 <span class="math notranslate nohighlight">\(m\)</span> 个，则</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-34-1">
 \[
 P(A)=\frac{m}{n}.
-\]</div>
+\]</div><a class="eq-number" href="#eq-34-1">(34.1)</a></div>
 </div>
 <div class="tip admonition">
 <p class="admonition-title">提示</p>
 <p>列举的时候，先问自己一句：我数出来的这几种情况，真的等可能吗？</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 2 · 变式</p>
+<div class="note admonition book-example" id="example-34-2">
+<p class="admonition-title"><a class="book-label" href="#example-34-2">例题 34.2</a> · 变式</p>
 <p>把上题中的“放回”改为“不放回”，求 <span class="math notranslate nohighlight">\(x+y=1\)</span> 的概率．</p>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
 <p>不放回，第二次就不能再取第一次取过的数．把图中 <span class="math notranslate nohighlight">\(x=y\)</span> 的三个点去掉，蓝色虚线上还剩两个点，故所求概率为 <span class="math notranslate nohighlight">\(\dfrac{2}{9-3}=\dfrac13\)</span>．</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 3 · 再想一想</p>
+<div class="note admonition book-example" id="example-34-3">
+<p class="admonition-title"><a class="book-label" href="#example-34-3">例题 34.3</a> · 再想一想</p>
 <p>仍从这三个数中有放回地独立等可能取两次．若不区分先后顺序，共有六种搭配，其中两数不同的有三种．能否据此说两数不同的概率是 <span class="math notranslate nohighlight">\(\dfrac36\)</span>？</p>
 </div>
 <div class="tip dropdown admonition">
@@ -819,33 +818,33 @@ P(A)=\frac{m}{n}.
 <section id="id3">
 <h2>几何概型<a class="headerlink" href="#id3" title="Link to this heading">#</a></h2>
 <p>还是求 <span class="math notranslate nohighlight">\(x+y&lt;\dfrac32\)</span> 的概率．如果不再限于刚才那三个数，而是在 <span class="math notranslate nohighlight">\((0,1)\)</span> 内任意取数，上图中的九个点就变成了整个单位正方形的内部．这时怎么数呢？</p>
-<div class="important admonition">
-<p class="admonition-title">定义 · 几何概型</p>
+<div class="important admonition book-definition" id="definition-34-2">
+<p class="admonition-title"><a class="book-label" href="#definition-34-2">定义 34.2</a> · 几何概型</p>
 <p>在一个长度、面积或体积有限且大于零的区域 <span class="math notranslate nohighlight">\(\Omega\)</span> 内均匀随机取一点，若事件 <span class="math notranslate nohighlight">\(A\)</span> 对应的区域为 <span class="math notranslate nohighlight">\(D\)</span>，则</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-34-2">
 \[
 P(A)=\frac{D\text{ 的几何度量}}{\Omega\text{ 的几何度量}}.
-\]</div>
+\]</div><a class="eq-number" href="#eq-34-2">(34.2)</a></div>
 <p>这里的几何度量，在线段上指长度，在平面图形中指面积，在空间几何体中指体积．</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 4</p>
+<div class="note admonition book-example" id="example-34-4">
+<p class="admonition-title"><a class="book-label" href="#example-34-4">例题 34.4</a></p>
 <p>在区间 <span class="math notranslate nohighlight">\((0,1)\)</span> 内独立、均匀地随机取两个数 <span class="math notranslate nohighlight">\(x,y\)</span>，则两数之和小于 <span class="math notranslate nohighlight">\(\dfrac32\)</span> 的概率为<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\dfrac18\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\dfrac38\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\dfrac58\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\dfrac78\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(\dfrac18\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(\dfrac38\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(\dfrac58\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(\dfrac78\)</span></p></div>
+
+
+
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
 <p>令 <span class="math notranslate nohighlight">\(x=1\)</span>，得 <span class="math notranslate nohighlight">\(y=\dfrac12\)</span>；令 <span class="math notranslate nohighlight">\(y=1\)</span>，得 <span class="math notranslate nohighlight">\(x=\dfrac12\)</span>．连接这两点就画出了直线 <span class="math notranslate nohighlight">\(x+y=\dfrac32\)</span> 在正方形内的部分．</p>
 <p>要求的是直线下方五边形的面积，直接算不太方便，反过来看，右上角不就是一个等腰直角三角形吗？</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-34-3">
 \[
 P\left(x+y&lt;\frac32\right)=1-\frac12\times\frac12\times\frac12=\frac78.
-\]</div>
+\]</div><a class="eq-number" href="#eq-34-3">(34.3)</a></div>
 <p>故选 D．</p>
-<p><img alt="概率模型 · 图 536" src="_images/fig-536.png" /></p>
+<p><img alt="概率模型 · 图 536" src="_images/fig-536.svg"/></p>
 </div>
 <div class="tip admonition">
 <p class="admonition-title">提示</p>
@@ -855,22 +854,20 @@ P\left(x+y&lt;\frac32\right)=1-\frac12\times\frac12\times\frac12=\frac78.
 <li><p>如图（1），在等边 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 中，<span class="math notranslate nohighlight">\(D,E,F\)</span> 分别是 <span class="math notranslate nohighlight">\(AB,BC,CA\)</span> 的中点．在 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 内均匀随机取一点，此点落在阴影部分的概率为 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>．</p></li>
 <li><p>如图（2），<span class="math notranslate nohighlight">\(\triangle ABC\)</span> 是一个小型花园，阴影部分为与三边相切的圆形水池，<span class="math notranslate nohighlight">\(AB=10\,\mathrm{m}, AC=8\,\mathrm{m}, BC=6\,\mathrm{m}\)</span>．若一片树叶在花园内的落点均匀分布，则落入水池的概率为 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>．（<span class="math notranslate nohighlight">\(\pi\)</span> 取 <span class="math notranslate nohighlight">\(3\)</span>）</p></li>
 </ol>
-<p><img alt="概率模型 · 图 537" src="_images/fig-537.png" /></p>
+<p><img alt="概率模型 · 图 537" src="_images/fig-537.svg"/></p>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
 <p>第 1 题，连接三边中点，原三角形恰好分成四个全等的小三角形，阴影占其中一个，故所求概率为 <span class="math notranslate nohighlight">\(\dfrac14\)</span>．</p>
 <p>第 2 题，水池的半径从哪里来？把圆心与三个顶点分别连接，得到的三个小三角形以原三角形的三边为底，高恰好都是半径 <span class="math notranslate nohighlight">\(r\)</span>．由面积相等得</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-34-4">
 \[
 \frac12(6+8+10)r=\frac12\times6\times8,\quad r=2.
-\]</div>
+\]</div><a class="eq-number" href="#eq-34-4">(34.4)</a></div>
 <p>所以落入水池的概率为 <span class="math notranslate nohighlight">\(\dfrac{\pi\times 2^2}{24}=\dfrac{\pi}{6}\)</span>，按题意取 <span class="math notranslate nohighlight">\(\pi=3\)</span>，得 <span class="math notranslate nohighlight">\(\dfrac12\)</span>．</p>
 </div>
 </section>
 </section>
-
-
-                </article>
+</article>
               
 
               

@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter10Section04';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -755,17 +755,16 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>*直线斜率与倾斜角正切值<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-10-7">
+<p class="admonition-title"><a class="book-label" href="#theorem-10-7">定理 10.7</a></p>
 <p>直线<span class="math notranslate nohighlight">\(y=kx+b\)</span>上有两点<span class="math notranslate nohighlight">\(A(x_1,y_1),B(x_2,y_2)\)</span>，<span class="math notranslate nohighlight">\(k\)</span>称作直线的斜率，<span class="math notranslate nohighlight">\(x\)</span>轴正轴与直线向上方向的夹角记作<span class="math notranslate nohighlight">\(\alpha(0^\circ \le \alpha &lt; 180^\circ,\alpha \ne 90^\circ)\)</span>，称作直线的倾斜角，
 探究<span class="math notranslate nohighlight">\(\alpha\)</span>与<span class="math notranslate nohighlight">\(k\)</span>的关系：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-10-5">
 \[
 k=\frac{y_1-y_2}{x_1-x_2}=\frac{\Delta y}{\Delta x}=\tan \alpha
-\]</div>
+\]</div><a class="eq-number" href="#eq-10-5">(10.5)</a></div>
 <p>当<span class="math notranslate nohighlight">\(\alpha=90^\circ\)</span>时，直线垂直于<span class="math notranslate nohighlight">\(y\)</span>轴，<span class="math notranslate nohighlight">\(y_1=y_2\)</span>，此时<span class="math notranslate nohighlight">\(k=0,\tan \alpha=0\)</span>;</p>
 <p>当<span class="math notranslate nohighlight">\(0^\circ&lt;\alpha&lt;90^\circ\)</span>时，<span class="math notranslate nohighlight">\(k&gt;0,\tan \alpha&gt;0\)</span>;</p>
 <p>当<span class="math notranslate nohighlight">\(90^\circ&lt;\alpha&lt;180^\circ\)</span>时，<span class="math notranslate nohighlight">\(k&lt;0,\tan \alpha&lt;0\)</span>;</p>
@@ -775,8 +774,8 @@ k=\frac{y_1-y_2}{x_1-x_2}=\frac{\Delta y}{\Delta x}=\tan \alpha
 则有<span class="math notranslate nohighlight">\(\beta = 90^\circ + \alpha\)</span>.
 给出公式<span class="math notranslate nohighlight">\(\tan(90^\circ+\alpha)=\cot \alpha\)</span>，则有<span class="math notranslate nohighlight">\(k_1\cdot k_2=\tan\alpha\cdot \tan\beta=\tan\alpha\cdot \tan(90^\circ+\alpha)=-\tan\alpha\cdot \cot\alpha=-1\)</span>.</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-10-8">
+<p class="admonition-title"><a class="book-label" href="#theorem-10-8">定理 10.8</a></p>
 <p>现推导点到直线距离公式：假设直线<span class="math notranslate nohighlight">\(y=kx+b\)</span>，直线的倾斜角为<span class="math notranslate nohighlight">\(\alpha\)</span>，有点<span class="math notranslate nohighlight">\(P(x_1,y_1)\)</span>，则点<span class="math notranslate nohighlight">\(P\)</span>到直线的距离<span class="math notranslate nohighlight">\(d=\frac{|kx_1-y_1+b|}{\sqrt{1+k^2}}\)</span>.</p>
 <p>证明：将直线平移，使其经过点<span class="math notranslate nohighlight">\(A\)</span>，则平移后的直线解析式为<span class="math notranslate nohighlight">\(y=k(x-x_1)+y_1\)</span>，设平移前的直线与<span class="math notranslate nohighlight">\(x\)</span>轴的交点坐标为<span class="math notranslate nohighlight">\(A\left(-\frac{b}{k},0\right)\)</span>，
 平移后的直线与<span class="math notranslate nohighlight">\(x\)</span>轴的交点坐标为<span class="math notranslate nohighlight">\(B\left(\frac{kx_1-y_1}{k},0\right)\)</span>，两条直线的距离则为<span class="math notranslate nohighlight">\(AB\cdot \sin \alpha\)</span>或<span class="math notranslate nohighlight">\(AB\cdot \sin(180^\circ-\alpha)\)</span>.</p>
@@ -784,9 +783,7 @@ k=\frac{y_1-y_2}{x_1-x_2}=\frac{\Delta y}{\Delta x}=\tan \alpha
 <p>由<span class="math notranslate nohighlight">\(\tan \alpha = k\)</span>，推出<span class="math notranslate nohighlight">\(\sin \alpha = \frac{|k|}{\sqrt{1+k^2}}\)</span>，所以<span class="math notranslate nohighlight">\(d=\frac{|kx_1-y_1+b|}{\sqrt{1+k^2}}\)</span>.</p>
 </div>
 </section>
-
-
-                </article>
+</article>
               
 
               

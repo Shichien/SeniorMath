@@ -13,7 +13,7 @@ $$
 \begin{aligned} \varphi(\vec{a}) = |\vec{a}| \cos \theta \, \vec{e} = \frac{\vec{a} \cdot \vec{b}}{|\vec{b}|^2} \vec{b} \end{aligned}
 $$
 
-![投影 · 图 469](images/fig-469.png)
+![投影 · 图 469](images/fig-469.svg)
 
 单独考察投影向量的题目很简单，但有一部分题会将向量的投影结合到数量积中考察，这种考题在初学时出现的比较多。
 

@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter36Section01';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -769,111 +769,108 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>方差<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
 <section id="id2">
 <h2>分层抽样（分组）的方差<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
 <p>先看一个示例，多组数据混入求方差：</p>
-<div class="note admonition">
-<p class="admonition-title">例题 1</p>
+<div class="note admonition book-example" id="example-36-1">
+<p class="admonition-title"><a class="book-label" href="#example-36-1">例题 36.1</a></p>
 <p>在对树人中学高、年级学生身高的调查中，采用样本量比例分配的分层随机抽样，如果不知道样本数据，只知道抽取了男生 23 人，其平均数和方差分别为 170.6 和 12.59 ，抽取了女生 27 人，其平均数和方差分别为 160.6 和 38.62. 你能由这些数据计算出总样本的方差，并对高一年级全体学生的身高方差作出估计吗？</p>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
 <p>把男生样本记为 <span class="math notranslate nohighlight">\(x_1, x_2, \cdots, x_{23}\)</span> ，其平均数记为 <span class="math notranslate nohighlight">\(\bar{x}\)</span> ，方差记为 <span class="math notranslate nohighlight">\(s_x^2\)</span> ；把女生样本记为 <span class="math notranslate nohighlight">\(y_1, y_2, \cdots, y_{27}\)</span> ，其平均数记为 <span class="math notranslate nohighlight">\(\bar{y}\)</span> ，方差记为 <span class="math notranslate nohighlight">\(s_y^2\)</span> ；把总样本数据的平均数记为 <span class="math notranslate nohighlight">\(\bar{z}\)</span> ，方差记为 <span class="math notranslate nohighlight">\(s^2\)</span> ．</p>
 <p>根据方差的定义，总样本方差为：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-36-1">
 \[\begin{split}
 \begin{aligned} s^2 &amp; =\frac{1}{50}\left[\textcolor{red}{\sum_{i=1}^{23}\left(x_i-\bar{z}\right)^2}+\textcolor{ForestGreen}{\sum_{j=1}^{27}\left(y_j-\bar{z}\right)^2}\right] \\ &amp; =\frac{1}{50}\left[\textcolor{red}{\sum_{i=1}^{23}\left(x_i-\bar{x}+\bar{x}-\bar{z}\right)^2}+\textcolor{ForestGreen}{\sum_{j=1}^{27}\left(y_j-\bar{y}+\bar{y}-\bar{z}\right)^2}\right] . \end{aligned}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-36-1">(36.1)</a></div>
 <p>我们用完全平方公式展开 <span class="math notranslate nohighlight">\(\textcolor{red}{ \sum_{i=1}^{23}\left(x_i-\bar{x}+\bar{x}-\bar{z}\right)^2 }\)</span>：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-36-2">
 \[
 \textcolor{red}{ = \sum_{i=1}^{23} (x_i - \bar{x})^2 + \sum_{i=1}^{23} (\bar{x} - \bar{z})^2} + \textcolor{Indigo}{\sum_{i=1}^{23} 2(x_i - \bar{x})(\bar{x} - \bar{z}) }
-\]</div>
+\]</div><a class="eq-number" href="#eq-36-2">(36.2)</a></div>
 <p>在最后这一项，因为是对 <span class="math notranslate nohighlight">\(i\)</span> 的求和，所以可以提取变成：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-36-3">
 \[
 \textcolor{Indigo}{\sum_{i=1}^{23} 2(x_i - \bar{x})(\bar{x} - \bar{z}) = 2(\bar{x} - \bar{z}) \sum_{i=1}^{23}(x_i - \bar{x})}
-\]</div>
+\]</div><a class="eq-number" href="#eq-36-3">(36.3)</a></div>
 <p>而 <span class="math notranslate nohighlight">\(\sum_{i=1}^{23}(x_i - \bar{x})\)</span> 是等于 0 的，因为 <span class="math notranslate nohighlight">\(\sum_{i=1}^{23} x_i = 23 \times \bar{x}\)</span>. 那么同理可得：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-36-4">
 \[\begin{split}
 \begin{aligned} s^2= &amp; \frac{1}{50}\left[\textcolor{red}{\sum_{i=1}^{23}\left(x_i-\bar{x}\right)^2+\sum_{i=1}^{23}(\bar{x}-\bar{z})^2}+\textcolor{ForestGreen}{\sum_{j=1}^{27}\left(y_j-\bar{y}\right)^2+\sum_{j=1}^{27}(\bar{y}-\bar{z})^2}\right] \notag \\ = &amp; \frac{1}{50}\left\{\textcolor{red}{23\left[s_x^2+(\bar{x}-\bar{z})^2\right]}+\textcolor{ForestGreen}{27\left[s_y^2+(\bar{y}-\bar{z})^2\right]}\right\}. \end{aligned}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-36-4">(36.4)</a></div>
 <p>由 <span class="math notranslate nohighlight">\(\bar{x}=170.6, \bar{y}=160.6\)</span> ，根据按比例分配分层随机抽样总样本平均数与各层样本平均数的关系，可得总样本平均数为：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-36-5">
 \[
 \begin{aligned} \bar{z} &amp; =\frac{23}{50} \bar{x}+\frac{27}{50} \bar{y} = 165.2 \end{aligned}
-\]</div>
+\]</div><a class="eq-number" href="#eq-36-5">(36.5)</a></div>
 <p>把已知的男生、女生样本平均数和方差的取值代入上式，可得：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-36-6">
 \[
 \begin{aligned} s^2=\frac{1}{50}\left\{23 \times\left[12.59+(170.6-165.2)^2\right]+27 \times\left[38.62+(160.6-165.2)^2\right]\right\} \end{aligned}
-\]</div>
+\]</div><a class="eq-number" href="#eq-36-6">(36.6)</a></div>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-36-1">
+<p class="admonition-title"><a class="book-label" href="#theorem-36-1">定理 36.1</a></p>
 <p>从上面的这个例子中，我们可以总结一个小规律：</p>
 <p>甲组数据 <span class="math notranslate nohighlight">\(\mathbf{m}\)</span> 个，平均数为 <span class="math notranslate nohighlight">\(\bar{x}\)</span> ，方差为 <span class="math notranslate nohighlight">\(S_{\text{甲}}^2\)</span> ；乙组数据 <span class="math notranslate nohighlight">\(\mathbf{n}\)</span> 个，平均数为 <span class="math notranslate nohighlight">\(\bar{y}\)</span> ，方差为 <span class="math notranslate nohighlight">\(S_{\text{乙}}^2\)</span>.</p>
 <p>甲乙两组数据混合，共 <span class="math notranslate nohighlight">\(\mathbf{m}+\mathbf{n}\)</span> 个，设混合后平均数为 <span class="math notranslate nohighlight">\(\bar{Z}\)</span> ，方差为 <span class="math notranslate nohighlight">\(S^2\)</span>，则：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-36-7">
 \[
 S^2=\frac{m}{m+n}\left[S_{\text{甲}}^2+(\bar{x}-\bar{Z})^2\right]+\frac{n}{m+n}\left[S_{\text{乙}}^2+(\bar{y}-\bar{Z})^2\right]
-\]</div>
+\]</div><a class="eq-number" href="#eq-36-7">(36.7)</a></div>
 <p>或者我们可以简约地写成（如果你看得懂），这里的 <span class="math notranslate nohighlight">\(w_i\)</span> 是不同组数据的占比权重：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-36-8">
 \[
 S^2 = \sum_{i=1}^n w_i\left[s_i^2+(\bar{X}-\bar{Z})\right]
-\]</div>
+\]</div><a class="eq-number" href="#eq-36-8">(36.8)</a></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 2</p>
+<div class="note admonition book-example" id="example-36-2">
+<p class="admonition-title"><a class="book-label" href="#example-36-2">例题 36.2</a></p>
 <p>(2024 济南二模) 现有 <span class="math notranslate nohighlight">\(A,B\)</span> 两组数据，其中 <span class="math notranslate nohighlight">\(A\)</span> 组有 <span class="math notranslate nohighlight">\(4\)</span> 个数据，平均数为 <span class="math notranslate nohighlight">\(2\)</span>，方差为 <span class="math notranslate nohighlight">\(6\)</span>，<span class="math notranslate nohighlight">\(B\)</span> 组有 <span class="math notranslate nohighlight">\(6\)</span> 个数据，平均数为 <span class="math notranslate nohighlight">\(7\)</span>，方差为 <span class="math notranslate nohighlight">\(1\)</span>，若将这两组数据混合成一组，则新的一组数据的方差为：</p>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
 <p>首先，计算新一组数据的平均数 <span class="math notranslate nohighlight">\(\bar{x}_{\text{new}}\)</span>：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-36-9">
 \[
 \bar{x}_{\text{new}} = \frac{4 \times 2 + 6 \times 7}{10} = 5.
-\]</div>
+\]</div><a class="eq-number" href="#eq-36-9">(36.9)</a></div>
 <p>根据总体方差的计算公式，新一组数据的方差 <span class="math notranslate nohighlight">\(s_{\text{new}}^2\)</span> 等于组内方差的加权平均与组间方差之和。</p>
 <p>代入数据可得：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-36-10">
 \[
 S^2 = \frac{4}{10}\left[6 + (2 - 5)^2\right] + \frac{6}{10}\left[1 + (7 - 5)^2\right]
-\]</div>
+\]</div><a class="eq-number" href="#eq-36-10">(36.10)</a></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">习题 1</p>
+<div class="note admonition book-problem" id="problem-36-1">
+<p class="admonition-title"><a class="book-label" href="#problem-36-1">习题 36.1</a></p>
 <p>某在厂的三个车间生产同一种产品，三个车间的产量分布如图所示，现在用分层随机抽样方法从三个车间生产的该产品中抽取部分产品．若 <span class="math notranslate nohighlight">\(A, B, C\)</span> 三个车间产品的平均寿命分别为 <span class="math notranslate nohighlight">\(200,220,210\)</span> 小时，方差分别为 <span class="math notranslate nohighlight">\(30,20,40\)</span> ，则总样本的方差为 （<span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>）．</p>
 </div>
-<p><img alt="方差 · 图 538" src="_images/fig-538.png" /></p>
+<p><img alt="方差 · 图 538" src="_images/fig-538.svg"/></p>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
 <p>首先，计算总样本的平均寿命 <span class="math notranslate nohighlight">\(\bar{x}_{\text{total}}\)</span>：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-36-11">
 \[
 \bar{x}_{\text{total}} = w_A\bar{x}_A + w_B\bar{x}_B + w_C\bar{x}_C = 0.2 \times 200 + 0.5 \times 220 + 0.3 \times 210 = 40 + 110 + 63 = 213.
-\]</div>
+\]</div><a class="eq-number" href="#eq-36-11">(36.11)</a></div>
 <p>根据总体方差的计算公式，总样本的方差 <span class="math notranslate nohighlight">\(s_{\text{total}}^2\)</span> 为各部分方差与均值方差之和的加权平均。</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-36-12">
 \[
 s_{\text{total}}^2 = w_A\left[s_A^2 + (\bar{x}_A - \bar{x}_{\text{total}})^2\right] + w_B\left[s_B^2 + (\bar{x}_B - \bar{x}_{\text{total}})^2\right] + w_C\left[s_C^2 + (\bar{x}_C - \bar{x}_{\text{total}})^2\right]
-\]</div>
+\]</div><a class="eq-number" href="#eq-36-12">(36.12)</a></div>
 <p>代入数据可得：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-36-13">
 \[\begin{split}
 \begin{aligned} s_{\text{total}}^2 &amp; = 0.2 \times \left[30 + (200 - 213)^2\right] + 0.5 \times \left[20 + (220 - 213)^2\right] + 0.3 \times \left[40 + (210 - 213)^2\right] \\ &amp; = 0.2 \times 199 + 0.5 \times 69 + 0.3 \times 49 = 89. \end{aligned}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-36-13">(36.13)</a></div>
 </div>
 </section>
 </section>
-
-
-                </article>
+</article>
               
 
               

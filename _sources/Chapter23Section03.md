@@ -72,7 +72,7 @@ $$
 \overrightarrow{PC} = \mu \overrightarrow{PA} + \lambda \overrightarrow{PB}, \quad \mu + \lambda = 1
 $$
 
-![向量的坐标表示 · 图 459](images/fig-459.png)
+![向量的坐标表示 · 图 459](images/fig-459.svg)
 
 *定比分点示意图*
 
@@ -116,7 +116,7 @@ $$
 
 如图所示，在 $\triangle \mathrm{ABC}$ 中，点 $O$ 是 BC 的中点，过点 $O$ 的直线分别交直线 $\mathrm{AB}$、$\mathrm{AC}$ 于不同的两点 $M, N$ ，若 $\overrightarrow{A B}=m \overrightarrow{A M}, \overrightarrow{A C}=n \overrightarrow{A N}$ ，则 $m+n$ 的值为 $\underline{\qquad\qquad}$.
 
-![向量的坐标表示 · 图 460](images/fig-460.png)
+![向量的坐标表示 · 图 460](images/fig-460.svg)
 
 `````
 
@@ -135,7 +135,7 @@ $$
 
 `````
 
-![向量的坐标表示 · 图 223](images/fig-223.png)
+![向量的坐标表示 · 图 223](images/fig-223.svg)
 
 `````{admonition} 例题 14
 :class: note
@@ -144,7 +144,7 @@ $$
 
 `````
 
-![向量的坐标表示 · 图 224](images/fig-224.png)
+![向量的坐标表示 · 图 224](images/fig-224.svg)
 
 `````{admonition} 例题 15
 :class: note
@@ -153,7 +153,7 @@ $$
 
 `````
 
-![向量的坐标表示 · 图 225](images/fig-225.png)
+![向量的坐标表示 · 图 225](images/fig-225.svg)
 
 `````{admonition} 例题 16
 :class: note
@@ -162,7 +162,7 @@ $$
 
 `````
 
-![向量的坐标表示 · 图 226](images/fig-226.png)
+![向量的坐标表示 · 图 226](images/fig-226.svg)
 
 ## 三角形五心的向量表示
 

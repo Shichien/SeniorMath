@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=a4350f58" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -52,7 +52,7 @@
     <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter29Section11';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/reader.js?v=6e3f1be4"></script>
     
     <link rel="icon" href="_static/cover.svg"/>
     <link rel="index" title="索引" href="genindex.html" />
@@ -772,114 +772,111 @@
                 
 <div id="searchbox"></div>
                 <article class="bd-article">
-                  
-  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>椭圆中常见的二级结论<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
 <section id="id2">
 <h2>焦点三角形面积公式<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-29-17">
+<p class="admonition-title"><a class="book-label" href="#theorem-29-17">定理 29.17</a></p>
 <p>焦点三角形面积公式：如图，设 <span class="math notranslate nohighlight">\(P\)</span> 是椭圆 <span class="math notranslate nohighlight">\(\frac{x^2}{a^2}+\frac{y^2}{b^2}=1(a&gt;b&gt;0)\)</span> 上一点，<span class="math notranslate nohighlight">\(F_1(-c, 0), F_2(c, 0)\)</span>分别是椭圆的左、右焦点，<span class="math notranslate nohighlight">\(\angle F_1 P F_2=\theta\)</span> ，则 <span class="math notranslate nohighlight">\(S_{\triangle P F_1 F_2}=c\left|y_P\right|=b^2 \tan \frac{\theta}{2}\)</span>.</p>
-<p><img alt="椭圆中常见的二级结论 · 图 514" src="_images/fig-514.png" /></p>
-<p>证明过程用到了余弦定理和三角函数的半角公式。</p>
+<p><img alt="椭圆中常见的二级结论 · 图 514" src="_images/fig-514.svg"/></p>
+<p>证明过程用到了<a class="reference internal" href="Chapter22Section01.html#cosine-law"><span class="std std-ref">余弦定理</span></a>和三角函数的半角公式。</p>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">证明</p>
 <p>第一个焦点三角形面积公式与顶点的纵坐标关系比较大。</p>
 <p><span class="math notranslate nohighlight">\(\triangle P F_1 F_2\)</span> 的边 <span class="math notranslate nohighlight">\(F_1 F_2\)</span> 上的高 <span class="math notranslate nohighlight">\(h=\left|y_P\right|\)</span> ，所以</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-14">
 \[
 S_{\triangle P F_1 F_2}=\frac{1}{2}\left|F_1 F_2\right| \cdot h=c\left|y_P\right|
-\]</div>
-<p>第二部分，记 <span class="math notranslate nohighlight">\(\left|P F_1\right|=m,\left|P F_2\right|=n\)</span> ，则由椭圆定义，<span class="math notranslate nohighlight">\(m+n=2 a\)</span>（1）</p>
-<div class="math notranslate nohighlight">
+\]</div><a class="eq-number" href="#eq-29-14">(29.14)</a></div>
+<p>第二部分，记 <span class="math notranslate nohighlight">\(\left|P F_1\right|=m,\left|P F_2\right|=n\)</span> ，则由<a class="reference internal" href="Chapter29Section01.html#ellipse-definition"><span class="std std-ref">椭圆定义</span></a>，可得</p>
+<div class="equation-row"><div class="math notranslate nohighlight" id="focal-sum">
+\[
+m+n=2a
+\]</div><a class="eq-number" href="#focal-sum">(29.15)</a></div>
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-16">
 \[
 \left|F_1 F_2\right|^2=\left|P F_1\right|^2+\left|P F_2\right|^2-2\left|P F_1\right| \cdot\left|P F_2\right| \cdot \cos \angle F_1 P F_2
-\]</div>
-<div class="math notranslate nohighlight">
+\]</div><a class="eq-number" href="#eq-29-16">(29.16)</a></div>
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-17">
 \[
 4 c^2=m^2+n^2-2 m n \cos \theta=(m+n)^2-2 m n-2 m n \cos \theta
-\]</div>
-<p>将式（1）代入可得：</p>
-<div class="math notranslate nohighlight">
+\]</div><a class="eq-number" href="#eq-29-17">(29.17)</a></div>
+<p>将式<a class="reference internal" href="#focal-sum">（29.15）</a>代入可得：</p>
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-18">
 \[
 4 c^2=4 a^2-2 m n(1+\cos \theta)
-\]</div>
-<div class="math notranslate nohighlight">
+\]</div><a class="eq-number" href="#eq-29-18">(29.18)</a></div>
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-19">
 \[
 m n=\frac{4 a^2-4 c^2}{2(1+\cos \theta)}=\frac{2 b^2}{1+\cos \theta}
-\]</div>
-<div class="math notranslate nohighlight">
+\]</div><a class="eq-number" href="#eq-29-19">(29.19)</a></div>
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-20">
 \[
 S_{\triangle P F_1 F_2}=\frac{1}{2} m n \sin \theta=\frac{1}{2} \cdot \frac{2 b^2}{1+\cos \theta} \cdot \sin \theta=b^2 \cdot \frac{\sin \theta}{1+\cos \theta}=b^2 \cdot \frac{2 \sin \frac{\theta}{2} \cos \frac{\theta}{2}}{2 \cos ^2 \frac{\theta}{2}}=b^2 \tan \frac{\theta}{2}
-\]</div>
+\]</div><a class="eq-number" href="#eq-29-20">(29.20)</a></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">习题 5</p>
+<div class="note admonition book-problem" id="problem-29-5">
+<p class="admonition-title"><a class="book-label" href="#problem-29-5">习题 29.5</a></p>
 <p>设椭圆 <span class="math notranslate nohighlight">\(\frac{x^2}{5}+y^2=1\)</span> 的左、右焦点分别为 <span class="math notranslate nohighlight">\(F_1, F_2\)</span> ，点 <span class="math notranslate nohighlight">\(M\)</span> 在椭圆 <span class="math notranslate nohighlight">\(C\)</span> 上，且 <span class="math notranslate nohighlight">\(\angle F_1 M F_2=120^{\circ}\)</span>，则 <span class="math notranslate nohighlight">\(|O M|=\)</span></p>
 </div>
 <div class="tip admonition">
 <p class="admonition-title">提示</p>
 <p>这里 <span class="math notranslate nohighlight">\(O\)</span> 为原点。焦点三角形两个面积公式同时考察的题，是 2023 年全国甲卷压轴选择的原型。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">习题 6</p>
+<div class="note admonition book-problem" id="problem-29-6">
+<p class="admonition-title"><a class="book-label" href="#problem-29-6">习题 29.6</a></p>
 <p>（2023年全国甲卷）
 椭圆 <span class="math notranslate nohighlight">\(\frac{x^2}{9}+\frac{y^2}{6}=1\)</span> 的两焦点为 <span class="math notranslate nohighlight">\(F_1, F_2, O\)</span> 为原点，<span class="math notranslate nohighlight">\(P\)</span> 为椭圆上一点， <span class="math notranslate nohighlight">\(\cos \angle F_1 P F_2=\frac{3}{5}\)</span> ，则 <span class="math notranslate nohighlight">\(|O P|=\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{2}{5}\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{30}}{2}\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{3}{5}\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{35}}{2}\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{2}{5}\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{30}}{2}\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{3}{5}\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{35}}{2}\)</span></p></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 45</p>
+<div class="note admonition book-example" id="example-29-45">
+<p class="admonition-title"><a class="book-label" href="#example-29-45">例题 29.45</a></p>
 <p>（2003 北京卷 15 题）如图，<span class="math notranslate nohighlight">\(\mathrm{F}_1, \mathrm{~F}_2\)</span> 分别为椭圆 <span class="math notranslate nohighlight">\(\frac{x^2}{a^2}+\frac{y^2}{b^2}=1\)</span> 的左、右焦点，点 <span class="math notranslate nohighlight">\(P\)</span> 在椭圆上，<span class="math notranslate nohighlight">\(\triangle \mathrm{POF}_2\)</span> 是面积为 <span class="math notranslate nohighlight">\(\sqrt{3}\)</span>的正三角形，则 <span class="math notranslate nohighlight">\(\mathrm{b}^2\)</span> 的值是 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span> ．</p>
 </div>
-<p><img alt="椭圆中常见的二级结论 · 图 515" src="_images/fig-515.png" /></p>
+<p><img alt="椭圆中常见的二级结论 · 图 515" src="_images/fig-515.svg"/></p>
 </section>
 <section id="id3">
 <h2>椭圆的第二定义与焦半径公式<a class="headerlink" href="#id3" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定义 · 椭圆的准线</p>
+<div class="important admonition book-definition" id="definition-29-5">
+<p class="admonition-title"><a class="book-label" href="#definition-29-5">定义 29.5</a> · 椭圆的准线</p>
 <p>椭圆的准线是平面内一条与椭圆焦点 <span class="math notranslate nohighlight">\(F\)</span> 距离成比例的直线，准线方程为 <span class="math notranslate nohighlight">\(x = \pm \frac{a^2}{c}\)</span>（焦点在 <span class="math notranslate nohighlight">\(x\)</span> 轴上）或 <span class="math notranslate nohighlight">\(y = \pm \frac{a^2}{c}\)</span>（焦点在 <span class="math notranslate nohighlight">\(y\)</span> 轴上），其中 <span class="math notranslate nohighlight">\(c\)</span> 是椭圆的焦距。</p>
-<p><img alt="椭圆中常见的二级结论 · 图 516" src="_images/fig-516.png" /></p>
+<p><img alt="椭圆中常见的二级结论 · 图 516" src="_images/fig-516.svg"/></p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定义 · 第二定义</p>
+<div class="important admonition book-definition" id="definition-29-6">
+<p class="admonition-title"><a class="book-label" href="#definition-29-6">定义 29.6</a> · 第二定义</p>
 <p><strong>椭圆</strong> 是平面内一动点到定点与到准线的距离比是常数的点的轨迹 <span class="math notranslate nohighlight">\(e = \frac{|PF_i|}{d_i}\)</span>（其中 <span class="math notranslate nohighlight">\(i = 1,2\)</span>）。</p>
 <div class="tip admonition">
 <p class="admonition-title">提示</p>
 <p>用的很少，除非冲 140+，否则不用管。</p>
 </div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 46</p>
+<div class="note admonition book-example" id="example-29-46">
+<p class="admonition-title"><a class="book-label" href="#example-29-46">例题 29.46</a></p>
 <p>已知动点 <span class="math notranslate nohighlight">\(P(x, y)\)</span> 满足 <span class="math notranslate nohighlight">\(10 \sqrt{(x-1)^2+(y-2)^2}=|3 \mathrm{x}+4 \mathrm{y}+2|\)</span> ，则动点 <span class="math notranslate nohighlight">\(P\)</span> 的轨迹是 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
-<p><strong>A.</strong> 椭圆</p>
-<p><strong>B.</strong> 双曲线</p>
-<p><strong>C.</strong> 抛物线</p>
-<p><strong>D.</strong> 无法确定</p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> 椭圆</p><p role="listitem"><strong>B.</strong> 双曲线</p><p role="listitem"><strong>C.</strong> 抛物线</p><p role="listitem"><strong>D.</strong> 无法确定</p></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 47</p>
+<div class="note admonition book-example" id="example-29-47">
+<p class="admonition-title"><a class="book-label" href="#example-29-47">例题 29.47</a></p>
 <p>椭圆 <span class="math notranslate nohighlight">\(\frac{x^2}{25}+\frac{y^2}{16}=1\)</span> 外一点 <span class="math notranslate nohighlight">\(A(5,6)\)</span>,椭圆上一点 <span class="math notranslate nohighlight">\(P\)</span>，<span class="math notranslate nohighlight">\(l\)</span> 为椭圆的左准线，点 <span class="math notranslate nohighlight">\(P\)</span> 到 <span class="math notranslate nohighlight">\(l\)</span> 的距离为 <span class="math notranslate nohighlight">\(d\)</span> ，则 <span class="math notranslate nohighlight">\(P A+\frac{3}{5} d\)</span> 的最小值为</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定义 · 椭圆的焦半径公式</p>
+<div class="important admonition book-definition" id="definition-29-7">
+<p class="admonition-title"><a class="book-label" href="#definition-29-7">定义 29.7</a> · 椭圆的焦半径公式</p>
 <p>椭圆上任意一点 <span class="math notranslate nohighlight">\(P\)</span> 到焦点 <span class="math notranslate nohighlight">\(F\)</span> 的距离称为焦半径，记作 <span class="math notranslate nohighlight">\(|PF|\)</span>。对于椭圆 <span class="math notranslate nohighlight">\(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1 (a &gt; b &gt; 0)\)</span>，根据椭圆第二定义有：</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-21">
 \[\begin{split}
 \begin{aligned} &amp; \left|P F_1\right|=e\left(x_0+\frac{a^2}{c}\right)=a+e x_0 \\ &amp; \left|P F_2\right|=e\left(\frac{a^2}{c}-x_0\right)=a-e x_0 \end{aligned}
-\end{split}\]</div>
+\end{split}\]</div><a class="eq-number" href="#eq-29-21">(29.21)</a></div>
 <p>此为椭圆的焦半径公式。</p>
-<p><img alt="椭圆中常见的二级结论 · 图 517" src="_images/fig-517.png" /></p>
+<p><img alt="椭圆中常见的二级结论 · 图 517" src="_images/fig-517.svg"/></p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 48</p>
+<div class="note admonition book-example" id="example-29-48">
+<p class="admonition-title"><a class="book-label" href="#example-29-48">例题 29.48</a></p>
 <p>椭圆 <span class="math notranslate nohighlight">\(\frac{x^2}{25}+\frac{y^2}{16}=1\)</span> 上的点 <span class="math notranslate nohighlight">\(M\)</span> 到左准线的距离是 2.5 ，则 <span class="math notranslate nohighlight">\(M\)</span> 到左焦点的距离为 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span> ，<span class="math notranslate nohighlight">\(M\)</span> 到右焦点的距离为 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span></p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 49</p>
+<div class="note admonition book-example" id="example-29-49">
+<p class="admonition-title"><a class="book-label" href="#example-29-49">例题 29.49</a></p>
 <p>已知 <span class="math notranslate nohighlight">\(A, ~ B\)</span> 为椭圆 <span class="math notranslate nohighlight">\(\frac{x^2}{9}+\frac{y^2}{5}=1\)</span> 上两个不同的点，<span class="math notranslate nohighlight">\(F\)</span> 为右焦点，<span class="math notranslate nohighlight">\(|A F|+|B F|=4\)</span> ，若线段 <span class="math notranslate nohighlight">\(A B\)</span> 的垂直平分线交 <span class="math notranslate nohighlight">\(x\)</span> 轴于点 <span class="math notranslate nohighlight">\(T\)</span> ，则 <span class="math notranslate nohighlight">\(|F T|=\)</span> <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>.</p>
 </div>
 <div class="tip admonition">
@@ -896,103 +893,86 @@ S_{\triangle P F_1 F_2}=\frac{1}{2} m n \sin \theta=\frac{1}{2} \cdot \frac{2 b^
 <p>则线段 <span class="math notranslate nohighlight">\(A B\)</span> 的垂直平分线方程为 <span class="math notranslate nohighlight">\(y=-\frac{x_1-x_2}{y_1-y_2}\left(x-\frac{3}{2}\right)+\frac{y_1+y_2}{2}\)</span></p>
 <p>代入 <span class="math notranslate nohighlight">\(T(m, 0)\)</span> 得： <span class="math notranslate nohighlight">\(m-\frac{3}{2}=\frac{y_1^2-y_2^2}{2\left(x_1-x_2\right)}=\frac{\frac{5}{9}\left(x_2^2-x_1^2\right)}{2\left(x_1-x_2\right)}=-\frac{\frac{5}{9}\left(x_1+x_2\right)}{2}=-\frac{5}{6}\)</span></p>
 <p>即 <span class="math notranslate nohighlight">\(x_0=\frac{2}{3}\)</span> ，则 <span class="math notranslate nohighlight">\(|F T|=2-\frac{2}{3}=\frac{4}{3}\)</span> ．故答案为：<span class="math notranslate nohighlight">\(\frac{4}{3}\)</span> ．</p>
-<p><img alt="椭圆中常见的二级结论 · 图 252" src="_images/fig-252.png" /></p>
+<p><img alt="椭圆中常见的二级结论 · 图 252" src="_images/fig-252.svg"/></p>
 </div>
 </section>
 <section id="id4">
 <h2>第三定义<a class="headerlink" href="#id4" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定义</p>
+<div class="important admonition book-definition" id="definition-29-8">
+<p class="admonition-title"><a class="book-label" href="#definition-29-8">定义 29.8</a></p>
 <p>平面内的动点到两定点 <span class="math notranslate nohighlight">\(A_1\left(a_1, 0\right)\)</span>、<span class="math notranslate nohighlight">\(A_2\left(a_2, 0\right)\)</span>（或 <span class="math notranslate nohighlight">\(A_1\left(0, a_1\right) A_2\left(0, a_2\right)\)</span> ）的斜率乘积等于常数 <span class="math notranslate nohighlight">\(e^2-1\)</span> 的点的轨迹叫做椭圆或双曲线，其中两定点分别为椭圆或双曲线的顶点；</p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定理</p>
+<div class="important admonition book-theorem" id="theorem-29-18">
+<p class="admonition-title"><a class="book-label" href="#theorem-29-18">定理 29.18</a></p>
 <p>当常数大于 -1 小于 0 时为椭圆，当常数大于 0 时为双曲线。</p>
 <p>由第三定义知：<span class="math notranslate nohighlight">\(A\)</span>、<span class="math notranslate nohighlight">\(B\)</span> 为椭圆或双曲线的顶点，<span class="math notranslate nohighlight">\(P\)</span> 是椭圆上异于 <span class="math notranslate nohighlight">\(A\)</span>、<span class="math notranslate nohighlight">\(B\)</span> 的一点，若 <span class="math notranslate nohighlight">\(k_{P A}\)</span>、<span class="math notranslate nohighlight">\(k_{P B}\)</span> 存在，</p>
 <p>则有：<span class="math notranslate nohighlight">\(k_{P A} \cdot k_{P B}=e^2-1\)</span> ．</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 50</p>
+<div class="note admonition book-example" id="example-29-50">
+<p class="admonition-title"><a class="book-label" href="#example-29-50">例题 29.50</a></p>
 <p><span class="math notranslate nohighlight">\(P\)</span> 是双曲线 ：<span class="math notranslate nohighlight">\(\frac{x^2}{a^2}-\frac{y^2}{b^2}=1\)</span>，<span class="math notranslate nohighlight">\((a&gt;0, b&gt;0)\)</span> 上一点，<span class="math notranslate nohighlight">\(M, ~ N\)</span> 分别是双曲线的左右顶点，直线 <span class="math notranslate nohighlight">\(P M, ~ P N\)</span> 的斜率之积为 <span class="math notranslate nohighlight">\(\frac{1}{5}\)</span> ，则双曲线离心率为（
 ）。</p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 51</p>
+<div class="note admonition book-example" id="example-29-51">
+<p class="admonition-title"><a class="book-label" href="#example-29-51">例题 29.51</a></p>
 <p>已知 <span class="math notranslate nohighlight">\(A\)</span>、<span class="math notranslate nohighlight">\(B\)</span> 是椭圆 <span class="math notranslate nohighlight">\(\frac{x^2}{a^2}+\frac{y^2}{b^2}=1(a&gt;b&gt;0)\)</span> 长轴的两个端点，<span class="math notranslate nohighlight">\(M\)</span>、<span class="math notranslate nohighlight">\(N\)</span> 是椭圆上关于 <span class="math notranslate nohighlight">\(x\)</span> 轴对称的两点，直线 <span class="math notranslate nohighlight">\(A M\)</span>、<span class="math notranslate nohighlight">\(B N\)</span> 的斜率分别为 <span class="math notranslate nohighlight">\(k_1\)</span>、<span class="math notranslate nohighlight">\(k_2\)</span> ，且 <span class="math notranslate nohighlight">\(k_1 k_2 \neq 0\)</span> 若 <span class="math notranslate nohighlight">\(\left|k_1\right|+\left|k_2\right|\)</span> 的最小值为 1 ，则椭圆的离心率为（
 ）</p>
-<p><img alt="椭圆中常见的二级结论 · 图 253" src="_images/fig-253.png" /></p>
+<p><img alt="椭圆中常见的二级结论 · 图 253" src="_images/fig-253.svg"/></p>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
 <p>连接 <span class="math notranslate nohighlight">\(M B\)</span> ，由椭圆的第三定义可知：<span class="math notranslate nohighlight">\(k_{A M} \cdot k_{B M}=e^2-1=-\frac{b^2}{a^2}\)</span> ，而 <span class="math notranslate nohighlight">\(k_{B M}=-k_{B N}\)</span> ，所以 <span class="math notranslate nohighlight">\(k_1 k_2=\frac{b^2}{a^2}\)</span> ，</p>
-<div class="math notranslate nohighlight">
+<div class="equation-row"><div class="math notranslate nohighlight" id="eq-29-22">
 \[
 \left|k_1\right|+\left|k_2\right| \geq 2 \sqrt{\left|k_1\right| \cdot\left|k_2\right|}=\frac{2 b}{a}=1
-\]</div>
+\]</div><a class="eq-number" href="#eq-29-22">(29.22)</a></div>
 <p>因此 <span class="math notranslate nohighlight">\(e=\frac{\sqrt{3}}{2}\)</span>.</p>
 <div class="note admonition">
 <p class="admonition-title">说明</p>
 <p>在椭圆中，<span class="math notranslate nohighlight">\(e^2-1 = - \frac{b^2}{a^2}\)</span>，双曲线中是<span class="math notranslate nohighlight">\(e^2-1 = + \frac{b^2}{a^2}\)</span>，代进去就知道了。</p>
 </div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">习题 7</p>
+<div class="note admonition book-problem" id="problem-29-7">
+<p class="admonition-title"><a class="book-label" href="#problem-29-7">习题 29.7</a></p>
 <p>已知点 <span class="math notranslate nohighlight">\(A(-5,0), B(5,0)\)</span> ，动点 <span class="math notranslate nohighlight">\(P(m, n)\)</span> 满足直线 <span class="math notranslate nohighlight">\(P A, P B\)</span> 的斜率之积为 <span class="math notranslate nohighlight">\(-\frac{16}{25}\)</span> ，则 <span class="math notranslate nohighlight">\(4 m^2+n^2\)</span> 的取值范围是</p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\([16,100]\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\([25,100]\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\([16,100)\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\((25,100)\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\([16,100]\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\([25,100]\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\([16,100)\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\((25,100)\)</span></p></div>
 </div>
 </section>
 <section id="id5">
 <h2>中点弦<a class="headerlink" href="#id5" title="Link to this heading">#</a></h2>
-<div class="important admonition">
-<p class="admonition-title">定义</p>
+<div class="important admonition book-definition" id="definition-29-9">
+<p class="admonition-title"><a class="book-label" href="#definition-29-9">定义 29.9</a></p>
 <p>弦取了一个中点，也会满足斜率之积为 <span class="math notranslate nohighlight">\(e^2-1\)</span>。下图展现了所有可能出现的情况：</p>
-<p><img alt="椭圆中常见的二级结论 · 图 254" src="_images/fig-254.png" /></p>
+<p><img alt="椭圆中常见的二级结论 · 图 254" src="_images/fig-254.svg"/></p>
 </div>
-<div class="important admonition">
-<p class="admonition-title">定义</p>
+<div class="important admonition book-definition" id="definition-29-10">
+<p class="admonition-title"><a class="book-label" href="#definition-29-10">定义 29.10</a></p>
 <p>在双曲线里也会有的：</p>
-<p><img alt="椭圆中常见的二级结论 · 图 255" src="_images/fig-255.png" /></p>
+<p><img alt="椭圆中常见的二级结论 · 图 255" src="_images/fig-255.svg"/></p>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 52</p>
+<div class="note admonition book-example" id="example-29-52">
+<p class="admonition-title"><a class="book-label" href="#example-29-52">例题 29.52</a></p>
 <p>过 <span class="math notranslate nohighlight">\(M(2,1)\)</span> 作<span class="math notranslate nohighlight">\(k=-1\)</span> 的直线与椭圆 <span class="math notranslate nohighlight">\(C: \frac{x^2}{a^2}+\frac{y^2}{b^2}=1\)</span> 相交于 <span class="math notranslate nohighlight">\(A, B\)</span> 两点，若 <span class="math notranslate nohighlight">\(M\)</span> 为线段 <span class="math notranslate nohighlight">\(A B\)</span> 的中点，则 <span class="math notranslate nohighlight">\(C\)</span> 的离心率为</p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{1}{3}\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{2}}{3}\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{1}{2}\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{2}}{2}\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{1}{3}\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{2}}{3}\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{1}{2}\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{2}}{2}\)</span></p></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 53</p>
+<div class="note admonition book-example" id="example-29-53">
+<p class="admonition-title"><a class="book-label" href="#example-29-53">例题 29.53</a></p>
 <p>直线 <span class="math notranslate nohighlight">\(3 x+4 y-11=0\)</span> 与椭圆 <span class="math notranslate nohighlight">\(\frac{x^2}{4}+\frac{y^2}{m^2}=1\)</span> 交于 <span class="math notranslate nohighlight">\(A, B\)</span> 两点，若点 <span class="math notranslate nohighlight">\(P(1,2)\)</span> 恰为弦 <span class="math notranslate nohighlight">\(A B\)</span> 的中点，则椭圆的离心率是</p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{3}}{3}\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{2}}{2}\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{3}}{2}\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{6}}{3}\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{3}}{3}\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{2}}{2}\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{3}}{2}\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{6}}{3}\)</span></p></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 54</p>
+<div class="note admonition book-example" id="example-29-54">
+<p class="admonition-title"><a class="book-label" href="#example-29-54">例题 29.54</a></p>
 <p>已知直线 <span class="math notranslate nohighlight">\(x+y-1=0\)</span> 与椭圆 <span class="math notranslate nohighlight">\(C: b^2 x^2+a^2 y^2=a^2 b^2(a&gt;b&gt;0)\)</span> 相交于 <span class="math notranslate nohighlight">\(A, B\)</span> 两点，且线段 <span class="math notranslate nohighlight">\(A B\)</span> 的中点 <span class="math notranslate nohighlight">\(M\)</span> 在直线 <span class="math notranslate nohighlight">\(l: x-2 y=0\)</span> 上，则椭圆 <span class="math notranslate nohighlight">\(C\)</span> 的离心率为</p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{2}}{2}\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{3}}{2}\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\sqrt{2}\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{1}{2}\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{2}}{2}\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{3}}{2}\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(\sqrt{2}\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{1}{2}\)</span></p></div>
 </div>
-<div class="note admonition">
-<p class="admonition-title">例题 55</p>
+<div class="note admonition book-example" id="example-29-55">
+<p class="admonition-title"><a class="book-label" href="#example-29-55">例题 29.55</a></p>
 <p>椭圆的 <span class="math notranslate nohighlight">\(F\)</span> 为左焦点，<span class="math notranslate nohighlight">\(P\)</span> 为下顶点，平行于 <span class="math notranslate nohighlight">\(F P\)</span> 的直线交椭圆于 <span class="math notranslate nohighlight">\(A, B\)</span> 两点，且 <span class="math notranslate nohighlight">\(A B\)</span> 的中点为 <span class="math notranslate nohighlight">\(M\left(1, \frac{1}{2}\right)\)</span> ，则椭圆离心率为</p>
-<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{2}}{2}\)</span></p>
-<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{1}{2}\)</span></p>
-<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{1}{4}\)</span></p>
-<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{3}}{2}\)</span></p>
+<div class="choices" role="list"><p role="listitem"><strong>A.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{2}}{2}\)</span></p><p role="listitem"><strong>B.</strong> <span class="math notranslate nohighlight">\(\frac{1}{2}\)</span></p><p role="listitem"><strong>C.</strong> <span class="math notranslate nohighlight">\(\frac{1}{4}\)</span></p><p role="listitem"><strong>D.</strong> <span class="math notranslate nohighlight">\(\frac{\sqrt{3}}{2}\)</span></p></div>
 </div>
 </section>
 </section>
-
-
-                </article>
+</article>
               
 
               
