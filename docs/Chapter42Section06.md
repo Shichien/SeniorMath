@@ -179,7 +179,7 @@ $\therefore$ 圆柱的体积 $V=\pi\times 1^2\times 2=2\pi$
 **答案：** 相交或平行
 
 如图
-![第6讲  基础测试卷 · 图 382](images/fig-382.png)
+![第6讲  基础测试卷 · 图 382](images/fig-382.svg)
 
 在正方体 $ABCD-A_1B_1C_1D_1$ 中，平面 $ADD_1A_1\perp$ 平面 $ABCD$，平面 $DCC_1D_1\perp$ 平面 $ABCD$
 
@@ -206,7 +206,7 @@ $\therefore$ 圆柱的体积 $V=\pi\times 1^2\times 2=2\pi$
 **答案：** $\dfrac{\sqrt{3}}{6}$
 
 如图所示，作 $SO\perp$ 平面 $ABC$，则 $O$ 是底面等边三角形的中心
-![第6讲  基础测试卷 · 图 383](images/fig-383.png)
+![第6讲  基础测试卷 · 图 383](images/fig-383.svg)
 
 故 $\angle SAO$ 是直线 $SA$ 与底面 $ABC$ 所成的角，其中 $AO=\dfrac{\sqrt{3}}{3}AB=\dfrac{\sqrt{3}}{3}$，$SA=2$
 
@@ -237,7 +237,7 @@ $\therefore$ 圆柱的体积 $V=\pi\times 1^2\times 2=2\pi$
 **答案：** B
 
 如图，依题意知 $DD_1\perp$ 平面 $ADC$
-![第6讲  基础测试卷 · 图 384](images/fig-384.png)
+![第6讲  基础测试卷 · 图 384](images/fig-384.svg)
 
 则 $V_{D_1-ADC}=\dfrac{1}{3}\times\dfrac{1}{2}\times 2\times 2\times 2=\dfrac{4}{3}$
 
@@ -270,7 +270,7 @@ $$
 
 (2)  求证：平面 $A_1DE\perp$ 平面 $ACC_1A_1$．
 
-![第6讲  基础测试卷 · 图 385](images/fig-385.png)
+![第6讲  基础测试卷 · 图 385](images/fig-385.svg)
 
 `````
 

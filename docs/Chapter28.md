@@ -11,7 +11,7 @@
 
 下面是圆锥曲线的分类：
 
-![椭圆曲线 · 图 246](images/fig-246.png)
+![椭圆曲线 · 图 246](images/fig-246.svg)
 
 *被斜切得到的三种曲线*
 
@@ -181,6 +181,6 @@ $\therefore\left(\frac{4+x}{3}\right)^2-\left(\frac{y}{3}\right)^2=2$ ，整理�
 
 **C.** 直线 $x+y-4 \sqrt{3}=0$ 与曲线有三个交点
 
-![椭圆曲线 · 图 247](images/fig-247.png)
+![椭圆曲线 · 图 247](images/fig-247.svg)
 
 `````

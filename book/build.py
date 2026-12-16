@@ -5,6 +5,7 @@ from subprocess import run
 import os
 import re
 import yaml
+from layout import format_book
 
 ROOT = Path(__file__).resolve().parents[1]
 os.chdir(ROOT)
@@ -28,6 +29,7 @@ for page in site.glob('*.html'):
 # Preserve links shared from the former paginated reader.
 toc = yaml.safe_load(Path('docs/_toc.yml').read_text())
 chapters = [c for part in toc['parts'] for c in part['chapters']]
+format_book(site, chapters)
 for i, chapter in enumerate(chapters, 1):
     href = chapter['file'] + '.html'
     (site / f'ch{i:02}.html').write_text(

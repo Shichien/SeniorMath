@@ -1,6 +1,6 @@
 # $y=\cos x$ 的图像与性质
 
-![$y=\cos x$ 的图像与性质 · 图 442](images/fig-442.png)
+![$y=\cos x$ 的图像与性质 · 图 442](images/fig-442.svg)
 
 *$y=\cos x$ 的函数图像*
 

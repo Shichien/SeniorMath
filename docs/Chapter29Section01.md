@@ -1,5 +1,6 @@
 # 椭圆的推导
 
+(ellipse-definition)=
 `````{admonition} 定义 · 第一定义
 :class: important
 
@@ -14,11 +15,12 @@
 
 根据题意，得到下面方程：
 
+(ellipse-1)=
 $$
-\sqrt{(x-c)^2+y^2}+\sqrt{(x+c)^2+y^2}=2a \tag{1}
+\sqrt{(x-c)^2+y^2}+\sqrt{(x+c)^2+y^2}=2a
 $$
 
-将式（1）两边同时乘以
+将式[（1）](#ellipse-1)两边同时乘以
 
 $$
 \sqrt{(x+c)^2+y^2}-\sqrt{(x-c)^2+y^2}
@@ -26,11 +28,12 @@ $$
 
 利用平方差公式化简，得：
 
+(ellipse-2)=
 $$
-\frac{2cx}{a}=\sqrt{(x+c)^2+y^2}-\sqrt{(x-c)^2+y^2} \tag{2}
+\frac{2cx}{a}=\sqrt{(x+c)^2+y^2}-\sqrt{(x-c)^2+y^2}
 $$
 
-将式（1）与式（2）相加，得：
+将式[（1）](#ellipse-1)与式[（2）](#ellipse-2)相加，得：
 
 $$
 2 a+\frac{2 c x}{a}=2 \sqrt{(x+c)^2+y^2}
@@ -66,9 +69,9 @@ $$
 `````{admonition} 定理 · 椭圆的图像
 :class: important
 
-![椭圆的推导 · 图 512](images/fig-512.png)
+![椭圆的推导 · 图 512](images/fig-512.svg)
 
-![椭圆的推导 · 图 513](images/fig-513.png)
+![椭圆的推导 · 图 513](images/fig-513.svg)
 
 `````
 

@@ -11,7 +11,7 @@ $$
 
 `````
 
-![面面垂直 (Plane-Plane Perpendicular) · 图 476](images/fig-476.png)
+![面面垂直 (Plane-Plane Perpendicular) · 图 476](images/fig-476.svg)
 
 `````{admonition} 定理
 :class: important
@@ -24,7 +24,7 @@ $$
 
 `````
 
-![面面垂直 (Plane-Plane Perpendicular) · 图 477](images/fig-477.png)
+![面面垂直 (Plane-Plane Perpendicular) · 图 477](images/fig-477.svg)
 
 ## 证明线面平行
 
@@ -41,7 +41,7 @@ $$
 
 `````
 
-![面面垂直 (Plane-Plane Perpendicular) · 图 232](images/fig-232.png)
+![面面垂直 (Plane-Plane Perpendicular) · 图 232](images/fig-232.svg)
 
 `````{admonition} 例题 20
 :class: note
@@ -54,7 +54,7 @@ $$
 
 `````
 
-![面面垂直 (Plane-Plane Perpendicular) · 图 233](images/fig-233.png)
+![面面垂直 (Plane-Plane Perpendicular) · 图 233](images/fig-233.svg)
 
 ## 证明线线垂直
 
@@ -78,4 +78,4 @@ $$
 
 `````
 
-![面面垂直 (Plane-Plane Perpendicular) · 图 234](images/fig-234.png)
+![面面垂直 (Plane-Plane Perpendicular) · 图 234](images/fig-234.svg)

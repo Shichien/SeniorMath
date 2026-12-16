@@ -3,13 +3,13 @@
 ## 加减法和数乘
 
  **加法：平行四边形定则**
-![向量的运算 · 图 454](images/fig-454.png)
+![向量的运算 · 图 454](images/fig-454.svg)
 
  **减法：三角形定则**
-![向量的运算 · 图 455](images/fig-455.png)
+![向量的运算 · 图 455](images/fig-455.svg)
 
  **数乘**
-![向量的运算 · 图 456](images/fig-456.png)
+![向量的运算 · 图 456](images/fig-456.svg)
 
 ### 向量的加法
 
@@ -50,7 +50,7 @@
 
 `````
 
-![向量的运算 · 图 457](images/fig-457.png)
+![向量的运算 · 图 457](images/fig-457.svg)
 
 `````{admonition} 例题 3
 :class: note
@@ -97,7 +97,7 @@
 
 `````
 
-![向量的运算 · 图 458](images/fig-458.png)
+![向量的运算 · 图 458](images/fig-458.svg)
 
 `````{admonition} 定理 · 运算律
 :class: important

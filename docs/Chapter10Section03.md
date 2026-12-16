@@ -18,7 +18,7 @@
 | 直角边$a$和$b$ | $c=\sqrt{a^2+b^2},\angle A=\arctan \frac{a}{b},\angle B=90^\circ-\angle A$ |
 | 斜边$c$和直角边$a$ | $b=\sqrt{c^2-a^2},\angle A=\arcsin \frac{a}{c},\angle B=90^\circ-\angle A$ |
 
-![解直角三角形 · 图 210](images/fig-210.png)
+![解直角三角形 · 图 210](images/fig-210.svg)
 
 *解直角三角形*
 
@@ -29,7 +29,7 @@
 
 `````
 
-![解直角三角形 · 图 211](images/fig-211.png)
+![解直角三角形 · 图 211](images/fig-211.svg)
 
 *俯角与仰角*
 
@@ -41,6 +41,6 @@
 
 `````
 
-![解直角三角形 · 图 212](images/fig-212.png)
+![解直角三角形 · 图 212](images/fig-212.svg)
 
 *坡角和坡度*

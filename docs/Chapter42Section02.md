@@ -124,7 +124,7 @@
 
 **答案：** A
 
-![第2讲  空间中的平行关系 · 图 282](images/fig-282.png)
+![第2讲  空间中的平行关系 · 图 282](images/fig-282.svg)
 连接 $B_1G$，$CE$，$FD$
 
 把平面 $HEF$ 延展成平面 $CDFE$
@@ -165,7 +165,7 @@ $\therefore B_1G\parallel$ 平面 $CDFE$
 
 **答案：** B
 
-![第2讲  空间中的平行关系 · 图 283](images/fig-283.png)
+![第2讲  空间中的平行关系 · 图 283](images/fig-283.svg)
 如图，连接 $BD$，与 $AC$ 交于 $O$ 点，则 $O$ 是 $BD$ 中点，连接 $OE$，$BD_1$
 
 又 $\because E$ 为 $DD_1$ 的中点
@@ -186,7 +186,7 @@ $\therefore BD_1\parallel$ 平面 $ACE$
 :class: note
 
 在正方体 $ABCD-A_1B_1C_1D_1$ 中，$M$ 是棱 $CD$ 上的动点，则直线 $MC_1$ 与平面 $AA_1B_1B$ 的位置关系是
-![第2讲  空间中的平行关系 · 图 284](images/fig-284.png)
+![第2讲  空间中的平行关系 · 图 284](images/fig-284.svg)
 
 **A.** 相交
 
@@ -215,7 +215,7 @@ $\therefore MC_1\parallel$ 平面 $AA_1B_1B$
 :class: note
 
 如图，在四棱锥 $P-ABCD$ 中，平面 $PAD\perp$ 平面 $ABCD$，$AB=AD$，$\angle BAD=60^{\circ}$，$E$，$F$ 分别是 $AP$，$AD$ 的中点，求证：直线 $EF\parallel$ 平面 $PCD$；
-![第2讲  空间中的平行关系 · 图 285](images/fig-285.png)
+![第2讲  空间中的平行关系 · 图 285](images/fig-285.svg)
 
 `````
 
@@ -270,7 +270,7 @@ $HH_1\cap FH=H$，则平面 $F_1H_1H$ 与平面 $FHE_1$ 相交
 :class: note
 
 如图所示，在直四棱柱 $ABCD-A_1B_1C_1D_1$ 中，$A_1A=2$，底面是边长为 $1$ 的正方形，$E$，$F$，$G$ 分别是棱 $BB_1$，$AA_1$，$AD$ 的中点，则平面 $A_1DE$ 与平面 $BGF$ 的位置关系是（填“平行”或“相交”）．
-![第2讲  空间中的平行关系 · 图 286](images/fig-286.png)
+![第2讲  空间中的平行关系 · 图 286](images/fig-286.svg)
 
 `````
 
@@ -279,7 +279,7 @@ $HH_1\cap FH=H$，则平面 $F_1H_1H$ 与平面 $FHE_1$ 相交
 
 **答案：** 平行
 
-![第2讲  空间中的平行关系 · 图 287](images/fig-287.png)
+![第2讲  空间中的平行关系 · 图 287](images/fig-287.svg)
 $\because$ 在直四棱柱 $ABCD-A_1B_1C_1D_1$ 中，$A_1A=2$，底面是边长为 $1$ 的正方形
 
 $E$，$F$，$G$ 分别是棱 $BB_1$，$AA_1$，$AD$ 的中点
@@ -306,7 +306,7 @@ $\therefore$ 平面 $A_1DE\parallel$ 平面 $BGF$
 :class: note
 
 如图，已知四棱锥 $P-ABCD$ 的底面是平行四边形，点 $M$，$N$，$Q$ 分别在 $PA$，$BD$，$PD$ 上，且 $PM:MA=BN:ND=PQ:QD$，求证：平面 $MNQ\parallel$ 平面 $PBC$．
-![第2讲  空间中的平行关系 · 图 288](images/fig-288.png)
+![第2讲  空间中的平行关系 · 图 288](images/fig-288.svg)
 
 `````
 
@@ -353,7 +353,7 @@ $\therefore$ 平面 $MNQ\parallel$ 平面 $PBC$
 :class: note
 
 下列四个正方体图形中，$A$，$B$ 为正方体的两个顶点，$M$，$N$，$P$ 分别为其所在棱的中点，能得出直线 $AB\parallel$ 平面 $MNP$ 的图形的序号是
-![第2讲  空间中的平行关系 · 图 289](images/fig-289.png)
+![第2讲  空间中的平行关系 · 图 289](images/fig-289.svg)
 
 **A.** ①③
 
@@ -385,13 +385,13 @@ $\therefore$ 平面 $MNQ\parallel$ 平面 $PBC$
 
 如图，在下列四个正方体中，$A$，$B$ 为正方体的两个顶点，$M$，$N$，$Q$ 为所在棱的中点，则在四个正方体中，直线 $AB$ 与平面 $MNQ$ 不平行的是
 
-**A.** ![第2讲  空间中的平行关系 · 图 290](images/fig-290.png)
+**A.** ![第2讲  空间中的平行关系 · 图 290](images/fig-290.svg)
 
-**B.** ![第2讲  空间中的平行关系 · 图 291](images/fig-291.png)
+**B.** ![第2讲  空间中的平行关系 · 图 291](images/fig-291.svg)
 
-**C.** ![第2讲  空间中的平行关系 · 图 292](images/fig-292.png)
+**C.** ![第2讲  空间中的平行关系 · 图 292](images/fig-292.svg)
 
-**D.** ![第2讲  空间中的平行关系 · 图 293](images/fig-293.png)
+**D.** ![第2讲  空间中的平行关系 · 图 293](images/fig-293.svg)
 
 `````
 
@@ -416,7 +416,7 @@ $\therefore$ 平面 $MNQ\parallel$ 平面 $PBC$
 :class: note
 
 如图，在三棱柱 $ABC-A_1B_1C_1$ 中，$AM=2MA_1$，$BN=2NB_1$，过 $MN$ 作一平面交底面三角形 $ABC$ 的边 $BC$，$AC$ 于点 $E$，$F$（$E$、$F$ 与端点不重合），则
-![第2讲  空间中的平行关系 · 图 294](images/fig-294.png)
+![第2讲  空间中的平行关系 · 图 294](images/fig-294.svg)
 
 **A.** $MF\parallel NE$
 
@@ -469,7 +469,7 @@ $$
 :class: note
 
 如图，四棱锥 $P-ABCD$ 中，$M$，$N$ 分别为 $AC$，$PC$ 上的点，且 $MN\parallel$ 平面 $PAD$，则
-![第2讲  空间中的平行关系 · 图 295](images/fig-295.png)
+![第2讲  空间中的平行关系 · 图 295](images/fig-295.svg)
 
 **A.** $MN\parallel PD$
 
@@ -498,7 +498,7 @@ $\therefore MN\parallel PA$．
 :class: note
 
 在如图所示的正四棱柱 $ABCD-A_1B_1C_1D_1$ 中，$E$，$F$ 分别是棱 $B_1B$，$AD$ 的中点，直线 $BF$ 与平面 $AD_1E$ 的位置关系是
-![第2讲  空间中的平行关系 · 图 296](images/fig-296.png)
+![第2讲  空间中的平行关系 · 图 296](images/fig-296.svg)
 
 **A.** 平行
 
@@ -516,7 +516,7 @@ $\therefore MN\parallel PA$．
 **答案：** A
 
 取 $AD_1$ 的中点 $O$，连接 $OE$，$OF$，则易得 $OF$ 平行且等于 $BE$
-![第2讲  空间中的平行关系 · 图 297](images/fig-297.png)
+![第2讲  空间中的平行关系 · 图 297](images/fig-297.svg)
 $\therefore$ 四边形 $BFOE$ 是平行四边形
 
 $$
@@ -535,14 +535,14 @@ $\therefore BF\parallel$ 平面 $AD_1E$
 :class: note
 
 如图，在四棱锥 $P-ABCD$ 中，底面 $ABCD$ 是边长为 $a$ 的正方形，侧面 $PAD\perp$ 底面 $ABCD$，且 $PA=PD=\dfrac{\sqrt{2}}{2}AD$，设 $E$，$F$ 分别为 $PC$，$BD$ 的中点．求证：$EF\parallel$ 平面 $PAD$．
-![第2讲  空间中的平行关系 · 图 298](images/fig-298.png)
+![第2讲  空间中的平行关系 · 图 298](images/fig-298.svg)
 
 `````
 
 `````{admonition} 解答
 :class: tip dropdown
 
-![第2讲  空间中的平行关系 · 图 299](images/fig-299.png)
+![第2讲  空间中的平行关系 · 图 299](images/fig-299.svg)
 因为 $ABCD$ 为正方形，连接 $AC$ 交 $BD$ 于点 $F$
 
 又因为在 $\triangle CPA$ 中，$F$ 为 $AC$ 中点，$E$ 为 $PC$ 中点
@@ -557,7 +557,7 @@ $\therefore BF\parallel$ 平面 $AD_1E$
 :class: note
 
 已知直四棱柱 $ABCD-A_1B_1C_1D_1$，$AD=DD_1=2$，$BC=DC=1$，$DC\perp BC$，$AD\parallel BC$，$E$，$F$ 分别为 $CC_1$，$DD_1$ 的中点．求证：面 $BEF\parallel$ 面 $AD_1C_1$．
-![第2讲  空间中的平行关系 · 图 300](images/fig-300.png)
+![第2讲  空间中的平行关系 · 图 300](images/fig-300.svg)
 
 `````
 
@@ -565,7 +565,7 @@ $\therefore BF\parallel$ 平面 $AD_1E$
 :class: tip dropdown
 
 取 $AD$ 的中点 $G$，连接 $FG$，$BG$，如图所示
-![第2讲  空间中的平行关系 · 图 301](images/fig-301.png)
+![第2讲  空间中的平行关系 · 图 301](images/fig-301.svg)
 $\because G$ 为 $AD$ 的中点，$AD=2$
 
 $$
@@ -633,7 +633,7 @@ $\therefore$ 面 $BEF\parallel$ 面 $AD_1C_1$
 **答案：** $20$ 或 $4$
 
 如图所示，
-![第2讲  空间中的平行关系 · 图 302](images/fig-302.png)
+![第2讲  空间中的平行关系 · 图 302](images/fig-302.svg)
 因为平面 $\alpha\parallel$ 平面 $\beta$
 
 所以 $AB\parallel CD$
@@ -670,7 +670,7 @@ $$
 :class: note
 
 如图，三棱锥 $P-ABC$ 中，$M$，$N$ 分别是 $AP$，$AB$ 的中点，$E$，$F$ 分别是 $PC$，$BC$ 上的点且 $\dfrac{PE}{EC}=\dfrac{BF}{FC}=2$，下列命题正确的是
-![第2讲  空间中的平行关系 · 图 303](images/fig-303.png)
+![第2讲  空间中的平行关系 · 图 303](images/fig-303.svg)
 
 **A.** $MN=EF$
 
@@ -713,7 +713,7 @@ $$
 :class: note
 
 下列四个图形中，正方体棱上的四个中点共面的图形是
-![第2讲  空间中的平行关系 · 图 304](images/fig-304.png)
+![第2讲  空间中的平行关系 · 图 304](images/fig-304.svg)
 
 **A.** 甲与乙
 
@@ -731,7 +731,7 @@ $$
 **答案：** A
 
 分别连接各中点，如图所示
-![第2讲  空间中的平行关系 · 图 305](images/fig-305.png)
+![第2讲  空间中的平行关系 · 图 305](images/fig-305.svg)
 观察四个图形，则可发现正方体棱上的四个中点共面的图形是甲与乙
 
 故选：A．
@@ -762,7 +762,7 @@ $$
 
 **答案：** D
 
-![第2讲  空间中的平行关系 · 图 306](images/fig-306.png)
+![第2讲  空间中的平行关系 · 图 306](images/fig-306.svg)
 在 $EF$ 上任意取一点 $M$
 
 直线 $A_1D_1$ 与 $M$ 确定一个平面
@@ -781,7 +781,7 @@ $$
 :class: note
 
 在棱长为 $10$ 的正方体 $ABCD-A_1B_1C_1D_1$ 中，$P$ 为左侧面 $ADD_1A_1$ 上一点，已知点 $P$ 到 $A_1D_1$ 的距离为 $3$，$P$ 到 $AA_1$ 的距离为 $2$，则过点 $P$ 且与 $A_1C$ 平行的直线交正方体于 $P$，$Q$ 两点，则 $Q$ 点所在的平面是
-![第2讲  空间中的平行关系 · 图 307](images/fig-307.png)
+![第2讲  空间中的平行关系 · 图 307](images/fig-307.svg)
 
 **A.** $ABCD$
 
@@ -799,7 +799,7 @@ $$
 **答案：** A
 
 如图，设直线 $A_1P$ 与线段 $AD$ 交于点 $E$，连接 $CE$
-![第2讲  空间中的平行关系 · 图 308](images/fig-308.png)
+![第2讲  空间中的平行关系 · 图 308](images/fig-308.svg)
 可知过点 $P$ 且与 $A_1C$ 平行的直线在平面 $A_1EC$ 内，可知平面 $A_1EC$ 与平面 $ABCD$ 相交于直线 $CE$，点 $Q$ 在直线 $CE$ 上，也在平面 $ABCD$ 内
 
 故选：A．
@@ -812,7 +812,7 @@ $$
 :class: note
 
 如图，在各棱长均为 $a$ 的正三棱柱 $ABC-A_1B_1C_1$ 中，$M$，$N$ 分别为线段 $A_1B$，$B_1C$ 上的动点，且 $MN\parallel$ 平面 $ACC_1A_1$，则这样的 $MN$ 有
-![第2讲  空间中的平行关系 · 图 309](images/fig-309.png)
+![第2讲  空间中的平行关系 · 图 309](images/fig-309.svg)
 
 **A.** $1$ 条
 
@@ -830,7 +830,7 @@ $$
 **答案：** D
 
 由题意得 $A_1B=CB_1=\sqrt{2}a$，在 $BA_1$，$CB_1$ 上分别取 $M$，$N$ 使 $BM=CN$，过 $M$，$N$ 分别作 $MM_1\perp AB$，$NN_1\perp BC$，垂足分别为 $M_1$，$N_1$
-![第2讲  空间中的平行关系 · 图 310](images/fig-310.png)
+![第2讲  空间中的平行关系 · 图 310](images/fig-310.svg)
 则 $MM_1\parallel AA_1$，$NN_1\parallel BB_1$
 
 故 $MM_1\parallel NN_1$，$\dfrac{BM}{BA_1}=\dfrac{MM_1}{AA_1}$，$\dfrac{CN}{B_1C}=\dfrac{NN_1}{BB_1}$
@@ -871,7 +871,7 @@ $\therefore$ 平面 $MM_1N_1N\parallel$ 平面 $ACC_1A_1$，由于 $MN\subset$ �
 :class: note
 
 如图是正方体的平面展开图，在这个正方体中．
-![第2讲  空间中的平行关系 · 图 311](images/fig-311.png)
+![第2讲  空间中的平行关系 · 图 311](images/fig-311.svg)
 
 ①  $BM\parallel$ 平面 $DE$
 
@@ -891,7 +891,7 @@ $\therefore$ 平面 $MM_1N_1N\parallel$ 平面 $ACC_1A_1$，由于 $MN\subset$ �
 **答案：** ①②③④
 
 把正方体的平面展开图还原成正方体 $ABCD-EFMN$
-![第2讲  空间中的平行关系 · 图 312](images/fig-312.png)
+![第2讲  空间中的平行关系 · 图 312](images/fig-312.svg)
 ①$\because BM\parallel AN$，$BM\not\subset$ 平面 $DE$，$AN\subset$ 平面 $DE$
 
 $\therefore BM\parallel$ 平面 $DE$，故正确
@@ -952,7 +952,7 @@ $\therefore$ 平面 $BDE\parallel$ 平面 $NCF$，故正确
 :class: note
 
 如图，在正方体 $ABCD-A_1B_1C_1D_1$ 中，$O$ 为底面 $ABCD$ 的中心，$P$ 是 $DD_1$ 的中点，设 $Q$ 是 $CC_1$ 上的点，当点 $Q$ 在$\bigl(\qquad\bigr)$位置时，平面 $D_1BQ\parallel$ 平面 $PAO$．
-![第2讲  空间中的平行关系 · 图 313](images/fig-313.png)
+![第2讲  空间中的平行关系 · 图 313](images/fig-313.svg)
 
 **A.** $Q$ 与 $C$ 重合
 

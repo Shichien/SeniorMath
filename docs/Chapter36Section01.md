@@ -108,7 +108,7 @@ $$
 
 `````
 
-![方差 · 图 538](images/fig-538.png)
+![方差 · 图 538](images/fig-538.svg)
 
 `````{admonition} 解答
 :class: tip dropdown

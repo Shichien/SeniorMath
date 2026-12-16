@@ -21,7 +21,7 @@
 
 `````
 
-![中线和角平分线模型 · 图 450](images/fig-450.png)
+![中线和角平分线模型 · 图 450](images/fig-450.svg)
 
 `````{admonition} 解答
 :class: tip dropdown
@@ -144,7 +144,7 @@ $$
 \frac{\sin \angle B A C}{A D}=\frac{\sin \angle B A D}{A C}+\frac{\sin \angle C A D}{A B}
 $$
 
-![中线和角平分线模型 · 图 451](images/fig-451.png)
+![中线和角平分线模型 · 图 451](images/fig-451.svg)
 
 `````
 
@@ -159,7 +159,7 @@ $$
 
 这一结论可以用于求解中线长度及其与其他量之间的关系。
 
-![中线和角平分线模型 · 图 452](images/fig-452.png)
+![中线和角平分线模型 · 图 452](images/fig-452.svg)
 
 `````
 
@@ -183,7 +183,7 @@ $$
 
 这个定理提供了用向量表示共线点的一种方式，在三角形中点问题、线性组合问题中非常有用。
 
-![中线和角平分线模型 · 图 453](images/fig-453.png)
+![中线和角平分线模型 · 图 453](images/fig-453.svg)
 
 `````
 

@@ -25,7 +25,7 @@
 `````{admonition} 习题 102
 :class: note
 
-![直角梯形 · 图 115](images/fig-115.png)
+![直角梯形 · 图 115](images/fig-115.svg)
 
 *练习图*
 
@@ -33,7 +33,7 @@
 
 `````
 
-![直角梯形 · 图 116](images/fig-116.png)
+![直角梯形 · 图 116](images/fig-116.svg)
 
 *练习图*
 
@@ -51,6 +51,6 @@ $DE\perp CE$，$DE$的延长线与$CB$延长线交于点$F$.
 
 `````
 
-![直角梯形 · 图 117](images/fig-117.png)
+![直角梯形 · 图 117](images/fig-117.svg)
 
 *练习图*

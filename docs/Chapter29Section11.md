@@ -7,9 +7,9 @@
 
 焦点三角形面积公式：如图，设 $P$ 是椭圆 $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1(a>b>0)$ 上一点，$F_1(-c, 0), F_2(c, 0)$分别是椭圆的左、右焦点，$\angle F_1 P F_2=\theta$ ，则 $S_{\triangle P F_1 F_2}=c\left|y_P\right|=b^2 \tan \frac{\theta}{2}$.
 
-![椭圆中常见的二级结论 · 图 514](images/fig-514.png)
+![椭圆中常见的二级结论 · 图 514](images/fig-514.svg)
 
-证明过程用到了余弦定理和三角函数的半角公式。
+证明过程用到了{ref}`余弦定理 <cosine-law>`和三角函数的半角公式。
 
 `````
 
@@ -24,7 +24,12 @@ $$
 S_{\triangle P F_1 F_2}=\frac{1}{2}\left|F_1 F_2\right| \cdot h=c\left|y_P\right|
 $$
 
-第二部分，记 $\left|P F_1\right|=m,\left|P F_2\right|=n$ ，则由椭圆定义，$m+n=2 a$（1）
+第二部分，记 $\left|P F_1\right|=m,\left|P F_2\right|=n$ ，则由{ref}`椭圆定义 <ellipse-definition>`，可得
+
+(focal-sum)=
+$$
+m+n=2a
+$$
 
 $$
 \left|F_1 F_2\right|^2=\left|P F_1\right|^2+\left|P F_2\right|^2-2\left|P F_1\right| \cdot\left|P F_2\right| \cdot \cos \angle F_1 P F_2
@@ -34,7 +39,7 @@ $$
 4 c^2=m^2+n^2-2 m n \cos \theta=(m+n)^2-2 m n-2 m n \cos \theta
 $$
 
-将式（1）代入可得：
+将式[（1）](#focal-sum)代入可得：
 
 $$
 4 c^2=4 a^2-2 m n(1+\cos \theta)
@@ -87,7 +92,7 @@ $$
 
 `````
 
-![椭圆中常见的二级结论 · 图 515](images/fig-515.png)
+![椭圆中常见的二级结论 · 图 515](images/fig-515.svg)
 
 ## 椭圆的第二定义与焦半径公式
 
@@ -96,7 +101,7 @@ $$
 
 椭圆的准线是平面内一条与椭圆焦点 $F$ 距离成比例的直线，准线方程为 $x = \pm \frac{a^2}{c}$（焦点在 $x$ 轴上）或 $y = \pm \frac{a^2}{c}$（焦点在 $y$ 轴上），其中 $c$ 是椭圆的焦距。
 
-![椭圆中常见的二级结论 · 图 516](images/fig-516.png)
+![椭圆中常见的二级结论 · 图 516](images/fig-516.svg)
 
 `````
 
@@ -147,7 +152,7 @@ $$
 
 此为椭圆的焦半径公式。
 
-![椭圆中常见的二级结论 · 图 517](images/fig-517.png)
+![椭圆中常见的二级结论 · 图 517](images/fig-517.svg)
 
 `````
 
@@ -191,7 +196,7 @@ $$
 
 即 $x_0=\frac{2}{3}$ ，则 $|F T|=2-\frac{2}{3}=\frac{4}{3}$ ．故答案为：$\frac{4}{3}$ ．
 
-![椭圆中常见的二级结论 · 图 252](images/fig-252.png)
+![椭圆中常见的二级结论 · 图 252](images/fig-252.svg)
 
 `````
 
@@ -229,7 +234,7 @@ $P$ 是双曲线 ：$\frac{x^2}{a^2}-\frac{y^2}{b^2}=1$，$(a>0, b>0)$ 上一点
 已知 $A$、$B$ 是椭圆 $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1(a>b>0)$ 长轴的两个端点，$M$、$N$ 是椭圆上关于 $x$ 轴对称的两点，直线 $A M$、$B N$ 的斜率分别为 $k_1$、$k_2$ ，且 $k_1 k_2 \neq 0$ 若 $\left|k_1\right|+\left|k_2\right|$ 的最小值为 1 ，则椭圆的离心率为（
 ）
 
-![椭圆中常见的二级结论 · 图 253](images/fig-253.png)
+![椭圆中常见的二级结论 · 图 253](images/fig-253.svg)
 
 `````
 
@@ -275,7 +280,7 @@ $$
 
 弦取了一个中点，也会满足斜率之积为 $e^2-1$。下图展现了所有可能出现的情况：
 
-![椭圆中常见的二级结论 · 图 254](images/fig-254.png)
+![椭圆中常见的二级结论 · 图 254](images/fig-254.svg)
 
 `````
 
@@ -284,7 +289,7 @@ $$
 
 在双曲线里也会有的：
 
-![椭圆中常见的二级结论 · 图 255](images/fig-255.png)
+![椭圆中常见的二级结论 · 图 255](images/fig-255.svg)
 
 `````
 

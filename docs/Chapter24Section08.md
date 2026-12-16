@@ -11,7 +11,7 @@
 
 `````
 
-![证明线面垂直 · 图 235](images/fig-235.png)
+![证明线面垂直 · 图 235](images/fig-235.svg)
 
 `````{admonition} 提示
 :class: tip

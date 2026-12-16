@@ -120,7 +120,7 @@
 :class: note
 
 如图，四个正方体中，直线 $AB$ 与平面 $CDE$ 垂直的是
-![第3讲  空间中的垂直关系 · 图 314](images/fig-314.png)
+![第3讲  空间中的垂直关系 · 图 314](images/fig-314.svg)
 
 **A.** ①②
 
@@ -153,7 +153,7 @@
 :class: note
 
 如图，在棱长为 $1$ 的正方体 $ABCD-A_1B_1C_1D_1$ 中．求证：$AC\perp$ 平面 $B_1BDD_1$．
-![第3讲  空间中的垂直关系 · 图 315](images/fig-315.png)
+![第3讲  空间中的垂直关系 · 图 315](images/fig-315.svg)
 
 `````
 
@@ -174,7 +174,7 @@ $\therefore AC\perp$ 平面 $B_1BDD_1$．
 :class: note
 
 如图，在三棱锥 $P-ABC$ 中，$PA$ 垂直于平面 $ABC$，$AC\perp BC$，求证：$BC\perp$ 平面 $PAC$．
-![第3讲  空间中的垂直关系 · 图 316](images/fig-316.png)
+![第3讲  空间中的垂直关系 · 图 316](images/fig-316.svg)
 
 `````
 
@@ -191,7 +191,7 @@ $\because PA\perp$ 平面 $ABC$，$BC$ 在平面 $ABC$ 内，$\therefore PA\perp
 :class: note
 
 如图，在立体图形 $D-ABC$ 中，若 $AB=CB$，$AD=CD$，$E$ 是 $AC$ 的中点，则下列结论正确的是
-![第3讲  空间中的垂直关系 · 图 317](images/fig-317.png)
+![第3讲  空间中的垂直关系 · 图 317](images/fig-317.svg)
 
 **A.** 平面 $ABC\perp$ 平面 $ABD$
 
@@ -220,7 +220,7 @@ $\because PA\perp$ 平面 $ABC$，$BC$ 在平面 $ABC$ 内，$\therefore PA\perp
 :class: note
 
 如图，$PA\perp$ 矩形 $ABCD$，下列结论中不正确的是
-![第3讲  空间中的垂直关系 · 图 318](images/fig-318.png)
+![第3讲  空间中的垂直关系 · 图 318](images/fig-318.svg)
 
 **A.** $PD\perp BD$
 
@@ -253,7 +253,7 @@ $\because PA\perp$ 矩形 $ABCD$，$\therefore$ 由直线与平面垂直的性�
 :class: note
 
 如图，$O$ 为正方体 $ABCD-A_1B_1C_1D_1$ 的底面 $ABCD$ 的中心，则下列直线中与 $B_1O$ 垂直的是
-![第3讲  空间中的垂直关系 · 图 319](images/fig-319.png)
+![第3讲  空间中的垂直关系 · 图 319](images/fig-319.svg)
 
 **A.** $A_1D$
 
@@ -410,7 +410,7 @@ $\because PA\perp$ 矩形 $ABCD$，$\therefore$ 由直线与平面垂直的性�
 :class: note
 
 如图，在正三棱锥 $P-ABC$ 中，$E$，$F$，$G$ 分别为线段 $PA$，$PB$，$BC$ 的中点．求证：$BC\perp$ 平面 $PAG$．
-![第3讲  空间中的垂直关系 · 图 320](images/fig-320.png)
+![第3讲  空间中的垂直关系 · 图 320](images/fig-320.svg)
 
 `````
 
@@ -425,7 +425,7 @@ $\because PA\perp$ 矩形 $ABCD$，$\therefore$ 由直线与平面垂直的性�
 :class: note
 
 如图，在三棱锥 $D-ABC$ 中，已知 $AC\perp BC$，$AC\perp DC$，$BC=DC$，$E$，$F$ 分别为 $BD$，$CD$ 的中点．求证：$BD\perp$ 平面 $ACE$．
-![第3讲  空间中的垂直关系 · 图 321](images/fig-321.png)
+![第3讲  空间中的垂直关系 · 图 321](images/fig-321.svg)
 
 `````
 
@@ -442,7 +442,7 @@ $\because PA\perp$ 矩形 $ABCD$，$\therefore$ 由直线与平面垂直的性�
 :class: note
 
 如图，在 $\text{Rt}\triangle ABC$ 中，$\angle ABC=90^{\circ}$，$P$ 为 $\triangle ABC$ 所在平面外一点，$PA\perp$ 平面 $ABC$，则四面体 $P-ABC$ 中共有$\bigl(\qquad\bigr)$个直角三角形．
-![第3讲  空间中的垂直关系 · 图 322](images/fig-322.png)
+![第3讲  空间中的垂直关系 · 图 322](images/fig-322.svg)
 
 **A.** $4$
 
@@ -469,7 +469,7 @@ $\because PA\perp$ 矩形 $ABCD$，$\therefore$ 由直线与平面垂直的性�
 :class: note
 
 如图，在 $\triangle ABC$ 中，$PA\perp$ 面 $ABC$，$AB=AC$，$D$ 是 $BC$ 的中点，则图中直角三角形的个数是
-![第3讲  空间中的垂直关系 · 图 323](images/fig-323.png)
+![第3讲  空间中的垂直关系 · 图 323](images/fig-323.svg)
 
 **A.** $5$
 
@@ -515,9 +515,9 @@ $\because$ 在 $\triangle ABC$ 中，$PA\perp$ 面 $ABC$，$AB=AC$，$D$ 是 $BC
 **答案：** B
 
 如图，可得 $a$，$b$，$c$ 可能两两垂直，且两两异面．
-![第3讲  空间中的垂直关系 · 图 324](images/fig-324.png)
+![第3讲  空间中的垂直关系 · 图 324](images/fig-324.svg)
 如图，可得 $a$，$b$，$c$ 可能两两相交．
-![第3讲  空间中的垂直关系 · 图 325](images/fig-325.png)
+![第3讲  空间中的垂直关系 · 图 325](images/fig-325.svg)
 
 故选：B．
 
@@ -563,7 +563,7 @@ $\because$ 在 $\triangle ABC$ 中，$PA\perp$ 面 $ABC$，$AB=AC$，$D$ 是 $BC
 :class: note
 
 如图所示，在四面体 $P-ABC$ 中，$PB=\sqrt{13}$，平面 $PAB\perp$ 平面 $ABC$，$\angle ABC=90^{\circ}$，$BC=6$，则 $PC=$
-![第3讲  空间中的垂直关系 · 图 326](images/fig-326.png)
+![第3讲  空间中的垂直关系 · 图 326](images/fig-326.svg)
 
 **A.** $7$
 
@@ -605,7 +605,7 @@ $\because$ 在 $\triangle ABC$ 中，$PA\perp$ 面 $ABC$，$AB=AC$，$D$ 是 $BC
 :class: tip dropdown
 
 **答案：** C
-![第3讲  空间中的垂直关系 · 图 327](images/fig-327.png)
+![第3讲  空间中的垂直关系 · 图 327](images/fig-327.svg)
 因为 $AB\perp AD$，$AB=AD=1$，所以 $BD=\sqrt{2}$．又因为 $BC=CD=1$，所以 $BC\perp CD$．过点 $M$ 作 $MN\perp BD$ 交 $BD$ 于点 $N$，连结 $NC$，$MC$．因为平面 $ABD\perp$ 平面 $BCD$，平面 $ABD\cap$ 平面 $BCD=BD$，$MN\perp BD$，所以 $MN\perp$ 平面 $BCD$，所以 $MN\perp NC$．因为 $AB=AD=1$，$BC=CD=1$，$M$ 为 $AB$ 的中点，取 $BD$ 中点 $E$，连接 $CE$，在 $\text{Rt}\triangle ABD$ 和 $\text{Rt}\triangle CEN$ 中，计算得
 
 $$
@@ -634,7 +634,7 @@ $$
 ④  平面 $ADC\perp$ 平面 $ABC$．
 
 其中正确的是
-![第3讲  空间中的垂直关系 · 图 328](images/fig-328.png)
+![第3讲  空间中的垂直关系 · 图 328](images/fig-328.svg)
 
 **A.** ①②④
 
@@ -673,7 +673,7 @@ $$
 :class: note
 
 如图所示，四边形 $ABCD$ 中，$AD\parallel BC$，$AD=AB$，$\angle BAD=\angle BDC=90^{\circ}$，将 $\triangle ABD$ 沿 $BD$ 折起，使平面 $ABD\perp$ 平面 $BCD$，构成三棱锥 $A-BCD$，则在三棱锥 $A-BCD$ 中，下列说法不正确的是
-![第3讲  空间中的垂直关系 · 图 329](images/fig-329.png)
+![第3讲  空间中的垂直关系 · 图 329](images/fig-329.svg)
 
 **A.** 直线 $BC\perp$ 直线 $AD$
 
@@ -689,7 +689,7 @@ $$
 :class: tip dropdown
 
 **答案：** A
-![第3讲  空间中的垂直关系 · 图 330](images/fig-330.png)
+![第3讲  空间中的垂直关系 · 图 330](images/fig-330.svg)
 取 $BD$ 的中点 $E$．连接 $AE$，则 $AE\perp BD$．$\because$ 平面 $ABD\perp$ 平面 $BCD$，$AE\subset$ 平面 $BCD$，$\therefore AE\perp$ 平面 $BCD$，又 $BC\subset$ 平面 $BCD$，$\therefore AE\perp BC$，假设 $BC\perp AD$，因为 $AD$ 与 $AE$ 交于 $E$，$\therefore BC\perp$ 平面 $ABD$，又 $BD\subset$ 平面 $BCD$，$\therefore BC\perp BD$，这与 $\angle BDC=90^{\circ}$ 相矛盾，故假设不成立，即直线 $BC\perp$ 直线 $AD$ 不成立．
 
 故选：A．
@@ -734,7 +734,7 @@ $$
 :class: note
 
 如图，在直二面角 $A-BD-C$ 中，$\triangle ABD$，$\triangle CBD$ 均是以 $BD$ 为斜边的等腰直角三角形，取 $AD$ 的中点 $E$，将 $\triangle ABE$ 沿 $BE$ 翻折到 $\triangle A_1BE$，在翻折过程中，下列不可能成立的是
-![第3讲  空间中的垂直关系 · 图 331](images/fig-331.png)
+![第3讲  空间中的垂直关系 · 图 331](images/fig-331.svg)
 
 **A.** $BC$ 与平面 $A_1BE$ 内某直线平行
 
@@ -750,7 +750,7 @@ $$
 :class: tip dropdown
 
 **答案：** D
-![第3讲  空间中的垂直关系 · 图 332](images/fig-332.png)
+![第3讲  空间中的垂直关系 · 图 332](images/fig-332.svg)
 连结 $CE$，当平面 $A_1BE$ 与平面 $BCE$ 重合时，$BC\subset$ 平面 $A_1BE$，$\therefore$ 平面 $A_1BE$ 内必存在与 $BC$ 平行和垂直的直线，故 A、C 可能成立．在平面 $BCD$ 内，过 $B$ 作 $CD$ 的平行线 $BF$，使得 $BF=CD$，连结 $EF$，$FC$，则当平面 $A_1BE$ 与平面 $BEF$ 重合时，$BF\subset$ 平面 $A_1BE$，故平面 $A_1BE$ 内存在与 $BF$ 平行的直线，即平面 $A_1BE$ 内存在与 $CD$ 平行的直线，$\therefore CD\parallel$ 平面 $A_1BE$，故 B 可能成立．综上所述，排除 A、B、C．
 
 故选：D．

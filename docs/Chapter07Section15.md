@@ -11,9 +11,9 @@
 
 `````
 
-![外角平分线模型 · 图 78](images/fig-078.png)
+![外角平分线模型 · 图 78](images/fig-078.svg)
 
-![外角平分线模型 · 图 79](images/fig-079.png)
+![外角平分线模型 · 图 79](images/fig-079.svg)
 
 `````{admonition} 例题 2
 :class: note
@@ -26,6 +26,6 @@
 
 `````
 
-![外角平分线模型 · 图 80](images/fig-080.png)
+![外角平分线模型 · 图 80](images/fig-080.svg)
 
-![外角平分线模型 · 图 81](images/fig-081.png)
+![外角平分线模型 · 图 81](images/fig-081.svg)

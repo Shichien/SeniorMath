@@ -13,7 +13,7 @@ $$
 
 `````
 
-![特殊公式 · 图 443](images/fig-443.png)
+![特殊公式 · 图 443](images/fig-443.svg)
 
 `````{admonition} 例题 14
 :class: note

@@ -40,7 +40,7 @@ $$
 
 当$\angle A$和$\angle B$都是锐角
 
-![正弦定理与余弦定理 · 图 445](images/fig-445.png)
+![正弦定理与余弦定理 · 图 445](images/fig-445.svg)
 
 $$
 \frac{a}{\sin A} = \frac{b}{\sin B}
@@ -50,13 +50,13 @@ $$
 
 当$\angle A$是锐角，$\angle B$是直角
 
-![正弦定理与余弦定理 · 图 446](images/fig-446.png)
+![正弦定理与余弦定理 · 图 446](images/fig-446.svg)
 
 直角边小于斜边，所以$a < b$
 
 当$\angle A$是锐角，$\angle B$是钝角
 
-![正弦定理与余弦定理 · 图 447](images/fig-447.png)
+![正弦定理与余弦定理 · 图 447](images/fig-447.svg)
 
 过B点作BC的垂线BD，则：
 
@@ -95,6 +95,7 @@ $$
 
 `````
 
+(cosine-law)=
 `````{admonition} 定理 · 余弦定理
 :class: important
 

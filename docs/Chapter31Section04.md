@@ -11,7 +11,7 @@
 
 `````
 
-![二级结论 · 图 256](images/fig-256.png)
+![二级结论 · 图 256](images/fig-256.svg)
 
 `````{admonition} 定理
 :class: important

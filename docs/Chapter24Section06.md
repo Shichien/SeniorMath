@@ -11,7 +11,7 @@ $$
 
 `````
 
-![线面垂直 (Line-Plane Perpendicular) · 图 474](images/fig-474.png)
+![线面垂直 (Line-Plane Perpendicular) · 图 474](images/fig-474.svg)
 
 `````{admonition} 定理
 :class: important
@@ -24,4 +24,4 @@ $$
 
 `````
 
-![线面垂直 (Line-Plane Perpendicular) · 图 475](images/fig-475.png)
+![线面垂直 (Line-Plane Perpendicular) · 图 475](images/fig-475.svg)
