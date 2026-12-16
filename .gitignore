@@ -319,3 +319,8 @@ TSWLatexianTemp*
 output/
 __pycache__/
 .venv-mineru/
+
+# Online edition
+.venv/
+book/node_modules/
+production/

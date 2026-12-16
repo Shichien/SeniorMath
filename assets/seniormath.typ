@@ -3,12 +3,11 @@
 #let sea = rgb("008781")
 #let red = rgb("da6243")
 #let gold = rgb("d59c35")
-#set text(font: ("Libertinus Serif", "Source Han Serif SC"), fill: ink)
+#set text(font: ("Libertinus Serif", "Source Han Serif"), fill: ink)
 #let at(x,y,obj) = place(top+left, dx:x*1pt, dy:y*1pt, obj)
 #let seg(x,y,u,v,s) = at(x,y,line(end: ((u - x)*1pt,(v - y)*1pt),stroke:s))
 #for i in range(25) {seg(530+i*24,0,530+i*24,340,0.55pt+rgb("dce8e1"))}
 #for i in range(15) {seg(530,i*24+2,1100,i*24+2,0.55pt+rgb("dce8e1"))}
-#at(61,54,text(size:15pt,tracking:3pt,weight:"bold",fill:sea)[MATHEMATICS  /  NOTES])
 #at(54,105,text(size:84pt,weight:"bold")[Senior#text(fill:sea)[Math]])
 #seg(63,215,115,215,3pt+red)
 #at(62,245,text(size:29pt,tracking:5pt,weight:"bold")[初高中数学讲义])
