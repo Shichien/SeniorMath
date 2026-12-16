@@ -1,0 +1,440 @@
+
+<!DOCTYPE html>
+
+
+<html lang="zh-CN" data-content_root="./" data-theme="auto">
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>41 函数 &#8212; 初高中数学讲义</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "auto";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "auto";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=2ee02d03" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="_static/documentation_options.js?v=946197a6"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script src="_static/translations.js?v=beaddf03"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'ch41';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="_static/topics.js?v=b74bf2c1"></script>
+    <script src="_static/reader.js?v=6abcc2f2"></script>
+    <link rel="icon" href="_static/seniormath.svg"/>
+    <link rel="index" title="索引" href="genindex.html" />
+    <link rel="search" title="搜索" href="search.html" />
+    <link rel="next" title="42 一轮闯关训练 · 立体几何" href="ch42.html" />
+    <link rel="prev" title="40 鸽巢原理" href="ch40.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="zh-CN"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="auto">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">跳转至主要内容</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>回到顶部</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="版本警告"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="网页导航">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="搜索" aria-label="搜索" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">搜索</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="搜索" aria-label="搜索" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">搜索</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">初高中数学讲义</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="搜索" aria-label="搜索" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">搜索</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">初中数学</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="ch01.html">1 初中数学讲义</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch02.html">2 二次根式</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch03.html">3 全等三角形</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch04.html">4 反比例函数</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch05.html">5 一次函数</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch06.html">6 代数方程</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch07.html">7 四边形</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch08.html">8 概率</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch09.html">9 相似三角形</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch10.html">10 锐角的三角比</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch11.html">11 二次函数</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch12.html">12 圆</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch13.html">13 统计初步</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">高中数学</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="ch14.html">14 初高衔接</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch15.html">15 集合</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch16.html">16 不等式</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch17.html">17 命题逻辑</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch18.html">18 函数</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch19.html">19 幂指对函数</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch20.html">20 复数</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch21.html">21 三角函数</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch22.html">22 解三角形</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch23.html">23 向量</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch24.html">24 立体几何</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch25.html">25 数列</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch26.html">26 直线</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch27.html">27 圆</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch28.html">28 椭圆曲线</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch29.html">29 椭圆</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch30.html">30 双曲线</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch31.html">31 抛物线</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch32.html">32 极点极线</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch33.html">33 导数</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch34.html">34 概率</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch35.html">35 排列组合</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch36.html">36 统计</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch37.html">37 补考复习</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch38.html">38 Todo</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch39.html">39 参考文献</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ch40.html">40 鸽巢原理</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">41 函数</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">专题训练</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="ch42.html">42 一轮闯关训练 · 立体几何</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="全屏模式"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="亮色"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="暗色"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="搜索" aria-label="搜索" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>41 函数</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<h1>41 函数<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
+<details><summary>本章目录</summary><a class="l2" href="#p398">41.1 函数的基本性质 <small>398</small></a><a class="l3" href="#p398">41.1.1 反双曲正弦函数 <small>398</small></a><a class="l3" href="#p398">41.1.2 周期函数的性质 <small>398</small></a><a class="l2" href="#p398">41.2 对数函数常用运算性质 <small>398</small></a><a class="l2" href="#p398">41.3 三角函数的正割和余割 <small>398</small></a><a class="l2" href="#p399">41.4 讨论式的诱导公式 <small>399</small></a><a class="l2" href="#p399">41.5 和差化积和积化和差 <small>399</small></a><a class="l2" href="#p399">41.6 平方关系 <small>399</small></a><a class="l3" href="#p399">41.6.1 六边形记忆法 <small>399</small></a><a class="l2" href="#p400">41.7 反三角函数 <small>400</small></a></details>
+<div class="tools"><label>第 <input type="number" min="1" max="469" value="398"> 页</label>
+<button type="button" aria-label="缩小">−</button><button type="button" aria-label="放大">＋</button>
+<a href="_static/SeniorMath.pdf#page=413">打开 PDF</a></div>
+<div class="sheets">
+<div class="sheet" id="p398" data-pdf="413" aria-label="第 398 页"></div>
+<div class="sheet" id="p399" data-pdf="414" aria-label="第 399 页"></div>
+<div class="sheet" id="p400" data-pdf="415" aria-label="第 400 页"></div>
+<div class="sheet" id="p401" data-pdf="416" aria-label="第 401 页"></div>
+</div></section>
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="ch40.html"
+       title="上一页">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">上一页</p>
+        <p class="prev-next-title">40 鸽巢原理</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="ch42.html"
+       title="下一页">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">下一页</p>
+        <p class="prev-next-title">42 一轮闯关训练 · 立体几何</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+作者： Shichien
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright Shichien · CC BY-NC-SA 4.0.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
