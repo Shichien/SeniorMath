@@ -9,11 +9,17 @@
 
 证明：设$P$点坐标为$(0,y_4)$，设直线解析式为$y=kx+b(k\ne 0)$，与$y=ax^2$联立，由韦达定理得$x_1+x_2=\frac{k}{a},x_1x_2=-\frac{b}{a}$.
 
-$\tan \angle EPQ = -\frac{y_1-y_4}{x_1} = \tan \angle FPQ = \frac{y_2-y_4}{x_2} \Rightarrow x_1y_2+x_2y_1=y_4(x_1+x_2)$
+$$
+\tan \angle EPQ = -\frac{y_1-y_4}{x_1} = \tan \angle FPQ = \frac{y_2-y_4}{x_2} \Rightarrow x_1y_2+x_2y_1=y_4(x_1+x_2)
+$$
 
-$x_1(kx_2+b)+x_2(kx_1+b)=y_4(x_1+x_2) \Rightarrow 2kx_1x_2+b(x_1+x_2)=y_4(x_1+x_2)$
+$$
+x_1(kx_2+b)+x_2(kx_1+b)=y_4(x_1+x_2) \Rightarrow 2kx_1x_2+b(x_1+x_2)=y_4(x_1+x_2)
+$$
 
-$-\frac{2kb}{a}+\frac{kb}{a}=\frac{k}{a}\cdot y_4 \Rightarrow y_4=-b$
+$$
+-\frac{2kb}{a}+\frac{kb}{a}=\frac{k}{a}\cdot y_4 \Rightarrow y_4=-b
+$$
 
 `````
 

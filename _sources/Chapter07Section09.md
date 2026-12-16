@@ -49,7 +49,7 @@
 `````{admonition} 习题 42
 :class: note
 
-如图，矩形$ABCD$，$P$在对角线$AC$上，过点$P$作$EF\parallel \parallel AB$，分别交$AB,CD$于点$E,F$，连$PB,PD$。
+如图，矩形$ABCD$，$P$在对角线$AC$上，过点$P$作$EF\parallel AB$，分别交$AB,CD$于点$E,F$，连$PB,PD$。
 若$PB=2\sqrt5,PD=6$，阴影部分面积为9，求矩形$ABCD$的周长。
 
 `````

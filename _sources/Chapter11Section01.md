@@ -22,13 +22,20 @@
 通常，这四种表达形式可以互相转化：
 
 一般式与顶点式的互化：
-$y=ax^2+bx+c \Rightarrow y=a(x+\frac{b}{2a})^2+\frac{4ac-b^2}{4a}$
 
-$y=a(x-h)^2+k \Rightarrow y=ax^2-2ahx+ah^2+k$
+$$
+y=ax^2+bx+c \Rightarrow y=a\left(x+\frac{b}{2a}\right)^2+\frac{4ac-b^2}{4a}
+$$
+
+$$
+y=a(x-h)^2+k \Rightarrow y=ax^2-2ahx+ah^2+k
+$$
 
 两根式化为一般式：
 
-$y=a(x-x_1)(x-x_2) \Rightarrow y=ax^2-a(x_1+x_2)x+ax_1x_2$
+$$
+y=a(x-x_1)(x-x_2) \Rightarrow y=ax^2-a(x_1+x_2)x+ax_1x_2
+$$
 
 对比各项系数，可以得到根与系数的关系(韦达定理)：
 

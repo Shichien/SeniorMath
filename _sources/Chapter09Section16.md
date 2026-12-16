@@ -61,11 +61,11 @@
 
 (1)$\triangle AOB \sim \triangle DOC (\angle ABO=\angle DCO, \angle AOB=\angle DOC)$
 
-(2)$\triangle AOD \sim \triangle BOC (\triangle AOB \sim \triangle DOC \Rightarrow \frac{AO}{BO}=\frac{DO}{CO}, \angle AOB=\angle DOC)$
+(2)$\triangle AOD \sim \triangle BOC \left(\triangle AOB \sim \triangle DOC \Rightarrow \frac{AO}{BO}=\frac{DO}{CO}, \angle AOB=\angle DOC\right)$
 
 (3)$\triangle PDB \sim \triangle PAC (\angle DPB=\angle APC, \angle PBD=\angle PCA)$
 
-(4)$\triangle PAD \sim \triangle PCB (\triangle PDB \sim \triangle PAC \Rightarrow \frac{PA}{PC}=\frac{PD}{PB}, \angle APD=\angle CPB)$
+(4)$\triangle PAD \sim \triangle PCB \left(\triangle PDB \sim \triangle PAC \Rightarrow \frac{PA}{PC}=\frac{PD}{PB}, \angle APD=\angle CPB\right)$
 
 根据相似，可以推出如下结论：
 
@@ -108,21 +108,31 @@
 
 证明$\triangle AMN \sim \triangle AFE$
 
-$\triangle AMN\sim\triangle BME\Rightarrow\frac{AM}{BM}=\frac{MN}{ME}\Rightarrow\frac{AM}{NM}=\frac{MB}{ME},\angle AMB=\angle NME\Rightarrow\triangle AMB\sim\triangle NME\Rightarrow\angle MEN=\angle MBA=45^\circ$
+$$
+\triangle AMN\sim\triangle BME\Rightarrow\frac{AM}{BM}=\frac{MN}{ME}\Rightarrow\frac{AM}{NM}=\frac{MB}{ME},\angle AMB=\angle NME\Rightarrow\triangle AMB\sim\triangle NME\Rightarrow\angle MEN=\angle MBA=45^\circ
+$$
 
-$\triangle AMN\sim\triangle DFN\Rightarrow\frac{AN}{DN}=\frac{MN}{FN}\Rightarrow\frac{AN}{MN}=\frac{ND}{NF},\angle AND=\angle MNF\Rightarrow\triangle AND\sim\triangle MNF\Rightarrow\angle NFM=\angle NDA=45^\circ$
+$$
+\triangle AMN\sim\triangle DFN\Rightarrow\frac{AN}{DN}=\frac{MN}{FN}\Rightarrow\frac{AN}{MN}=\frac{ND}{NF},\angle AND=\angle MNF\Rightarrow\triangle AND\sim\triangle MNF\Rightarrow\angle NFM=\angle NDA=45^\circ
+$$
 
 $\triangle ANE,\triangle AMF$均为等腰直角三角形，$\triangle ANE \sim \triangle AMF \Rightarrow \frac{AN}{AM}=\frac{AE}{AF} \Rightarrow \frac{AN}{AE}=\frac{AM}{AF},\angle MAN=\angle FAE\Rightarrow \triangle AMN \sim \triangle AFE$
 
 证明(2)
 
-$\frac{S_{\triangle AMN}}{S_{\triangle AFE}}=\frac{AN^2}{AE^2}=\frac{1}{2}$
+$$
+\frac{S_{\triangle AMN}}{S_{\triangle AFE}}=\frac{AN^2}{AE^2}=\frac{1}{2}
+$$
 
 证明(3)
 
-$\triangle AFE \sim \triangle AMN \sim \triangle DFN \Rightarrow \angle AFE=\angle DFN$
+$$
+\triangle AFE \sim \triangle AMN \sim \triangle DFN \Rightarrow \angle AFE=\angle DFN
+$$
 
-$\triangle AFE \sim \triangle AMN \sim \triangle BME \Rightarrow \angle AEF=\angle BEM$
+$$
+\triangle AFE \sim \triangle AMN \sim \triangle BME \Rightarrow \angle AEF=\angle BEM
+$$
 
 `````
 

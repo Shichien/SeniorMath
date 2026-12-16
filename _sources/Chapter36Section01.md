@@ -40,7 +40,7 @@ $$
 \begin{aligned} s^2= & \frac{1}{50}\left[\textcolor{red}{\sum_{i=1}^{23}\left(x_i-\bar{x}\right)^2+\sum_{i=1}^{23}(\bar{x}-\bar{z})^2}+\textcolor{ForestGreen}{\sum_{j=1}^{27}\left(y_j-\bar{y}\right)^2+\sum_{j=1}^{27}(\bar{y}-\bar{z})^2}\right] \notag \\ = & \frac{1}{50}\left\{\textcolor{red}{23\left[s_x^2+(\bar{x}-\bar{z})^2\right]}+\textcolor{ForestGreen}{27\left[s_y^2+(\bar{y}-\bar{z})^2\right]}\right\}. \end{aligned}
 $$
 
-由 $\bar{x}=170.6, \bar{y}=160.6$ ，根据按比例分配分层随机抽样总样本平均数与各层样本平均数的关系，\ 可得总样本平均数为：
+由 $\bar{x}=170.6, \bar{y}=160.6$ ，根据按比例分配分层随机抽样总样本平均数与各层样本平均数的关系，可得总样本平均数为：
 
 $$
 \begin{aligned} \bar{z} & =\frac{23}{50} \bar{x}+\frac{27}{50} \bar{y} = 165.2 \end{aligned}
@@ -86,7 +86,10 @@ $$
 :class: tip dropdown
 
 首先，计算新一组数据的平均数 $\bar{x}_{\text{new}}$：
-$\bar{x}_{\text{new}} = \frac{4 \times 2 + 6 \times 7}{10} = 5.$
+
+$$
+\bar{x}_{\text{new}} = \frac{4 \times 2 + 6 \times 7}{10} = 5.
+$$
 
 根据总体方差的计算公式，新一组数据的方差 $s_{\text{new}}^2$ 等于组内方差的加权平均与组间方差之和。
 
@@ -101,7 +104,7 @@ $$
 `````{admonition} 习题 1
 :class: note
 
-某在厂的三个车间生产同一种产品，三个车间的产量分布如图所示，现在用分层随机抽样方法从三个车间生产的该产品中抽取部分产品．若 $A, B, C$ 三个车间产品的平均寿命分别为 $200,220,210$ 小时，方差分别为 $30,20,40$ ，则总样本的方差为 （$\qquad$）．
+某在厂的三个车间生产同一种产品，三个车间的产量分布如图所示，现在用分层随机抽样方法从三个车间生产的该产品中抽取部分产品．若 $A, B, C$ 三个车间产品的平均寿命分别为 $200,220,210$ 小时，方差分别为 $30,20,40$ ，则总样本的方差为 （$\underline{\qquad\qquad}$）．
 
 `````
 

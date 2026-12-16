@@ -9,9 +9,13 @@ $\triangle ABC\sim \triangle ADE$可以看作将$\triangle ABC$绕着点$A$旋�
 
 $\triangle ABD\sim \triangle ACE$可以看作将$\triangle ABD$绕着点$A$旋转一定角度$(\angle BAC=\angle DAE)$，再进行放缩$\frac{AC}{AB}=\frac{AE}{AD}$倍得到$\triangle ACE$，$C$为$B$的对应点，$E$为$D$的对应点。
 
-$\triangle ABC\sim \triangle ADE \Rightarrow \frac{AB}{AD}=\frac{AC}{AE} \Rightarrow \frac{AB}{AC}=\frac{AD}{AE},\angle BAD=\angle CAE \Rightarrow \triangle ABD \sim \triangle ACE.$
+$$
+\triangle ABC\sim \triangle ADE \Rightarrow \frac{AB}{AD}=\frac{AC}{AE} \Rightarrow \frac{AB}{AC}=\frac{AD}{AE},\angle BAD=\angle CAE \Rightarrow \triangle ABD \sim \triangle ACE.
+$$
 
-$\triangle ABD\sim \triangle ACE \Rightarrow \frac{AB}{AC}=\frac{AD}{AE} \Rightarrow \frac{AB}{AD}=\frac{AC}{AE},\angle BAC=\angle DAE \Rightarrow \triangle ABC \sim \triangle ADE.$
+$$
+\triangle ABD\sim \triangle ACE \Rightarrow \frac{AB}{AC}=\frac{AD}{AE} \Rightarrow \frac{AB}{AD}=\frac{AC}{AE},\angle BAC=\angle DAE \Rightarrow \triangle ABC \sim \triangle ADE.
+$$
 
 `````
 

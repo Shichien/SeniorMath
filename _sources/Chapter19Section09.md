@@ -8,9 +8,9 @@
 | **抽象函数模型** | **适用的初等函数** |
 | --- | --- |
 | $f(x+y) = f(x) + f(y)$ | 正比例函数 $f(x) = kx \quad (k \neq 0)$ |
-| $f(xy) = f(x)f(y)$ 或 $f(\frac{x}{y}) = \frac{f(x)}{f(y)}$ | 幂函数 $f(x) = x^n$ |
+| $f(xy) = f(x)f(y)$ 或 $f\left(\frac{x}{y}\right) = \frac{f(x)}{f(y)}$ | 幂函数 $f(x) = x^n$ |
 | $f(x+y) = f(x)f(y)$ 或 $f(x-y) = \frac{f(x)}{f(y)}$ | 指数函数 $f(x) = a^x \quad (a>0, a \neq 1)$ |
-| $f(xy) = f(x) + f(y)$ 或 $f(\frac{x}{y}) = f(x) - f(y)$ | 对数函数 $f(x) = \log_a x \quad (a>0, a \neq 1)$ |
+| $f(xy) = f(x) + f(y)$ 或 $f\left(\frac{x}{y}\right) = f(x) - f(y)$ | 对数函数 $f(x) = \log_a x \quad (a>0, a \neq 1)$ |
 | $f(x+T) = f(x)$ | 正、余弦函数 $f(x) = \sin x, f(x) = \cos x$ |
 | $f(x+y) = \dfrac{f(x)+f(y)}{1-f(x)f(y)}$ | 正切函数 $f(x) = \tan(kx)$ |
 
@@ -19,15 +19,15 @@
 `````{admonition} 例题 19 · 2016 全国II卷
 :class: note
 
-已知函数 $f(x) (x \in \mathbb{R})$ 满足 $f(-x) = 2 - f(x)$，若函数 $y = \dfrac{x+1}{x}$ 与 $y=f(x)$ 图像的交点为 $(x_1, y_1), (x_2, y_2), \dots, (x_m, y_m)$，则 $\sum_{i=1}^{m} (x_i + y_i) = (\quad)$
+已知函数 $f(x) (x \in \mathbb{R})$ 满足 $f(-x) = 2 - f(x)$，若函数 $y = \dfrac{x+1}{x}$ 与 $y=f(x)$ 图像的交点为 $(x_1, y_1), (x_2, y_2), \dots, (x_m, y_m)$，则 $\sum_{i=1}^{m} (x_i + y_i) = \bigl(\qquad\bigr)$
 
-A.  0
+**A.** $0$
 
-B.  m
+**B.** $m$
 
-C.  2m
+**C.** $2m$
 
-D.  4m
+**D.** $4m$
 
 `````
 
@@ -42,7 +42,7 @@ D.  4m
 令 $g(x) = \dfrac{x+1}{x} = 1 + \dfrac{1}{x}$。
 我们来检验 $g(x)$ 的对称性：
 $g(-x) = 1 + \dfrac{1}{-x} = 1 - \dfrac{1}{x}$。
-$g(x) + g(-x) = (1 + \dfrac{1}{x}) + (1 - \dfrac{1}{x}) = 2$。
+$g(x) + g(-x) = \left(1 + \dfrac{1}{x}\right) + \left(1 - \dfrac{1}{x}\right) = 2$。
 所以函数 $y=g(x)$ 的图像也关于点 $(0, 1)$ 中心对称。
 
 两个关于同一点 $(0,1)$ 对称的函数的交点也成对出现（关于点 $(0,1)$ 对称）。
@@ -61,15 +61,15 @@ $(x_i + y_i) + (-x_i + (2-y_i)) = 2$。
 `````{admonition} 例题 20 · 2020 高三模拟
 :class: note
 
-已知定义在 $(0, +\infty)$ 上的函数 $f(x)$ 单调递增，满足 $f(xy)=f(x)+f(y)$，且 $f(3)=1$，则 $f(x)+f(x-8) \le 2$ 的取值范围是 $(\quad)$
+已知定义在 $(0, +\infty)$ 上的函数 $f(x)$ 单调递增，满足 $f(xy)=f(x)+f(y)$，且 $f(3)=1$，则 $f(x)+f(x-8) \le 2$ 的取值范围是 $\bigl(\qquad\bigr)$
 
-A.  $(8, +\infty)$
+**A.** $(8, +\infty)$
 
-B.  $(8, 9]$
+**B.** $(8, 9]$
 
-C.  $[8, 9]$
+**C.** $[8, 9]$
 
-D.  $(0, 8)$
+**D.** $(0, 8)$
 
 `````
 
@@ -87,13 +87,31 @@ D.  $(0, 8)$
 首先，根据对数函数的定义域，必须满足：
 $\begin{cases} x > 0 \\ x-8 > 0 \end{cases} \implies x > 8$。
 然后，利用对数运算法则合并原不等式：
-$\log_3 [x(x-8)] \le 2$
+
+$$
+\log_3 [x(x-8)] \le 2
+$$
+
 根据对数函数的单调性（底数 $3>1$），可得：
-$x(x-8) \le 3^2$
-$x^2 - 8x \le 9$
-$x^2 - 8x - 9 \le 0$
+
+$$
+x(x-8) \le 3^2
+$$
+
+$$
+x^2 - 8x \le 9
+$$
+
+$$
+x^2 - 8x - 9 \le 0
+$$
+
 因式分解得：
-$(x-9)(x+1) \le 0$
+
+$$
+(x-9)(x+1) \le 0
+$$
+
 解得 $-1 \le x \le 9$。
 最后，将此解集与定义域约束 $x>8$ 取交集，得到最终的取值范围是 $8 < x \le 9$。
 故选 B。

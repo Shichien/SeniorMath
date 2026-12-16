@@ -146,7 +146,7 @@ $$
 `````{admonition} 例题 3
 :class: note
 
-已知数列 $\{a_n\}$ 的前 $n$ 项和 $S_n = 2n^2 - n$，则其通项公式 $a_n$ 为 ＿＿＿＿
+已知数列 $\{a_n\}$ 的前 $n$ 项和 $S_n = 2n^2 - n$，则其通项公式 $a_n$ 为 $\underline{\qquad\qquad}$
 
 `````
 
@@ -162,7 +162,7 @@ $$
 
 数列中一旦一个式子里同时出现了 $a_n$ 和 $S_n$，都是要把 $S_n$ 消掉的！这样才能完整地得到 $a_n$ 的关系！
 
-方法是令 $n$ = $n-1$
+方法是令 $n = n-1$
 
 `````
 
@@ -200,7 +200,7 @@ $$
 `````{admonition} 例题 7
 :class: note
 
-已知数列 $\left\{a_n\right\}$ 的通项公式为 $a_n=\frac{k-n}{3^n}$ ，若 $\left\{a_n\right\}$ 是递增数列，则 $k$ 的取值范围为 （ ）
+已知数列 $\left\{a_n\right\}$ 的通项公式为 $a_n=\frac{k-n}{3^n}$ ，若 $\left\{a_n\right\}$ 是递增数列，则 $k$ 的取值范围为 $\bigl(\qquad\bigr)$
 
 **A.** $(-\infty, 1)$
 
@@ -215,7 +215,7 @@ $$
 `````{admonition} 例题 8
 :class: note
 
-已知数列 $\left\{a_n\right\}$ 是严格增数列且 $a_n=n^2+k n+2$（ $n$ 为正整数），则实数 $k$ 的取值范围为 ＿＿＿＿.
+已知数列 $\left\{a_n\right\}$ 是严格增数列且 $a_n=n^2+k n+2$（ $n$ 为正整数），则实数 $k$ 的取值范围为 $\underline{\qquad\qquad}$.
 
 `````
 
@@ -235,7 +235,7 @@ $$
 `````{admonition} 例题 9
 :class: note
 
-已知数列 $\left\{a_n\right\}$ 的通项公式为 $a_n=\frac{3^n-1}{3^n}$ ，前 $n$ 项和为 $S_n$ ，则下列结论正确的是 （ ）（ **D 留到之后做** ）
+已知数列 $\left\{a_n\right\}$ 的通项公式为 $a_n=\frac{3^n-1}{3^n}$ ，前 $n$ 项和为 $S_n$ ，则下列结论正确的是 $\bigl(\qquad\bigr)$（ **D 留到之后做** ）
 
 **A.** $a_1=\frac{2}{3}$
 
@@ -250,7 +250,7 @@ $$
 `````{admonition} 例题 10
 :class: note
 
-已知数列 $\left\{a_n\right\}$ 的前 $n$ 项和 $S_n=9 n-n^2$ ，则下列说法正确的是 （ ）
+已知数列 $\left\{a_n\right\}$ 的前 $n$ 项和 $S_n=9 n-n^2$ ，则下列说法正确的是 $\bigl(\qquad\bigr)$
 
 **A.** $S_n$ 的最大值为 20
 
@@ -265,7 +265,7 @@ $$
 `````{admonition} 例题 11
 :class: note
 
-已知数列 $\left\{a_n\right\}$ 不是递增数列，且 $a_n=\left\{\begin{array}{l}3, n=1 \\ 2 k n-k+1, n \geq 2\end{array}\right.$ ，则 $k$ 的取值范围为  ＿＿＿＿.
+已知数列 $\left\{a_n\right\}$ 不是递增数列，且 $a_n=\left\{\begin{array}{l}3, n=1 \\ 2 k n-k+1, n \geq 2\end{array}\right.$ ，则 $k$ 的取值范围为  $\underline{\qquad\qquad}$.
 
 `````
 
@@ -279,7 +279,7 @@ $$
 `````{admonition} 例题 12
 :class: note
 
-已知数列 $\left\{a_n\right\}$ 满足 $a_n=\left\{\begin{array}{l}(1-3 a) n+15 a, n \leq 4 \\ 4 a^{n-3}+4, n \geq 5\end{array}\right.$ ，若 $\forall n \in \mathbf{N}^*, a_{n+1}<a_n$ 恒成立，则实数 $a$ 的取值范围是 （ ）
+已知数列 $\left\{a_n\right\}$ 满足 $a_n=\left\{\begin{array}{l}(1-3 a) n+15 a, n \leq 4 \\ 4 a^{n-3}+4, n \geq 5\end{array}\right.$ ，若 $\forall n \in \mathbf{N}^*, a_{n+1}<a_n$ 恒成立，则实数 $a$ 的取值范围是 $\bigl(\qquad\bigr)$
 
 **A.** $\left(0, \frac{3}{4}\right)$
 
@@ -301,7 +301,7 @@ $$
 `````{admonition} 例题 13
 :class: note
 
-已知函数 $f(x)=\left\{\begin{array}{c}x^2+a x+5, x \leq 1 \\ -\frac{a}{x}, x>1\end{array}\right.$ 是 $\mathbf{R}$ 上的减函数，则实数 $a$ 的取值范围是 （ ）
+已知函数 $f(x)=\left\{\begin{array}{c}x^2+a x+5, x \leq 1 \\ -\frac{a}{x}, x>1\end{array}\right.$ 是 $\mathbf{R}$ 上的减函数，则实数 $a$ 的取值范围是 $\bigl(\qquad\bigr)$
 
 **A.** $-3 \leq a \leq-2$
 
@@ -316,7 +316,7 @@ $$
 `````{admonition} 例题 14
 :class: note
 
-已知函数 $f(x)=\left\{\begin{array}{l}-x^2-a x-5, x \leq 1 \\ \frac{a}{x}, x>1\end{array}\right.$ 是 R 上的增函数，则 $a$ 的取值范围是 （ ）
+已知函数 $f(x)=\left\{\begin{array}{l}-x^2-a x-5, x \leq 1 \\ \frac{a}{x}, x>1\end{array}\right.$ 是 R 上的增函数，则 $a$ 的取值范围是 $\bigl(\qquad\bigr)$
 
 **A.** $-3 \leq a \leq-2$
 
@@ -349,22 +349,22 @@ $$
 `````{admonition} 例题 15
 :class: note
 
-数列 $\left\{a_n\right\}$ 满足 $a_{n+1}=\left\{\begin{array}{l}2 a_n, 0 \leq a_n \leq 1 \\ a_n-1,\left(a_n>1\right)\end{array}\right.$ ，且 $a_1=\frac{6}{7}$ ，则 $a_{2017}=$ ＿＿＿＿.
+数列 $\left\{a_n\right\}$ 满足 $a_{n+1}=\left\{\begin{array}{l}2 a_n, 0 \leq a_n \leq 1 \\ a_n-1,\left(a_n>1\right)\end{array}\right.$ ，且 $a_1=\frac{6}{7}$ ，则 $a_{2017}=$ $\underline{\qquad\qquad}$.
 
 `````
 
 `````{admonition} 例题 16
 :class: note
 
-在数列 $\left\{a_n\right\}$ 中，已知 $a_1=6, ~ a_2=3, ~ a_{n+1}=a_{n+2}+a_n$ ，则 $a_{2025}$= （ ）
+在数列 $\left\{a_n\right\}$ 中，已知 $a_1=6, ~ a_2=3, ~ a_{n+1}=a_{n+2}+a_n$ ，则 $a_{2025}=$ $\bigl(\qquad\bigr)$
 
-**A.** 3
+**A.** $3$
 
-**B.** -3
+**B.** $-3$
 
-**C.** 6
+**C.** $6$
 
-**D.** -6
+**D.** $-6$
 
 `````
 
@@ -382,15 +382,15 @@ $~ a_{n+2}=a_{n+3}+a_{n+1}$ ，所以 $a_{n+3}=-a_n$ ，所以 $a_{n+6}=-a_{n+3}
 `````{admonition} 例题 17
 :class: note
 
-已知数列 $\left\{a_n\right\}$ 满足 $a_1=1, a_{n+1}=2-\frac{4}{a_n}$ ，则 $\left\{a_n\right\}$ 的前 2025 项和为 （ ）
+已知数列 $\left\{a_n\right\}$ 满足 $a_1=1, a_{n+1}=2-\frac{4}{a_n}$ ，则 $\left\{a_n\right\}$ 的前 2025 项和为 $\bigl(\qquad\bigr)$
 
-**A.** 2024
+**A.** $2024$
 
-**B.** 2025
+**B.** $2025$
 
-**C.** 2026
+**C.** $2026$
 
-**D.** 2027
+**D.** $2027$
 
 `````
 
@@ -399,13 +399,13 @@ $~ a_{n+2}=a_{n+3}+a_{n+1}$ ，所以 $a_{n+3}=-a_n$ ，所以 $a_{n+6}=-a_{n+3}
 `````{admonition} 例题 18
 :class: note
 
-（2020·浙江·11）已知数列 $\left\{a_n\right\}$ 满足 $a_n=\frac{n(n+1)}{2}$ ，则 $S_3=$ $\quad$ ．
+（2020·浙江·11）已知数列 $\left\{a_n\right\}$ 满足 $a_n=\frac{n(n+1)}{2}$ ，则 $S_3=$ $\underline{\qquad\qquad}$ ．
 
 `````
 
 `````{admonition} 例题 19
 :class: note
 
-（2019·上海·8）已知数列 $\left\{a_n\right\}$ 前 $n$ 项和为 $S_n$ ，且满足 $S_n+a_n=2$ ，则 $S_5=$ $\quad$ ．
+（2019·上海·8）已知数列 $\left\{a_n\right\}$ 前 $n$ 项和为 $S_n$ ，且满足 $S_n+a_n=2$ ，则 $S_5=$ $\underline{\qquad\qquad}$ ．
 
 `````

@@ -24,7 +24,7 @@ $$
 `````{admonition} 例题 30
 :class: note
 
-从椭圆 $\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$（$a > b > 0$），上一点 $P$ 向 $x$ 轴作垂线，垂足恰为左焦点$F_1$，$A$是椭圆与$x$轴正半轴的交点，$B$是椭圆与$y$轴正半轴的交点，且 $AB$ // $OP$ （$O$ 是坐标原点），则椭圆的离心率为 ＿＿＿＿.
+从椭圆 $\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$（$a > b > 0$），上一点 $P$ 向 $x$ 轴作垂线，垂足恰为左焦点$F_1$，$A$是椭圆与$x$轴正半轴的交点，$B$是椭圆与$y$轴正半轴的交点，且 $AB$ // $OP$ （$O$ 是坐标原点），则椭圆的离心率为 $\underline{\qquad\qquad}$.
 
 `````
 
@@ -38,7 +38,7 @@ $$
 `````{admonition} 例题 31
 :class: note
 
-设椭圆 $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1(a>b>0)$ 的焦距为 $2 c$ ，且 $2 b^2=3 a c$ ，则该椭圆的离心率 $e=$ ＿＿＿＿.
+设椭圆 $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1(a>b>0)$ 的焦距为 $2 c$ ，且 $2 b^2=3 a c$ ，则该椭圆的离心率 $e=$ $\underline{\qquad\qquad}$.
 
 `````
 
@@ -101,14 +101,14 @@ $$
 `````{admonition} 例题 34
 :class: note
 
-已知 $F$ 为椭圆 $C: \frac{x^{2}}{a^{2}}+\frac{y^{2}}{b^{2}}=1\;(a>b>0)$ 的右焦点，$O$ 为原点， $A$ 为 $C$ 上一点， $|OA|=|OF|$ ，若 $|AF|=\frac{2a}{3}$ ，则 $C$ 的离心率为 ＿＿＿＿.
+已知 $F$ 为椭圆 $C: \frac{x^{2}}{a^{2}}+\frac{y^{2}}{b^{2}}=1\;(a>b>0)$ 的右焦点，$O$ 为原点， $A$ 为 $C$ 上一点， $|OA|=|OF|$ ，若 $|AF|=\frac{2a}{3}$ ，则 $C$ 的离心率为 $\underline{\qquad\qquad}$.
 
 `````
 
 `````{admonition} 例题 35
 :class: note
 
-已知椭圆 $E: \frac{x^2}{a^2}+\frac{y^2}{b^2}=1(a>b>0)$ 的左、右焦点分别为 $F_1$、$F_2$ ，点 $P$ 为椭圆 $E$ 上位于第一象限内的一点，若 $\left|P F_1\right|=3\left|P F_2\right|,|O P|=\left|O F_2\right|$ （ $O$ 为坐标原点），则椭圆 $E$ 的离心率为 （ ）
+已知椭圆 $E: \frac{x^2}{a^2}+\frac{y^2}{b^2}=1(a>b>0)$ 的左、右焦点分别为 $F_1$、$F_2$ ，点 $P$ 为椭圆 $E$ 上位于第一象限内的一点，若 $\left|P F_1\right|=3\left|P F_2\right|,|O P|=\left|O F_2\right|$ （ $O$ 为坐标原点），则椭圆 $E$ 的离心率为 $\bigl(\qquad\bigr)$
 
 **A.** $\frac{\sqrt{5}}{4}$
 
@@ -123,7 +123,7 @@ $$
 `````{admonition} 例题 36
 :class: note
 
-已知椭圆 $C$ 的左右焦点分别为 $F_1 、 F_2$ ，过点 $F_2$ 的直线与椭圆 $C$ 交于点 $A, ~ B$ ，若 $\left|A F_1\right|=|A B|=5,\left|F_1 B\right|=6$ ，则椭圆 $C$ 的离心率为 ＿＿＿＿ ．
+已知椭圆 $C$ 的左右焦点分别为 $F_1 、 F_2$ ，过点 $F_2$ 的直线与椭圆 $C$ 交于点 $A, ~ B$ ，若 $\left|A F_1\right|=|A B|=5,\left|F_1 B\right|=6$ ，则椭圆 $C$ 的离心率为 $\underline{\qquad\qquad}$ ．
 
 `````
 

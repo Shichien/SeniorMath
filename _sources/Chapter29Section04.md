@@ -32,14 +32,14 @@ $$
 `````{admonition} 例题 8
 :class: note
 
-已知椭圆 $C: \frac{x^2}{a^2}+\frac{y^2}{b^2}=1(a>b>0)$ 的左顶点与上顶点之间的距离为焦距的 $\sqrt{2}$ 倍，则 $C$ 的离心率为 ＿＿＿＿
+已知椭圆 $C: \frac{x^2}{a^2}+\frac{y^2}{b^2}=1(a>b>0)$ 的左顶点与上顶点之间的距离为焦距的 $\sqrt{2}$ 倍，则 $C$ 的离心率为 $\underline{\qquad\qquad}$
 
 `````
 
 `````{admonition} 例题 9
 :class: note
 
-已知椭圆的长半轴长等于焦距的3倍，则该椭圆的离心率为 （ ）
+已知椭圆的长半轴长等于焦距的3倍，则该椭圆的离心率为 $\bigl(\qquad\bigr)$
 
 **A.** $\frac{1}{8}$
 
@@ -54,7 +54,7 @@ $$
 `````{admonition} 例题 10
 :class: note
 
-已知椭圆 $C: \frac{x^2}{a^2}+\frac{y^2}{4}=1(a>0)$ 的焦距为 4 ，则离心率 $e=$ （ ）
+已知椭圆 $C: \frac{x^2}{a^2}+\frac{y^2}{4}=1(a>0)$ 的焦距为 4 ，则离心率 $e=$ $\bigl(\qquad\bigr)$
 
 **A.** $\frac{1}{3}$
 
@@ -69,7 +69,7 @@ $$
 `````{admonition} 例题 11
 :class: note
 
-已知椭圆 $M: \frac{x^2}{4}+\frac{y^2}{13}=1, N: \frac{x^2}{10}+y^2=1$ ，则 （ ）
+已知椭圆 $M: \frac{x^2}{4}+\frac{y^2}{13}=1, N: \frac{x^2}{10}+y^2=1$ ，则 $\bigl(\qquad\bigr)$
 
 **A.** $M$ 与 $N$ 的离心率相等
 
@@ -84,11 +84,11 @@ $$
 `````{admonition} 例题 12
 :class: note
 
-已知椭圆 $C: \frac{x^2}{a^2}+\frac{y^2}{b^2}=1(a>b>0)$ 的左、右焦点分别为 $F_1, ~ F_2$ ，点 $P$ 在椭圆 $C$ 上，若 $\left|P F_1\right|+\left|P F_2\right|=4$ ，椭圆 $C$ 的离心率为 $\frac{1}{2}$ ，则椭圆 $C$的焦距为 （ ）
+已知椭圆 $C: \frac{x^2}{a^2}+\frac{y^2}{b^2}=1(a>b>0)$ 的左、右焦点分别为 $F_1, ~ F_2$ ，点 $P$ 在椭圆 $C$ 上，若 $\left|P F_1\right|+\left|P F_2\right|=4$ ，椭圆 $C$ 的离心率为 $\frac{1}{2}$ ，则椭圆 $C$的焦距为 $\bigl(\qquad\bigr)$
 
-**A.** 1
+**A.** $1$
 
-**B.** 2
+**B.** $2$
 
 **C.** $\sqrt{3}$
 
@@ -99,7 +99,7 @@ $$
 `````{admonition} 例题 13
 :class: note
 
-已知椭圆 $C: \frac{x^2}{a^2}+\frac{y^2}{b^2}=1(a>b>0)$ 的长轴长为 8 ，且离心率为 $\frac{\sqrt{15}}{4}$ ，则 $C$ 的标准方程为 ＿＿＿＿．
+已知椭圆 $C: \frac{x^2}{a^2}+\frac{y^2}{b^2}=1(a>b>0)$ 的长轴长为 8 ，且离心率为 $\frac{\sqrt{15}}{4}$ ，则 $C$ 的标准方程为 $\underline{\qquad\qquad}$．
 
 `````
 
@@ -119,7 +119,7 @@ $$
 `````{admonition} 例题 14
 :class: note
 
-椭圆可看成是圆被压扁或拉伸形成的．下列椭圆中，形状更接近圆的是 （ ）
+椭圆可看成是圆被压扁或拉伸形成的．下列椭圆中，形状更接近圆的是 $\bigl(\qquad\bigr)$
 
 **A.** $\frac{x^2}{25}+\frac{y^2}{9}=1$
 
@@ -134,6 +134,6 @@ $$
 `````{admonition} 例题 15
 :class: note
 
-若椭圆 $C: \frac{x^2}{m}+\frac{y^2}{9}=1(m>9)$ 比椭圆 $D: \frac{x^2}{6}+\frac{y^2}{3}=1$ 更扁，则椭圆 $C$ 的长轴长的取值范围是 ＿＿＿＿.
+若椭圆 $C: \frac{x^2}{m}+\frac{y^2}{9}=1(m>9)$ 比椭圆 $D: \frac{x^2}{6}+\frac{y^2}{3}=1$ 更扁，则椭圆 $C$ 的长轴长的取值范围是 $\underline{\qquad\qquad}$.
 
 `````

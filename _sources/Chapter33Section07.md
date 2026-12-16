@@ -69,7 +69,7 @@ $$
 `````{admonition} 例题 65
 :class: note
 
-若 $a=\log _3 2, b=\log _4 3, c=e^{-0.2}$ ，则 $a, b, c$ 的大小关系为（  ）
+若 $a=\log _3 2, b=\log _4 3, c=e^{-0.2}$ ，则 $a, b, c$ 的大小关系为$\bigl(\qquad\bigr)$
 
 **A.** $a<b<c$
 

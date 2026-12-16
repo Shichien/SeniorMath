@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=bfa9cc4a" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -823,9 +823,9 @@
 <p class="admonition-title">例题 5</p>
 <p>5 名男生， 2 名女生，站成一排照相．</p>
 <ol class="arabic simple">
-<li><p>共有多少种排法？ ＿＿＿＿</p></li>
-<li><p>两名女生不排在队伍两头的排法有多少种？ ＿＿＿＿</p></li>
-<li><p>两名女生不相邻的排法有多少种？ ＿＿＿＿</p></li>
+<li><p>共有多少种排法？ <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span></p></li>
+<li><p>两名女生不排在队伍两头的排法有多少种？ <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span></p></li>
+<li><p>两名女生不相邻的排法有多少种？ <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span></p></li>
 </ol>
 </div>
 </section>
@@ -834,11 +834,11 @@
 <p>将相邻元素看成一个整体，当作一个元素，参与排列，然后再对相邻元素进行排列。</p>
 <div class="note admonition">
 <p class="admonition-title">例题 6</p>
-<p>某班优秀学习小组有甲、乙、丙、丁、戊共5人，他们排成一排照相，则甲、乙二人相邻的排法种数为 ( )</p>
-<p><strong>A.</strong> 24</p>
-<p><strong>B.</strong> 36</p>
-<p><strong>C.</strong> 48</p>
-<p><strong>D.</strong> 60</p>
+<p>某班优秀学习小组有甲、乙、丙、丁、戊共5人，他们排成一排照相，则甲、乙二人相邻的排法种数为 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(24\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(36\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(48\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(60\)</span></p>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
@@ -864,15 +864,15 @@
 <p class="admonition-title">例题 8</p>
 <p>省实验中学为预防秋季流感爆发，计划安排学生在校内进行常规体检，共有3个检查项目，需要安排在3间空教室进行检查，学校现有高一排6间的空教室供选择使用，但是为了避免学生拥挤，要求作为检查项目的教室不能相邻，则共有 (</p>
 <p>) 种安排方式。</p>
-<p><strong>A.</strong> 12</p>
-<p><strong>B.</strong> 24</p>
-<p><strong>C.</strong> 36</p>
-<p><strong>D.</strong> 48</p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(12\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(24\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(36\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(48\)</span></p>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
 <p>6间空教室，选3间用于检查且不相邻。可以看作3间被选中的教室 (C) 和3间未被选中的空教室 (E)。
-为了使选中的教室不相邻，先排列3间未被选中的空教室 E E E。这会产生4个空位（包括两端）：_ E _ E _ E _。
+为了使选中的教室不相邻，先排列3间未被选中的空教室 E E E。这会产生4个空位（包括两端）：<span class="math notranslate nohighlight">\(\_\ E\ \_\ E\ \_\ E\ \_\)</span>。
 将3间被选中的教室安排在这4个空位中，每个空位至多一间教室，有 <span class="math notranslate nohighlight">\(\mathrm{A}_{4}^{3}\)</span> 种安排方式。
 <span class="math notranslate nohighlight">\(\mathrm{A}_{4}^{3} = 4 \times 3 \times 2 = 24\)</span>。
 故选：B。</p>
@@ -891,7 +891,7 @@
 <p>根据题意，分2步进行：</p>
 <ol class="arabic simple">
 <li><p>将4名学生站成一排，有 <span class="math notranslate nohighlight">\(\mathrm{A}_{4}^{4}\)</span> 种排法；</p></li>
-<li><p>4名学生排好后，形成5个空位（包括两端）：_ S _ S _ S _ S _。
+<li><p>4名学生排好后，形成5个空位（包括两端）：<span class="math notranslate nohighlight">\(\_\ S\ \_\ S\ \_\ S\ \_\ S\ \_\)</span>。
 将3位老师插入这5个空位中，每位老师占一个空位，有 <span class="math notranslate nohighlight">\(\mathrm{A}_{5}^{3}\)</span> 种排法。</p></li>
 </ol>
 <p>则总的排法种数为 <span class="math notranslate nohighlight">\(\mathrm{A}_{4}^{4} \times \mathrm{A}_{5}^{3} = 24 \times 60 = 1440\)</span> 种。</p>
@@ -987,7 +987,7 @@
 <p><strong>C.</strong> <span class="math notranslate nohighlight">\(15\)</span> 种</p>
 <p><strong>D.</strong> <span class="math notranslate nohighlight">\(18\)</span> 种</p>
 <ol class="arabic simple">
-<li><p>从 5 名同学中选择 4 人参加三天志愿服务活动，有一天安排两人，另两天各安排一人，共有 ＿＿＿＿种安排方法（用数字作答）</p></li>
+<li><p>从 5 名同学中选择 4 人参加三天志愿服务活动，有一天安排两人，另两天各安排一人，共有 <span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>种安排方法（用数字作答）</p></li>
 <li><p>总院计划安排小吴、小张等 8 名护士到 <span class="math notranslate nohighlight">\(A, B, C, D\)</span> 四所医院实习，每两名护士到一所医院，考虑到个人意愿问题，小吴不安排 A 医院，小张不安排 <span class="math notranslate nohighlight">\(B\)</span> 医院，则安排方法共有</p></li>
 </ol>
 <p><strong>A.</strong> <span class="math notranslate nohighlight">\(1200\)</span> 种</p>
@@ -1009,15 +1009,15 @@
 <p class="admonition-title">解答</p>
 <p>解：一个五位奇数，需要满足：</p>
 <ol class="arabic simple">
-<li><p>末位是奇数：从 {1, 3, 5} 中选一个，有 <span class="math notranslate nohighlight">\(\mathrm{C}_{3}^{1}\)</span> 种选法。</p></li>
+<li><p>末位是奇数：从 <span class="math notranslate nohighlight">\(\{1, 3, 5\}\)</span> 中选一个，有 <span class="math notranslate nohighlight">\(\mathrm{C}_{3}^{1}\)</span> 种选法。</p></li>
 <li><p>首位不能是0，且不能是末位已选的数字。</p></li>
 <li><p>中间三位从剩余数字中选取并排列。</p></li>
 </ol>
 <p>采用优先安排特殊位置的方法：</p>
 <ol class="arabic simple">
-<li><p>排末位 (奇数)：从 {1, 3, 5} 中选1个数字，有 <span class="math notranslate nohighlight">\(\mathrm{C}_{3}^{1} = 3\)</span> 种选择。</p></li>
+<li><p>排末位 (奇数)：从 <span class="math notranslate nohighlight">\(\{1, 3, 5\}\)</span> 中选1个数字，有 <span class="math notranslate nohighlight">\(\mathrm{C}_{3}^{1} = 3\)</span> 种选择。</p></li>
 <li><p>排首位 (非0且非末位数字)：
-可供选择的数字有6个 {0,1,2,3,4,5}。去掉末位已选的1个数字，剩下5个。
+可供选择的数字有6个 <span class="math notranslate nohighlight">\(\{0,1,2,3,4,5\}\)</span>。去掉末位已选的1个数字，剩下5个。
 如果0未被末位选中：</p></li>
 </ol>
 <ul class="simple">
@@ -1028,9 +1028,9 @@
 </ol>
 <p>组合计算：
 先选末位奇数：<span class="math notranslate nohighlight">\(\mathrm{C}_{3}^{1}\)</span> 种。
-假设末位选了一个奇数 (例如1)。剩下 {0,2,3,4,5}。
-选首位：首位不能是0，所以从 {2,3,4,5} 中选一个，有 <span class="math notranslate nohighlight">\(\mathrm{C}_{4}^{1}\)</span> 种。
-假设首位选了一个 (例如2)。剩下 {0,3,4,5} (4个数字)。
+假设末位选了一个奇数 (例如1)。剩下 <span class="math notranslate nohighlight">\(\{0,2,3,4,5\}\)</span>。
+选首位：首位不能是0，所以从 <span class="math notranslate nohighlight">\(\{2,3,4,5\}\)</span> 中选一个，有 <span class="math notranslate nohighlight">\(\mathrm{C}_{4}^{1}\)</span> 种。
+假设首位选了一个 (例如2)。剩下 <span class="math notranslate nohighlight">\(\{0,3,4,5\}\)</span> (4个数字)。
 选中间三位：从这4个数字中选3个排列，有 <span class="math notranslate nohighlight">\(\mathrm{A}_{4}^{3}\)</span> 种。
 所以总数为：<span class="math notranslate nohighlight">\(\mathrm{C}_{3}^{1} \times \mathrm{C}_{4}^{1} \times \mathrm{A}_{4}^{3} = 3 \times 4 \times (4 \times 3 \times 2) = 3 \times 4 \times 24 = 12 \times 24 = 288\)</span> 个。</p>
 </div>
@@ -1040,20 +1040,26 @@
 <p>所谓定序问题是指几个元素顺序固定的排列问题，解法是先将这几个元素与其它元素一同进行全排列，然后除以定序元素的全排列数。或者，先为定序元素选定位置，其余元素进行全排列。</p>
 <div class="note admonition">
 <p class="admonition-title">例题 15</p>
-<p>例7、将数字1，2，3，4填入标号为1，2，3，4的四个方格里，每格填一个数，则每个方格的标号与所填数字均不相同的填法有（ ）</p>
-<p><strong>A.</strong> 6</p>
-<p><strong>B.</strong> 9</p>
-<p><strong>C.</strong> 11</p>
-<p><strong>D.</strong> 23</p>
+<p>例7、将数字1，2，3，4填入标号为1，2，3，4的四个方格里，每格填一个数，则每个方格的标号与所填数字均不相同的填法有<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(6\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(9\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(11\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(23\)</span></p>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
-<p>解：此题为“错位排列”问题。记 <span class="math notranslate nohighlight">\(D_n\)</span> 为n个元素的错位排列数。
-<span class="math notranslate nohighlight">\(D_1 = 0\)</span>
-<span class="math notranslate nohighlight">\(D_2 = 1\)</span> (21)
-<span class="math notranslate nohighlight">\(D_3 = 2\)</span> (231, 312)
-<span class="math notranslate nohighlight">\(D_4 = 9\)</span>
-递推公式为 <span class="math notranslate nohighlight">\(D_n = (n-1)(D_{n-1} + D_{n-2})\)</span> for <span class="math notranslate nohighlight">\(n \ge 2\)</span>。
+<p>解：此题为“错位排列”问题。记 <span class="math notranslate nohighlight">\(D_n\)</span> 为n个元素的错位排列数。</p>
+<div class="math notranslate nohighlight">
+\[
+D_1 = 0
+\]</div>
+<p><span class="math notranslate nohighlight">\(D_2 = 1\)</span> (21)
+<span class="math notranslate nohighlight">\(D_3 = 2\)</span> (231, 312)</p>
+<div class="math notranslate nohighlight">
+\[
+D_4 = 9
+\]</div>
+<p>递推公式为 <span class="math notranslate nohighlight">\(D_n = (n-1)(D_{n-1} + D_{n-2})\)</span> for <span class="math notranslate nohighlight">\(n \ge 2\)</span>。
 <span class="math notranslate nohighlight">\(D_4 = (4-1)(D_3 + D_2) = 3 \times (2+1) = 3 \times 3 = 9\)</span>。
 另一种公式是 <span class="math notranslate nohighlight">\(D_n = n! \left(1 - \frac{1}{1!} + \frac{1}{2!} - \frac{1}{3!} + \dots + (-1)^n \frac{1}{n!}\right)\)</span>。
 <span class="math notranslate nohighlight">\(D_4 = 4! \left(\frac{1}{2!} - \frac{1}{3!} + \frac{1}{4!}\right) = 24 \left(\frac{1}{2} - \frac{1}{6} + \frac{1}{24}\right) = 12 - 4 + 1 = 9\)</span>。
@@ -1064,23 +1070,23 @@
 <p>解题时，常常需要根据题意，把所有可能发生的情况，分成若干类，然后逐类分别进行研究，最后把各类结果汇总，得出问题的解答。分类的原则是不重不漏。</p>
 <div class="note admonition">
 <p class="admonition-title">例题 16</p>
-<p>由数字0，1，2，3，4，5组成没有重复数字的六位数，其中个位数字小于十位数字的共有（ ）个。</p>
-<p><strong>A.</strong> 210</p>
-<p><strong>B.</strong> 300</p>
-<p><strong>C.</strong> 464</p>
-<p><strong>D.</strong> 600</p>
+<p>由数字0，1，2，3，4，5组成没有重复数字的六位数，其中个位数字小于十位数字的共有<span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span>个。</p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(210\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(300\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(464\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(600\)</span></p>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
 <p>解：考虑总的没有重复数字的六位数，再考虑个位与十位的关系。
 方法：先从6个数字中选6个进行排列，首位不能为0。总的六位数有 <span class="math notranslate nohighlight">\(\mathrm{A}_{6}^{6} - \mathrm{A}_{5}^{5}\)</span> (如果0在首位) <span class="math notranslate nohighlight">\(= 5 \times \mathrm{A}_{5}^{5} = 5 \times 120 = 600\)</span> 个。
 对于任意选定的两个位置（个位和十位）和任意选定的两个不同数字，这两个数字在这两个位置只有一种排列方式使得个位小于十位。
-考虑后两位（个位和十位）。从6个数字中选2个数字，有 <span class="math notranslate nohighlight">\(\mathrm{C}_{6}^{2}\)</span> 种选法。对于选定的2个数字，只有1种方式满足个位&lt;十位。
+考虑后两位（个位和十位）。从6个数字中选2个数字，有 <span class="math notranslate nohighlight">\(\mathrm{C}_{6}^{2}\)</span> 种选法。对于选定的2个数字，只有1种方式满足<span class="math notranslate nohighlight">\(\text{个位}&lt;\text{十位}\)</span>。
 剩下的4个数字排前四位，首位不能为0。</p>
 <p>Alternative approach (as per image solution):
 按最高位是否为0分类（这里是组成六位数，所以最高位不能为0）。</p>
 <ol class="arabic simple">
-<li><p>选首位：从 {1,2,3,4,5} 中选1个，有 <span class="math notranslate nohighlight">\(\mathrm{C}_{5}^{1}\)</span> 种 (或 <span class="math notranslate nohighlight">\(\mathrm{A}_{5}^{1}\)</span>)。</p></li>
+<li><p>选首位：从 <span class="math notranslate nohighlight">\(\{1,2,3,4,5\}\)</span> 中选1个，有 <span class="math notranslate nohighlight">\(\mathrm{C}_{5}^{1}\)</span> 种 (或 <span class="math notranslate nohighlight">\(\mathrm{A}_{5}^{1}\)</span>)。</p></li>
 <li><p>选个位和十位：从剩下的5个数字中选2个数字，有 <span class="math notranslate nohighlight">\(\mathrm{C}_{5}^{2}\)</span> 种选法。由于要求个位数字小于十位数字，这两个选出的数字在个位和十位的排法是固定的 (1种)。</p></li>
 <li><p>排其余三位 (十万位已定，个位十位数字已定，剩下3个位置)：从剩下的 <span class="math notranslate nohighlight">\(6-1(\text{首位})-2(\text{个/十位})=3\)</span> 个数字中选3个全排列，有 <span class="math notranslate nohighlight">\(\mathrm{A}_{3}^{3}\)</span> 种。</p></li>
 </ol>

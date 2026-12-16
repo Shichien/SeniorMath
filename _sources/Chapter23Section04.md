@@ -31,11 +31,11 @@ $$
 在Rt $\triangle ABC$中，角$A, B, C$所对应的边为$a, b, c, A = \frac{\pi}{6}, C = \frac{\pi}{2}, c=2, P$是$\triangle ABC$外接圆上一点，则$\overrightarrow{PC} \cdot (\overrightarrow{PA} + \overrightarrow{PB})$的最大值是 (
 )
 
-**A.** 4
+**A.** $4$
 
 **B.** $2+\sqrt{10}$
 
-**C.** 3
+**C.** $3$
 
 **D.** $1+\sqrt{10}$
 
@@ -47,13 +47,13 @@ $$
 在矩形$ABCD$中，$AB=2, AD=3, P$为矩形$ABCD$所在平面内的动点，且$PA=1$，则$\overrightarrow{PB} \cdot \overrightarrow{PC}$的最大值是 (
 )
 
-**A.** 9
+**A.** $9$
 
-**B.** 10
+**B.** $10$
 
-**C.** 11
+**C.** $11$
 
-**D.** 12
+**D.** $12$
 
 `````
 
@@ -65,13 +65,13 @@ $$
 
 ![极化恒等式 · 图 462](images/fig-462.png)
 
-**A.** 16
+**A.** $16$
 
-**B.** 20
+**B.** $20$
 
-**C.** 28
+**C.** $28$
 
-**D.** 32
+**D.** $32$
 
 `````
 
@@ -80,15 +80,15 @@ $$
 `````{admonition} 例题 20
 :class: note
 
-如图，$\triangle ABC$是边长为$2\sqrt{3}$的正三角形，$P$是以$C$为圆心，半径为$1$的圆上任意一点，则$\overrightarrow{PA} \cdot \overrightarrow{PB}$的取值可能是（ ）
+如图，$\triangle ABC$是边长为$2\sqrt{3}$的正三角形，$P$是以$C$为圆心，半径为$1$的圆上任意一点，则$\overrightarrow{PA} \cdot \overrightarrow{PB}$的取值可能是$\bigl(\qquad\bigr)$
 
-**A.** 0
+**A.** $0$
 
-**B.** 1
+**B.** $1$
 
-**C.** 6
+**C.** $6$
 
-**D.** 13
+**D.** $13$
 
 ![极化恒等式 · 图 463](images/fig-463.png)
 
@@ -97,31 +97,31 @@ $$
 `````{admonition} 例题 21
 :class: note
 
-如图，在$\triangle ABC$中，$AB \perp AC, \angle ABC = 30^\circ, AC=1, D$是$BC$的中点，$E$是以$B$为圆心，$BD$为半径的圆上任意一点，则$\overrightarrow{AD} \cdot \overrightarrow{AE}$的值可能为（ ）
+如图，在$\triangle ABC$中，$AB \perp AC, \angle ABC = 30^\circ, AC=1, D$是$BC$的中点，$E$是以$B$为圆心，$BD$为半径的圆上任意一点，则$\overrightarrow{AD} \cdot \overrightarrow{AE}$的值可能为$\bigl(\qquad\bigr)$
 
 ![极化恒等式 · 图 464](images/fig-464.png)
 
 **A.** $\frac{1}{2}$
 
-**B.** 1
+**B.** $1$
 
 **C.** $\frac{5}{2}$
 
-**D.** 3
+**D.** $3$
 
 `````
 
 `````{admonition} 例题 22
 :class: note
 
-已知正六边形$ABCDEF$的边长为4，$P$为正六边形所在平面内一点，则$\overrightarrow{PA} \cdot (\overrightarrow{PC} + \overrightarrow{PE})$的最小值为 ＿＿＿＿.
+已知正六边形$ABCDEF$的边长为4，$P$为正六边形所在平面内一点，则$\overrightarrow{PA} \cdot (\overrightarrow{PC} + \overrightarrow{PE})$的最小值为 $\underline{\qquad\qquad}$.
 
 `````
 
 `````{admonition} 例题 23
 :class: note
 
-如图，已知正方形$ABCD$的边长为2，若动点$P$在以$AB$为直径的半圆$E$（正方形$ABCD$内部，含边界）上，则$\overrightarrow{PC} \cdot \overrightarrow{PD}$的取值范围为 ＿＿＿＿.
+如图，已知正方形$ABCD$的边长为2，若动点$P$在以$AB$为直径的半圆$E$（正方形$ABCD$内部，含边界）上，则$\overrightarrow{PC} \cdot \overrightarrow{PD}$的取值范围为 $\underline{\qquad\qquad}$.
 
 ![极化恒等式 · 图 465](images/fig-465.png)
 
@@ -130,7 +130,7 @@ $$
 `````{admonition} 例题 24
 :class: note
 
-如图，边长为2的菱形$ABCD$的对角线相交于点$O$，点$P$在线段$BO$上运动，若$\overrightarrow{AB} \cdot \overrightarrow{AO}=1$，则$\overrightarrow{PA} \cdot \overrightarrow{PB}$的最小值为 ＿＿＿＿.
+如图，边长为2的菱形$ABCD$的对角线相交于点$O$，点$P$在线段$BO$上运动，若$\overrightarrow{AB} \cdot \overrightarrow{AO}=1$，则$\overrightarrow{PA} \cdot \overrightarrow{PB}$的最小值为 $\underline{\qquad\qquad}$.
 
 ![极化恒等式 · 图 466](images/fig-466.png)
 
@@ -139,14 +139,14 @@ $$
 `````{admonition} 例题 25
 :class: note
 
-已知正$\triangle ABC$的边长为2，点$P$为$\triangle ABC$所在平面内的动点，且$PC=1$，则$\overrightarrow{PA} \cdot \overrightarrow{PB}$的取值范围为 ＿＿＿＿.
+已知正$\triangle ABC$的边长为2，点$P$为$\triangle ABC$所在平面内的动点，且$PC=1$，则$\overrightarrow{PA} \cdot \overrightarrow{PB}$的取值范围为 $\underline{\qquad\qquad}$.
 
 `````
 
 `````{admonition} 例题 26
 :class: note
 
-已知圆$O$的半径为2，$AB$为圆$O$的弦，弦长$AB=2, C$为圆$O$上任意一动点，则$\overrightarrow{AC} \cdot \overrightarrow{BC}$的取值范围是 ＿＿＿＿.
+已知圆$O$的半径为2，$AB$为圆$O$的弦，弦长$AB=2, C$为圆$O$上任意一动点，则$\overrightarrow{AC} \cdot \overrightarrow{BC}$的取值范围是 $\underline{\qquad\qquad}$.
 
 `````
 

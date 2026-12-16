@@ -23,13 +23,21 @@
 
 如图，$\angle A=15^\circ,\angle C=90^\circ$，在$AC$上取一点$D$，使得$AD=BD$，则$\angle BDC=30^\circ$，设$BC=a$，则$CD=\sqrt3 a,BD=2a,AD=2a,AC=2a+\sqrt3 a,AB=\sqrt{a^2+(2+\sqrt3)^2a^2}=\sqrt{(8+4\sqrt3)a^2}=(\sqrt6+\sqrt2)a$
 
-$\sin A=\frac{BC}{AB}=\frac{a}{(\sqrt6+\sqrt2)a}=\frac{\sqrt6-\sqrt2}{4}$
+$$
+\sin A=\frac{BC}{AB}=\frac{a}{(\sqrt6+\sqrt2)a}=\frac{\sqrt6-\sqrt2}{4}
+$$
 
-$\cos A=\frac{AC}{AB}=\frac{(2+\sqrt3)a}{(\sqrt6+\sqrt2)a}=\frac{\sqrt6+\sqrt2}{4}$
+$$
+\cos A=\frac{AC}{AB}=\frac{(2+\sqrt3)a}{(\sqrt6+\sqrt2)a}=\frac{\sqrt6+\sqrt2}{4}
+$$
 
-$\tan A=\frac{BC}{AC}=\frac{a}{(2+\sqrt3)a}=2-\sqrt3$
+$$
+\tan A=\frac{BC}{AC}=\frac{a}{(2+\sqrt3)a}=2-\sqrt3
+$$
 
-$\cot A=\frac{AC}{BC}=\frac{(2+\sqrt3)a}{a}=2+\sqrt3$
+$$
+\cot A=\frac{AC}{BC}=\frac{(2+\sqrt3)a}{a}=2+\sqrt3
+$$
 
 `````
 

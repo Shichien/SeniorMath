@@ -3,7 +3,7 @@
 `````{admonition} 定义
 :class: important
 
-如图，梯形$ABCD$中，$AD\parallel \parallel BC,AD=a,BC=b$，有如下结论成立：
+如图，梯形$ABCD$中，$AD\parallel BC,AD=a,BC=b$，有如下结论成立：
 
 (1)$S_3=S_4$
 

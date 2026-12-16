@@ -120,9 +120,13 @@ $$
 
 由题意可得：设 $A(a,0,0)$
 
-$\because |AB|=|AC|$
+$$
+\because |AB|=|AC|
+$$
 
-$\therefore \sqrt{(4-a)^2+(2-0)^2+(3-0)^2}=\sqrt{(6-a)^2+(-1-0)^2+(4-0)^2}$
+$$
+\therefore \sqrt{(4-a)^2+(2-0)^2+(3-0)^2}=\sqrt{(6-a)^2+(-1-0)^2+(4-0)^2}
+$$
 
 解得：$a=6$
 
@@ -152,7 +156,9 @@ $\therefore \sqrt{(4-a)^2+(2-0)^2+(3-0)^2}=\sqrt{(6-a)^2+(-1-0)^2+(4-0)^2}$
 
 设点 $C$ 的坐标为 $(x,y,z)$
 
-$\because A(0,2,2)$
+$$
+\because A(0,2,2)
+$$
 
 $\therefore$ 线段 $AC$ 的中点为 $\left(\dfrac{1}{2}x,\dfrac{y+2}{2},\dfrac{z+2}{2}\right)$
 
@@ -257,7 +263,9 @@ $$
 
 $\because$ 直线 $l_1$，$l_2$ 的方向向量分别为 $\overrightarrow{v_1}=(1,2,3)$，$\overrightarrow{v_2}=\left(-\dfrac{1}{2},-1,-\dfrac{3}{2}\right)$
 
-$\therefore \overrightarrow{v_1}=-2\overrightarrow{v_2}$
+$$
+\therefore \overrightarrow{v_1}=-2\overrightarrow{v_2}
+$$
 
 $\therefore l_1$，$l_2$ 平行或重合
 
@@ -287,13 +295,13 @@ $\therefore l_1$，$l_2$ 平行或重合
 
 **答案：** C
 
-A．一个平面有无数个法向量，正确
+**A.** 一个平面有无数个法向量，正确
 
-B．平面的所有法向量共线，正确
+**B.** 平面的所有法向量共线，正确
 
-C．其单位法向量只有一个，不正确
+**C.** 其单位法向量只有一个，不正确
 
-D．其单位法向量有两个，正确
+**D.** 其单位法向量有两个，正确
 
 故选：C．
 
@@ -353,7 +361,9 @@ $\therefore$ 向量 $(-1,1,-1)$ 是此平面的法向量
 
 $\because$ 点 $A(x,0,2)$ 和点 $B(2,3,4)$，且 $AB=\sqrt{22}$
 
-$\therefore \sqrt{(2-x)^2+(3-0)^2+(4-2)^2}=\sqrt{22}$
+$$
+\therefore \sqrt{(2-x)^2+(3-0)^2+(4-2)^2}=\sqrt{22}
+$$
 
 解得 $x=5$ 或 $x=-1$
 
@@ -500,9 +510,13 @@ $\therefore$ 点 $Q(3,4,5)$ 到直线 $m$ 的距离是 $\left|\overrightarrow{OQ
 
 $\therefore \overrightarrow{A_1C}=(-a,a,a)$，$\overrightarrow{BD}=(-a,-a,0)$
 
-$\therefore \overrightarrow{A_1C}\cdot\overrightarrow{BD}=0$
+$$
+\therefore \overrightarrow{A_1C}\cdot\overrightarrow{BD}=0
+$$
 
-$\therefore \overrightarrow{A_1C}\perp\overrightarrow{BD}$
+$$
+\therefore \overrightarrow{A_1C}\perp\overrightarrow{BD}
+$$
 
 即 $A_1C\perp BD$
 
@@ -582,7 +596,9 @@ $\therefore \overrightarrow{DB_1}$ 为平面 $ACD_1$ 的一个法向量
 
 $\therefore \angle DB_1B$ 为 $\overrightarrow{DB_1}$ 与 $\overrightarrow{BB_1}$ 的夹角
 
-$\because \tan\angle DB_1B=\dfrac{BD}{BB_1}=\sqrt{2}$
+$$
+\because \tan\angle DB_1B=\dfrac{BD}{BB_1}=\sqrt{2}
+$$
 
 $\therefore BB_1$ 与平面 $ACD_1$ 所成角的正切值为 $\dfrac{1}{\sqrt{2}}=\dfrac{\sqrt{2}}{2}$
 
@@ -687,7 +703,9 @@ $$
 \text{则}\cos\theta=\dfrac{\left|\overrightarrow{n}\cdot\overrightarrow{m}\right|}{\left|\overrightarrow{n}\right|\cdot\left|\overrightarrow{m}\right|}=\dfrac{1}{\sqrt{2}}=\dfrac{\sqrt{2}}{2}
 $$
 
-$\therefore \theta=45^{\circ}$
+$$
+\therefore \theta=45^{\circ}
+$$
 
 $\therefore$ 平面 $ABP$ 和平面 $CDP$ 所成的锐二面角的大小为 $45^{\circ}$
 
@@ -881,7 +899,9 @@ $$
 
 $\because$ 底面 $ABCD$ 是边长为 $2$ 的菱形
 
-$\therefore OA\perp OB$
+$$
+\therefore OA\perp OB
+$$
 
 $\because PO\perp$ 平面 $ABCD$
 

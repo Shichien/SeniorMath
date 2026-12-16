@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=bfa9cc4a" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -811,7 +811,7 @@
 </div>
 <div class="important admonition">
 <p class="admonition-title">定理 · 截距</p>
-<p>一次函数的图像与 <span class="math notranslate nohighlight">\(x\)</span> 轴的交点为 <span class="math notranslate nohighlight">\((-\frac{b}{a}, 0)\)</span>，与 <span class="math notranslate nohighlight">\(y\)</span> 轴的交点为 <span class="math notranslate nohighlight">\((0, b)\)</span>。</p>
+<p>一次函数的图像与 <span class="math notranslate nohighlight">\(x\)</span> 轴的交点为 <span class="math notranslate nohighlight">\(\left(-\frac{b}{a}, 0\right)\)</span>，与 <span class="math notranslate nohighlight">\(y\)</span> 轴的交点为 <span class="math notranslate nohighlight">\((0, b)\)</span>。</p>
 <p><img alt="一次函数与二次函数 · 图 395" src="_images/fig-395.png" /></p>
 </div>
 <div class="note admonition">
@@ -920,9 +920,9 @@
 <p>将一次函数<span class="math notranslate nohighlight">\(y=kx+b\)</span>沿着某个方向平移<span class="math notranslate nohighlight">\(a(a&gt;0)\)</span>个单位。</p>
 <p>向上平移后的解析式为<span class="math notranslate nohighlight">\(y=kx+b+a\)</span></p>
 <p>向下平移后的解析式为<span class="math notranslate nohighlight">\(y=kx+b-a\)</span></p>
-<p>向左平移后的解析式为<span class="math notranslate nohighlight">\(y=k(x+a)+b\)</span> <br />
-向右平移后的解析式为<span class="math notranslate nohighlight">\(y=k(x-a)+b\)</span> <br />
-口诀：左加右减，上加下减。</p>
+<p>向左平移后的解析式为<span class="math notranslate nohighlight">\(y=k(x+a)+b\)</span></p>
+<p>向右平移后的解析式为<span class="math notranslate nohighlight">\(y=k(x-a)+b\)</span></p>
+<p>口诀：左加右减，上加下减。</p>
 <p><img alt="一次函数与二次函数 · 图 398" src="_images/fig-398.png" /></p>
 </div>
 <div class="important admonition">
@@ -936,7 +936,7 @@
 <div class="warning admonition">
 <p class="admonition-title">注意</p>
 <p>对于所有的函数和方程，在图像上的平移都只针对 <span class="math notranslate nohighlight">\(x\)</span> 或 <span class="math notranslate nohighlight">\(y\)</span> 而言。</p>
-<p>例如 <span class="math notranslate nohighlight">\(\sin (3x+\frac{\pi}{6})\)</span> 如果向左平移 <span class="math notranslate nohighlight">\(\frac6\pi\)</span> 个单位长度呢？</p>
+<p>例如 <span class="math notranslate nohighlight">\(\sin \left(3x+\frac{\pi}{6}\right)\)</span> 如果向左平移 <span class="math notranslate nohighlight">\(\frac6\pi\)</span> 个单位长度呢？</p>
 </div>
 <div class="note admonition">
 <p class="admonition-title">例题 6</p>
@@ -945,7 +945,7 @@
 </div>
 <div class="note admonition">
 <p class="admonition-title">例题 7</p>
-<p>将一次函数<span class="math notranslate nohighlight">\(y=-3x+4\)</span>向下平移<span class="math notranslate nohighlight">\(1\)</span>个单位相当于向＿＿＿＿(填左或右)平移＿＿＿＿个单位。</p>
+<p>将一次函数<span class="math notranslate nohighlight">\(y=-3x+4\)</span>向下平移<span class="math notranslate nohighlight">\(1\)</span>个单位相当于向<span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>(填左或右)平移<span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>个单位。</p>
 </div>
 </section>
 <section id="id9">
@@ -1111,9 +1111,12 @@ S_{\triangle ABC}=\frac{1}{2}|x_2-x_1||y_3-y_4|
 <p class="admonition-title">解答</p>
 <p>一次函数过定点，说明存在一组点<span class="math notranslate nohighlight">\((x,y)\)</span>满足无论<span class="math notranslate nohighlight">\(k\)</span>取何值，等式<span class="math notranslate nohighlight">\(y=(2-k)x+3k\)</span>恒成立。
 说明<span class="math notranslate nohighlight">\(k\)</span>的所有系数为零。</p>
-<p>根据：
-<span class="math notranslate nohighlight">\((3-x)k+2x-y=0\)</span>
-可得：</p>
+<p>根据：</p>
+<div class="math notranslate nohighlight">
+\[
+(3-x)k+2x-y=0
+\]</div>
+<p>可得：</p>
 <div class="math notranslate nohighlight">
 \[\begin{split}
 \begin{cases} 3-x=0 \\ 2x-y=0 \\ \end{cases} \Rightarrow x=3,y=6

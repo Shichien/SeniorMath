@@ -14,7 +14,9 @@
 
 设线段$AB$垂直平分线的解析式为$y=kx+b$，则有：
 
-$\begin{cases}k\cdot \frac{y_1-y_2}{x_1-x_2}=-1 \\ \frac{y_1+y_2}{2}=k\cdot \frac{x_1+x_2}{2}+b \\ \end{cases}$
+$$
+\begin{cases}k\cdot \frac{y_1-y_2}{x_1-x_2}=-1 \\ \frac{y_1+y_2}{2}=k\cdot \frac{x_1+x_2}{2}+b \\ \end{cases}
+$$
 
 `````
 

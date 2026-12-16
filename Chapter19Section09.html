@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=bfa9cc4a" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -771,13 +771,13 @@
 <tr class="row-even"><td><p><span class="math notranslate nohighlight">\(f(x+y) = f(x) + f(y)\)</span></p></td>
 <td><p>正比例函数 <span class="math notranslate nohighlight">\(f(x) = kx \quad (k \neq 0)\)</span></p></td>
 </tr>
-<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(f(xy) = f(x)f(y)\)</span> 或 <span class="math notranslate nohighlight">\(f(\frac{x}{y}) = \frac{f(x)}{f(y)}\)</span></p></td>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(f(xy) = f(x)f(y)\)</span> 或 <span class="math notranslate nohighlight">\(f\left(\frac{x}{y}\right) = \frac{f(x)}{f(y)}\)</span></p></td>
 <td><p>幂函数 <span class="math notranslate nohighlight">\(f(x) = x^n\)</span></p></td>
 </tr>
 <tr class="row-even"><td><p><span class="math notranslate nohighlight">\(f(x+y) = f(x)f(y)\)</span> 或 <span class="math notranslate nohighlight">\(f(x-y) = \frac{f(x)}{f(y)}\)</span></p></td>
 <td><p>指数函数 <span class="math notranslate nohighlight">\(f(x) = a^x \quad (a&gt;0, a \neq 1)\)</span></p></td>
 </tr>
-<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(f(xy) = f(x) + f(y)\)</span> 或 <span class="math notranslate nohighlight">\(f(\frac{x}{y}) = f(x) - f(y)\)</span></p></td>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(f(xy) = f(x) + f(y)\)</span> 或 <span class="math notranslate nohighlight">\(f\left(\frac{x}{y}\right) = f(x) - f(y)\)</span></p></td>
 <td><p>对数函数 <span class="math notranslate nohighlight">\(f(x) = \log_a x \quad (a&gt;0, a \neq 1)\)</span></p></td>
 </tr>
 <tr class="row-even"><td><p><span class="math notranslate nohighlight">\(f(x+T) = f(x)\)</span></p></td>
@@ -792,11 +792,11 @@
 </div>
 <div class="note admonition">
 <p class="admonition-title">例题 19 · 2016 全国II卷</p>
-<p>已知函数 <span class="math notranslate nohighlight">\(f(x) (x \in \mathbb{R})\)</span> 满足 <span class="math notranslate nohighlight">\(f(-x) = 2 - f(x)\)</span>，若函数 <span class="math notranslate nohighlight">\(y = \dfrac{x+1}{x}\)</span> 与 <span class="math notranslate nohighlight">\(y=f(x)\)</span> 图像的交点为 <span class="math notranslate nohighlight">\((x_1, y_1), (x_2, y_2), \dots, (x_m, y_m)\)</span>，则 <span class="math notranslate nohighlight">\(\sum_{i=1}^{m} (x_i + y_i) = (\quad)\)</span></p>
-<p>A.  0</p>
-<p>B.  m</p>
-<p>C.  2m</p>
-<p>D.  4m</p>
+<p>已知函数 <span class="math notranslate nohighlight">\(f(x) (x \in \mathbb{R})\)</span> 满足 <span class="math notranslate nohighlight">\(f(-x) = 2 - f(x)\)</span>，若函数 <span class="math notranslate nohighlight">\(y = \dfrac{x+1}{x}\)</span> 与 <span class="math notranslate nohighlight">\(y=f(x)\)</span> 图像的交点为 <span class="math notranslate nohighlight">\((x_1, y_1), (x_2, y_2), \dots, (x_m, y_m)\)</span>，则 <span class="math notranslate nohighlight">\(\sum_{i=1}^{m} (x_i + y_i) = \bigl(\qquad\bigr)\)</span></p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(0\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(m\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(2m\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(4m\)</span></p>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
@@ -806,7 +806,7 @@
 <p>令 <span class="math notranslate nohighlight">\(g(x) = \dfrac{x+1}{x} = 1 + \dfrac{1}{x}\)</span>。
 我们来检验 <span class="math notranslate nohighlight">\(g(x)\)</span> 的对称性：
 <span class="math notranslate nohighlight">\(g(-x) = 1 + \dfrac{1}{-x} = 1 - \dfrac{1}{x}\)</span>。
-<span class="math notranslate nohighlight">\(g(x) + g(-x) = (1 + \dfrac{1}{x}) + (1 - \dfrac{1}{x}) = 2\)</span>。
+<span class="math notranslate nohighlight">\(g(x) + g(-x) = \left(1 + \dfrac{1}{x}\right) + \left(1 - \dfrac{1}{x}\right) = 2\)</span>。
 所以函数 <span class="math notranslate nohighlight">\(y=g(x)\)</span> 的图像也关于点 <span class="math notranslate nohighlight">\((0, 1)\)</span> 中心对称。</p>
 <p>两个关于同一点 <span class="math notranslate nohighlight">\((0,1)\)</span> 对称的函数的交点也成对出现（关于点 <span class="math notranslate nohighlight">\((0,1)\)</span> 对称）。
 假设 <span class="math notranslate nohighlight">\((x_i, y_i)\)</span> 是一个交点，则 <span class="math notranslate nohighlight">\(y_i = f(x_i)\)</span> 且 <span class="math notranslate nohighlight">\(y_i = g(x_i)\)</span>。
@@ -821,11 +821,11 @@
 </div>
 <div class="note admonition">
 <p class="admonition-title">例题 20 · 2020 高三模拟</p>
-<p>已知定义在 <span class="math notranslate nohighlight">\((0, +\infty)\)</span> 上的函数 <span class="math notranslate nohighlight">\(f(x)\)</span> 单调递增，满足 <span class="math notranslate nohighlight">\(f(xy)=f(x)+f(y)\)</span>，且 <span class="math notranslate nohighlight">\(f(3)=1\)</span>，则 <span class="math notranslate nohighlight">\(f(x)+f(x-8) \le 2\)</span> 的取值范围是 <span class="math notranslate nohighlight">\((\quad)\)</span></p>
-<p>A.  <span class="math notranslate nohighlight">\((8, +\infty)\)</span></p>
-<p>B.  <span class="math notranslate nohighlight">\((8, 9]\)</span></p>
-<p>C.  <span class="math notranslate nohighlight">\([8, 9]\)</span></p>
-<p>D.  <span class="math notranslate nohighlight">\((0, 8)\)</span></p>
+<p>已知定义在 <span class="math notranslate nohighlight">\((0, +\infty)\)</span> 上的函数 <span class="math notranslate nohighlight">\(f(x)\)</span> 单调递增，满足 <span class="math notranslate nohighlight">\(f(xy)=f(x)+f(y)\)</span>，且 <span class="math notranslate nohighlight">\(f(3)=1\)</span>，则 <span class="math notranslate nohighlight">\(f(x)+f(x-8) \le 2\)</span> 的取值范围是 <span class="math notranslate nohighlight">\(\bigl(\qquad\bigr)\)</span></p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\((8, +\infty)\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\((8, 9]\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\([8, 9]\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\((0, 8)\)</span></p>
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
@@ -838,15 +838,30 @@
 代入特例函数：<span class="math notranslate nohighlight">\(\log_3 x + \log_3 (x-8) \le 2\)</span>。
 首先，根据对数函数的定义域，必须满足：
 <span class="math notranslate nohighlight">\(\begin{cases} x &gt; 0 \\ x-8 &gt; 0 \end{cases} \implies x &gt; 8\)</span>。
-然后，利用对数运算法则合并原不等式：
-<span class="math notranslate nohighlight">\(\log_3 [x(x-8)] \le 2\)</span>
-根据对数函数的单调性（底数 <span class="math notranslate nohighlight">\(3&gt;1\)</span>），可得：
-<span class="math notranslate nohighlight">\(x(x-8) \le 3^2\)</span>
-<span class="math notranslate nohighlight">\(x^2 - 8x \le 9\)</span>
-<span class="math notranslate nohighlight">\(x^2 - 8x - 9 \le 0\)</span>
-因式分解得：
-<span class="math notranslate nohighlight">\((x-9)(x+1) \le 0\)</span>
-解得 <span class="math notranslate nohighlight">\(-1 \le x \le 9\)</span>。
+然后，利用对数运算法则合并原不等式：</p>
+<div class="math notranslate nohighlight">
+\[
+\log_3 [x(x-8)] \le 2
+\]</div>
+<p>根据对数函数的单调性（底数 <span class="math notranslate nohighlight">\(3&gt;1\)</span>），可得：</p>
+<div class="math notranslate nohighlight">
+\[
+x(x-8) \le 3^2
+\]</div>
+<div class="math notranslate nohighlight">
+\[
+x^2 - 8x \le 9
+\]</div>
+<div class="math notranslate nohighlight">
+\[
+x^2 - 8x - 9 \le 0
+\]</div>
+<p>因式分解得：</p>
+<div class="math notranslate nohighlight">
+\[
+(x-9)(x+1) \le 0
+\]</div>
+<p>解得 <span class="math notranslate nohighlight">\(-1 \le x \le 9\)</span>。
 最后，将此解集与定义域约束 <span class="math notranslate nohighlight">\(x&gt;8\)</span> 取交集，得到最终的取值范围是 <span class="math notranslate nohighlight">\(8 &lt; x \le 9\)</span>。
 故选 B。</p>
 </div>

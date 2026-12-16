@@ -40,7 +40,7 @@ $$
 
 1. 带有平方的裂项：$\frac{2n+1}{n^2(n+1)^2}=\frac{1}{n^2}-\frac{1}{(n+1)^2}$
 
-1. 带根号的裂项：$\frac{1}{\sqrt{n}+\sqrt{n+1}}=\sqrt{n+1}-\sqrt{n}$，$\frac{1}{\sqrt{n}+\sqrt{n+k}}=\frac{1}{k}(\sqrt{n+k}-\sqrt{n})$
+1. 带根号的裂项：$\frac{1}{\sqrt{n}+\sqrt{n+1}}=\sqrt{n+1}-\sqrt{n}$，$\frac{1}{\sqrt{n}+\sqrt{n+k}}=\frac{1}{k}\left(\sqrt{n+k}-\sqrt{n}\right)$
 
 1. 带对数的裂项：$\log_a\left(1+\frac{1}{n}\right)=\log_a(n+1)-\log_a n$
 
@@ -261,7 +261,9 @@ $$
 `````{admonition} 解答
 :class: tip dropdown
 
-$\mathrm{S}_{\mathrm{n}}=\mathrm{C}_1+\mathrm{C}_2+\mathrm{C}_3+\mathrm{C}_4+\ldots \ldots+\mathrm{C}_{\mathrm{n}}$
+$$
+\mathrm{S}_{\mathrm{n}}=\mathrm{C}_1+\mathrm{C}_2+\mathrm{C}_3+\mathrm{C}_4+\ldots \ldots+\mathrm{C}_{\mathrm{n}}
+$$
 
 相减：
 
@@ -418,14 +420,16 @@ $$
 `````{admonition} 解答
 :class: tip dropdown
 
-$S_n = \sum_{i=1}^n (2i + 3^i) = \sum_{i=1}^n 2i + \sum_{i=1}^n 3^i = n(n+1) + \frac{3(3^n-1)}{2}$
+$$
+S_n = \sum_{i=1}^n (2i + 3^i) = \sum_{i=1}^n 2i + \sum_{i=1}^n 3^i = n(n+1) + \frac{3(3^n-1)}{2}
+$$
 
 `````
 
 `````{admonition} 例题 82
 :class: note
 
-已知数列 $\left\{a_n\right\}$ 的通项公式为 $a_n=\frac{3^n-1}{3^n}$ ，前 $n$ 项和为 $S_n$ ，则下列结论正确的是 （ ）
+已知数列 $\left\{a_n\right\}$ 的通项公式为 $a_n=\frac{3^n-1}{3^n}$ ，前 $n$ 项和为 $S_n$ ，则下列结论正确的是 $\bigl(\qquad\bigr)$
 
 **A.** $S_n>n-\frac{1}{2}$
 

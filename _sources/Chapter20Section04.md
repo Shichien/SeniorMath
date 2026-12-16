@@ -10,7 +10,7 @@
 `````{admonition} 例题 11
 :class: note
 
-（24 全国甲理）设 $z=5+\mathrm{i}$ ，则 $i(\bar{z}+z)=$ ＿＿＿＿.
+（24 全国甲理）设 $z=5+\mathrm{i}$ ，则 $i(\bar{z}+z)=$ $\underline{\qquad\qquad}$.
 
 `````
 

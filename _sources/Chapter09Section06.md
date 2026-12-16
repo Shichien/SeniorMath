@@ -3,7 +3,7 @@
 `````{admonition} 定义
 :class: important
 
-如图，梯形$ACFD$中，$AD\parallel \parallel BE\parallel \parallel CF$，有如下结论成立：
+如图，梯形$ACFD$中，$AD\parallel BE\parallel CF$，有如下结论成立：
 
 (1)$\frac{AB}{AC}=\frac{BE-AD}{CF-AD}=\frac{DE}{DF}$
 
@@ -37,7 +37,7 @@
 `````{admonition} 习题 11
 :class: note
 
-如图，梯形$ABCD,AD\parallel \parallel EG \parallel \parallel BC$，设$EF=x,FG=y$，求$y$与$x$的函数关系式，并写出定义域。
+如图，梯形$ABCD,AD\parallel EG \parallel BC$，设$EF=x,FG=y$，求$y$与$x$的函数关系式，并写出定义域。
 
 `````
 

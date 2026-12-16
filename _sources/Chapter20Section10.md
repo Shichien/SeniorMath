@@ -4,7 +4,7 @@
 :class: note
 
 (2020·新课标II卷)
-设复数$z_1, z_2$满足 $|z_{1}|=|z_{2}|=2$, $z_{1}+z_{2}=\sqrt{3}+i$, 则 $|z_{1}-z_{2}|=$ ＿＿＿＿.
+设复数$z_1, z_2$满足 $|z_{1}|=|z_{2}|=2$, $z_{1}+z_{2}=\sqrt{3}+i$, 则 $|z_{1}-z_{2}|=$ $\underline{\qquad\qquad}$.
 
 `````
 
@@ -14,7 +14,7 @@
 :class: note
 
 (2022·乳山月考)
-已知复数 $z$ 满足 $|z-1|=|z-i|$, 则在复平面内$z$对应的点$Z$的轨迹为(   )
+已知复数 $z$ 满足 $|z-1|=|z-i|$, 则在复平面内$z$对应的点$Z$的轨迹为$\bigl(\qquad\bigr)$
 
 **A.** 直线
 
@@ -29,7 +29,7 @@
 `````{admonition} 例题 45
 :class: note
 
-已知 $i$ 是虚数单位, 复数 $z$ 满足 $|z|=1$, 则 $|z+1+i|$ 的最小值为(   )
+已知 $i$ 是虚数单位, 复数 $z$ 满足 $|z|=1$, 则 $|z+1+i|$ 的最小值为$\bigl(\qquad\bigr)$
 
 **A.** $\sqrt{2}-1$
 
@@ -60,22 +60,22 @@
 :class: note
 
 (2022 福州模拟)
-设$i$为虚数单位, $z \in C$, 且 $(z-i)(\overline{z}+i)=1$, 则 $|z-3-5i|$ 的最大值是(   )
+设$i$为虚数单位, $z \in C$, 且 $(z-i)(\overline{z}+i)=1$, 则 $|z-3-5i|$ 的最大值是$\bigl(\qquad\bigr)$
 
-**A.** 5
+**A.** $5$
 
-**B.** 6
+**B.** $6$
 
-**C.** 7
+**C.** $7$
 
-**D.** 8
+**D.** $8$
 
 `````
 
 `````{admonition} 例题 47
 :class: note
 
-已知复数 $z$ 满足 $|z-3-4 \mathrm{i}|=5$（ $i$ 为虚数单位），则复数 $z$ 在复平面上不可能位于 （ ）
+已知复数 $z$ 满足 $|z-3-4 \mathrm{i}|=5$（ $i$ 为虚数单位），则复数 $z$ 在复平面上不可能位于 $\bigl(\qquad\bigr)$
 
 **A.** 第一象限
 
@@ -90,7 +90,7 @@
 `````{admonition} 例题 48
 :class: note
 
-定义运算 $\left|\begin{array}{ll}a & b \\ c & d\end{array}\right|=|a d-b c|$ ，已知复数 $z=x+y \mathrm{i}(x, y \in \mathbf{R})$ ，其中 $i$ 为虚数单位，则下列说法正确的是 （ ）
+定义运算 $\left|\begin{array}{ll}a & b \\ c & d\end{array}\right|=|a d-b c|$ ，已知复数 $z=x+y \mathrm{i}(x, y \in \mathbf{R})$ ，其中 $i$ 为虚数单位，则下列说法正确的是 $\bigl(\qquad\bigr)$
 
 **A.** 若复数 $z$ 满足条件 $\left|\begin{array}{ll}z & 1 \\ 2 & 1\end{array}\right|=2$ ，则复数 $z$ 对应点 $z(x, y)$ 的轨迹方程为 $(x-2)^2+y^2=2$
 
@@ -112,7 +112,7 @@
 `````{admonition} 例题 49
 :class: note
 
-已知复数 $z$ 满足 $|z+1|+|z-1|=4$ ，则下列说法错误的是 （ ）
+已知复数 $z$ 满足 $|z+1|+|z-1|=4$ ，则下列说法错误的是 $\bigl(\qquad\bigr)$
 
 **A.** $|z| \leq 2$
 
@@ -127,7 +127,7 @@
 `````{admonition} 例题 50
 :class: note
 
-已知 $i$ 为虚数单位，以下选项不正确的是 （ ）
+已知 $i$ 为虚数单位，以下选项不正确的是 $\bigl(\qquad\bigr)$
 
 **A.** 若 $m, n \in \mathbf{R}$ ，则 $m+n \mathrm{i}=2+\mathrm{i}$ 的充要条件是 $m=2, n=1$
 
@@ -142,6 +142,6 @@
 `````{admonition} 例题 51
 :class: note
 
-已知复平面上的一个动点 $Z$ 对应复数 $z$，若 $|z-4i| \leq 2$，其中 $i$ 是虚数单位，则向量 $\overrightarrow{OZ}$ 扫过的面积为 ＿＿＿＿.
+已知复平面上的一个动点 $Z$ 对应复数 $z$，若 $|z-4i| \leq 2$，其中 $i$ 是虚数单位，则向量 $\overrightarrow{OZ}$ 扫过的面积为 $\underline{\qquad\qquad}$.
 
 `````

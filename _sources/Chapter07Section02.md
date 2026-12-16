@@ -52,7 +52,7 @@
 :class: note
 
 如图，在等边$\triangle ABC$中，$AB=8$，点$D$在$BC$上，$\triangle ADE$为等边三角形，点$E,D$在直线$AC$两侧。
-过$E$点作$EF\parallel \parallel BC$，$EF$与$AB,AC$分别交于$F,G$
+过$E$点作$EF\parallel BC$，$EF$与$AB,AC$分别交于$F,G$
 
 (1)求证：$BF=CE$
 
@@ -90,7 +90,7 @@
 
 如图，菱形$ABCD$中，点$E,F$分别在边$BC,CD$上，$\angle BAF=\angle DAE$，$AE,BD$交于$G$.
 
-(1)求证：$EF\parallel \parallel BD$.
+(1)求证：$EF\parallel BD$.
 
 (2)当$BE=GF$时，求证：四边形$BEFG$为平行四边形.
 

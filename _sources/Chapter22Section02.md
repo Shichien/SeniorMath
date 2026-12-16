@@ -27,9 +27,9 @@ $$
 
 在 $\triangle ABC$ 中，角 $A,B,C$ 的对边分别为 $a,b,c$。已知 $b\cos C + c\cos B = 2b$。若 $a=2$，则 $b$ 的值为
 
-**A.** 1
+**A.** $1$
 
-**B.** 2
+**B.** $2$
 
 **C.** $\sqrt{2}$
 
@@ -136,11 +136,11 @@ $$
 `````{admonition} 例题 10
 :class: note
 
-在 $\triangle A B C$ 中，角 $A, B, C$ 的对边分别为 $a, ~ b, ~ c$ ，则下列说法正确的是 （ ）
+在 $\triangle A B C$ 中，角 $A, B, C$ 的对边分别为 $a, ~ b, ~ c$ ，则下列说法正确的是 $\bigl(\qquad\bigr)$
 
 **A.** 若 $a=2 \sqrt{3}, ~ A=\frac{\pi}{3}$ ，则 $\triangle A B C$ 的外接圆的面积为 $16 \pi$
 
-**B.** 已知 $(a+b+c)(a+b-c)=(2+\sqrt{3}) a b$ ，则 $C=\frac{\pi}{3}$
+**B.** 已知 $(a+b+c)(a+b-c)=\left(2+\sqrt{3}\right) a b$ ，则 $C=\frac{\pi}{3}$
 
 **C.** 若 $\sin ^2 A>\sin ^2 B+\sin ^2 C$ ，则 $\triangle A B C$ 为钝角三角形
 
@@ -162,7 +162,7 @@ $$
 
 因为 $A + B = \pi - C > \frac{\pi}{2}$，则 $A > \frac{\pi}{2} - B$。
 
-则 $\sin A > \sin (\frac{\pi}{2} - B)$ 使用诱导公式，即显然成立。
+则 $\sin A > \sin \left(\frac{\pi}{2} - B\right)$ 使用诱导公式，即显然成立。
 
 `````
 
@@ -195,7 +195,7 @@ $$
 
 第二问若代入余弦定理，得 $b^2 + c^2 = \frac{5a^2}{3}$，但题目是 $RT \triangle$，说明此时的直角不是 $A$.
 
-考虑正弦定理边角互化：$sinC-sinB=\frac{\sqrt{3}}{3}sinA$。之后有 $sin(\frac{2\pi}{3}-B) - sinB = \frac{\sqrt{3}}{3} \times \frac{\sqrt{3}}{2}$，解这个方程即可。
+考虑正弦定理边角互化：$sinC-sinB=\frac{\sqrt{3}}{3}sinA$。之后有 $sin\left(\frac{2\pi}{3}-B\right) - sinB = \frac{\sqrt{3}}{3} \times \frac{\sqrt{3}}{2}$，解这个方程即可。
 
 `````
 
@@ -238,22 +238,22 @@ $$
 `````{admonition} 例题 13
 :class: note
 
-已知 $\triangle A B C$ 的内角 $A, B, C$ 的对边分别为 $a, b, c, A=\frac{\pi}{4}, b=4$ ，若 $\triangle A B C$ 有两解，则 $a$ 的取值范围是 （ ）
+已知 $\triangle A B C$ 的内角 $A, B, C$ 的对边分别为 $a, b, c, A=\frac{\pi}{4}, b=4$ ，若 $\triangle A B C$ 有两解，则 $a$ 的取值范围是 $\bigl(\qquad\bigr)$
 
-**A.** $(2,2 \sqrt{2})$
+**A.** $\left(2,2 \sqrt{2}\right)$
 
-**B.** $(2 \sqrt{2}, 4)$
+**B.** $\left(2 \sqrt{2}, 4\right)$
 
-**C.** $(2 \sqrt{2}, 2 \sqrt{3})$
+**C.** $\left(2 \sqrt{2}, 2 \sqrt{3}\right)$
 
-**D.** $(2 \sqrt{3}, 4)$
+**D.** $\left(2 \sqrt{3}, 4\right)$
 
 `````
 
 `````{admonition} 例题 14
 :class: note
 
-在 $\triangle A B C$ 中，$b=2 \sqrt{2}, a = 2$，该三角形有解，求 $A$ 的取值范围 ＿＿＿＿.
+在 $\triangle A B C$ 中，$b=2 \sqrt{2}, a = 2$，该三角形有解，求 $A$ 的取值范围 $\underline{\qquad\qquad}$.
 
 `````
 
@@ -273,7 +273,7 @@ $$
 
 1. 求 $C$ ；
 
-1. 若 $b^2+c^2-a^2=2(\sqrt{3}+1)$ ，求 $a, b, c$ 的值．
+1. 若 $b^2+c^2-a^2=2\left(\sqrt{3}+1\right)$ ，求 $a, b, c$ 的值．
 
 `````
 

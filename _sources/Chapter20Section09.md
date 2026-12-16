@@ -27,7 +27,7 @@
 :class: note
 
 (2023 湖北十一校联考)
-复数 $z=\frac{i^{2023}}{1-2i}$ 在复平面内所对应的点位于(   )
+复数 $z=\frac{i^{2023}}{1-2i}$ 在复平面内所对应的点位于$\bigl(\qquad\bigr)$
 
 **A.** 第一象限
 
@@ -42,7 +42,7 @@
 `````{admonition} 例题 39
 :class: note
 
-$\left(\frac{1-i}{1+i}\right)^{2026}=$ ＿＿＿＿.
+$\left(\frac{1-i}{1+i}\right)^{2026}=$ $\underline{\qquad\qquad}$.
 
 `````
 
@@ -53,11 +53,11 @@ $\left(\frac{1-i}{1+i}\right)^{2026}=$ ＿＿＿＿.
 
 已知复数$z$满足 $z\cdot\overline{z}=4$, 且 $z+\overline{z}+|z|=0$, 则 $z^{2022}=($   $)$
 
-**A.** 1
+**A.** $1$
 
 **B.** $2^{2022}$
 
-**C.** -1
+**C.** $-1$
 
 **D.** $-2^{2022}$
 
@@ -74,9 +74,9 @@ $a+bi+a-bi+\sqrt{a^{2}+b^{2}}=0$, 所以 $2a+\sqrt{a^{2}+b^{2}}=0$.
 
 - $z=-1+\sqrt{3}i$
 
-- $z^{2}=(-1+\sqrt{3}i)^{2}=(-1)^2+2(-1)(\sqrt{3}i)+(\sqrt{3}i)^2=1-2\sqrt{3}i+3i^{2}=1-2\sqrt{3}i+3(-1)=-2-2\sqrt{3}i$
+- $z^{2}=\left(-1+\sqrt{3}i\right)^{2}=(-1)^2+2(-1)\left(\sqrt{3}i\right)+\left(\sqrt{3}i\right)^2=1-2\sqrt{3}i+3i^{2}=1-2\sqrt{3}i+3(-1)=-2-2\sqrt{3}i$
 
-- $z^{3}=z\cdot z^{2}=(-1+\sqrt{3}i)(-2-2\sqrt{3}i)=8$
+- $z^{3}=z\cdot z^{2}=\left(-1+\sqrt{3}i\right)\left(-2-2\sqrt{3}i\right)=8$
 
 - 故 $z^{2022}=(z^{3})^{674}=8^{674}=(2^{3})^{674}=2^{2022}$
 
@@ -84,9 +84,9 @@ $a+bi+a-bi+\sqrt{a^{2}+b^{2}}=0$, 所以 $2a+\sqrt{a^{2}+b^{2}}=0$.
 
 - $z=-1-\sqrt{3}i$
 
-- $z^{2}=(-1-\sqrt{3}i)^2=(-1)^2+2(-1)(-\sqrt{3}i)+(-\sqrt{3}i)^2=1+2\sqrt{3}i+3i^2=1+2\sqrt{3}i+3(-1)=-2+2\sqrt{3}i$
+- $z^{2}=\left(-1-\sqrt{3}i\right)^2=(-1)^2+2(-1)\left(-\sqrt{3}i\right)+\left(-\sqrt{3}i\right)^2=1+2\sqrt{3}i+3i^2=1+2\sqrt{3}i+3(-1)=-2+2\sqrt{3}i$
 
-- $z^{3}=z\cdot z^{2}=(-1-\sqrt{3}i)(-2+2\sqrt{3}i)=8$
+- $z^{3}=z\cdot z^{2}=\left(-1-\sqrt{3}i\right)\left(-2+2\sqrt{3}i\right)=8$
 
 - 故 $z^{2022}=(z^{3})^{674}=8^{674}=(2^{3})^{674}=2^{2022}$
 
@@ -104,7 +104,7 @@ $a+bi+a-bi+\sqrt{a^{2}+b^{2}}=0$, 所以 $2a+\sqrt{a^{2}+b^{2}}=0$.
 `````{admonition} 例题 41
 :class: note
 
-已知复数 $z$ 满足 $\frac{1}{z}=\frac{1}{2}+\frac{\sqrt{3}}{2} \mathrm{i}$ ，则 $z^1, z^2, z^3, \cdots z^{2025}$ 不同的数有 （ ）
+已知复数 $z$ 满足 $\frac{1}{z}=\frac{1}{2}+\frac{\sqrt{3}}{2} \mathrm{i}$ ，则 $z^1, z^2, z^3, \cdots z^{2025}$ 不同的数有 $\bigl(\qquad\bigr)$
 
 **A.** 6 个
 
@@ -119,7 +119,7 @@ $a+bi+a-bi+\sqrt{a^{2}+b^{2}}=0$, 所以 $2a+\sqrt{a^{2}+b^{2}}=0$.
 `````{admonition} 例题 42
 :class: note
 
-已知复数 $\omega=-\frac{1}{2}-\frac{\sqrt{3}}{2} \mathrm{i}$ ， $\bar{\omega}$ 为 $\omega$ 的共轭复数，则 （ ）
+已知复数 $\omega=-\frac{1}{2}-\frac{\sqrt{3}}{2} \mathrm{i}$ ， $\bar{\omega}$ 为 $\omega$ 的共轭复数，则 $\bigl(\qquad\bigr)$
 
 **A.** $\omega \cdot \bar{\omega}=1$
 

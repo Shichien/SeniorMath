@@ -37,13 +37,13 @@
 `````{admonition} 例题 26
 :class: note
 
-已知集合 $M=\{x \in \mathbf{N} \mid 3<x<a\}$ ，若集合 $M$ 有 15 个真子集，则实数 $a$ 的取值范围为 ＿＿＿＿
+已知集合 $M=\{x \in \mathbf{N} \mid 3<x<a\}$ ，若集合 $M$ 有 15 个真子集，则实数 $a$ 的取值范围为 $\underline{\qquad\qquad}$
 
 `````
 
 `````{admonition} 例题 27
 :class: note
 
-若集合 $X=\{0,1\}$ ，则集合 $Y=\{(a, b) \mid a \in X, a-b \in X\}$ 的真子集的个数为 ＿＿＿＿.
+若集合 $X=\{0,1\}$ ，则集合 $Y=\{(a, b) \mid a \in X, a-b \in X\}$ 的真子集的个数为 $\underline{\qquad\qquad}$.
 
 `````

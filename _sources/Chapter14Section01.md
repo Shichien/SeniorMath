@@ -31,7 +31,7 @@ $k=\tan \alpha,\alpha$为直线与$x$轴正半轴的夹角。
 `````{admonition} 定理 · 截距
 :class: important
 
-一次函数的图像与 $x$ 轴的交点为 $(-\frac{b}{a}, 0)$，与 $y$ 轴的交点为 $(0, b)$。
+一次函数的图像与 $x$ 轴的交点为 $\left(-\frac{b}{a}, 0\right)$，与 $y$ 轴的交点为 $(0, b)$。
 
 ![一次函数与二次函数 · 图 395](images/fig-395.png)
 
@@ -168,8 +168,10 @@ $k=0\Leftrightarrow$直线垂直于$y$轴。$k\to \infty$ 不存在$\Leftrightar
 
 向下平移后的解析式为$y=kx+b-a$
 
-向左平移后的解析式为$y=k(x+a)+b$ \
-向右平移后的解析式为$y=k(x-a)+b$ \
+向左平移后的解析式为$y=k(x+a)+b$
+
+向右平移后的解析式为$y=k(x-a)+b$
+
 口诀：左加右减，上加下减。
 
 ![一次函数与二次函数 · 图 398](images/fig-398.png)
@@ -196,7 +198,7 @@ $k=0\Leftrightarrow$直线垂直于$y$轴。$k\to \infty$ 不存在$\Leftrightar
 
 对于所有的函数和方程，在图像上的平移都只针对 $x$ 或 $y$ 而言。
 
-例如 $\sin (3x+\frac{\pi}{6})$ 如果向左平移 $\frac6\pi$ 个单位长度呢？
+例如 $\sin \left(3x+\frac{\pi}{6}\right)$ 如果向左平移 $\frac6\pi$ 个单位长度呢？
 
 `````
 
@@ -211,7 +213,7 @@ $k=0\Leftrightarrow$直线垂直于$y$轴。$k\to \infty$ 不存在$\Leftrightar
 `````{admonition} 例题 7
 :class: note
 
-将一次函数$y=-3x+4$向下平移$1$个单位相当于向＿＿＿＿(填左或右)平移＿＿＿＿个单位。
+将一次函数$y=-3x+4$向下平移$1$个单位相当于向$\underline{\qquad\qquad}$(填左或右)平移$\underline{\qquad\qquad}$个单位。
 
 `````
 
@@ -461,7 +463,11 @@ $$
 说明$k$的所有系数为零。
 
 根据：
-$(3-x)k+2x-y=0$
+
+$$
+(3-x)k+2x-y=0
+$$
+
 可得：
 
 $$

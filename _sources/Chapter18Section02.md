@@ -18,14 +18,14 @@
 `````{admonition} 例题 3
 :class: note
 
-已知函数 $f(x)=\left\{\begin{array}{l}x^2-x-2, x \leq-1 \\ -2 x-2, x>-1\end{array}\right.$ ，若 $f\left(2 t^2-1\right)>f(t+2)$ ，则实数 $t$ 的取值范围为 ＿＿＿＿.
+已知函数 $f(x)=\left\{\begin{array}{l}x^2-x-2, x \leq-1 \\ -2 x-2, x>-1\end{array}\right.$ ，若 $f\left(2 t^2-1\right)>f(t+2)$ ，则实数 $t$ 的取值范围为 $\underline{\qquad\qquad}$.
 
 `````
 
 `````{admonition} 例题 4
 :class: note
 
-设函数 $f(x)=(x-1)|x-1|$ ，若 $f\left(2-a^2\right)>f(a)$ ，则实数 $a$ 的取值范围是 ＿＿＿＿.
+设函数 $f(x)=(x-1)|x-1|$ ，若 $f\left(2-a^2\right)>f(a)$ ，则实数 $a$ 的取值范围是 $\underline{\qquad\qquad}$.
 
 `````
 
@@ -79,7 +79,7 @@ $g(-x)=x^2=g(x)$，所以$g(x)$是偶函数。
 `````{admonition} 例题 5
 :class: note
 
-已知定义在 $\mathbf{R}$ 上的奇函数满足 $f(x)=x^2+2 x(x \geq 0)$ ，若 $f\left(3-a^2\right)+f(-2 a)>0$ ，则实数 $a$ 的取值范围是 ＿＿＿＿.
+已知定义在 $\mathbf{R}$ 上的奇函数满足 $f(x)=x^2+2 x(x \geq 0)$ ，若 $f\left(3-a^2\right)+f(-2 a)>0$ ，则实数 $a$ 的取值范围是 $\underline{\qquad\qquad}$.
 
 `````
 
@@ -99,14 +99,14 @@ $g(-x)=x^2=g(x)$，所以$g(x)$是偶函数。
 `````{admonition} 例题 6
 :class: note
 
-若函数 $f(x)=\frac{k-2^x}{1+k \cdot 2^x}$（ $k$ 为常数）在定义域上为奇函数，则 $k=$ ＿＿＿＿.
+若函数 $f(x)=\frac{k-2^x}{1+k \cdot 2^x}$（ $k$ 为常数）在定义域上为奇函数，则 $k=$ $\underline{\qquad\qquad}$.
 
 `````
 
 `````{admonition} 例题 7
 :class: note
 
-已知函数 $f(x)=\frac{|x-2|-a}{\sqrt{1-x^2}}$ 是奇函数，则实数 $a=$ ＿＿＿＿.
+已知函数 $f(x)=\frac{|x-2|-a}{\sqrt{1-x^2}}$ 是奇函数，则实数 $a=$ $\underline{\qquad\qquad}$.
 
 `````
 
@@ -131,14 +131,14 @@ $g(-x)=x^2=g(x)$，所以$g(x)$是偶函数。
 `````{admonition} 例题 9
 :class: note
 
-若函数 $f(x)$ 是定义在 $\mathbf{R}$ 上的奇函数，当 $x \in(0,+\infty)$ 时，$f(x)=x(1+\sqrt[3]{x})$ ，则当 $x \in(-\infty, 0)$ 时，$f(x)=$ ＿＿＿＿.
+若函数 $f(x)$ 是定义在 $\mathbf{R}$ 上的奇函数，当 $x \in(0,+\infty)$ 时，$f(x)=x(1+\sqrt[3]{x})$ ，则当 $x \in(-\infty, 0)$ 时，$f(x)=$ $\underline{\qquad\qquad}$.
 
 `````
 
 `````{admonition} 例题 10
 :class: note
 
-已知 $f(x)$ 是定义在 $\mathbf{R}$ 上的奇函数，当 $x \geq 0$ 时，$f(x)=x^2-2 x$ ，则 $f(x)$ 在 $\mathbf{R}$ 上的解析式是 （ ）
+已知 $f(x)$ 是定义在 $\mathbf{R}$ 上的奇函数，当 $x \geq 0$ 时，$f(x)=x^2-2 x$ ，则 $f(x)$ 在 $\mathbf{R}$ 上的解析式是 $\bigl(\qquad\bigr)$
 
 **A.** $y=x(x-2)$
 
@@ -162,7 +162,7 @@ $g(-x)=x^2=g(x)$，所以$g(x)$是偶函数。
 `````{admonition} 例题 11
 :class: note
 
-已知 $f(x)=\frac{4 \cdot 2015^x+2}{2015^x+1}+x \cos x(-1 \leq x \leq 1)$ ，设函数 $f(x)$ 的最大值是 $M$ ，最小值是 $N$ ，则 （ ）
+已知 $f(x)=\frac{4 \cdot 2015^x+2}{2015^x+1}+x \cos x(-1 \leq x \leq 1)$ ，设函数 $f(x)$ 的最大值是 $M$ ，最小值是 $N$ ，则 $\bigl(\qquad\bigr)$
 
 **A.** $M+N=8$
 
@@ -193,7 +193,7 @@ $g(-x)=x^2=g(x)$，所以$g(x)$是偶函数。
 `````{admonition} 例题 12
 :class: note
 
-已知定义在区间 $[-2,2]$ 上的偶函数 $f(x)$ ，当 $x \in[0,2]$ 时，$f(x)$ 单调递增，若 $f(1-2 m)>f(1)$ ，则实数 $m$ 的取值范围是 （ ）
+已知定义在区间 $[-2,2]$ 上的偶函数 $f(x)$ ，当 $x \in[0,2]$ 时，$f(x)$ 单调递增，若 $f(1-2 m)>f(1)$ ，则实数 $m$ 的取值范围是 $\bigl(\qquad\bigr)$
 
 **A.** $(-\infty, 0)$
 

@@ -33,13 +33,13 @@
 `````{admonition} 例题 1
 :class: note
 
-设 $f(x+1)$ 的定义域为 $[0, a](a>0)$ ，则 $f(x)$ 的定义域为 ＿＿＿＿.
+设 $f(x+1)$ 的定义域为 $[0, a](a>0)$ ，则 $f(x)$ 的定义域为 $\underline{\qquad\qquad}$.
 
 `````
 
 `````{admonition} 例题 2
 :class: note
 
-$f(x)$ 定义域 $[0,2 a](a>0)$, 则 $F(x)=f(x)+f(x+a)$ 的定义域为 ＿＿＿＿.
+$f(x)$ 定义域 $[0,2 a](a>0)$, 则 $F(x)=f(x)+f(x+a)$ 的定义域为 $\underline{\qquad\qquad}$.
 
 `````

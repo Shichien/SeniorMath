@@ -9,9 +9,13 @@
 
 易证$\triangle AFC\sim \triangle OFB$，则有$\frac{AF}{OF}=\frac{FC}{FB}.$
 
-$\frac{AF}{FC}=\frac{OF}{FB},\angle AFG=\angle CFB\rightarrow \triangle AFO \sim \triangle CFB.$
+$$
+\frac{AF}{FC}=\frac{OF}{FB},\angle AFG=\angle CFB\rightarrow \triangle AFO \sim \triangle CFB.
+$$
 
-$\angle FAO=\angle FCB, \angle FBC+\angle FCB=90^\circ \rightarrow \angle FBC+\angle FAO=90^\circ \rightarrow AD\perp BC.$
+$$
+\angle FAO=\angle FCB, \angle FBC+\angle FCB=90^\circ \rightarrow \angle FBC+\angle FAO=90^\circ \rightarrow AD\perp BC.
+$$
 
 图中有若干组相似三角形，总结如下：
 

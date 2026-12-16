@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=bfa9cc4a" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -802,7 +802,7 @@
 \[\begin{split}
 \begin{aligned} s^2= &amp; \frac{1}{50}\left[\textcolor{red}{\sum_{i=1}^{23}\left(x_i-\bar{x}\right)^2+\sum_{i=1}^{23}(\bar{x}-\bar{z})^2}+\textcolor{ForestGreen}{\sum_{j=1}^{27}\left(y_j-\bar{y}\right)^2+\sum_{j=1}^{27}(\bar{y}-\bar{z})^2}\right] \notag \\ = &amp; \frac{1}{50}\left\{\textcolor{red}{23\left[s_x^2+(\bar{x}-\bar{z})^2\right]}+\textcolor{ForestGreen}{27\left[s_y^2+(\bar{y}-\bar{z})^2\right]}\right\}. \end{aligned}
 \end{split}\]</div>
-<p>由 <span class="math notranslate nohighlight">\(\bar{x}=170.6, \bar{y}=160.6\)</span> ，根据按比例分配分层随机抽样总样本平均数与各层样本平均数的关系，\ 可得总样本平均数为：</p>
+<p>由 <span class="math notranslate nohighlight">\(\bar{x}=170.6, \bar{y}=160.6\)</span> ，根据按比例分配分层随机抽样总样本平均数与各层样本平均数的关系，可得总样本平均数为：</p>
 <div class="math notranslate nohighlight">
 \[
 \begin{aligned} \bar{z} &amp; =\frac{23}{50} \bar{x}+\frac{27}{50} \bar{y} = 165.2 \end{aligned}
@@ -834,8 +834,11 @@ S^2 = \sum_{i=1}^n w_i\left[s_i^2+(\bar{X}-\bar{Z})\right]
 </div>
 <div class="tip dropdown admonition">
 <p class="admonition-title">解答</p>
-<p>首先，计算新一组数据的平均数 <span class="math notranslate nohighlight">\(\bar{x}_{\text{new}}\)</span>：
-<span class="math notranslate nohighlight">\(\bar{x}_{\text{new}} = \frac{4 \times 2 + 6 \times 7}{10} = 5.\)</span></p>
+<p>首先，计算新一组数据的平均数 <span class="math notranslate nohighlight">\(\bar{x}_{\text{new}}\)</span>：</p>
+<div class="math notranslate nohighlight">
+\[
+\bar{x}_{\text{new}} = \frac{4 \times 2 + 6 \times 7}{10} = 5.
+\]</div>
 <p>根据总体方差的计算公式，新一组数据的方差 <span class="math notranslate nohighlight">\(s_{\text{new}}^2\)</span> 等于组内方差的加权平均与组间方差之和。</p>
 <p>代入数据可得：</p>
 <div class="math notranslate nohighlight">
@@ -845,7 +848,7 @@ S^2 = \frac{4}{10}\left[6 + (2 - 5)^2\right] + \frac{6}{10}\left[1 + (7 - 5)^2\r
 </div>
 <div class="note admonition">
 <p class="admonition-title">习题 1</p>
-<p>某在厂的三个车间生产同一种产品，三个车间的产量分布如图所示，现在用分层随机抽样方法从三个车间生产的该产品中抽取部分产品．若 <span class="math notranslate nohighlight">\(A, B, C\)</span> 三个车间产品的平均寿命分别为 <span class="math notranslate nohighlight">\(200,220,210\)</span> 小时，方差分别为 <span class="math notranslate nohighlight">\(30,20,40\)</span> ，则总样本的方差为 （<span class="math notranslate nohighlight">\(\qquad\)</span>）．</p>
+<p>某在厂的三个车间生产同一种产品，三个车间的产量分布如图所示，现在用分层随机抽样方法从三个车间生产的该产品中抽取部分产品．若 <span class="math notranslate nohighlight">\(A, B, C\)</span> 三个车间产品的平均寿命分别为 <span class="math notranslate nohighlight">\(200,220,210\)</span> 小时，方差分别为 <span class="math notranslate nohighlight">\(30,20,40\)</span> ，则总样本的方差为 （<span class="math notranslate nohighlight">\(\underline{\qquad\qquad}\)</span>）．</p>
 </div>
 <p><img alt="方差 · 图 538" src="_images/fig-538.png" /></p>
 <div class="tip dropdown admonition">

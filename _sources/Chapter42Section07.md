@@ -214,13 +214,17 @@ $$
 $\because EF\parallel$ 平面 $AB_1C$，$EF\subset$ 平面 $ABCD$，平面 $AB_1C\cap$ 平面 $ABCD=AC$
 ![第7讲  中档检测卷 · 图 391](images/fig-391.png)
 
-$\therefore EF\parallel AC$
+$$
+\therefore EF\parallel AC
+$$
 
 又点 $E$ 为 $AD$ 的中点，点 $F$ 在 $CD$ 上
 
 $\therefore$ 点 $F$ 是 $CD$ 的中点
 
-$\therefore EF=\dfrac{1}{2}AC=\sqrt{2}$
+$$
+\therefore EF=\dfrac{1}{2}AC=\sqrt{2}
+$$
 
 故答案为：$\sqrt{2}$．
 
@@ -266,7 +270,9 @@ $\therefore$ 两两相交且不过同一点的三条直线必在同一平面内�
 
 若直线 $m\perp$ 平面 $\alpha$，则直线 $m$ 与平面 $\alpha$ 中任意一条直线均垂直，又直线 $l\subset$ 平面 $\alpha$
 
-$\therefore m\perp l$
+$$
+\therefore m\perp l
+$$
 
 $\therefore p_4$ 为真命题
 
@@ -312,7 +318,9 @@ $\therefore A_1F=DE$，$A_1F\parallel DE$
 
 $\therefore A_1DEF$ 是平行四边形
 
-$\therefore EF\parallel DA_1$
+$$
+\therefore EF\parallel DA_1
+$$
 
 又 $DA_1\subset$ 平面 $A_1CD$，$EF\not\subset$ 平面 $A_1CD$
 
@@ -320,11 +328,15 @@ $\therefore EF\parallel$ 平面 $A_1CD$
 
 (2) $\because D$ 是 $AB$ 的中点，$CA=CB$
 
-$\therefore CD\perp AB$
+$$
+\therefore CD\perp AB
+$$
 
 又 $AA_1\perp$ 平面 $ABC$，$CD\subset$ 平面 $ABC$
 
-$\therefore AA_1\perp CD$
+$$
+\therefore AA_1\perp CD
+$$
 
 又 $AA_1\cap AB=A$
 

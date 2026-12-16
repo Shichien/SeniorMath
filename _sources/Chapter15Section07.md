@@ -10,7 +10,7 @@
 `````{admonition} 例题 28
 :class: note
 
-已知集合 $A=\{x \mid-2 \leq x \leq 5\}, ~ B=\{x \mid m+1 \leq x \leq 2 m-1\}$ ，若 $B$ 为 $A$ 的真子集，则 $m$ 的取值范围是 （ ）
+已知集合 $A=\{x \mid-2 \leq x \leq 5\}, ~ B=\{x \mid m+1 \leq x \leq 2 m-1\}$ ，若 $B$ 为 $A$ 的真子集，则 $m$ 的取值范围是 $\bigl(\qquad\bigr)$
 
 **A.** $[2,3]$
 

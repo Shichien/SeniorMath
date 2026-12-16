@@ -6,7 +6,9 @@
 直线$y=kx+b$上有两点$A(x_1,y_1),B(x_2,y_2)$，$k$称作直线的斜率，$x$轴正轴与直线向上方向的夹角记作$\alpha(0^\circ \le \alpha < 180^\circ,\alpha \ne 90^\circ)$，称作直线的倾斜角，
 探究$\alpha$与$k$的关系：
 
-$k=\frac{y_1-y_2}{x_1-x_2}=\frac{\Delta y}{\Delta x}=\tan \alpha$
+$$
+k=\frac{y_1-y_2}{x_1-x_2}=\frac{\Delta y}{\Delta x}=\tan \alpha
+$$
 
 当$\alpha=90^\circ$时，直线垂直于$y$轴，$y_1=y_2$，此时$k=0,\tan \alpha=0$;
 
@@ -29,8 +31,8 @@ $k=\frac{y_1-y_2}{x_1-x_2}=\frac{\Delta y}{\Delta x}=\tan \alpha$
 
 现推导点到直线距离公式：假设直线$y=kx+b$，直线的倾斜角为$\alpha$，有点$P(x_1,y_1)$，则点$P$到直线的距离$d=\frac{|kx_1-y_1+b|}{\sqrt{1+k^2}}$.
 
-证明：将直线平移，使其经过点$A$，则平移后的直线解析式为$y=k(x-x_1)+y_1$，设平移前的直线与$x$轴的交点坐标为$A(-\frac{b}{k},0)$，
-平移后的直线与$x$轴的交点坐标为$B(\frac{kx_1-y_1}{k},0)$，两条直线的距离则为$AB\cdot \sin \alpha$或$AB\cdot \sin(180^\circ-\alpha)$.
+证明：将直线平移，使其经过点$A$，则平移后的直线解析式为$y=k(x-x_1)+y_1$，设平移前的直线与$x$轴的交点坐标为$A\left(-\frac{b}{k},0\right)$，
+平移后的直线与$x$轴的交点坐标为$B\left(\frac{kx_1-y_1}{k},0\right)$，两条直线的距离则为$AB\cdot \sin \alpha$或$AB\cdot \sin(180^\circ-\alpha)$.
 
 当$0^\circ \le \alpha < 180 ^\circ$时，$\sin \alpha = \sin(180^\circ-\alpha)$，故$d=|\frac{kx_1-y_1+b}{k}|\cdot \sin \alpha$.
 

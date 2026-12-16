@@ -71,7 +71,7 @@
 `````{admonition} 习题 25
 :class: note
 
-如图，梯形$ABCD$中，$DC\parallel \parallel AB,AD=BD,AD\perp DB,\angle EBC=45^\circ$，求证：$\triangle ECB$为等腰直角三角形。
+如图，梯形$ABCD$中，$DC\parallel AB,AD=BD,AD\perp DB,\angle EBC=45^\circ$，求证：$\triangle ECB$为等腰直角三角形。
 
 `````
 

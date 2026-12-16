@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=bfa9cc4a" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=6ac2c2b1" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -791,9 +791,9 @@
 <p class="admonition-title">定义</p>
 <p>如图，<span class="math notranslate nohighlight">\(\angle ABD=\angle ACD\)</span>，则<span class="math notranslate nohighlight">\(A,B,C,D\)</span>四点共圆，图中有若干对相似三角形，如下：</p>
 <p>(1)<span class="math notranslate nohighlight">\(\triangle AOB \sim \triangle DOC (\angle ABO=\angle DCO, \angle AOB=\angle DOC)\)</span></p>
-<p>(2)<span class="math notranslate nohighlight">\(\triangle AOD \sim \triangle BOC (\triangle AOB \sim \triangle DOC \Rightarrow \frac{AO}{BO}=\frac{DO}{CO}, \angle AOB=\angle DOC)\)</span></p>
+<p>(2)<span class="math notranslate nohighlight">\(\triangle AOD \sim \triangle BOC \left(\triangle AOB \sim \triangle DOC \Rightarrow \frac{AO}{BO}=\frac{DO}{CO}, \angle AOB=\angle DOC\right)\)</span></p>
 <p>(3)<span class="math notranslate nohighlight">\(\triangle PDB \sim \triangle PAC (\angle DPB=\angle APC, \angle PBD=\angle PCA)\)</span></p>
-<p>(4)<span class="math notranslate nohighlight">\(\triangle PAD \sim \triangle PCB (\triangle PDB \sim \triangle PAC \Rightarrow \frac{PA}{PC}=\frac{PD}{PB}, \angle APD=\angle CPB)\)</span></p>
+<p>(4)<span class="math notranslate nohighlight">\(\triangle PAD \sim \triangle PCB \left(\triangle PDB \sim \triangle PAC \Rightarrow \frac{PA}{PC}=\frac{PD}{PB}, \angle APD=\angle CPB\right)\)</span></p>
 <p>根据相似，可以推出如下结论：</p>
 <p>(1)<span class="math notranslate nohighlight">\(PA\cdot PB=PD\cdot PC\)</span>(割线定理)</p>
 <p>(2)<span class="math notranslate nohighlight">\(OA\cdot OC=OB\cdot OD\)</span>(相交弦定理)</p>
@@ -815,14 +815,29 @@
 <p>反A字型：<span class="math notranslate nohighlight">\(\triangle AMN \sim \triangle DMA \sim \triangle BAN(\angle MAN=\angle MDA=\angle ABN,\angle AMN=\angle DMA,\angle ANM=\angle BNA)\)</span></p>
 <p>蝴蝶型：<span class="math notranslate nohighlight">\(\triangle AMN \sim \triangle BME \sim \triangle DFN(\angle MAN=\angle MBE=\angle FDN,\angle AMN=\angle BME,\angle ANM=\angle DNF)\)</span></p>
 <p>证明<span class="math notranslate nohighlight">\(\triangle AMN \sim \triangle AFE\)</span></p>
-<p><span class="math notranslate nohighlight">\(\triangle AMN\sim\triangle BME\Rightarrow\frac{AM}{BM}=\frac{MN}{ME}\Rightarrow\frac{AM}{NM}=\frac{MB}{ME},\angle AMB=\angle NME\Rightarrow\triangle AMB\sim\triangle NME\Rightarrow\angle MEN=\angle MBA=45^\circ\)</span></p>
-<p><span class="math notranslate nohighlight">\(\triangle AMN\sim\triangle DFN\Rightarrow\frac{AN}{DN}=\frac{MN}{FN}\Rightarrow\frac{AN}{MN}=\frac{ND}{NF},\angle AND=\angle MNF\Rightarrow\triangle AND\sim\triangle MNF\Rightarrow\angle NFM=\angle NDA=45^\circ\)</span></p>
+<div class="math notranslate nohighlight">
+\[
+\triangle AMN\sim\triangle BME\Rightarrow\frac{AM}{BM}=\frac{MN}{ME}\Rightarrow\frac{AM}{NM}=\frac{MB}{ME},\angle AMB=\angle NME\Rightarrow\triangle AMB\sim\triangle NME\Rightarrow\angle MEN=\angle MBA=45^\circ
+\]</div>
+<div class="math notranslate nohighlight">
+\[
+\triangle AMN\sim\triangle DFN\Rightarrow\frac{AN}{DN}=\frac{MN}{FN}\Rightarrow\frac{AN}{MN}=\frac{ND}{NF},\angle AND=\angle MNF\Rightarrow\triangle AND\sim\triangle MNF\Rightarrow\angle NFM=\angle NDA=45^\circ
+\]</div>
 <p><span class="math notranslate nohighlight">\(\triangle ANE,\triangle AMF\)</span>均为等腰直角三角形，<span class="math notranslate nohighlight">\(\triangle ANE \sim \triangle AMF \Rightarrow \frac{AN}{AM}=\frac{AE}{AF} \Rightarrow \frac{AN}{AE}=\frac{AM}{AF},\angle MAN=\angle FAE\Rightarrow \triangle AMN \sim \triangle AFE\)</span></p>
 <p>证明(2)</p>
-<p><span class="math notranslate nohighlight">\(\frac{S_{\triangle AMN}}{S_{\triangle AFE}}=\frac{AN^2}{AE^2}=\frac{1}{2}\)</span></p>
+<div class="math notranslate nohighlight">
+\[
+\frac{S_{\triangle AMN}}{S_{\triangle AFE}}=\frac{AN^2}{AE^2}=\frac{1}{2}
+\]</div>
 <p>证明(3)</p>
-<p><span class="math notranslate nohighlight">\(\triangle AFE \sim \triangle AMN \sim \triangle DFN \Rightarrow \angle AFE=\angle DFN\)</span></p>
-<p><span class="math notranslate nohighlight">\(\triangle AFE \sim \triangle AMN \sim \triangle BME \Rightarrow \angle AEF=\angle BEM\)</span></p>
+<div class="math notranslate nohighlight">
+\[
+\triangle AFE \sim \triangle AMN \sim \triangle DFN \Rightarrow \angle AFE=\angle DFN
+\]</div>
+<div class="math notranslate nohighlight">
+\[
+\triangle AFE \sim \triangle AMN \sim \triangle BME \Rightarrow \angle AEF=\angle BEM
+\]</div>
 </div>
 <p><img alt="隐圆与相似 · 图 193" src="_images/fig-193.png" /></p>
 <p><em>半角模型</em></p>

@@ -20,21 +20,21 @@
 `````{admonition} 例题 1
 :class: note
 
-已知集合 $A=\left\{a-2,12,2 a^2+5 a\right\}$ ，且 $-3 \in A$ ，则 $a=$ ＿＿＿＿.
+已知集合 $A=\left\{a-2,12,2 a^2+5 a\right\}$ ，且 $-3 \in A$ ，则 $a=$ $\underline{\qquad\qquad}$.
 
 `````
 
 `````{admonition} 例题 2
 :class: note
 
-若集合 $A=\{x, 2 x-1\}$ ，且集合 $A$ 中元素不重复，则 $x$ 的取值范围是 ＿＿＿＿.
+若集合 $A=\{x, 2 x-1\}$ ，且集合 $A$ 中元素不重复，则 $x$ 的取值范围是 $\underline{\qquad\qquad}$.
 
 `````
 
 `````{admonition} 例题 3
 :class: note
 
-集合 $\left\{2, m, m^2-3\right\}$ 中元素个数为 3 ，则 $m$ 不能取的值是 ＿＿＿＿.
+集合 $\left\{2, m, m^2-3\right\}$ 中元素个数为 3 ，则 $m$ 不能取的值是 $\underline{\qquad\qquad}$.
 
 `````
 
@@ -114,7 +114,7 @@ $$
 `````{admonition} 例题 6
 :class: note
 
-已知集合 $S=\{s \mid s=3 n+2, n \in \mathrm{Z}\}, ~ T=\{t \mid t=6 n+2, n \in \mathrm{Z}\}$ ，则 $S \cap T=$ （ ）
+已知集合 $S=\{s \mid s=3 n+2, n \in \mathrm{Z}\}, ~ T=\{t \mid t=6 n+2, n \in \mathrm{Z}\}$ ，则 $S \cap T=$ $\bigl(\qquad\bigr)$
 
 **A.** $\varnothing$
 
@@ -240,7 +240,7 @@ $$
 `````{admonition} 例题 7
 :class: note
 
-（2022·I 卷·1）集合 $M=\{x \mid \sqrt{x}<4\}, \quad N=\{x \mid 3 x \geq 1\}$ ，则 $M \cap N=$ （ ）
+（2022·I 卷·1）集合 $M=\{x \mid \sqrt{x}<4\}, \quad N=\{x \mid 3 x \geq 1\}$ ，则 $M \cap N=$ $\bigl(\qquad\bigr)$
 
 **A.** $\{x \mid 0 \leq x<2\}$
 
@@ -255,7 +255,7 @@ $$
 `````{admonition} 例题 8
 :class: note
 
-（2020·II 卷文·1）已知集合 $A=\{x| | x \mid<3, x \in Z\}, B=\{x| | x \mid>1, x \in Z\}$ ，则 $A \cap B=$ （ ）
+（2020·II 卷文·1）已知集合 $A=\{x| | x \mid<3, x \in Z\}, B=\{x| | x \mid>1, x \in Z\}$ ，则 $A \cap B=$ $\bigl(\qquad\bigr)$
 
 **A.** $\varnothing$
 
@@ -270,22 +270,22 @@ $$
 `````{admonition} 例题 9
 :class: note
 
-（2017·江苏文理·1）已知集合 $A=\{1,2\}, B=\left\{a, a^2+3\right\}$ ，若 $A \cap B=\{1\}$ ，则实数 $a$ 的值为 ＿＿＿＿.
+（2017·江苏文理·1）已知集合 $A=\{1,2\}, B=\left\{a, a^2+3\right\}$ ，若 $A \cap B=\{1\}$ ，则实数 $a$ 的值为 $\underline{\qquad\qquad}$.
 
 `````
 
 `````{admonition} 例题 10
 :class: note
 
-（2015·I卷文·1）已知集合 $A=\{x \mid x=3 n+2, n \in \mathbf{N}\}, B=\{6,8,10,12,14\}$ ，则 $A \cap B$ 的元素个数为 （ ）
+（2015·I卷文·1）已知集合 $A=\{x \mid x=3 n+2, n \in \mathbf{N}\}, B=\{6,8,10,12,14\}$ ，则 $A \cap B$ 的元素个数为 $\bigl(\qquad\bigr)$
 
-**A.** 5
+**A.** $5$
 
-**B.** 4
+**B.** $4$
 
-**C.** 3
+**C.** $3$
 
-**D.** 2
+**D.** $2$
 
 `````
 
@@ -421,7 +421,11 @@ $$
 
 这相当于求解集合 $A$ 和 $B$ 的交集大小，即 $|A \cap B|$。
 根据集合的容斥原理公式：
-$|A \cap B| = |A| + |B| - |A \cup B|$
+
+$$
+|A \cap B| = |A| + |B| - |A \cup B|
+$$
+
 代入数据得：
 $|A \cap B| = 50 + 55 - 80 = 25$，所以，有 25 名学生同时选修了数学和物理。
 
@@ -463,7 +467,7 @@ $$
 `````{admonition} 例题 13
 :class: note
 
-某中学的学生积极参加体育锻炼，其中有 $96 \%$ 的学生喜欢足球或游泳， $60 \%$ 的学生喜欢足球， $82 \%$ 的学生喜欢游泳，则该中学既喜欢足球又喜欢游泳的学生数占该校学生总数的比例是 （ ）
+某中学的学生积极参加体育锻炼，其中有 $96 \%$ 的学生喜欢足球或游泳， $60 \%$ 的学生喜欢足球， $82 \%$ 的学生喜欢游泳，则该中学既喜欢足球又喜欢游泳的学生数占该校学生总数的比例是 $\bigl(\qquad\bigr)$
 
 **A.** $62 \%$
 
@@ -478,7 +482,7 @@ $$
 `````{admonition} 例题 14
 :class: note
 
-已知集合 $\mathrm{U}=\mathrm{A} \cup \mathrm{B}$ 中有 $m$ 个元素， $\left(\mathrm{C}_{\mathrm{U}} \mathrm{A}\right) \cup\left(\mathrm{C}_{\mathrm{U}} \mathrm{B}\right)$ 中有 $n$ 个元素。若 $\mathrm{A} \cap \mathrm{B}$ 非空，则 $A \cap B$ 的元素个数为 （ ）
+已知集合 $\mathrm{U}=\mathrm{A} \cup \mathrm{B}$ 中有 $m$ 个元素， $\left(\mathrm{C}_{\mathrm{U}} \mathrm{A}\right) \cup\left(\mathrm{C}_{\mathrm{U}} \mathrm{B}\right)$ 中有 $n$ 个元素。若 $\mathrm{A} \cap \mathrm{B}$ 非空，则 $A \cap B$ 的元素个数为 $\bigl(\qquad\bigr)$
 
 **A.** $m n$
 

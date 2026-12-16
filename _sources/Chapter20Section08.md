@@ -3,21 +3,21 @@
 `````{admonition} 定义 · 复数的模
 :class: important
 
-设复数 $z=a+bi(a,b\in \mathbb{R})$, 我们把向量 $\overrightarrow{OZ}$ 的模叫做z的模, 记作 $|z|$, 且 $|z|=\sqrt{a^{2}+b^{2}}$.
+设复数 $z=a+bi(a,b\in \mathbb{R})$, 我们把向量 $\overrightarrow{OZ}$ 的模叫做$z$的模, 记作 $|z|$, 且 $|z|=\sqrt{a^{2}+b^{2}}$.
 
 `````
 
 `````{admonition} 例题 28
 :class: note
 
-设 $i$ 为虚数单位, 已知复数 $z=\frac{5}{a+i}$ 满足 $|z|=\sqrt{5}$, 其中 $a\in \mathbb{R}$ 且 $a>0$, 则 $z= \underline{ }$.
+设 $i$ 为虚数单位, 已知复数 $z=\frac{5}{a+i}$ 满足 $|z|=\sqrt{5}$, 其中 $a\in \mathbb{R}$ 且 $a>0$, 则 $z= \underline{\qquad\qquad}$.
 
 `````
 
 `````{admonition} 例题 29
 :class: note
 
-已知 $i$ 为虚数单位, 复数满足 $|z-2i|=|z|$, 则 $z$ 的虚部为 ＿＿＿＿.
+已知 $i$ 为虚数单位, 复数满足 $|z-2i|=|z|$, 则 $z$ 的虚部为 $\underline{\qquad\qquad}$.
 
 `````
 
@@ -25,7 +25,7 @@
 :class: note
 
 (2022 全国乙卷)
-已知 $z=1-2i$, 且 $z+a\overline{z}+b=0$, 其中a,b为实数, 则(   )
+已知 $z=1-2i$, 且 $z+a\overline{z}+b=0$, 其中a,$b$为实数, 则$\bigl(\qquad\bigr)$
 
 **A.** $a=1$, $b=-2$
 
@@ -60,7 +60,7 @@
 `````{admonition} 例题 31
 :class: note
 
-已知$\overline{z}$是复数$z$的共轭复数, 则下列式子中与$z\cdot\overline{z}$不相等的是(   )
+已知$\overline{z}$是复数$z$的共轭复数, 则下列式子中与$z\cdot\overline{z}$不相等的是$\bigl(\qquad\bigr)$
 
 **A.** $|\overline{z}^{2}|$
 
@@ -107,15 +107,15 @@
 :class: note
 
 (多选)
-设 $z_{1}$, $z_{2}$, $z_{3}$ 为复数, $z_{1}\ne0$, 下列命题中正确的是(   )
+设 $z_{1}$, $z_{2}$, $z_{3}$ 为复数, $z_{1}\ne0$, 下列命题中正确的是$\bigl(\qquad\bigr)$
 
-A.  若 $|z_{2}|=|z_{3}|$, 则 $z_{2}=\pm z_{3}$
+**A.** 若 $|z_{2}|=|z_{3}|$, 则 $z_{2}=\pm z_{3}$
 
-B.  若 $z_{1}z_{2}=z_{1}z_{3}$, 则 $z_{2}=z_{3}$
+**B.** 若 $z_{1}z_{2}=z_{1}z_{3}$, 则 $z_{2}=z_{3}$
 
-C.  若 $\overline{z}_{2}=z_{3}$, 则 $|z_{1}z_{2}|=|z_{1}z_{3}|$
+**C.** 若 $\overline{z}_{2}=z_{3}$, 则 $|z_{1}z_{2}|=|z_{1}z_{3}|$
 
-D.  若 $z_{1}z_{2}=|z_{1}|^{2}$, 则 $z_{1}=z_{2}$
+**D.** 若 $z_{1}z_{2}=|z_{1}|^{2}$, 则 $z_{1}=z_{2}$
 
 ````{admonition} 解答
 :class: tip dropdown
@@ -153,7 +153,7 @@ $$
 :class: note
 
 (2023 浙江温州三模)(多选)
-已知复数 $z_1, z_2$, 下列命题正确的是(   )
+已知复数 $z_1, z_2$, 下列命题正确的是$\bigl(\qquad\bigr)$
 
 **A.** $|z_{1}z_{2}|=|z_{1}|\cdot|z_{2}|$
 
@@ -187,7 +187,7 @@ $$
 `````{admonition} 例题 35
 :class: note
 
-若复数 $z=(1-i)(1+2 i)$ ，则复数 $z$ 的虚部为 ＿＿＿＿; $\left|\frac{(1-i)(1+2 i)}{1+\sqrt{3} i}\right|=$ ＿＿＿＿.
+若复数 $z=(1-i)(1+2 i)$ ，则复数 $z$ 的虚部为 $\underline{\qquad\qquad}$; $\left|\frac{(1-i)(1+2 i)}{1+\sqrt{3} i}\right|=$ $\underline{\qquad\qquad}$.
 
 `````
 
@@ -195,6 +195,6 @@ $$
 :class: note
 
 (15年高二下徐汇期中)
-若 $z=\frac{(1+i)^4(-1-\sqrt{3} i)^7}{(1-i)^{12}}$, 则 $|z|=$ ＿＿＿＿.
+若 $z=\frac{(1+i)^4\left(-1-\sqrt{3} i\right)^7}{(1-i)^{12}}$, 则 $|z|=$ $\underline{\qquad\qquad}$.
 
 `````

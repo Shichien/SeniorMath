@@ -185,14 +185,14 @@ $$
 `````{admonition} 例题 10
 :class: note
 
-在三棱锥$A - BCD$中，$AB = CD = 2,\ AD = BC = 3,\ AC = BD = 4$，则三棱锥$A - BCD$外接球的表面积为 ＿＿＿＿。
+在三棱锥$A - BCD$中，$AB = CD = 2,\ AD = BC = 3,\ AC = BD = 4$，则三棱锥$A - BCD$外接球的表面积为 $\underline{\qquad\qquad}$。
 
 `````
 
 `````{admonition} 例题 11
 :class: note
 
-已知三棱锥$A - BCD$，三组对棱两两相等，且$AB = CD = 1,\ AD = BC = \sqrt{3}$，若三棱锥$A - BCD$的外接球表面积为$\frac{9\pi}{2}$，则$AC = \underline{ }$。
+已知三棱锥$A - BCD$，三组对棱两两相等，且$AB = CD = 1,\ AD = BC = \sqrt{3}$，若三棱锥$A - BCD$的外接球表面积为$\frac{9\pi}{2}$，则$AC = \underline{\qquad\qquad}$。
 
 `````
 
@@ -251,19 +251,19 @@ $$
 
 ## 阶段性习题
 
-1. 如图，已知球的球心为$O$，$B, C, D, A$四点在球面上，$DA \perp$ 平面 $ABC$，且 $AB \perp BC$，$DA = AB = BC = \sqrt{2}$，球的体积等于＿＿＿＿。
+1. 如图，已知球的球心为$O$，$B, C, D, A$四点在球面上，$DA \perp$ 平面 $ABC$，且 $AB \perp BC$，$DA = AB = BC = \sqrt{2}$，球的体积等于$\underline{\qquad\qquad}$。
 
-1. 已知四面体 $P - ABC$ 四个顶点都在球 O 的球面上，若$PB \perp$ 平面  $ABC$，且$AB \perp AC$，$AB = PB = 2$，则球的表面积为＿＿＿＿。
+1. 已知四面体 $P - ABC$ 四个顶点都在球 O 的球面上，若$PB \perp$ 平面  $ABC$，且$AB \perp AC$，$AB = PB = 2$，则球的表面积为$\underline{\qquad\qquad}$。
 
-1. 已知三棱锥$S - ABC$中，$SA = BC = \sqrt{13}$，$SB = AC = \sqrt{5}$，$SC = AB = \sqrt{10}$，则三棱锥的外接球的表面积为＿＿＿＿。
+1. 已知三棱锥$S - ABC$中，$SA = BC = \sqrt{13}$，$SB = AC = \sqrt{5}$，$SC = AB = \sqrt{10}$，则三棱锥的外接球的表面积为$\underline{\qquad\qquad}$。
 
-1. 在古代将四个面都为直角三角形的四面体称之为鳖臑，已知四面体$A - BCD$为鳖臑，$AB \perp \text{平面}BCD$，且$AB = BC = \frac{\sqrt{3}}{6}CD$，若此四面体的体积为$\frac{8\sqrt{3}}{3}$，则其外接球的表面积为＿＿＿＿。
+1. 在古代将四个面都为直角三角形的四面体称之为鳖臑，已知四面体$A - BCD$为鳖臑，$AB \perp \text{平面}BCD$，且$AB = BC = \frac{\sqrt{3}}{6}CD$，若此四面体的体积为$\frac{8\sqrt{3}}{3}$，则其外接球的表面积为$\underline{\qquad\qquad}$。
 
-1. 在长方体$ABCD - A_1B_1C_1D_1$中，底面$ABCD$是边长为$3\sqrt{2}$的正方形，$AA_1 = 3$，$E$是线段$A_1B_1$上一点，若第二面角$A - BD - E$的正切值为3，则三棱锥$A - A_1D_1E$外接球的表面积为＿＿＿＿。
+1. 在长方体$ABCD - A_1B_1C_1D_1$中，底面$ABCD$是边长为$3\sqrt{2}$的正方形，$AA_1 = 3$，$E$是线段$A_1B_1$上一点，若第二面角$A - BD - E$的正切值为3，则三棱锥$A - A_1D_1E$外接球的表面积为$\underline{\qquad\qquad}$。
 
-1. 在三棱锥$A - BCD$中，$AB = CD = 6$，$AC = BD = AD = BC = 5$，则该三棱锥的外接球的体积为＿＿＿＿。
+1. 在三棱锥$A - BCD$中，$AB = CD = 6$，$AC = BD = AD = BC = 5$，则该三棱锥的外接球的体积为$\underline{\qquad\qquad}$。
 
-1. 已知四面体$ABCD$满足$AB = CD = \sqrt{6}$，$AC = AD = BC = BD = 2$，则四面体$ABCD$的外接球的表面积是＿＿＿＿.
+1. 已知四面体$ABCD$满足$AB = CD = \sqrt{6}$，$AC = AD = BC = BD = 2$，则四面体$ABCD$的外接球的表面积是$\underline{\qquad\qquad}$.
 
 ## 直棱柱模型
 

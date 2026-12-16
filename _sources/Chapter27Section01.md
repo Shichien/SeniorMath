@@ -29,16 +29,16 @@ $$
 
 求解下列圆的圆心和半径
 
-- 求 $(x+2)^2+(y-\sqrt{ln2})^2=e^9$ 的圆心和半径
+- 求 $(x+2)^2+\left(y-\sqrt{ln2}\right)^2=e^9$ 的圆心和半径
 
-- 求 $(x-\sqrt{3}-1)^2+(y+2)^2=18$ 的圆心和半径。
+- 求 $\left(x-\sqrt{3}-1\right)^2+(y+2)^2=18$ 的圆心和半径。
 
 `````
 
 `````{admonition} 例题 2
 :class: note
 
-动点 $A$ 在圆 $C: x^2+y^2-6 x-8 y+21=0$ 上运动，则点 $A$ 到 $x$ 轴的最近距离是 ＿＿＿＿
+动点 $A$ 在圆 $C: x^2+y^2-6 x-8 y+21=0$ 上运动，则点 $A$ 到 $x$ 轴的最近距离是 $\underline{\qquad\qquad}$
 
 `````
 
@@ -60,14 +60,14 @@ $$
 `````{admonition} 例题 3
 :class: note
 
-设 $a \in \mathbf{R}$ ．已知方程 $x^2+y^2-4 x+a=0$ 表示的曲线是一个圆，则 $a$ 的取值范围为 ＿＿＿＿
+设 $a \in \mathbf{R}$ ．已知方程 $x^2+y^2-4 x+a=0$ 表示的曲线是一个圆，则 $a$ 的取值范围为 $\underline{\qquad\qquad}$
 
 `````
 
 `````{admonition} 例题 4
 :class: note
 
-实数 $a>0$ ，圆 $C: x^2+y^2-4 x+a y=0$ 的面积为 $8 \pi$ ，则 $a=$ ＿＿＿＿
+实数 $a>0$ ，圆 $C: x^2+y^2-4 x+a y=0$ 的面积为 $8 \pi$ ，则 $a=$ $\underline{\qquad\qquad}$
 
 `````
 
@@ -91,7 +91,7 @@ $$
 `````{admonition} 例题 5
 :class: note
 
-下列方程一定表示圆的是 （其中 $a, b \in \mathbf{R}$）（ ）
+下列方程一定表示圆的是 （其中 $a, b \in \mathbf{R}$）$\bigl(\qquad\bigr)$
 
 **A.** $x^2+y^2=0$
 
@@ -166,7 +166,7 @@ $\triangle A B C$ 的三个顶点分别是 $A(4,0)$、$B(0,2)$ 、$C(3,1)$ ．
 `````{admonition} 例题 10
 :class: note
 
-已知圆 $C$ 经过 $P(-2,4), ~ Q(3,-1)$ 两点，且在 $x$ 轴上截得的弦长等于 6 ，则圆 $C$ 的一般方程为 ＿＿＿＿
+已知圆 $C$ 经过 $P(-2,4), ~ Q(3,-1)$ 两点，且在 $x$ 轴上截得的弦长等于 6 ，则圆 $C$ 的一般方程为 $\underline{\qquad\qquad}$
 
 `````
 
@@ -190,7 +190,7 @@ $\triangle A B C$ 的三个顶点分别是 $A(4,0)$、$B(0,2)$ 、$C(3,1)$ ．
 `````{admonition} 例题 11
 :class: note
 
-已知圆 $C$ 经过 $P(2,-2), ~ Q(0,-2)$ 两点，且在 $y$ 轴上截得的弦长等于 4 ，则圆 $C$ 的一般方程为 ＿＿＿＿
+已知圆 $C$ 经过 $P(2,-2), ~ Q(0,-2)$ 两点，且在 $y$ 轴上截得的弦长等于 4 ，则圆 $C$ 的一般方程为 $\underline{\qquad\qquad}$
 
 `````
 
@@ -200,7 +200,11 @@ $\triangle A B C$ 的三个顶点分别是 $A(4,0)$、$B(0,2)$ 、$C(3,1)$ ．
 设圆 $C$ 的方程为 $x^2+y^2+D x+E y+F=0$ ．
 
 由题意，将 $P(2,-2), ~ Q(0,-2)$ 代入圆的方程可得：
-$\left\{\begin{array}{l} 4+4+2D-2E+F=0 \\ 0+4+0D-2E+F=0 \end{array}\right.$
+
+$$
+\left\{\begin{array}{l} 4+4+2D-2E+F=0 \\ 0+4+0D-2E+F=0 \end{array}\right.
+$$
+
 即 $\left\{\begin{array}{l} 2D - 2E + F = -8 \\ -2E + F = -4 \end{array}\right.$ (1)
 
 在圆 $C$ 的方程中，令 $x=0$ ，得 $y^2+E y+F=0$ ．（2）
@@ -235,7 +239,7 @@ $\left\{\begin{array}{l} 4+4+2D-2E+F=0 \\ 0+4+0D-2E+F=0 \end{array}\right.$
 `````{admonition} 例题 12
 :class: note
 
-已知圆 $C:(x-1)^2+(y-2)^2=25$ ，直线 $l: m x-y-2 m=0$ ，则直线 $l$ 与圆 $C$ 的公共点个数为 （ ）
+已知圆 $C:(x-1)^2+(y-2)^2=25$ ，直线 $l: m x-y-2 m=0$ ，则直线 $l$ 与圆 $C$ 的公共点个数为 $\bigl(\qquad\bigr)$
 
 **A.** 0 个
 
@@ -250,7 +254,7 @@ $\left\{\begin{array}{l} 4+4+2D-2E+F=0 \\ 0+4+0D-2E+F=0 \end{array}\right.$
 `````{admonition} 例题 13
 :class: note
 
-已知直线 $l: x+y-2=0$ 与圆 $C: x^2+y^2=2$ ，点 $A(1,1)$ ，则下列说法正确的是 （ ）
+已知直线 $l: x+y-2=0$ 与圆 $C: x^2+y^2=2$ ，点 $A(1,1)$ ，则下列说法正确的是 $\bigl(\qquad\bigr)$
 
 **A.** 点 $A$ 在圆 $C$ 上，直线 $l$ 与圆 $C$ 相切
 
@@ -265,7 +269,7 @@ $\left\{\begin{array}{l} 4+4+2D-2E+F=0 \\ 0+4+0D-2E+F=0 \end{array}\right.$
 `````{admonition} 例题 14
 :class: note
 
-已知圆 $C$ 方程为 $x^2+y^2+2 x-4 y+\lambda=0$ ，则下列结论正确的是 （ ）
+已知圆 $C$ 方程为 $x^2+y^2+2 x-4 y+\lambda=0$ ，则下列结论正确的是 $\bigl(\qquad\bigr)$
 
 **A.** $\lambda$ 的取值范围为 $(-\infty, 5]$
 
@@ -289,7 +293,7 @@ $\left\{\begin{array}{l} 4+4+2D-2E+F=0 \\ 0+4+0D-2E+F=0 \end{array}\right.$
 `````{admonition} 例题 15
 :class: note
 
-圆 $x^2+y^2+m x-2 y-m=0$ 恒过的定点是 ＿＿＿＿．
+圆 $x^2+y^2+m x-2 y-m=0$ 恒过的定点是 $\underline{\qquad\qquad}$．
 
 `````
 
@@ -305,14 +309,14 @@ $\left\{\begin{array}{l} 4+4+2D-2E+F=0 \\ 0+4+0D-2E+F=0 \end{array}\right.$
 `````{admonition} 例题 16
 :class: note
 
-当 $m$ 变化时，圆 $x^2+y^2+(m+2) x+y-2=0$ 恒过定点 ＿＿＿＿
+当 $m$ 变化时，圆 $x^2+y^2+(m+2) x+y-2=0$ 恒过定点 $\underline{\qquad\qquad}$
 
 `````
 
 `````{admonition} 例题 17
 :class: note
 
-圆 $C: x^2+y^2+a x-2 a y-5=0$ 恒过的定点为 （ ）
+圆 $C: x^2+y^2+a x-2 a y-5=0$ 恒过的定点为 $\bigl(\qquad\bigr)$
 
 **A.** $(-2,1),(2,-1)$
 

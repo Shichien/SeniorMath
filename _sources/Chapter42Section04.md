@@ -79,17 +79,18 @@
 
 **答案：** C
 
-A．$PQ$ 与 $RS$ 是两条平行且相等的线段，故选项 A 不满足条件
+**A.** $PQ$ 与 $RS$ 是两条平行且相等的线段，故选项 A 不满足条件
 
-B．$PQ$ 与 $RS$ 是两条平行且相等的线段，故选项 B 也不满足条件
+**B.** $PQ$ 与 $RS$ 是两条平行且相等的线段，故选项 B 也不满足条件
 
-D．连接 $PR$，$SQ$
+**D.** 连接 $PR$，$SQ$
 
 由于 $PR$ 平行且等于 $\dfrac{1}{2}SQ$，故四边形 $SRPQ$ 为梯形
 
 故 $PQ$ 与 $RS$ 是两条相交直线，它们和棱交于同一个点，故选项 D 不满足条件
 ![第4讲  空间中的夹角与距离 · 图 339](images/fig-339.png)
-C．$PQ$ 与 $RS$ 是两条既不平行，又不相交的直线，故选项 C 满足条件
+
+**C.** $PQ$ 与 $RS$ 是两条既不平行，又不相交的直线，故选项 C 满足条件
 
 故选：C．
 
@@ -155,7 +156,9 @@ $\therefore A_1D\perp BC_1$，$\therefore A_1D$ 与 $BC_1$ 所成的角为 $90^{
 
 $\therefore EF\perp$ 平面 $ADD_1A_1$，又 $AF\subset$ 平面 $ADD_1A_1$
 
-$\therefore EF\perp AF$
+$$
+\therefore EF\perp AF
+$$
 
 $$
 \therefore \tan\alpha=\dfrac{AF}{EF}=\dfrac{\sqrt{5}}{2}
@@ -182,7 +185,9 @@ $$
 ![第4讲  空间中的夹角与距离 · 图 342](images/fig-342.png)
 在正方体 $ABCD-A'B'C'D'$ 中
 
-$\because CC'\parallel DD'$
+$$
+\because CC'\parallel DD'
+$$
 
 $\therefore \angle D'DH$ 或其补角为异面直线 $DH$ 与 $CC'$ 所成角
 
@@ -190,7 +195,9 @@ $\therefore \angle D'DH$ 或其补角为异面直线 $DH$ 与 $CC'$ 所成角
 
 $\therefore \triangle DD'H$ 为等腰直角三角形
 
-$\therefore \angle D'DH=45^{\circ}$
+$$
+\therefore \angle D'DH=45^{\circ}
+$$
 
 $\therefore$ 异面直线 $DH$ 与 $CC'$ 所成角的大小为 $45^{\circ}$
 
@@ -346,7 +353,9 @@ $$
 \begin{aligned} &V_{A-A_1B_1D_1}=\dfrac{1}{3}\times AA_1\times S_{\triangle A_1B_1D_1}=\dfrac{1}{3}\times 2\times\dfrac{1}{2}\times 4^2=\dfrac{16}{3}\\ &S_{\triangle AB_1D_1}=\dfrac{1}{2}\times\sqrt{4^2+2^2-\left(\dfrac{1}{2}\times 4\sqrt{2}\right)^2}\times 4\sqrt{2}=4\sqrt{6}\\ &V_{A_1-AB_1D_1}=\dfrac{1}{3}h\cdot S_{\triangle AB_1D_1}=\dfrac{1}{3}h\times 4\sqrt{6} \end{aligned}
 $$
 
-$\because V_{A-A_1B_1D_1}=V_{A_1-AB_1D_1}$
+$$
+\because V_{A-A_1B_1D_1}=V_{A_1-AB_1D_1}
+$$
 
 $$
 \therefore h=\dfrac{\dfrac{16}{3}}{\dfrac{4\sqrt{6}}{3}}=\dfrac{2\sqrt{6}}{3}
@@ -428,9 +437,13 @@ $\therefore$ 所求角为 $\angle BEO$
 
 $OE=\dfrac{1}{2}PA=\dfrac{\sqrt{2}}{2}$，易得 $BE=\sqrt{2}$
 
-$\therefore \cos\angle OEB=\dfrac{1}{2}$
+$$
+\therefore \cos\angle OEB=\dfrac{1}{2}
+$$
 
-$\therefore \angle OEB=\dfrac{\pi}{3}$
+$$
+\therefore \angle OEB=\dfrac{\pi}{3}
+$$
 
 故选：C．
 
@@ -464,7 +477,9 @@ $\therefore \angle OEB=\dfrac{\pi}{3}$
 
 $\because AB\perp$ 平面 $ADD_1A_1$，$A_1D\subset$ 平面 $ADD_1A_1$
 
-$\therefore AB\perp A_1D$
+$$
+\therefore AB\perp A_1D
+$$
 
 又 $A_1D\perp AD_1$，且 $AD_1\cap AB=A$
 
@@ -627,21 +642,31 @@ $$
 
 $\because$ 底面 $ABCD$ 是直角梯形，$AB\perp AD$，$AB\perp BC$，$AB=BC=2$
 
-$\therefore S_{\triangle BCD}=2$
+$$
+\therefore S_{\triangle BCD}=2
+$$
 
 $\because$ 侧棱 $SA\perp$ 底面 $ABCD$，且 $SA=AB=BC=2$，$AD=1$
 
 $\therefore SD=CD=\sqrt{5}$，$SC=2\sqrt{3}$
 
-$\therefore S_{\triangle SCD}=\dfrac{1}{2}\cdot 2\sqrt{3}\cdot\sqrt{5-3}=\sqrt{6}$
+$$
+\therefore S_{\triangle SCD}=\dfrac{1}{2}\cdot 2\sqrt{3}\cdot\sqrt{5-3}=\sqrt{6}
+$$
 
 设点 $B$ 到平面 $SCD$ 的距离为 $h$，则
 
-$\because V_{S-BCD}=V_{B-SCD}$
+$$
+\because V_{S-BCD}=V_{B-SCD}
+$$
 
-$\therefore \dfrac{1}{3}\cdot 2\cdot 2=\dfrac{1}{3}\cdot\sqrt{6}h$
+$$
+\therefore \dfrac{1}{3}\cdot 2\cdot 2=\dfrac{1}{3}\cdot\sqrt{6}h
+$$
 
-$\therefore h=\dfrac{2\sqrt{6}}{3}$
+$$
+\therefore h=\dfrac{2\sqrt{6}}{3}
+$$
 
 $\therefore$ 点 $B$ 到平面 $SCD$ 的距离为 $\dfrac{2\sqrt{6}}{3}$
 
@@ -711,7 +736,9 @@ $\therefore l\perp$ 平面 $POA$
 
 $\because PO\subset$ 平面 $POA$
 
-$\therefore l\perp PO$
+$$
+\therefore l\perp PO
+$$
 
 $\because PB\perp$ 平面 $\beta$，$l\subset\beta$
 
@@ -731,7 +758,9 @@ $\therefore \angle AOB$ 为二面角 $\alpha-l-\beta$ 的平面角
 
 又 $\because \angle PAO=\angle PBO=90^{\circ}$，$\angle APB=60^{\circ}$
 
-$\therefore \angle AOB=120^{\circ}$
+$$
+\therefore \angle AOB=120^{\circ}
+$$
 
 $\therefore$ 二面角 $\alpha-l-\beta$ 的大小是 $120^{\circ}$
 
@@ -765,15 +794,21 @@ $\because ABCD$ 为正方形
 
 $\therefore AO\perp BD$ 且 $O$ 为 $BD$ 中点
 
-$\because A_1B=A_1D$
+$$
+\because A_1B=A_1D
+$$
 
-$\therefore A_1O\perp BD$
+$$
+\therefore A_1O\perp BD
+$$
 
 $\therefore \angle A_1OA$ 为平面 $A_1BD$ 与平面 $ABCD$ 所成角
 
 设正方体的棱长为 $1$，则 $AO=\dfrac{1}{2}AC=\dfrac{\sqrt{2}}{2}$
 
-$\therefore \tan\angle A_1OA=\dfrac{AA_1}{AO}=\sqrt{2}$
+$$
+\therefore \tan\angle A_1OA=\dfrac{AA_1}{AO}=\sqrt{2}
+$$
 
 `````
 
@@ -844,7 +879,9 @@ $\therefore \angle ACS$（或其补角）是 $PB$ 与 $AC$ 所成的角
 
 $\because \triangle ACS$ 为正三角形
 
-$\therefore \angle ACS=60^{\circ}$
+$$
+\therefore \angle ACS=60^{\circ}
+$$
 
 $\therefore PB$ 与 $AC$ 所成的角是 $60^{\circ}$
 
@@ -930,7 +967,9 @@ $\therefore \angle OBD$ 就是直线 $BD$ 与平面 $ABC$ 所成的角
 
 在 $\mathrm{Rt}\triangle BOD$ 中，$BO=DO$
 
-$\therefore \angle OBD=45^{\circ}$
+$$
+\therefore \angle OBD=45^{\circ}
+$$
 
 即直线 $BD$ 与平面 $ABC$ 所成的角的大小为 $45^{\circ}$
 

@@ -19,7 +19,7 @@ $$
 方法一：
 
 $$
-\begin{aligned} (\sqrt{a}-\sqrt{b})^2\geq0 \iff a+b-2\sqrt{ab}\geq0 \iff \frac{a+b}{2}\geq\sqrt{ab} \end{aligned}
+\begin{aligned} \left(\sqrt{a}-\sqrt{b}\right)^2\geq0 \iff a+b-2\sqrt{ab}\geq0 \iff \frac{a+b}{2}\geq\sqrt{ab} \end{aligned}
 $$
 
 当且仅当$\sqrt{a}=\sqrt{b}$也即$a=b$时取等号。

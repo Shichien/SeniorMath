@@ -36,6 +36,6 @@
 
 1. 若 $f(x+2a) = f(x+a) - f(x)$，则 $y=f(x)$ 的一个周期为 $T=6a$。
 
-1. 若 $p>0$, $f(px)=f(px-\frac{p}{2})$, 则 $T=\frac{p}{2}$。
+1. 若 $p>0$, $f(px)=f\left(px-\frac{p}{2}\right)$, 则 $T=\frac{p}{2}$。
 
 `````

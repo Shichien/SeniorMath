@@ -14,7 +14,7 @@
 `````{admonition} 例题 6
 :class: note
 
-已知 $\triangle A B C$ 的周长为 20 ，且顶点 $B(0,-4), C(0,4)$ ，则顶点 $A$ 的轨迹方程是 （ ）
+已知 $\triangle A B C$ 的周长为 20 ，且顶点 $B(0,-4), C(0,4)$ ，则顶点 $A$ 的轨迹方程是 $\bigl(\qquad\bigr)$
 
 **A.** $\frac{x^2}{36}+\frac{y^2}{20}=1(x \neq 0)$
 

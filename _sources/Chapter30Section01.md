@@ -19,7 +19,7 @@
 `````{admonition} 例题 1
 :class: note
 
-已知曲线 $C: m x^2+n y^2=1$ ，下列结论正确的是 （ ）
+已知曲线 $C: m x^2+n y^2=1$ ，下列结论正确的是 $\bigl(\qquad\bigr)$
 
 - 若 $m>n>0$ ，则 $C$ 是椭圆，其焦点在 $y$ 轴上
 
@@ -36,7 +36,7 @@
 `````{admonition} 例题 2
 :class: note
 
-＂ $1<k<5$＂是方程＂$\frac{x^2}{k-1}+\frac{y^2}{5-k}=1$ 表示椭圆＂的 （ ）
+＂ $1<k<5$＂是方程＂$\frac{x^2}{k-1}+\frac{y^2}{5-k}=1$ 表示椭圆＂的 $\bigl(\qquad\bigr)$
 
 **A.** 充分不必要条件
 
@@ -51,7 +51,7 @@
 `````{admonition} 例题 3
 :class: note
 
-当 $m<2$ 时，方程 $\frac{x^2}{5-m}+\frac{y^2}{2-m}=1$ 表示的曲线是（ ）
+当 $m<2$ 时，方程 $\frac{x^2}{5-m}+\frac{y^2}{2-m}=1$ 表示的曲线是$\bigl(\qquad\bigr)$
 
 **A.** 焦点在 $x$ 轴的椭圆
 
@@ -66,28 +66,28 @@
 `````{admonition} 例题 4
 :class: note
 
-曲线 $C: \frac{x^2}{m^2-1}-\frac{y^2}{m}=1$ 是焦点在 $x$ 轴上的双曲线，则 $m$ 的取值范围为 ＿＿＿＿。
+曲线 $C: \frac{x^2}{m^2-1}-\frac{y^2}{m}=1$ 是焦点在 $x$ 轴上的双曲线，则 $m$ 的取值范围为 $\underline{\qquad\qquad}$。
 
 `````
 
 `````{admonition} 例题 5
 :class: note
 
-已知方程 $\frac{m x^2}{2-m}+\frac{y^2}{m-3}=1$ 所表示的曲线为双曲线，则 $m$ 的取值范围为 ＿＿＿＿。
+已知方程 $\frac{m x^2}{2-m}+\frac{y^2}{m-3}=1$ 所表示的曲线为双曲线，则 $m$ 的取值范围为 $\underline{\qquad\qquad}$。
 
 `````
 
 `````{admonition} 例题 6
 :class: note
 
-若双曲线 $\frac{x^2}{3-k}+\frac{y^2}{k-1}=1$ 的焦点在 $y$ 轴上，则实数 $k$ 的取值范围为 ＿＿＿＿。
+若双曲线 $\frac{x^2}{3-k}+\frac{y^2}{k-1}=1$ 的焦点在 $y$ 轴上，则实数 $k$ 的取值范围为 $\underline{\qquad\qquad}$。
 
 `````
 
 `````{admonition} 例题 7
 :class: note
 
-若方程 $m y^2+(2+m) x^2=1$ 表示焦点在 $x$ 轴上的双曲线，则实数 $m$ 的取值范围为 ＿＿＿＿。
+若方程 $m y^2+(2+m) x^2=1$ 表示焦点在 $x$ 轴上的双曲线，则实数 $m$ 的取值范围为 $\underline{\qquad\qquad}$。
 
 `````
 

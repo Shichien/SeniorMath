@@ -46,7 +46,7 @@
 因为 $\alpha$ 是第三象限角，所以 $\sin\alpha < 0$ 且 $\tan\alpha > 0$。
 
 根据平方关系 $\sin^2\alpha + \cos^2\alpha = 1$，有：
-$\sin^2\alpha = 1 - (-\frac{12}{13})^2 = 1 - \frac{144}{169} = \frac{25}{169}$。
+$\sin^2\alpha = 1 - \left(-\frac{12}{13}\right)^2 = 1 - \frac{144}{169} = \frac{25}{169}$。
 
 因为 $\sin\alpha < 0$，所以 $\sin\alpha = -\frac{5}{13}$。
 
@@ -66,7 +66,7 @@ $\tan\alpha = \frac{\sin\alpha}{\cos\alpha} = \frac{-5/13}{-12/13} = \frac{5}{12
 :class: note
 
 $$
-\text{已知：}\frac{\sin (2 \pi+\theta) \tan (\pi+\theta) \tan (3 \pi-\theta)}{\sin (\pi-\theta) \tan (-\pi-\theta)}=1 \text{，则} \sin ^2 \theta+3 \sin \theta \cos \theta+2 \cos ^2 \theta \text{的值是（ ）}
+\text{已知：}\frac{\sin (2 \pi+\theta) \tan (\pi+\theta) \tan (3 \pi-\theta)}{\sin (\pi-\theta) \tan (-\pi-\theta)}=1 \text{，则} \sin ^2 \theta+3 \sin \theta \cos \theta+2 \cos ^2 \theta \text{的值是}\bigl(\qquad\bigr)
 $$
 
 `````
@@ -85,7 +85,7 @@ $$
 `````{admonition} 例题 5
 :class: note
 
-已知 $\sin \theta=3 \cos \theta$ ，则 $\sin ^2 \theta-2 \sin \theta \cos \theta=$ （ ）
+已知 $\sin \theta=3 \cos \theta$ ，则 $\sin ^2 \theta-2 \sin \theta \cos \theta=$ $\bigl(\qquad\bigr)$
 
 **A.** $-\frac{3}{10}$
 
@@ -107,7 +107,7 @@ $$
 `````{admonition} 例题 6
 :class: note
 
-计算 $\sin(-600^\circ) + \cos(\frac{11\pi}{6})$ 的值。
+计算 $\sin(-600^\circ) + \cos\left(\frac{11\pi}{6}\right)$ 的值。
 
 `````
 
@@ -145,7 +145,7 @@ $$
 `````{admonition} 例题 7
 :class: note
 
-$\tan \left(\frac{\pi}{2}+\alpha\right)+\frac{\cos (\pi+\alpha)-\sin \left(\frac{\pi}{2}-\alpha\right)}{\cos \left(\frac{3 \pi}{2}-\alpha\right)}=$ ＿＿＿＿.
+$\tan \left(\frac{\pi}{2}+\alpha\right)+\frac{\cos (\pi+\alpha)-\sin \left(\frac{\pi}{2}-\alpha\right)}{\cos \left(\frac{3 \pi}{2}-\alpha\right)}=$ $\underline{\qquad\qquad}$.
 
 `````
 
@@ -176,14 +176,17 @@ $$
 
 因为 $\alpha, \beta$ 均为锐角，所以 $\sin\alpha > 0$ 且 $\sin\beta > 0$。
 
-由 $\cos\alpha = \frac{1}{7}$，得 $\sin\alpha = \sqrt{1 - (\frac{1}{7})^2} = \frac{4\sqrt{3}}{7}$。
+由 $\cos\alpha = \frac{1}{7}$，得 $\sin\alpha = \sqrt{1 - \left(\frac{1}{7}\right)^2} = \frac{4\sqrt{3}}{7}$。
 
 又因为 $\alpha+\beta \in (0, \pi)$，且 $\cos(\alpha+\beta)=-\frac{11}{14} < 0$，所以 $\alpha+\beta$ 是钝角。
 
-$\sin(\alpha+\beta) = \sqrt{1 - (-\frac{11}{14})^2} = \sqrt{\frac{75}{196}} = \frac{5\sqrt{3}}{14}$。
+$\sin(\alpha+\beta) = \sqrt{1 - \left(-\frac{11}{14}\right)^2} = \sqrt{\frac{75}{196}} = \frac{5\sqrt{3}}{14}$。
 
-$\cos\beta = \cos((\alpha+\beta)-\alpha) = \cos(\alpha+\beta)\cos\alpha + \sin(\alpha+\beta)\sin\alpha$
-$= (-\frac{11}{14})(\frac{1}{7}) + (\frac{5\sqrt{3}}{14})(\frac{4\sqrt{3}}{7}) = -\frac{11}{98} + \frac{60}{98} = \frac{49}{98} = \frac{1}{2}$。
+$$
+\cos\beta = \cos((\alpha+\beta)-\alpha) = \cos(\alpha+\beta)\cos\alpha + \sin(\alpha+\beta)\sin\alpha
+$$
+
+$= \left(-\frac{11}{14}\right)\left(\frac{1}{7}\right) + \left(\frac{5\sqrt{3}}{14}\right)\left(\frac{4\sqrt{3}}{7}\right) = -\frac{11}{98} + \frac{60}{98} = \frac{49}{98} = \frac{1}{2}$。
 
 `````
 
@@ -207,7 +210,7 @@ $$
 `````{admonition} 例题 9
 :class: note
 
-已知锐角 $\theta$ 满足方程 $2 \sin (\pi-\theta)+\cos (\pi+\theta)=1$ ，则 $\cos 2 \theta$ 的值为 ＿＿＿＿.
+已知锐角 $\theta$ 满足方程 $2 \sin (\pi-\theta)+\cos (\pi+\theta)=1$ ，则 $\cos 2 \theta$ 的值为 $\underline{\qquad\qquad}$.
 
 `````
 
@@ -233,7 +236,7 @@ $$
 
 1. 整个式子的符号和 $sin$ 的正负一致。
 
-1. $\varphi$ 的取值范围是 $(-\frac{\pi}{2}, \frac{\pi}{2})$。
+1. $\varphi$ 的取值范围是 $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$。
 
 `````
 
@@ -258,7 +261,7 @@ $$
 
 求下列函数的值域．
 
-1. $f(x)=\cos x(\sin x+\sqrt{3} \cos x)-\frac{\sqrt{3}}{2} \quad\left(x \in\left[0, \frac{\pi}{2}\right]\right)$ ；
+1. $f(x)=\cos x\left(\sin x+\sqrt{3} \cos x\right)-\frac{\sqrt{3}}{2} \quad\left(x \in\left[0, \frac{\pi}{2}\right]\right)$ ；
 
 1. $y=\cos ^2 x+\sin x-1$ ；
 

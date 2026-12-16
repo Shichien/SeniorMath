@@ -13,19 +13,31 @@
 
 余弦定理：
 
-$a^2=b^2+c^2-2bc\cos A$
+$$
+a^2=b^2+c^2-2bc\cos A
+$$
 
-$b^2=a^2+c^2-2ac\cos A$
+$$
+b^2=a^2+c^2-2ac\cos A
+$$
 
-$c^2=a^2+b^2-2ab\cos A$
+$$
+c^2=a^2+b^2-2ab\cos A
+$$
 
 三角比转换：
 
-$\sin(180^\circ - \alpha)=\sin \alpha$
+$$
+\sin(180^\circ - \alpha)=\sin \alpha
+$$
 
-$\cos(180^\circ - \alpha)=-\cos \alpha$
+$$
+\cos(180^\circ - \alpha)=-\cos \alpha
+$$
 
-$\tan(180^\circ - \alpha)=-\tan \alpha$
+$$
+\tan(180^\circ - \alpha)=-\tan \alpha
+$$
 
 设$\angle A$为最大角：
 

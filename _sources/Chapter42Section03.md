@@ -441,7 +441,7 @@ $\because PA\perp$ 矩形 $ABCD$，$\therefore$ 由直线与平面垂直的性�
 `````{admonition} 例题 69 · ★★★☆☆
 :class: note
 
-如图，在 $\text{Rt}\triangle ABC$ 中，$\angle ABC=90^{\circ}$，$P$ 为 $\triangle ABC$ 所在平面外一点，$PA\perp$ 平面 $ABC$，则四面体 $P-ABC$ 中共有（ ）个直角三角形．
+如图，在 $\text{Rt}\triangle ABC$ 中，$\angle ABC=90^{\circ}$，$P$ 为 $\triangle ABC$ 所在平面外一点，$PA\perp$ 平面 $ABC$，则四面体 $P-ABC$ 中共有$\bigl(\qquad\bigr)$个直角三角形．
 ![第3讲  空间中的垂直关系 · 图 322](images/fig-322.png)
 
 **A.** $4$
@@ -543,13 +543,13 @@ $\because$ 在 $\triangle ABC$ 中，$PA\perp$ 面 $ABC$，$AB=AC$，$D$ 是 $BC
 
 **答案：** C
 
-A．平面 $\alpha\perp$ 平面 $\gamma$，平面 $\beta\perp$ 平面 $\gamma$，$\alpha\cap\beta=l$，则 $l\perp\gamma$，命题正确；
+**A.** 平面 $\alpha\perp$ 平面 $\gamma$，平面 $\beta\perp$ 平面 $\gamma$，$\alpha\cap\beta=l$，则 $l\perp\gamma$，命题正确；
 
-B．平面 $\alpha\perp$ 平面 $\beta$，不妨设 $\alpha\cap\beta=a$，作直线 $b\parallel a$，且 $b\subset\alpha$，则 $b\parallel \beta$，命题正确；
+**B.** 平面 $\alpha\perp$ 平面 $\beta$，不妨设 $\alpha\cap\beta=a$，作直线 $b\parallel a$，且 $b\subset\alpha$，则 $b\parallel \beta$，命题正确；
 
-C．平面 $\alpha\perp$ 平面 $\beta$，过 $\alpha$ 与 $\beta$ 交线上的点作交线的垂线时，该垂线不一定垂直于 $\beta$，命题错误；
+**C.** 平面 $\alpha\perp$ 平面 $\beta$，过 $\alpha$ 与 $\beta$ 交线上的点作交线的垂线时，该垂线不一定垂直于 $\beta$，命题错误；
 
-D．假设平面 $\alpha$ 内存在直线垂直于平面 $\beta$，则平面 $\alpha$ 垂直于平面 $\beta$，这与已知平面 $\alpha$ 与平面 $\beta$ 不垂直矛盾，所以假设不成立，命题正确．
+**D.** 假设平面 $\alpha$ 内存在直线垂直于平面 $\beta$，则平面 $\alpha$ 垂直于平面 $\beta$，这与已知平面 $\alpha$ 与平面 $\beta$ 不垂直矛盾，所以假设不成立，命题正确．
 
 故选：C．
 
@@ -718,13 +718,13 @@ $$
 
 作 $AE\perp BD$，$CF\perp BD$，依题意，$AB=1$，$BC=\sqrt{2}$，$AE=CF=\dfrac{\sqrt{6}}{3}$，$BE=EF=FD=\dfrac{\sqrt{3}}{3}$．
 
-A．若存在某个位置，使得直线 $AC$ 与直线 $BD$ 垂直，则 $\because BD\perp AE$，$\therefore BD\perp$ 平面 $AEC$，从而 $BD\perp EC$，这与已知矛盾，排除 A；
+**A.** 若存在某个位置，使得直线 $AC$ 与直线 $BD$ 垂直，则 $\because BD\perp AE$，$\therefore BD\perp$ 平面 $AEC$，从而 $BD\perp EC$，这与已知矛盾，排除 A；
 
-B．若存在某个位置，使得直线 $AB$ 与直线 $CD$ 垂直，则 $CD\perp$ 平面 $ABC$，平面 $ABC\perp$ 平面 $BCD$．取 $BC$ 中点 $M$，连接 $ME$，则 $ME\perp BD$，$\therefore \angle AEM$ 就是二面角 $A-BD-C$ 的平面角，此角显然存在，即当 $A$ 在底面上的射影位于 $BC$ 的中点时，直线 $AB$ 与直线 $CD$ 垂直，故 B 正确；
+**B.** 若存在某个位置，使得直线 $AB$ 与直线 $CD$ 垂直，则 $CD\perp$ 平面 $ABC$，平面 $ABC\perp$ 平面 $BCD$．取 $BC$ 中点 $M$，连接 $ME$，则 $ME\perp BD$，$\therefore \angle AEM$ 就是二面角 $A-BD-C$ 的平面角，此角显然存在，即当 $A$ 在底面上的射影位于 $BC$ 的中点时，直线 $AB$ 与直线 $CD$ 垂直，故 B 正确；
 
-C．若存在某个位置，使得直线 $AD$ 与直线 $BC$ 垂直，则 $BC\perp$ 平面 $ACD$，从而平面 $ACD\perp$ 平面 $BCD$，即 $A$ 在底面 $BCD$ 上的射影应位于线段 $CD$ 上，这是不可能的，排除 C；
+**C.** 若存在某个位置，使得直线 $AD$ 与直线 $BC$ 垂直，则 $BC\perp$ 平面 $ACD$，从而平面 $ACD\perp$ 平面 $BCD$，即 $A$ 在底面 $BCD$ 上的射影应位于线段 $CD$ 上，这是不可能的，排除 C；
 
-D．由上所述，可排除 D．
+**D.** 由上所述，可排除 D．
 
 故选：B．
 

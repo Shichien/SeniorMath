@@ -3,7 +3,7 @@
 `````{admonition} 例题 116
 :class: note
 
-数列 $\left\{a_n\right\}$ 的前 $n$ 项和为 $S_n$ ，则下列说法不正确的是 （ ）
+数列 $\left\{a_n\right\}$ 的前 $n$ 项和为 $S_n$ ，则下列说法不正确的是 $\bigl(\qquad\bigr)$
 
 **A.** 若 $a_n=-2 n+13$ ，则数列 $\left\{a_n\right\}$ 的前 5 项和 $S_5$ 最大
 
@@ -18,14 +18,14 @@
 `````{admonition} 例题 117
 :class: note
 
-已知等差数列 $\left\{a_n\right\}$ 的前 $n$ 项和为 $S_n$ ，若 $a_1=29$ ，且 $S_{10}=S_{20}$ ，则 $S_n$ 的最大值为 ＿＿＿＿.
+已知等差数列 $\left\{a_n\right\}$ 的前 $n$ 项和为 $S_n$ ，若 $a_1=29$ ，且 $S_{10}=S_{20}$ ，则 $S_n$ 的最大值为 $\underline{\qquad\qquad}$.
 
 `````
 
 `````{admonition} 例题 118
 :class: note
 
-数列 $\left\{a_n\right\}$ 的前 $n$ 项和为 $S_n$ ，已知 $S_n=-n^2+7 n$ ，则下列说法正确的是 （ ）
+数列 $\left\{a_n\right\}$ 的前 $n$ 项和为 $S_n$ ，已知 $S_n=-n^2+7 n$ ，则下列说法正确的是 $\bigl(\qquad\bigr)$
 
 **A.** $\left\{a_n\right\}$ 是递增数列
 
@@ -40,15 +40,15 @@
 `````{admonition} 例题 119
 :class: note
 
-已知等差数列 $\left\{a_n\right\}$ 的首项为 20 ，公差为 -2 ，则数列 $\left\{a_n\right\}$ 的前 $n$ 项和 $S_n$ 的最大值为 （ ）
+已知等差数列 $\left\{a_n\right\}$ 的首项为 20 ，公差为 -2 ，则数列 $\left\{a_n\right\}$ 的前 $n$ 项和 $S_n$ 的最大值为 $\bigl(\qquad\bigr)$
 
-**A.** 100
+**A.** $100$
 
-**B.** 108
+**B.** $108$
 
-**C.** 112
+**C.** $112$
 
-**D.** 110
+**D.** $110$
 
 `````
 
@@ -79,6 +79,6 @@
 `````{admonition} 例题 122
 :class: note
 
-在数列 $\left\{a_n\right\}$ 中，$a_1=2, a_2=8$ ，且对任意的 $n \in \mathbf{N}^*$ ，都有 $a_{n+2}=4 a_{n+1}-4 a_n$ ，则 $\left\{a_n\right\}$ 的通项公式为 $\qquad$ $\therefore$ 若 $b_n=\left\{\begin{array}{l}\frac{n}{a_n}, n=2 k-1, k \in \mathbf{N}^* \\ \log _2 \frac{n}{a_n}, n=2 k, k \in \mathbf{N}^*\end{array}\right.$ ，则数列 $\left\{b_n\right\}$ 的前 $n$ 项和 $T_n=$ ＿＿＿＿．
+在数列 $\left\{a_n\right\}$ 中，$a_1=2, a_2=8$ ，且对任意的 $n \in \mathbf{N}^*$ ，都有 $a_{n+2}=4 a_{n+1}-4 a_n$ ，则 $\left\{a_n\right\}$ 的通项公式为 $\underline{\qquad\qquad}$ $\therefore$ 若 $b_n=\left\{\begin{array}{l}\frac{n}{a_n}, n=2 k-1, k \in \mathbf{N}^* \\ \log _2 \frac{n}{a_n}, n=2 k, k \in \mathbf{N}^*\end{array}\right.$ ，则数列 $\left\{b_n\right\}$ 的前 $n$ 项和 $T_n=$ $\underline{\qquad\qquad}$．
 
 `````

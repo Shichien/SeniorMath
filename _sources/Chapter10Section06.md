@@ -22,7 +22,9 @@ $\angle ABC=45^\circ$由一个正切值为$\frac{1}{2}$和一个正切值为$\fr
 
 使用两角和正切公式求出$\angle ABC$的正切值如下：
 
-$\tan \angle ABC=\frac{\frac{1}{2}+\frac{1}{3}}{1-\frac{1}{2}\cdot \frac{1}{3}}=1$
+$$
+\tan \angle ABC=\frac{\frac{1}{2}+\frac{1}{3}}{1-\frac{1}{2}\cdot \frac{1}{3}}=1
+$$
 
 `````
 

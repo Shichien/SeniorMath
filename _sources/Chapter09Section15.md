@@ -63,9 +63,9 @@
 `````{admonition} 习题 33
 :class: note
 
-如图，四边形$ABCD$中，$AD\parallel \parallel BC,\frac{FG}{DG}=\frac{AD}{CE}.$
+如图，四边形$ABCD$中，$AD\parallel BC,\frac{FG}{DG}=\frac{AD}{CE}.$
 
-(1)求证：$AB \parallel \parallel CB$;
+(1)求证：$AB \parallel CB$;
 
 (2)若$AD^2=DG\cdot DE$，求证：$\frac{EG^2}{CE^2}=\frac{AG}{AC}.$
 
