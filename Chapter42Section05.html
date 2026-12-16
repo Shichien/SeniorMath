@@ -1,0 +1,1542 @@
+
+<!DOCTYPE html>
+
+
+<html lang="zh-CN" data-content_root="./" data-theme="auto">
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>第5讲 向量法解立体几何 &#8212; 初高中数学讲义</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "auto";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "auto";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=bfa9cc4a" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="_static/documentation_options.js?v=15296eb0"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script src="_static/translations.js?v=beaddf03"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script>window.MathJax = {"svg": {"fontCache": "local"}, "options": {"enableMenu": false, "processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter42Section05';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="_static/reader.js?v=88b33dd1"></script>
+    
+    <link rel="icon" href="_static/cover.svg"/>
+    <link rel="index" title="索引" href="genindex.html" />
+    <link rel="search" title="搜索" href="search.html" />
+    <link rel="next" title="第6讲 基础测试卷" href="Chapter42Section06.html" />
+    <link rel="prev" title="第4讲 空间中的夹角与距离" href="Chapter42Section04.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="zh-CN"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="auto">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">跳转至主要内容</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>回到顶部</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="版本警告"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="网页导航">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="搜索" aria-label="搜索" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">搜索</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="搜索" aria-label="搜索" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">搜索</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="当前页面">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">初高中数学讲义</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="搜索" aria-label="搜索" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">搜索</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">初中数学</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="Chapter01.html">初中数学讲义</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Chapter02.html">二次根式</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Chapter03.html">全等三角形</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter04.html">反比例函数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter04Section01.html">反比例函数与一次函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter04Section02.html">反比例函数与四边形</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter05.html">一次函数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section01.html">斜率与截距</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section02.html">平移与对称</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section03.html">垂直直线的斜率关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section04.html">直线交点与方程解的关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section05.html">一次函数与不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section06.html">一次函数中的坐标轴问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section07.html">一次函数中的面积问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section08.html">一次函数过定点问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section09.html">一次函数与将军饮马问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section10.html">一次函数夹角问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section11.html">一次函数几何综合</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section12.html">一次函数图像分析</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section13.html">一次函数与实际应用</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section14.html">点到直线距离公式</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter06.html">代数方程</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter06Section01.html">一元一次方程与不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter06Section02.html">一元二次方程与不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter06Section03.html">分式方程</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter06Section04.html">无理方程</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter06Section05.html">根与增根问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter06Section06.html">高次方程组的解法</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter06Section07.html">方程组</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter06Section08.html">应用</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter07.html">四边形</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section01.html">多边形</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section02.html">平行四边形基础</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section03.html">平行四边形的坐标</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section04.html">平行四边形的对称中心</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section05.html">面积问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section06.html">矩形基础</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section07.html">腰双高模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section08.html">翻折问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section09.html">四边形与勾股定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section10.html">菱形基础</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section11.html">内角为<span class="math notranslate nohighlight">\(60^\circ\)</span>的菱形</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section12.html">正方形基础</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section13.html">旋转模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section14.html">十字架模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section15.html">外角平分线模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section16.html">半角模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section17.html">对称性</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section18.html">手拉手模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section19.html">三垂直模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section20.html">最值问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section21.html">梯形基础</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section22.html">直角梯形</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section23.html">等腰梯形</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section24.html">蝴蝶定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section25.html">中位线</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section26.html">中点四边形</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section27.html">平面向量</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter08.html">概率</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter08Section01.html">列表法与树形图法</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter08Section02.html">概率加法原理和乘法原理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter08Section03.html">有放回与无放回</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter08Section04.html">抽奖问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter08Section05.html">几何概型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter08Section06.html">简单的排列组合</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter09.html">相似三角形</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section01.html">比例</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section02.html">比例线段与黄金比例</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section03.html">面积法</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section04.html">平行线分线段成比例</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section05.html">三角形一边的平行线</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section06.html">梯形中的比例线段</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section07.html">三平行模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section08.html">三角形内接矩形</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section09.html">线束定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section10.html">三角形的重心</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section11.html">角平分线定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section12.html">*梅涅劳斯定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section13.html">*塞瓦定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section14.html">相似三角形的判定</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section15.html">相似三角形的性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section16.html">隐圆与相似</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section17.html">三角形的垂心</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section18.html">一线三等角</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section19.html">旋转相似</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section20.html">射影定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section21.html">实数与向量相乘与向量的线性运算</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter10.html">锐角的三角比</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter10Section01.html">锐角的三角比及其性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter10Section02.html">特殊角的三角比</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter10Section03.html">解直角三角形</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter10Section04.html">*直线斜率与倾斜角正切值</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter10Section05.html">*正弦定理和余弦定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter10Section06.html">*正切两角和差公式与45度角模型</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter11.html">二次函数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter11Section01.html">二次函数的解析式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter11Section02.html">二次函数的图像与性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter11Section03.html">二次函数的图像变换</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter11Section04.html">二次函数最值</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter11Section05.html">二次函数与方程不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter11Section06.html">*二次函数与直线型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter11Section07.html">*二次函数与角平分线</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter11Section08.html">*抛物线的焦点与准线</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter12.html">圆</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section01.html">圆的确定</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section02.html">圆心角、弧、弦、弦心距的关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section03.html">垂径定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section04.html">*圆周角定理与弦切角定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section05.html">点和圆的位置关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section06.html">直线和圆的位置关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section07.html">圆和圆的位置关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section08.html">正多边形与圆</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section09.html">*三角形的外接圆与内切圆</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section10.html">*圆内接四边形与托勒密定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section11.html">*四点共圆</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section12.html">*圆幂定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section13.html">*阿基米德折弦定理</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter13.html">统计初步</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter13Section01.html">数据整理与表示</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter13Section02.html">反映一组数据平均水平、波动程度、数据分布的量</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">高中数学</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter14.html">初高衔接</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter14Section01.html">一次函数与二次函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter14Section02.html">二次函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter14Section03.html">因式分解</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter14Section04.html">绝对值</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter15.html">集合</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section01.html">集合</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section02.html">集合的韦恩图</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section03.html">数集的最大数与最小数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section04.html">区间表示法</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section05.html">点集</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section06.html">子集和真子集</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section07.html">空集</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section08.html">集合中的定义域问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section09.html">集合中的动态区间问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section10.html">集合中的取整数问题</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter16.html">不等式</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter16Section01.html">不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter16Section02.html">解各种不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter16Section03.html">基本不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter16Section04.html">柯西不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter16Section05.html">绝对值不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter16Section06.html">不等式证明</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter16Section07.html">有理不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter16Section08.html">无理不等式</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="Chapter17.html">命题逻辑</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter18.html">函数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter18Section01.html">函数的定义域</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter18Section02.html">函数的性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter18Section03.html">反函数</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter19.html">幂指对函数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section01.html">幂函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section02.html">指数函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section03.html">对数函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section04.html">值域</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section05.html">函数的周期性</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section06.html">函数的对称性</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section07.html">对称性与周期性的关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section08.html">复合函数与图像变换</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section09.html">抽象函数模型与特值法</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section10.html">分段函数</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter20.html">复数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section01.html">复数的概念</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section02.html">复数的四则运算</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section03.html">复数相等</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section04.html">共轭复数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section05.html">复数比大小</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section06.html">复数解的共轭性</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section07.html">复数的几何意义</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section08.html">复数的模长</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section09.html">复数的高次方运算</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section10.html">复数与曲线</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section11.html">复数的新定义</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter21.html">三角函数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter21Section01.html">三角函数线</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter21Section02.html">特殊角的三角函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter21Section03.html"><span class="math notranslate nohighlight">\(y=\sin x\)</span> 的图像与性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter21Section04.html"><span class="math notranslate nohighlight">\(y=\cos x\)</span> 的图像与性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter21Section05.html"><span class="math notranslate nohighlight">\(y=A\sin(\omega x+\phi)\)</span> 的性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter21Section06.html">特殊公式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter21Section07.html">反三角函数的图像</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter22.html">解三角形</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter22Section01.html">正弦定理与余弦定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter22Section02.html">复杂式子的化简</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter22Section03.html">对边对角模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter22Section04.html">中线和角平分线模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter22Section05.html">特殊模型与最值、范围问题</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter23.html">向量</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter23Section01.html">向量</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter23Section02.html">向量的运算</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter23Section03.html">向量的坐标表示</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter23Section04.html">极化恒等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter23Section05.html">投影</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter24.html">立体几何</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section01.html">异面直线</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section02.html">外接球</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section03.html">立体几何的几何法证明</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section04.html">线线平行 (Line-Line Parallel)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section05.html">线面平行 (Line-Plane Parallel)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section06.html">线面垂直 (Line-Plane Perpendicular)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section07.html">面面垂直 (Plane-Plane Perpendicular)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section08.html">证明线面垂直</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section09.html">异面直线所成的角</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section10.html">空间中的动点和距离问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section11.html">计算空间距离</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section12.html">建系法探究空间关系</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter25.html">数列</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter25Section01.html">数列的基本概念</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter25Section02.html">等差数列</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter25Section03.html">等比数列</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter25Section04.html">数列的求和</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter25Section05.html">数列的递推关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter25Section06.html">其他题型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter25Section07.html">数列习题</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter26.html">直线</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter26Section01.html">直线的基本概念</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter26Section02.html">直线相关的题型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter26Section03.html">直线题库</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter27.html">圆</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter27Section01.html">圆的基本概念</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter27Section02.html">圆的相关题型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter27Section03.html">直线和圆的位置关系</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="Chapter28.html">椭圆曲线</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter29.html">椭圆</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section01.html">椭圆的推导</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section02.html">椭圆的长短轴和焦距</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section03.html">求椭圆中的参数 <span class="math notranslate nohighlight">\(a,b,c\)</span></a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section04.html">椭圆的离心率</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section05.html">与焦点有关的性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section06.html">求椭圆的离心率</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section07.html">椭圆中的最值问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section08.html">综合练习</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section09.html">椭圆的大题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section10.html">椭圆 CheetSheet</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section11.html">椭圆中常见的二级结论</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section12.html">轨迹问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section13.html">三角换元在椭圆中的应用</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section14.html">圆锥曲线中的大题解法</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter30.html">双曲线</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter30Section01.html">双曲线</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter30Section02.html">双曲线中常见的二级结论</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter31.html">抛物线</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter31Section01.html">抛物线的定义</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter31Section02.html">抛物线的单点设法</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter31Section03.html">抛物线和直线的联立</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter31Section04.html">二级结论</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter32.html">极点极线</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter32Section01.html">极点极线</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter33.html">导数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter33Section01.html">导数的基础概念</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter33Section02.html">导数的几何意义</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter33Section03.html">导数的计算</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter33Section04.html">利用导数的几何意义求解问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter33Section05.html">借助导数研究函数单调性与极值</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter33Section06.html">特殊的几种函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter33Section07.html">对数糖水不等式</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter34.html">概率</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter34Section01.html">概率模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter34Section02.html">概率计算</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter35.html">排列组合</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter35Section01.html">排列组合的定义</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter35Section02.html">二项式定理</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter36.html">统计</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter36Section01.html">方差</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter37.html">补考复习</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter37Section01.html">直线的基本概念</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter37Section02.html">三、解答题</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="Chapter38.html">Todo</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter39.html">参考文献</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter39Section01.html">参考文献</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter40.html">鸽巢原理</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter40Section01.html">鸽巢原理</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter41.html">函数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter41Section01.html">函数的基本性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter41Section02.html">对数函数常用运算性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter41Section03.html">三角函数的正割和余割</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter41Section04.html">讨论式的诱导公式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter41Section05.html">和差化积和积化和差</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter41Section06.html">平方关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter41Section07.html">反三角函数</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">专题训练</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="Chapter42.html">一轮闯关训练 · 立体几何</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="Chapter42Section01.html">第1讲  空间几何体</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter42Section02.html">第2讲  空间中的平行关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter42Section03.html">第3讲  空间中的垂直关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter42Section04.html">第4讲  空间中的夹角与距离</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">第5讲  向量法解立体几何</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter42Section06.html">第6讲  基础测试卷</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter42Section07.html">第7讲  中档检测卷</a></li>
+</ul>
+</details></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/Shichien/SeniorMath" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="源码库"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/Shichien/SeniorMath/edit/online/docs/Chapter42Section05.md" target="_blank"
+   class="btn btn-sm btn-source-edit-button dropdown-item"
+   title="Suggest edit"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-pencil-alt"></i>
+  </span>
+<span class="btn__text-container">Suggest edit</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="下载此页面">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/Chapter42Section05.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="下载源文件"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="列印成 PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="全屏模式"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="亮色"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="暗色"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="搜索" aria-label="搜索" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>第5讲  向量法解立体几何</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> 目录 </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">夯基础</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">空间直角坐标系</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">空间向量的概念和基本定理</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id5">空间向量的数量积</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id6">直线的方向向量</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id7">平面的法向量</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id8">刷中档</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id9">空间直角坐标系</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id10">直线的方向向量</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id11">用空间向量计算线线角</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id12">用空间向量计算线面角</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id13">用空间向量计算二面角</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id14">提能力</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id15">用空间向量求距离</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id16">用空间向量计算线面角</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id17">用空间向量计算二面角</a></li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<h1>第5讲  向量法解立体几何<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
+<section id="id2">
+<h2>夯基础<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
+<section id="id3">
+<h3>空间直角坐标系<a class="headerlink" href="#id3" title="Link to this heading">#</a></h3>
+<div class="note admonition">
+<p class="admonition-title">例题 105 · ★☆☆☆☆</p>
+<p>如图所示，正方体 <span class="math notranslate nohighlight">\(ABCD-A_1B_1C_1D_1\)</span> 的棱长为 <span class="math notranslate nohighlight">\(1\)</span>，则点 <span class="math notranslate nohighlight">\(B_1\)</span> 的坐标是
+<img alt="第5讲  向量法解立体几何 · 图 365" src="_images/fig-365.png" /></p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\((1,0,0)\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\((1,0,1)\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\((1,1,1)\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\((1,1,0)\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> C</p>
+<p>根据题意，可得</p>
+<p><span class="math notranslate nohighlight">\(\because\)</span> 正方体 <span class="math notranslate nohighlight">\(ABCD-A_1B_1C_1D_1\)</span> 的棱长为 <span class="math notranslate nohighlight">\(1\)</span></p>
+<p><span class="math notranslate nohighlight">\(\therefore\)</span> 点 <span class="math notranslate nohighlight">\(B_1\)</span> 在 <span class="math notranslate nohighlight">\(x\)</span> 轴上的射影点为 <span class="math notranslate nohighlight">\(A(1,0,0)\)</span>，可得 <span class="math notranslate nohighlight">\(B_1\)</span> 的横坐标为 <span class="math notranslate nohighlight">\(1\)</span></p>
+<p>点 <span class="math notranslate nohighlight">\(B_1\)</span> 在 <span class="math notranslate nohighlight">\(y\)</span> 轴上的射影点为 <span class="math notranslate nohighlight">\(C(0,1,0)\)</span>，可得 <span class="math notranslate nohighlight">\(B_1\)</span> 的纵坐标为 <span class="math notranslate nohighlight">\(1\)</span></p>
+<p>点 <span class="math notranslate nohighlight">\(B_1\)</span> 在 <span class="math notranslate nohighlight">\(z\)</span> 轴上的射影点为 <span class="math notranslate nohighlight">\(D_1(0,0,1)\)</span>，可得 <span class="math notranslate nohighlight">\(B_1\)</span> 的竖坐标为 <span class="math notranslate nohighlight">\(1\)</span></p>
+<p>由此可得点 <span class="math notranslate nohighlight">\(B_1\)</span> 的坐标是 <span class="math notranslate nohighlight">\((1,1,1)\)</span></p>
+<p>故选：C．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 106 · ★☆☆☆☆</p>
+<p>在空间直角坐标系中，点 <span class="math notranslate nohighlight">\(P(-2,-1,3)\)</span> 到原点的距离为</p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\sqrt{14}\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\sqrt{5}\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(14\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(5\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> A</p>
+<p>由题意可知，点 <span class="math notranslate nohighlight">\(P\)</span> 到原点的距离为 <span class="math notranslate nohighlight">\(\sqrt{(-2)^2+(-1)^2+3^2}=\sqrt{14}\)</span></p>
+<p>故选：A．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 107 · ★★☆☆☆</p>
+<p>如图所示，在空间直角坐标系中，有一棱长为 <span class="math notranslate nohighlight">\(a\)</span> 的正方体 <span class="math notranslate nohighlight">\(ABCD-A'B'C'D'\)</span>，<span class="math notranslate nohighlight">\(A'C\)</span> 的中点 <span class="math notranslate nohighlight">\(E\)</span> 与 <span class="math notranslate nohighlight">\(AB\)</span> 的中点 <span class="math notranslate nohighlight">\(F\)</span> 的距离为
+<img alt="第5讲  向量法解立体几何 · 图 366" src="_images/fig-366.png" /></p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\sqrt{2}a\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\dfrac{\sqrt{2}}{2}a\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(a\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\dfrac{1}{2}a\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> B</p>
+<p>由题意得，<span class="math notranslate nohighlight">\(A'(a,0,a)\)</span>，<span class="math notranslate nohighlight">\(C(0,a,0)\)</span>，<span class="math notranslate nohighlight">\(F\left(a,\dfrac{a}{2},0\right)\)</span>，<span class="math notranslate nohighlight">\(E\left(\dfrac{a}{2},\dfrac{a}{2},\dfrac{a}{2}\right)\)</span></p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\begin{aligned} |EF|&amp;=\sqrt{\left(a-\dfrac{a}{2}\right)^2+\left(\dfrac{a}{2}-\dfrac{a}{2}\right)^2+\left(0-\dfrac{a}{2}\right)^2}\\ &amp;=\sqrt{\dfrac{a^2}{4}+\dfrac{a^2}{4}}\\ &amp;=\dfrac{\sqrt{2}}{2}a \end{aligned}
+\end{split}\]</div>
+<p>故选：B．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 108 · ★★☆☆☆</p>
+<p>在空间直角坐标系中，已知点 <span class="math notranslate nohighlight">\(A\)</span> 在 <span class="math notranslate nohighlight">\(x\)</span> 轴上，<span class="math notranslate nohighlight">\(B(4,2,3)\)</span>，<span class="math notranslate nohighlight">\(C(6,-1,4)\)</span>，若 <span class="math notranslate nohighlight">\(|AB|=|AC|\)</span>，则点 <span class="math notranslate nohighlight">\(A\)</span> 的横坐标是</p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(5\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(6\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(7\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(8\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> B</p>
+<p>由题意可得：设 <span class="math notranslate nohighlight">\(A(a,0,0)\)</span></p>
+<p><span class="math notranslate nohighlight">\(\because |AB|=|AC|\)</span></p>
+<p><span class="math notranslate nohighlight">\(\therefore \sqrt{(4-a)^2+(2-0)^2+(3-0)^2}=\sqrt{(6-a)^2+(-1-0)^2+(4-0)^2}\)</span></p>
+<p>解得：<span class="math notranslate nohighlight">\(a=6\)</span></p>
+<p>故选：B．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 109 · ★★☆☆☆</p>
+<p>已知空间直角坐标系中，点 <span class="math notranslate nohighlight">\(A(0,2,2)\)</span>，点 <span class="math notranslate nohighlight">\(B(1,1,1)\)</span>，点 <span class="math notranslate nohighlight">\(B\)</span> 是线段 <span class="math notranslate nohighlight">\(AC\)</span> 的中点，则点 <span class="math notranslate nohighlight">\(C\)</span> 的坐标为</p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\((-1,3,3)\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\left(\dfrac{1}{2},\dfrac{3}{2},\dfrac{3}{2}\right)\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\((1,3,3)\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\((2,0,0)\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> D</p>
+<p>设点 <span class="math notranslate nohighlight">\(C\)</span> 的坐标为 <span class="math notranslate nohighlight">\((x,y,z)\)</span></p>
+<p><span class="math notranslate nohighlight">\(\because A(0,2,2)\)</span></p>
+<p><span class="math notranslate nohighlight">\(\therefore\)</span> 线段 <span class="math notranslate nohighlight">\(AC\)</span> 的中点为 <span class="math notranslate nohighlight">\(\left(\dfrac{1}{2}x,\dfrac{y+2}{2},\dfrac{z+2}{2}\right)\)</span></p>
+<p>因为 <span class="math notranslate nohighlight">\(B(1,1,1)\)</span> 是线段 <span class="math notranslate nohighlight">\(AC\)</span> 的中点</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\therefore\left\{\begin{array}{l} \dfrac{x}{2}=1\\ \dfrac{y+2}{2}=1\\ \dfrac{z+2}{2}=1 \end{array}\right.\text{，解得}\left\{\begin{array}{l} x=2\\ y=0\\ z=0 \end{array}\right.
+\end{split}\]</div>
+<p>则点 <span class="math notranslate nohighlight">\(C\)</span> 的坐标为 <span class="math notranslate nohighlight">\((2,0,0)\)</span></p>
+<p>故选：D．</p>
+</div>
+</section>
+<section id="id4">
+<h3>空间向量的概念和基本定理<a class="headerlink" href="#id4" title="Link to this heading">#</a></h3>
+<div class="note admonition">
+<p class="admonition-title">例题 110 · ★★☆☆☆</p>
+<p>已知正方体 <span class="math notranslate nohighlight">\(ABCD-A_1B_1C_1D_1\)</span> 中，点 <span class="math notranslate nohighlight">\(E\)</span> 为上底面 <span class="math notranslate nohighlight">\(A_1B_1C_1D_1\)</span> 的中心，若 <span class="math notranslate nohighlight">\(\overrightarrow{AE}=\overrightarrow{AA_1}+x\overrightarrow{AB}+y\overrightarrow{AD}\)</span>，则 <span class="math notranslate nohighlight">\(x\)</span>，<span class="math notranslate nohighlight">\(y\)</span> 的值分别为</p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(x=1\)</span>，<span class="math notranslate nohighlight">\(y=1\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(x=1\)</span>，<span class="math notranslate nohighlight">\(y=\dfrac{1}{2}\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(x=\dfrac{1}{2}\)</span>，<span class="math notranslate nohighlight">\(y=\dfrac{1}{2}\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(x=\dfrac{1}{2}\)</span>，<span class="math notranslate nohighlight">\(y=1\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> C</p>
+<p>如图
+<img alt="第5讲  向量法解立体几何 · 图 367" src="_images/fig-367.png" /></p>
+<div class="math notranslate nohighlight">
+\[
+\overrightarrow{AE}=\overrightarrow{AA_1}+\overrightarrow{A_1E}=\overrightarrow{AA_1}+\dfrac{1}{2}\overrightarrow{A_1C_1}=\overrightarrow{AA_1}+\dfrac{1}{2}\left(\overrightarrow{AB}+\overrightarrow{AD}\right)
+\]</div>
+<p><span class="math notranslate nohighlight">\(\therefore x=\dfrac{1}{2}\)</span>，<span class="math notranslate nohighlight">\(y=\dfrac{1}{2}\)</span></p>
+<p>故选：C．</p>
+</div>
+</section>
+<section id="id5">
+<h3>空间向量的数量积<a class="headerlink" href="#id5" title="Link to this heading">#</a></h3>
+<div class="note admonition">
+<p class="admonition-title">例题 111 · ★★★☆☆</p>
+<p>在棱长为 <span class="math notranslate nohighlight">\(1\)</span> 的正四面体 <span class="math notranslate nohighlight">\(ABCD\)</span> 中，<span class="math notranslate nohighlight">\(E\)</span>，<span class="math notranslate nohighlight">\(F\)</span> 分别是 <span class="math notranslate nohighlight">\(BC\)</span>，<span class="math notranslate nohighlight">\(AD\)</span> 的中点，则 <span class="math notranslate nohighlight">\(\overrightarrow{AE}\cdot\overrightarrow{CF}=\)</span></p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(0\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\dfrac{1}{2}\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(-\dfrac{3}{4}\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(-\dfrac{1}{2}\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> D</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\begin{aligned} \overrightarrow{AE}\cdot\overrightarrow{CF}&amp;=\dfrac{1}{2}\left(\overrightarrow{AB}+\overrightarrow{AC}\right)\cdot\left(\dfrac{1}{2}\overrightarrow{AD}-\overrightarrow{AC}\right)\\ &amp;=\dfrac{1}{4}\overrightarrow{AB}\cdot\overrightarrow{AD}+\dfrac{1}{4}\overrightarrow{AC}\cdot\overrightarrow{AD}-\dfrac{1}{2}\overrightarrow{AB}\cdot\overrightarrow{AC}-\dfrac{1}{2}\overrightarrow{AC}\cdot\overrightarrow{AC}\\ &amp;=\dfrac{1}{4}\left(1\times1\times\cos60^{\circ}+1\times1\times\cos60^{\circ}-2\times\cos60^{\circ}-2\right)\\ &amp;=-\dfrac{1}{2} \end{aligned}
+\end{split}\]</div>
+<p>故选：D．</p>
+</div>
+</section>
+<section id="id6">
+<h3>直线的方向向量<a class="headerlink" href="#id6" title="Link to this heading">#</a></h3>
+<div class="note admonition">
+<p class="admonition-title">例题 112 · ★★☆☆☆</p>
+<p>若直线 <span class="math notranslate nohighlight">\(l_1\)</span>，<span class="math notranslate nohighlight">\(l_2\)</span> 的方向向量分别为 <span class="math notranslate nohighlight">\(\overrightarrow{v_1}=(1,2,3)\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{v_2}=\left(-\dfrac{1}{2},-1,-\dfrac{3}{2}\right)\)</span>，则 <span class="math notranslate nohighlight">\(l_1\)</span>，<span class="math notranslate nohighlight">\(l_2\)</span> 的位置关系是</p>
+<p><strong>A.</strong> 垂直</p>
+<p><strong>B.</strong> 重合</p>
+<p><strong>C.</strong> 平行</p>
+<p><strong>D.</strong> 平行或重合</p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> D</p>
+<p><span class="math notranslate nohighlight">\(\because\)</span> 直线 <span class="math notranslate nohighlight">\(l_1\)</span>，<span class="math notranslate nohighlight">\(l_2\)</span> 的方向向量分别为 <span class="math notranslate nohighlight">\(\overrightarrow{v_1}=(1,2,3)\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{v_2}=\left(-\dfrac{1}{2},-1,-\dfrac{3}{2}\right)\)</span></p>
+<p><span class="math notranslate nohighlight">\(\therefore \overrightarrow{v_1}=-2\overrightarrow{v_2}\)</span></p>
+<p><span class="math notranslate nohighlight">\(\therefore l_1\)</span>，<span class="math notranslate nohighlight">\(l_2\)</span> 平行或重合</p>
+<p>故选：D．</p>
+</div>
+</section>
+<section id="id7">
+<h3>平面的法向量<a class="headerlink" href="#id7" title="Link to this heading">#</a></h3>
+<div class="note admonition">
+<p class="admonition-title">例题 113 · ★☆☆☆☆</p>
+<p>以下描述中，对平面的法向量描述错误的是</p>
+<p><strong>A.</strong> 一个平面有无数个法向量</p>
+<p><strong>B.</strong> 平面的所有法向量共线</p>
+<p><strong>C.</strong> 其单位法向量只有一个</p>
+<p><strong>D.</strong> 其单位法向量有两个</p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> C</p>
+<p>A．一个平面有无数个法向量，正确</p>
+<p>B．平面的所有法向量共线，正确</p>
+<p>C．其单位法向量只有一个，不正确</p>
+<p>D．其单位法向量有两个，正确</p>
+<p>故选：C．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 114 · ★★☆☆☆</p>
+<p>设平面 <span class="math notranslate nohighlight">\(\alpha\)</span> 内两个向量的坐标分别为 <span class="math notranslate nohighlight">\((1,2,1)\)</span>，<span class="math notranslate nohighlight">\((-1,1,2)\)</span>，则下列向量中是平面的法向量的是</p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\((-1,-2,5)\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\((-1,1,-1)\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\((1,1,1)\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\((1,-1,-1)\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> B</p>
+<p><span class="math notranslate nohighlight">\(\because (-1,1,-1)\cdot(1,2,1)=-1+2-1=0\)</span>，<span class="math notranslate nohighlight">\((-1,1,-1)\cdot(-1,1,2)=1+1-2=0\)</span></p>
+<p><span class="math notranslate nohighlight">\(\therefore\)</span> 向量 <span class="math notranslate nohighlight">\((-1,1,-1)\)</span> 是此平面的法向量</p>
+<p>故选：B．</p>
+</div>
+</section>
+</section>
+<section id="id8">
+<h2>刷中档<a class="headerlink" href="#id8" title="Link to this heading">#</a></h2>
+<section id="id9">
+<h3>空间直角坐标系<a class="headerlink" href="#id9" title="Link to this heading">#</a></h3>
+<div class="note admonition">
+<p class="admonition-title">例题 115 · ★★☆☆☆</p>
+<p>已知点 <span class="math notranslate nohighlight">\(A(x,0,2)\)</span> 和点 <span class="math notranslate nohighlight">\(B(2,3,4)\)</span>，且线段 <span class="math notranslate nohighlight">\(AB=\sqrt{22}\)</span>，则实数 <span class="math notranslate nohighlight">\(x\)</span> 的值是</p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(5\)</span> 或 <span class="math notranslate nohighlight">\(-1\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(5\)</span> 或 <span class="math notranslate nohighlight">\(1\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(2\)</span> 或 <span class="math notranslate nohighlight">\(-6\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(-2\)</span> 或 <span class="math notranslate nohighlight">\(6\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> A</p>
+<p><span class="math notranslate nohighlight">\(\because\)</span> 点 <span class="math notranslate nohighlight">\(A(x,0,2)\)</span> 和点 <span class="math notranslate nohighlight">\(B(2,3,4)\)</span>，且 <span class="math notranslate nohighlight">\(AB=\sqrt{22}\)</span></p>
+<p><span class="math notranslate nohighlight">\(\therefore \sqrt{(2-x)^2+(3-0)^2+(4-2)^2}=\sqrt{22}\)</span></p>
+<p>解得 <span class="math notranslate nohighlight">\(x=5\)</span> 或 <span class="math notranslate nohighlight">\(x=-1\)</span></p>
+<p><span class="math notranslate nohighlight">\(\therefore\)</span> 实数 <span class="math notranslate nohighlight">\(x\)</span> 的值为 <span class="math notranslate nohighlight">\(5\)</span> 或 <span class="math notranslate nohighlight">\(-1\)</span></p>
+<p>故选：A．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 116 · ★★☆☆☆</p>
+<p>已知 <span class="math notranslate nohighlight">\(A(1,a,-5)\)</span>，<span class="math notranslate nohighlight">\(B(2a,-7,-2)\)</span>（<span class="math notranslate nohighlight">\(a\in\mathbf{R}\)</span>），则 <span class="math notranslate nohighlight">\(|AB|\)</span> 的最小值为</p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(3\sqrt{3}\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(3\sqrt{6}\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(2\sqrt{3}\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(2\sqrt{6}\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> B</p>
+<p>由题意可得</p>
+<div class="math notranslate nohighlight">
+\[
+|AB|=\sqrt{(2a-1)^2+(-7-a)^2+(-2+5)^2}=\sqrt{5(a+1)^2+54}\geq 3\sqrt{6}
+\]</div>
+<p>故选：B．</p>
+</div>
+</section>
+<section id="id10">
+<h3>直线的方向向量<a class="headerlink" href="#id10" title="Link to this heading">#</a></h3>
+<div class="note admonition">
+<p class="admonition-title">例题 117 · ★★★☆☆</p>
+<p>已知 <span class="math notranslate nohighlight">\(\overrightarrow{a}=\left(1,\dfrac{1}{2},3\right)\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{b}=\left(\dfrac{1}{2},1,1\right)\)</span>，且 <span class="math notranslate nohighlight">\(\overrightarrow{a}\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{b}\)</span> 均在平面 <span class="math notranslate nohighlight">\(\alpha\)</span> 内，直线 <span class="math notranslate nohighlight">\(l\)</span> 的方向向量 <span class="math notranslate nohighlight">\(\overrightarrow{v}=\left(\dfrac{1}{2},0,1\right)\)</span>，则</p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(l\subset\alpha\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(l\)</span> 与 <span class="math notranslate nohighlight">\(\alpha\)</span> 相交</p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(l\parallel \alpha\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(l\subset\alpha\)</span> 或 <span class="math notranslate nohighlight">\(l\parallel \alpha\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> B</p>
+<p><span class="math notranslate nohighlight">\(\overrightarrow{a}=\left(1,\dfrac{1}{2},3\right)\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{b}=\left(\dfrac{1}{2},1,1\right)\)</span>，且 <span class="math notranslate nohighlight">\(\overrightarrow{a}\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{b}\)</span> 均在平面 <span class="math notranslate nohighlight">\(\alpha\)</span> 内</p>
+<p>直线 <span class="math notranslate nohighlight">\(l\)</span> 的方向向量 <span class="math notranslate nohighlight">\(\overrightarrow{v}=\left(\dfrac{1}{2},0,1\right)\)</span></p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\text{设 }\overrightarrow{v}=x\overrightarrow{a}+y\overrightarrow{b}\text{，则}\left\{\begin{array}{l} \dfrac{1}{2}=x+\dfrac{1}{2}y\\ 0=\dfrac{1}{2}x+y\\ 1=3x+y \end{array}\right.
+\end{split}\]</div>
+<p><span class="math notranslate nohighlight">\(\because\)</span> 方程组无解</p>
+<p><span class="math notranslate nohighlight">\(\therefore \overrightarrow{a}\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{b}\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{v}\)</span> 不是共面向量</p>
+<p><span class="math notranslate nohighlight">\(\therefore l\)</span> 与 <span class="math notranslate nohighlight">\(\alpha\)</span> 相交</p>
+<p>故选：B．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 118 · ★★★☆☆</p>
+<p>已知直线 <span class="math notranslate nohighlight">\(m\)</span> 过点 <span class="math notranslate nohighlight">\(O(0,0,0)\)</span>，其方向向量是 <span class="math notranslate nohighlight">\(\overrightarrow{a}=(1,1,1)\)</span>，则点 <span class="math notranslate nohighlight">\(Q(3,4,5)\)</span> 到直线 <span class="math notranslate nohighlight">\(m\)</span> 的距离是</p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(1\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\sqrt{2}\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\sqrt{3}\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(2\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> B</p>
+<p>由题意，<span class="math notranslate nohighlight">\(\overrightarrow{OQ}=(3,4,5)\)</span>，<span class="math notranslate nohighlight">\(\left|\overrightarrow{OQ}\right|=5\sqrt{2}\)</span></p>
+<div class="math notranslate nohighlight">
+\[
+\therefore \cos\langle\overrightarrow{a},\overrightarrow{OQ}\rangle=\dfrac{3+4+5}{5\sqrt{2}\times\sqrt{3}}=\dfrac{2\sqrt{6}}{5}
+\]</div>
+<div class="math notranslate nohighlight">
+\[
+\therefore \sin\langle\overrightarrow{a},\overrightarrow{OQ}\rangle=\dfrac{1}{5}
+\]</div>
+<p><span class="math notranslate nohighlight">\(\therefore\)</span> 点 <span class="math notranslate nohighlight">\(Q(3,4,5)\)</span> 到直线 <span class="math notranslate nohighlight">\(m\)</span> 的距离是 <span class="math notranslate nohighlight">\(\left|\overrightarrow{OQ}\right|\sin\langle\overrightarrow{a},\overrightarrow{OQ}\rangle=\sqrt{2}\)</span></p>
+<p>故选：B．</p>
+</div>
+</section>
+<section id="id11">
+<h3>用空间向量计算线线角<a class="headerlink" href="#id11" title="Link to this heading">#</a></h3>
+<div class="note admonition">
+<p class="admonition-title">例题 119 · ★★☆☆☆</p>
+<p>在正方体 <span class="math notranslate nohighlight">\(ABCD-A_1B_1C_1D_1\)</span> 中，则直线 <span class="math notranslate nohighlight">\(A_1C\)</span> 与 <span class="math notranslate nohighlight">\(BD\)</span> 所成的角为</p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(30^{\circ}\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(45^{\circ}\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(60^{\circ}\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(90^{\circ}\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> D</p>
+<p>如图，以 <span class="math notranslate nohighlight">\(D_1\)</span> 为坐标原点，以 <span class="math notranslate nohighlight">\(D_1A_1\)</span>，<span class="math notranslate nohighlight">\(D_1C_1\)</span>，<span class="math notranslate nohighlight">\(D_1D\)</span> 分别为 <span class="math notranslate nohighlight">\(x\)</span>，<span class="math notranslate nohighlight">\(y\)</span>，<span class="math notranslate nohighlight">\(z\)</span> 轴，建立空间直角坐标系
+<img alt="第5讲  向量法解立体几何 · 图 368" src="_images/fig-368.png" /></p>
+<p>设正方体的边长为 <span class="math notranslate nohighlight">\(a\)</span>，<span class="math notranslate nohighlight">\(a&gt;0\)</span></p>
+<p>则：<span class="math notranslate nohighlight">\(A_1(a,0,0)\)</span>，<span class="math notranslate nohighlight">\(C(0,a,a)\)</span>，<span class="math notranslate nohighlight">\(D(0,0,a)\)</span>，<span class="math notranslate nohighlight">\(B(a,a,a)\)</span></p>
+<p><span class="math notranslate nohighlight">\(\therefore \overrightarrow{A_1C}=(-a,a,a)\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{BD}=(-a,-a,0)\)</span></p>
+<p><span class="math notranslate nohighlight">\(\therefore \overrightarrow{A_1C}\cdot\overrightarrow{BD}=0\)</span></p>
+<p><span class="math notranslate nohighlight">\(\therefore \overrightarrow{A_1C}\perp\overrightarrow{BD}\)</span></p>
+<p>即 <span class="math notranslate nohighlight">\(A_1C\perp BD\)</span></p>
+<p><span class="math notranslate nohighlight">\(\therefore\)</span> 直线 <span class="math notranslate nohighlight">\(A_1C\)</span> 与 <span class="math notranslate nohighlight">\(BD\)</span> 所成角为 <span class="math notranslate nohighlight">\(90^{\circ}\)</span></p>
+<p>故选：D．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 120 · ★★★☆☆</p>
+<p>在四棱锥 <span class="math notranslate nohighlight">\(P-ABCD\)</span> 中，<span class="math notranslate nohighlight">\(PD\perp\)</span> 底面 <span class="math notranslate nohighlight">\(ABCD\)</span>，底面 <span class="math notranslate nohighlight">\(ABCD\)</span> 为正方形，<span class="math notranslate nohighlight">\(AB=1\)</span>，<span class="math notranslate nohighlight">\(PD=2\)</span>，则异面直线 <span class="math notranslate nohighlight">\(PA\)</span> 与 <span class="math notranslate nohighlight">\(BD\)</span> 所成角的余弦值为</p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\dfrac{\sqrt{10}}{5}\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\dfrac{3\sqrt{10}}{10}\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\dfrac{\sqrt{15}}{5}\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\dfrac{\sqrt{10}}{10}\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> D</p>
+<p>以 <span class="math notranslate nohighlight">\(D\)</span> 为原点，<span class="math notranslate nohighlight">\(DA\)</span>，<span class="math notranslate nohighlight">\(DC\)</span>，<span class="math notranslate nohighlight">\(DP\)</span> 所在直线分别为 <span class="math notranslate nohighlight">\(x\)</span> 轴，<span class="math notranslate nohighlight">\(y\)</span> 轴，<span class="math notranslate nohighlight">\(z\)</span> 轴，建立空间直角坐标系，如图所示
+<img alt="第5讲  向量法解立体几何 · 图 369" src="_images/fig-369.png" /></p>
+<p>由题可得 <span class="math notranslate nohighlight">\(P(0,0,2)\)</span>，<span class="math notranslate nohighlight">\(A(1,0,0)\)</span>，<span class="math notranslate nohighlight">\(B(1,1,0)\)</span>，<span class="math notranslate nohighlight">\(D(0,0,0)\)</span></p>
+<p>则 <span class="math notranslate nohighlight">\(\overrightarrow{PA}=(1,0,-2)\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{BD}=(-1,-1,0)\)</span></p>
+<p>故异面直线 <span class="math notranslate nohighlight">\(PA\)</span> 与 <span class="math notranslate nohighlight">\(BD\)</span> 所成角的余弦值为</p>
+<div class="math notranslate nohighlight">
+\[
+\left|\cos\langle\overrightarrow{PA},\overrightarrow{BD}\rangle\right|=\left|\dfrac{\overrightarrow{PA}\cdot\overrightarrow{BD}}{\left|\overrightarrow{PA}\right|\cdot\left|\overrightarrow{BD}\right|}\right|=\dfrac{1}{\sqrt{5}\times\sqrt{2}}=\dfrac{\sqrt{10}}{10}
+\]</div>
+<p>故选：D．</p>
+</div>
+</section>
+<section id="id12">
+<h3>用空间向量计算线面角<a class="headerlink" href="#id12" title="Link to this heading">#</a></h3>
+<div class="note admonition">
+<p class="admonition-title">例题 121 · ★★☆☆☆</p>
+<p>正方体 <span class="math notranslate nohighlight">\(ABCD-A_1B_1C_1D_1\)</span> 中，<span class="math notranslate nohighlight">\(BB_1\)</span> 与平面 <span class="math notranslate nohighlight">\(ACD_1\)</span> 所成角的正切值为</p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(1\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\sqrt{2}\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\dfrac{\sqrt{2}}{2}\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\sqrt{3}\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> C</p>
+<p>建立坐标系如图所示：设正方体棱长为 <span class="math notranslate nohighlight">\(1\)</span>
+<img alt="第5讲  向量法解立体几何 · 图 370" src="_images/fig-370.png" /></p>
+<p>则 <span class="math notranslate nohighlight">\(\overrightarrow{DB_1}=(1,1,1)\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{BB_1}=(0,0,1)\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{AC}=(-1,1,0)\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{AD_1}=(-1,0,1)\)</span></p>
+<p><span class="math notranslate nohighlight">\(\therefore \overrightarrow{DB_1}\cdot\overrightarrow{AC}=0\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{DB_1}\cdot\overrightarrow{AD_1}=0\)</span></p>
+<p><span class="math notranslate nohighlight">\(\therefore \overrightarrow{DB_1}\)</span> 为平面 <span class="math notranslate nohighlight">\(ACD_1\)</span> 的一个法向量</p>
+<p><span class="math notranslate nohighlight">\(\therefore \angle DB_1B\)</span> 为 <span class="math notranslate nohighlight">\(\overrightarrow{DB_1}\)</span> 与 <span class="math notranslate nohighlight">\(\overrightarrow{BB_1}\)</span> 的夹角</p>
+<p><span class="math notranslate nohighlight">\(\because \tan\angle DB_1B=\dfrac{BD}{BB_1}=\sqrt{2}\)</span></p>
+<p><span class="math notranslate nohighlight">\(\therefore BB_1\)</span> 与平面 <span class="math notranslate nohighlight">\(ACD_1\)</span> 所成角的正切值为 <span class="math notranslate nohighlight">\(\dfrac{1}{\sqrt{2}}=\dfrac{\sqrt{2}}{2}\)</span></p>
+<p>故选：C．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 122 · ★★★☆☆</p>
+<p>已知正四棱柱 <span class="math notranslate nohighlight">\(ABCD-A_1B_1C_1D_1\)</span> 中，<span class="math notranslate nohighlight">\(AA_1=2AB\)</span>，则 <span class="math notranslate nohighlight">\(CD\)</span> 与平面 <span class="math notranslate nohighlight">\(BDC_1\)</span> 所成角的正弦值等于</p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\dfrac{2}{3}\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\dfrac{\sqrt{3}}{3}\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\dfrac{\sqrt{2}}{3}\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\dfrac{1}{3}\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> A</p>
+<p>设 <span class="math notranslate nohighlight">\(AB=1\)</span>，则 <span class="math notranslate nohighlight">\(AA_1=2\)</span></p>
+<p>分别以 <span class="math notranslate nohighlight">\(\overrightarrow{D_1A_1}\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{D_1C_1}\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{D_1D}\)</span> 的方向为 <span class="math notranslate nohighlight">\(x\)</span> 轴、<span class="math notranslate nohighlight">\(y\)</span> 轴、<span class="math notranslate nohighlight">\(z\)</span> 轴的正方向建立空间直角坐标系
+<img alt="第5讲  向量法解立体几何 · 图 371" src="_images/fig-371.png" /></p>
+<p>则 <span class="math notranslate nohighlight">\(D(0,0,2)\)</span>，<span class="math notranslate nohighlight">\(C_1(0,1,0)\)</span>，<span class="math notranslate nohighlight">\(B(1,1,2)\)</span>，<span class="math notranslate nohighlight">\(C(0,1,2)\)</span></p>
+<p><span class="math notranslate nohighlight">\(\overrightarrow{DB}=(1,1,0)\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{DC_1}=(0,1,-2)\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{DC}=(0,1,0)\)</span></p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\text{设 }\overrightarrow{n}=(x,y,z)\text{ 为平面 }BDC_1\text{ 的一个法向量，则}\left\{\begin{array}{l} \overrightarrow{n}\cdot\overrightarrow{DB}=0\\ \overrightarrow{n}\cdot\overrightarrow{DC_1}=0 \end{array}\right.
+\end{split}\]</div>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\text{即}\left\{\begin{array}{l} x+y=0\\ y-2z=0 \end{array}\right.\text{，取 }\overrightarrow{n}=(2,-2,-1)
+\end{split}\]</div>
+<p>设 <span class="math notranslate nohighlight">\(CD\)</span> 与平面 <span class="math notranslate nohighlight">\(BDC_1\)</span> 所成的角为 <span class="math notranslate nohighlight">\(\theta\)</span>，则</p>
+<div class="math notranslate nohighlight">
+\[
+\sin\theta=\left|\dfrac{\overrightarrow{n}\cdot\overrightarrow{DC}}{\left|\overrightarrow{n}\right|\left|\overrightarrow{DC}\right|}\right|=\dfrac{2}{3}
+\]</div>
+<p>故选：A．</p>
+</div>
+</section>
+<section id="id13">
+<h3>用空间向量计算二面角<a class="headerlink" href="#id13" title="Link to this heading">#</a></h3>
+<div class="note admonition">
+<p class="admonition-title">例题 123 · ★★★☆☆</p>
+<p>过正方形 <span class="math notranslate nohighlight">\(ABCD\)</span> 的顶点 <span class="math notranslate nohighlight">\(A\)</span>，作 <span class="math notranslate nohighlight">\(PA\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ABCD\)</span>，若 <span class="math notranslate nohighlight">\(PA=BA\)</span>，则平面 <span class="math notranslate nohighlight">\(ABP\)</span> 和平面 <span class="math notranslate nohighlight">\(CDP\)</span> 所成的锐二面角的大小是
+<img alt="第5讲  向量法解立体几何 · 图 372" src="_images/fig-372.png" /></p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(30^{\circ}\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(45^{\circ}\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(60^{\circ}\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(90^{\circ}\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> B</p>
+<p>以 <span class="math notranslate nohighlight">\(A\)</span> 为原点，<span class="math notranslate nohighlight">\(AB\)</span> 为 <span class="math notranslate nohighlight">\(x\)</span> 轴，<span class="math notranslate nohighlight">\(AD\)</span> 为 <span class="math notranslate nohighlight">\(y\)</span> 轴，<span class="math notranslate nohighlight">\(AP\)</span> 为 <span class="math notranslate nohighlight">\(z\)</span> 轴</p>
+<p>建立空间直角坐标系
+<img alt="第5讲  向量法解立体几何 · 图 373" src="_images/fig-373.png" /></p>
+<p>设 <span class="math notranslate nohighlight">\(PA=BA=1\)</span></p>
+<p>则 <span class="math notranslate nohighlight">\(C(1,1,0)\)</span>，<span class="math notranslate nohighlight">\(D(0,1,0)\)</span>，<span class="math notranslate nohighlight">\(P(0,0,1)\)</span></p>
+<p><span class="math notranslate nohighlight">\(\overrightarrow{PC}=(1,1,-1)\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{PD}=(0,1,-1)\)</span></p>
+<p>设平面 <span class="math notranslate nohighlight">\(PCD\)</span> 的法向量 <span class="math notranslate nohighlight">\(\overrightarrow{n}=(x,y,z)\)</span></p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\text{则}\left\{\begin{array}{l} \overrightarrow{PC}\cdot\overrightarrow{n}=x+y-z=0\\ \overrightarrow{PD}\cdot\overrightarrow{n}=y-z=0 \end{array}\right.
+\end{split}\]</div>
+<p>取 <span class="math notranslate nohighlight">\(y=1\)</span>，得 <span class="math notranslate nohighlight">\(\overrightarrow{n}=(0,1,1)\)</span></p>
+<p>平面 <span class="math notranslate nohighlight">\(ABP\)</span> 的法向量 <span class="math notranslate nohighlight">\(\overrightarrow{m}=(0,1,0)\)</span></p>
+<p>设平面 <span class="math notranslate nohighlight">\(ABP\)</span> 和平面 <span class="math notranslate nohighlight">\(CDP\)</span> 所成的锐二面角的大小为 <span class="math notranslate nohighlight">\(\theta\)</span></p>
+<div class="math notranslate nohighlight">
+\[
+\text{则}\cos\theta=\dfrac{\left|\overrightarrow{n}\cdot\overrightarrow{m}\right|}{\left|\overrightarrow{n}\right|\cdot\left|\overrightarrow{m}\right|}=\dfrac{1}{\sqrt{2}}=\dfrac{\sqrt{2}}{2}
+\]</div>
+<p><span class="math notranslate nohighlight">\(\therefore \theta=45^{\circ}\)</span></p>
+<p><span class="math notranslate nohighlight">\(\therefore\)</span> 平面 <span class="math notranslate nohighlight">\(ABP\)</span> 和平面 <span class="math notranslate nohighlight">\(CDP\)</span> 所成的锐二面角的大小为 <span class="math notranslate nohighlight">\(45^{\circ}\)</span></p>
+<p>故选：B．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 124 · ★★★☆☆</p>
+<p>四边形 <span class="math notranslate nohighlight">\(ABCD\)</span> 是正方形，<span class="math notranslate nohighlight">\(MD\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ABCD\)</span>，<span class="math notranslate nohighlight">\(NB\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ABCD\)</span>，且 <span class="math notranslate nohighlight">\(MD=NB=AB\)</span>．则二面角 <span class="math notranslate nohighlight">\(A-MN-C\)</span> 的余弦值为
+<img alt="第5讲  向量法解立体几何 · 图 374" src="_images/fig-374.png" /></p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\dfrac{\sqrt{6}}{3}\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(-\dfrac{\sqrt{6}}{3}\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\dfrac{1}{3}\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(-\dfrac{1}{3}\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> C</p>
+<p>因为四边形 <span class="math notranslate nohighlight">\(ABCD\)</span> 是正方形，<span class="math notranslate nohighlight">\(MD\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ABCD\)</span>，<span class="math notranslate nohighlight">\(NB\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ABCD\)</span></p>
+<p>且 <span class="math notranslate nohighlight">\(MD=NB=AB\)</span></p>
+<p>将已知的几何体补成正方体 <span class="math notranslate nohighlight">\(ABCD-ENFM\)</span>，如下图所示：
+<img alt="第5讲  向量法解立体几何 · 图 375" src="_images/fig-375.png" /></p>
+<p>设正方体 <span class="math notranslate nohighlight">\(ABCD-ENFM\)</span> 的边长为 <span class="math notranslate nohighlight">\(1\)</span></p>
+<p>以 <span class="math notranslate nohighlight">\(A\)</span> 为坐标原点，<span class="math notranslate nohighlight">\(AB\)</span>，<span class="math notranslate nohighlight">\(AD\)</span>，<span class="math notranslate nohighlight">\(AE\)</span> 方向分别为 <span class="math notranslate nohighlight">\(x\)</span>，<span class="math notranslate nohighlight">\(y\)</span>，<span class="math notranslate nohighlight">\(z\)</span> 轴正方向建立空间直角坐标系</p>
+<p>易得 <span class="math notranslate nohighlight">\(\overrightarrow{CE}=(-1,-1,1)\)</span> 为平面 <span class="math notranslate nohighlight">\(AMN\)</span> 的一个法向量</p>
+<p><span class="math notranslate nohighlight">\(\overrightarrow{AF}=(1,1,1)\)</span> 为平面 <span class="math notranslate nohighlight">\(CMN\)</span> 的一个法向量</p>
+<p>设二面角 <span class="math notranslate nohighlight">\(A-MN-C\)</span> 的夹角为 <span class="math notranslate nohighlight">\(\theta\)</span></p>
+<div class="math notranslate nohighlight">
+\[
+\text{则}\cos\theta=\dfrac{\left|\overrightarrow{AF}\cdot\overrightarrow{CE}\right|}{\left|\overrightarrow{AF}\right|\cdot\left|\overrightarrow{CE}\right|}=\dfrac{1}{3}
+\]</div>
+<p>故选：C．</p>
+</div>
+</section>
+</section>
+<section id="id14">
+<h2>提能力<a class="headerlink" href="#id14" title="Link to this heading">#</a></h2>
+<section id="id15">
+<h3>用空间向量求距离<a class="headerlink" href="#id15" title="Link to this heading">#</a></h3>
+<div class="note admonition">
+<p class="admonition-title">例题 125 · ★★★☆☆</p>
+<p>已知正方体 <span class="math notranslate nohighlight">\(ABCD-A_1B_1C_1D_1\)</span> 的棱长为 <span class="math notranslate nohighlight">\(a\)</span>，则异面直线 <span class="math notranslate nohighlight">\(AC_1\)</span> 与 <span class="math notranslate nohighlight">\(BD\)</span> 的距离为</p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\sqrt{3}a\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\dfrac{\sqrt{3}}{2}a\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\dfrac{\sqrt{6}}{3}a\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\dfrac{\sqrt{6}}{6}a\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> D</p>
+<p><span class="math notranslate nohighlight">\(\because\)</span> 正方体 <span class="math notranslate nohighlight">\(ABCD-A_1B_1C_1D_1\)</span> 的棱长为 <span class="math notranslate nohighlight">\(a\)</span></p>
+<p><span class="math notranslate nohighlight">\(\therefore\)</span> 以 <span class="math notranslate nohighlight">\(D\)</span> 为原点，<span class="math notranslate nohighlight">\(DA\)</span> 为 <span class="math notranslate nohighlight">\(x\)</span> 轴，<span class="math notranslate nohighlight">\(DC\)</span> 为 <span class="math notranslate nohighlight">\(y\)</span> 轴，<span class="math notranslate nohighlight">\(DD_1\)</span> 为 <span class="math notranslate nohighlight">\(z\)</span> 轴，建立空间直角坐标系
+<img alt="第5讲  向量法解立体几何 · 图 376" src="_images/fig-376.png" /></p>
+<p><span class="math notranslate nohighlight">\(A(a,0,0)\)</span>，<span class="math notranslate nohighlight">\(C_1(0,a,a)\)</span>，<span class="math notranslate nohighlight">\(B(a,a,0)\)</span>，<span class="math notranslate nohighlight">\(D(0,0,0)\)</span></p>
+<p><span class="math notranslate nohighlight">\(\overrightarrow{AC_1}=(-a,a,a)\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{BD}=(-a,-a,0)\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{DA}=(a,0,0)\)</span></p>
+<p>设 <span class="math notranslate nohighlight">\(\overrightarrow{AC_1}\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{BD}\)</span> 的公共法向量 <span class="math notranslate nohighlight">\(\overrightarrow{n}=(x,y,z)\)</span></p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\text{则}\left\{\begin{array}{l} \overrightarrow{AC_1}\cdot\overrightarrow{n}=-ax+ay+az=0\\ \overrightarrow{BD}\cdot\overrightarrow{n}=-ax-ay=0 \end{array}\right.\text{，取 }x=1\text{，得 }\overrightarrow{n}=(1,-1,2)
+\end{split}\]</div>
+<div class="math notranslate nohighlight">
+\[
+\therefore\text{异面直线 }AC_1\text{ 与 }BD\text{ 的距离为 }d=\dfrac{\left|\overrightarrow{n}\cdot\overrightarrow{DA}\right|}{\left|\overrightarrow{n}\right|}=\dfrac{a}{\sqrt{6}}=\dfrac{\sqrt{6}a}{6}
+\]</div>
+<p>故选：D．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 126 · ★★★☆☆</p>
+<p>已知四棱锥 <span class="math notranslate nohighlight">\(P-ABCD\)</span> 中，<span class="math notranslate nohighlight">\(\overrightarrow{AB}=(4,-2,3)\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{AD}=(-4,1,0)\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{AP}=(-6,2,-8)\)</span>，则点 <span class="math notranslate nohighlight">\(P\)</span> 到底面 <span class="math notranslate nohighlight">\(ABCD\)</span> 的距离为</p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\dfrac{\sqrt{26}}{13}\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\dfrac{\sqrt{26}}{26}\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(1\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(2\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> D</p>
+<p>设 <span class="math notranslate nohighlight">\(\overrightarrow{n}=(x,y,z)\)</span> 是平面的一个法向量</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\text{则由题设}\left\{\begin{array}{l} \overrightarrow{n}\times\overrightarrow{AB}=0\\ \overrightarrow{n}\times\overrightarrow{AD}=0 \end{array}\right.\text{，即}\left\{\begin{array}{l} 4x-2y+3z=0\\ -4x+y=0 \end{array}\right.\Rightarrow\left\{\begin{array}{l} x=1\\ y=4\\ z=\dfrac{4}{3} \end{array}\right.\text{，即 }\overrightarrow{n}=\left(1,4,\dfrac{4}{3}\right)
+\end{split}\]</div>
+<div class="math notranslate nohighlight">
+\[
+\text{由于 }\overrightarrow{n}\times\overrightarrow{AP}=-6+8-\dfrac{32}{3}=-\dfrac{26}{3}\text{，}\left|\overrightarrow{n}\right|=\sqrt{1+16+\dfrac{16}{9}}=\dfrac{13}{3}\text{，}\left|\overrightarrow{AP}\right|=2\sqrt{26}
+\]</div>
+<div class="math notranslate nohighlight">
+\[
+\text{故点 }P\text{ 到平面 }ABCD\text{ 的距离 }d=\left|\overrightarrow{AP}\right|\times\left|\cos\langle\overrightarrow{n},\overrightarrow{AP}\rangle\right|=10\times\dfrac{1}{5}=2
+\]</div>
+<p>故选：D．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 127 · ★★★☆☆</p>
+<p>已知三棱柱 <span class="math notranslate nohighlight">\(A_1B_1C_1-ABC\)</span> 的所有棱长均为 <span class="math notranslate nohighlight">\(1\)</span>，且 <span class="math notranslate nohighlight">\(AA_1\perp\)</span> 底面 <span class="math notranslate nohighlight">\(ABC\)</span>，则点 <span class="math notranslate nohighlight">\(B_1\)</span> 到平面 <span class="math notranslate nohighlight">\(ABC_1\)</span> 的距离为</p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\dfrac{\sqrt{21}}{7}\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\dfrac{\sqrt{7}}{7}\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\dfrac{\sqrt{21}}{14}\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\dfrac{\sqrt{21}}{21}\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> A</p>
+<p>以 <span class="math notranslate nohighlight">\(A\)</span> 为原点，在平面 <span class="math notranslate nohighlight">\(ABC\)</span> 中过 <span class="math notranslate nohighlight">\(A\)</span> 作 <span class="math notranslate nohighlight">\(AC\)</span> 的垂线为 <span class="math notranslate nohighlight">\(x\)</span> 轴，<span class="math notranslate nohighlight">\(AC\)</span> 为 <span class="math notranslate nohighlight">\(y\)</span> 轴，<span class="math notranslate nohighlight">\(AA_1\)</span> 为 <span class="math notranslate nohighlight">\(z\)</span> 轴，建立空间直角坐标系，则</p>
+<p><span class="math notranslate nohighlight">\(B_1\left(\dfrac{\sqrt{3}}{2},\dfrac{1}{2},1\right)\)</span>，<span class="math notranslate nohighlight">\(A(0,0,0)\)</span>，<span class="math notranslate nohighlight">\(B\left(\dfrac{\sqrt{3}}{2},\dfrac{1}{2},0\right)\)</span>，<span class="math notranslate nohighlight">\(C_1(0,1,1)\)</span>，</p>
+<p><span class="math notranslate nohighlight">\(\overrightarrow{AB_1}=\left(\dfrac{\sqrt{3}}{2},\dfrac{1}{2},1\right)\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{AB}=\left(\dfrac{\sqrt{3}}{2},\dfrac{1}{2},0\right)\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{AC_1}=(0,1,1)\)</span></p>
+<p>设平面 <span class="math notranslate nohighlight">\(ABC_1\)</span> 的法向量 <span class="math notranslate nohighlight">\(\overrightarrow{n}=(x,y,z)\)</span></p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\text{则}\left\{\begin{array}{l} \overrightarrow{n}\cdot\overrightarrow{AB}=\dfrac{\sqrt{3}}{2}x+\dfrac{1}{2}y=0\\ \overrightarrow{n}\cdot\overrightarrow{AC_1}=y+z=0 \end{array}\right.\text{，取 }x=1\text{，得 }\overrightarrow{n}=\left(1,-\sqrt{3},\sqrt{3}\right)
+\end{split}\]</div>
+<div class="math notranslate nohighlight">
+\[
+\therefore\text{点 }B_1\text{ 到平面 }ABC_1\text{ 的距离：}d=\dfrac{\left|\overrightarrow{AB_1}\cdot\overrightarrow{n}\right|}{\left|\overrightarrow{n}\right|}=\dfrac{\sqrt{3}}{\sqrt{7}}=\dfrac{\sqrt{21}}{7}
+\]</div>
+<p>故选：A．</p>
+</div>
+</section>
+<section id="id16">
+<h3>用空间向量计算线面角<a class="headerlink" href="#id16" title="Link to this heading">#</a></h3>
+<div class="note admonition">
+<p class="admonition-title">例题 128 · ★★★☆☆</p>
+<p>四棱锥 <span class="math notranslate nohighlight">\(P-ABCD\)</span> 中，底面 <span class="math notranslate nohighlight">\(ABCD\)</span> 是边长为 <span class="math notranslate nohighlight">\(2\)</span> 的菱形，<span class="math notranslate nohighlight">\(\angle DAB=\dfrac{2\pi}{3}\)</span>，<span class="math notranslate nohighlight">\(AC\cap BD=O\)</span>，且 <span class="math notranslate nohighlight">\(PO\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ABCD\)</span>，<span class="math notranslate nohighlight">\(PO=\sqrt{3}\)</span>，点 <span class="math notranslate nohighlight">\(F\)</span>，<span class="math notranslate nohighlight">\(G\)</span> 分别是线段 <span class="math notranslate nohighlight">\(PB\)</span>，<span class="math notranslate nohighlight">\(PD\)</span> 上的中点，<span class="math notranslate nohighlight">\(E\)</span> 在 <span class="math notranslate nohighlight">\(PA\)</span> 上，且 <span class="math notranslate nohighlight">\(PA=3PE\)</span>．求直线 <span class="math notranslate nohighlight">\(AB\)</span> 与平面 <span class="math notranslate nohighlight">\(EFG\)</span> 所成角的正弦值．
+<img alt="第5讲  向量法解立体几何 · 图 377" src="_images/fig-377.png" /></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><span class="math notranslate nohighlight">\(\because\)</span> 底面 <span class="math notranslate nohighlight">\(ABCD\)</span> 是边长为 <span class="math notranslate nohighlight">\(2\)</span> 的菱形</p>
+<p><span class="math notranslate nohighlight">\(\therefore OA\perp OB\)</span></p>
+<p><span class="math notranslate nohighlight">\(\because PO\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ABCD\)</span></p>
+<p><span class="math notranslate nohighlight">\(\therefore PO\perp OA\)</span>，<span class="math notranslate nohighlight">\(PO\perp OB\)</span></p>
+<p>如图，以 <span class="math notranslate nohighlight">\(O\)</span> 为原点，<span class="math notranslate nohighlight">\(OA\)</span>，<span class="math notranslate nohighlight">\(OB\)</span>，<span class="math notranslate nohighlight">\(OP\)</span> 分别为 <span class="math notranslate nohighlight">\(x\)</span>，<span class="math notranslate nohighlight">\(y\)</span>，<span class="math notranslate nohighlight">\(z\)</span> 轴，建立空间直角坐标系
+<img alt="第5讲  向量法解立体几何 · 图 378" src="_images/fig-378.png" /></p>
+<p>又 <span class="math notranslate nohighlight">\(\because \angle DAB=\dfrac{2\pi}{3}\)</span></p>
+<p>则 <span class="math notranslate nohighlight">\(A(1,0,0)\)</span>，<span class="math notranslate nohighlight">\(B\left(0,\sqrt{3},0\right)\)</span>，<span class="math notranslate nohighlight">\(C(-1,0,0)\)</span>，<span class="math notranslate nohighlight">\(D\left(0,-\sqrt{3},0\right)\)</span>，<span class="math notranslate nohighlight">\(P\left(0,0,\sqrt{3}\right)\)</span>，</p>
+<p><span class="math notranslate nohighlight">\(E\left(\dfrac{1}{3},0,\dfrac{2\sqrt{3}}{3}\right)\)</span>，<span class="math notranslate nohighlight">\(F\left(0,\dfrac{\sqrt{3}}{2},\dfrac{\sqrt{3}}{2}\right)\)</span>，<span class="math notranslate nohighlight">\(G\left(0,-\dfrac{\sqrt{3}}{2},\dfrac{\sqrt{3}}{2}\right)\)</span></p>
+<p><span class="math notranslate nohighlight">\(\therefore \overrightarrow{AB}=\left(-1,\sqrt{3},0\right)\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{EF}=\left(-\dfrac{1}{3},\dfrac{\sqrt{3}}{2},-\dfrac{\sqrt{3}}{6}\right)\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{GF}=\left(0,\sqrt{3},0\right)\)</span></p>
+<p>设平面 <span class="math notranslate nohighlight">\(EFG\)</span> 的法向量为 <span class="math notranslate nohighlight">\(\overrightarrow{n}=(x,y,z)\)</span></p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\text{则}\left\{\begin{array}{l} \overrightarrow{n}\cdot\overrightarrow{EF}=-\dfrac{1}{3}x+\dfrac{\sqrt{3}}{2}y-\dfrac{\sqrt{3}}{6}z=0\\ \overrightarrow{n}\cdot\overrightarrow{GF}=\sqrt{3}y=0 \end{array}\right.\text{，令 }x=-\dfrac{3}{2}\text{，得 }\overrightarrow{n}=\left(-\dfrac{3}{2},0,\sqrt{3}\right)
+\end{split}\]</div>
+<div class="math notranslate nohighlight">
+\[
+\because \cos\langle\overrightarrow{AB},\overrightarrow{n}\rangle=\dfrac{\overrightarrow{AB}\cdot\overrightarrow{n}}{\left|\overrightarrow{AB}\right|\cdot\left|\overrightarrow{n}\right|}=\dfrac{\sqrt{21}}{14}
+\]</div>
+<p><span class="math notranslate nohighlight">\(\therefore\)</span> 直线 <span class="math notranslate nohighlight">\(AB\)</span> 与平面 <span class="math notranslate nohighlight">\(EFG\)</span> 的成角的正弦值为 <span class="math notranslate nohighlight">\(\dfrac{\sqrt{21}}{14}\)</span></p>
+</div>
+</section>
+<section id="id17">
+<h3>用空间向量计算二面角<a class="headerlink" href="#id17" title="Link to this heading">#</a></h3>
+<div class="note admonition">
+<p class="admonition-title">例题 129 · ★★★☆☆</p>
+<p>已知正方体 <span class="math notranslate nohighlight">\(ABCD-A_1B_1C_1D_1\)</span> 的棱长为 <span class="math notranslate nohighlight">\(1\)</span>，若 <span class="math notranslate nohighlight">\(P\)</span> 点在正方体的内部，且满足 <span class="math notranslate nohighlight">\(\overrightarrow{AP}=\dfrac{1}{4}\overrightarrow{AB}+\dfrac{1}{3}\overrightarrow{AD}+\dfrac{1}{2}\overrightarrow{AA_1}\)</span>，则平面 <span class="math notranslate nohighlight">\(PAB\)</span> 与平面 <span class="math notranslate nohighlight">\(ABCD\)</span> 所成二面角的余弦值为</p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\dfrac{\sqrt{13}}{4}\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\dfrac{2\sqrt{13}}{13}\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\dfrac{\sqrt{7}}{3}\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\dfrac{\sqrt{3}}{3}\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> B</p>
+<p>以 <span class="math notranslate nohighlight">\(A\)</span> 为坐标原点，<span class="math notranslate nohighlight">\(AB\)</span> 方向为 <span class="math notranslate nohighlight">\(x\)</span> 轴、<span class="math notranslate nohighlight">\(AD\)</span> 方向为 <span class="math notranslate nohighlight">\(y\)</span> 轴、<span class="math notranslate nohighlight">\(AA_1\)</span> 方向为 <span class="math notranslate nohighlight">\(z\)</span> 轴建立空间直角坐标系，则
+<img alt="第5讲  向量法解立体几何 · 图 379" src="_images/fig-379.png" /></p>
+<div class="math notranslate nohighlight">
+\[
+\overrightarrow{AP}=\dfrac{1}{4}\times(1,0,0)+\dfrac{1}{3}\times(0,1,0)+\dfrac{1}{2}\times(0,0,1)=\left(\dfrac{1}{4},\dfrac{1}{3},\dfrac{1}{2}\right)
+\]</div>
+<p>点 <span class="math notranslate nohighlight">\(P\)</span> 的坐标为 <span class="math notranslate nohighlight">\(\left(\dfrac{1}{4},\dfrac{1}{3},\dfrac{1}{2}\right)\)</span></p>
+<p>平面 <span class="math notranslate nohighlight">\(ABCD\)</span> 的一个法向量为 <span class="math notranslate nohighlight">\(\overrightarrow{n}=(0,0,1)\)</span>，设平面 <span class="math notranslate nohighlight">\(PAB\)</span> 的法向量为 <span class="math notranslate nohighlight">\(\overrightarrow{m}=(x,y,z)\)</span></p>
+<p><span class="math notranslate nohighlight">\(\overrightarrow{AB}=(1,0,0)\)</span>，则 <span class="math notranslate nohighlight">\(\overrightarrow{AB}\cdot\overrightarrow{m}=x=0\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{AP}\cdot\overrightarrow{m}=\dfrac{1}{4}x+\dfrac{1}{3}y+\dfrac{1}{2}z=0\)</span></p>
+<p>取 <span class="math notranslate nohighlight">\(x=0\)</span>，<span class="math notranslate nohighlight">\(y=3\)</span>，<span class="math notranslate nohighlight">\(z=-2\)</span></p>
+<div class="math notranslate nohighlight">
+\[
+\text{则 }\overrightarrow{m}=(0,3,-2)\text{，则}\cos\theta=\left|\dfrac{\overrightarrow{m}\cdot\overrightarrow{n}}{\left|\overrightarrow{m}\right|\left|\overrightarrow{n}\right|}\right|=\left|-\dfrac{2}{\sqrt{13}}\right|=\dfrac{2\sqrt{13}}{13}
+\]</div>
+<p>故选：B．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 130 · ★★★☆☆</p>
+<p>如图，在直三棱柱 <span class="math notranslate nohighlight">\(ABC-A_1B_1C_1\)</span> 中，底面 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 是边长为 <span class="math notranslate nohighlight">\(2\)</span> 的等边三角形，<span class="math notranslate nohighlight">\(D\)</span> 为 <span class="math notranslate nohighlight">\(BC\)</span> 的中点，侧棱 <span class="math notranslate nohighlight">\(AA_1=3\)</span>，点 <span class="math notranslate nohighlight">\(E\)</span> 在 <span class="math notranslate nohighlight">\(BB_1\)</span> 上，点 <span class="math notranslate nohighlight">\(F\)</span> 在 <span class="math notranslate nohighlight">\(CC_1\)</span> 上，且 <span class="math notranslate nohighlight">\(BE=1\)</span>，<span class="math notranslate nohighlight">\(CF=2\)</span>．求二面角 <span class="math notranslate nohighlight">\(F-AD-E\)</span> 的余弦值．
+<img alt="第5讲  向量法解立体几何 · 图 380" src="_images/fig-380.png" /></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p>如图建立空间直角坐标系 <span class="math notranslate nohighlight">\(D-xyz\)</span>
+<img alt="第5讲  向量法解立体几何 · 图 381" src="_images/fig-381.png" /></p>
+<p>则 <span class="math notranslate nohighlight">\(A\left(\sqrt{3},0,0\right)\)</span>，<span class="math notranslate nohighlight">\(F(0,-1,2)\)</span>，<span class="math notranslate nohighlight">\(E(0,1,1)\)</span></p>
+<p>得 <span class="math notranslate nohighlight">\(\overrightarrow{DA}=\left(\sqrt{3},0,0\right)\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{DF}=(0,-1,2)\)</span>，<span class="math notranslate nohighlight">\(\overrightarrow{DE}=(0,1,1)\)</span></p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\text{设平面 }ADF\text{ 的法向量 }\overrightarrow{m}=(x,y,z)\text{，则}\left\{\begin{array}{l} \overrightarrow{m}\cdot\overrightarrow{DA}=0\\ \overrightarrow{m}\cdot\overrightarrow{DF}=0 \end{array}\right.
+\end{split}\]</div>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\text{即}\left\{\begin{array}{l} \sqrt{3}x=0\\ -y+2z=0 \end{array}\right.\text{得}\left\{\begin{array}{l} x=0\\ y=2z \end{array}\right.\text{，取 }\overrightarrow{m}=(0,2,1)
+\end{split}\]</div>
+<p>同理可得，平面 <span class="math notranslate nohighlight">\(ADE\)</span> 的法向量 <span class="math notranslate nohighlight">\(\overrightarrow{n}=(0,1,-1)\)</span></p>
+<div class="math notranslate nohighlight">
+\[
+\therefore \cos\langle\overrightarrow{m},\overrightarrow{n}\rangle=\dfrac{\overrightarrow{m}\cdot\overrightarrow{n}}{\left|\overrightarrow{m}\right|\left|\overrightarrow{n}\right|}=\dfrac{2-1}{\sqrt{5}\times\sqrt{2}}=\dfrac{\sqrt{10}}{10}
+\]</div>
+<p>则二面角 <span class="math notranslate nohighlight">\(F-AD-E\)</span> 的余弦值为 <span class="math notranslate nohighlight">\(\dfrac{\sqrt{10}}{10}\)</span></p>
+</div>
+</section>
+</section>
+</section>
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="Chapter42Section04.html"
+       title="上一页">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">上一页</p>
+        <p class="prev-next-title">第4讲  空间中的夹角与距离</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="Chapter42Section06.html"
+       title="下一页">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">下一页</p>
+        <p class="prev-next-title">第6讲  基础测试卷</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> 目录
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">夯基础</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">空间直角坐标系</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">空间向量的概念和基本定理</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id5">空间向量的数量积</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id6">直线的方向向量</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id7">平面的法向量</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id8">刷中档</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id9">空间直角坐标系</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id10">直线的方向向量</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id11">用空间向量计算线线角</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id12">用空间向量计算线面角</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id13">用空间向量计算二面角</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id14">提能力</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id15">用空间向量求距离</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id16">用空间向量计算线面角</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id17">用空间向量计算二面角</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+作者： Shichien
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright Shichien · CC BY-NC-SA 4.0.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

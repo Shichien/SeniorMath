@@ -1,0 +1,847 @@
+
+<!DOCTYPE html>
+
+
+<html lang="zh-CN" data-content_root="./" data-theme="auto">
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>一次函数夹角问题 &#8212; 初高中数学讲义</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "auto";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "auto";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=bfa9cc4a" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="_static/documentation_options.js?v=15296eb0"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script src="_static/translations.js?v=beaddf03"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter05Section10';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="_static/reader.js?v=88b33dd1"></script>
+    <script src="_static/tex-svg-full.js?v=fe9f5dce"></script>
+    <link rel="icon" href="_static/cover.svg"/>
+    <link rel="index" title="索引" href="genindex.html" />
+    <link rel="search" title="搜索" href="search.html" />
+    <link rel="next" title="一次函数几何综合" href="Chapter05Section11.html" />
+    <link rel="prev" title="一次函数与将军饮马问题" href="Chapter05Section09.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="zh-CN"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="auto">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">跳转至主要内容</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>回到顶部</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="版本警告"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="网页导航">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="搜索" aria-label="搜索" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">搜索</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="搜索" aria-label="搜索" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">搜索</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">初高中数学讲义</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="搜索" aria-label="搜索" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">搜索</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">初中数学</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="Chapter01.html">初中数学讲义</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Chapter02.html">二次根式</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Chapter03.html">全等三角形</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter04.html">反比例函数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter04Section01.html">反比例函数与一次函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter04Section02.html">反比例函数与四边形</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="Chapter05.html">一次函数</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section01.html">斜率与截距</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section02.html">平移与对称</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section03.html">垂直直线的斜率关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section04.html">直线交点与方程解的关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section05.html">一次函数与不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section06.html">一次函数中的坐标轴问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section07.html">一次函数中的面积问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section08.html">一次函数过定点问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section09.html">一次函数与将军饮马问题</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">一次函数夹角问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section11.html">一次函数几何综合</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section12.html">一次函数图像分析</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section13.html">一次函数与实际应用</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section14.html">点到直线距离公式</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter06.html">代数方程</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter06Section01.html">一元一次方程与不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter06Section02.html">一元二次方程与不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter06Section03.html">分式方程</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter06Section04.html">无理方程</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter06Section05.html">根与增根问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter06Section06.html">高次方程组的解法</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter06Section07.html">方程组</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter06Section08.html">应用</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter07.html">四边形</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section01.html">多边形</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section02.html">平行四边形基础</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section03.html">平行四边形的坐标</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section04.html">平行四边形的对称中心</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section05.html">面积问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section06.html">矩形基础</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section07.html">腰双高模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section08.html">翻折问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section09.html">四边形与勾股定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section10.html">菱形基础</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section11.html">内角为<span class="math notranslate nohighlight">\(60^\circ\)</span>的菱形</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section12.html">正方形基础</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section13.html">旋转模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section14.html">十字架模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section15.html">外角平分线模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section16.html">半角模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section17.html">对称性</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section18.html">手拉手模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section19.html">三垂直模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section20.html">最值问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section21.html">梯形基础</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section22.html">直角梯形</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section23.html">等腰梯形</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section24.html">蝴蝶定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section25.html">中位线</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section26.html">中点四边形</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section27.html">平面向量</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter08.html">概率</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter08Section01.html">列表法与树形图法</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter08Section02.html">概率加法原理和乘法原理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter08Section03.html">有放回与无放回</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter08Section04.html">抽奖问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter08Section05.html">几何概型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter08Section06.html">简单的排列组合</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter09.html">相似三角形</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section01.html">比例</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section02.html">比例线段与黄金比例</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section03.html">面积法</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section04.html">平行线分线段成比例</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section05.html">三角形一边的平行线</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section06.html">梯形中的比例线段</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section07.html">三平行模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section08.html">三角形内接矩形</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section09.html">线束定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section10.html">三角形的重心</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section11.html">角平分线定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section12.html">*梅涅劳斯定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section13.html">*塞瓦定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section14.html">相似三角形的判定</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section15.html">相似三角形的性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section16.html">隐圆与相似</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section17.html">三角形的垂心</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section18.html">一线三等角</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section19.html">旋转相似</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section20.html">射影定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section21.html">实数与向量相乘与向量的线性运算</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter10.html">锐角的三角比</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter10Section01.html">锐角的三角比及其性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter10Section02.html">特殊角的三角比</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter10Section03.html">解直角三角形</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter10Section04.html">*直线斜率与倾斜角正切值</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter10Section05.html">*正弦定理和余弦定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter10Section06.html">*正切两角和差公式与45度角模型</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter11.html">二次函数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter11Section01.html">二次函数的解析式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter11Section02.html">二次函数的图像与性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter11Section03.html">二次函数的图像变换</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter11Section04.html">二次函数最值</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter11Section05.html">二次函数与方程不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter11Section06.html">*二次函数与直线型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter11Section07.html">*二次函数与角平分线</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter11Section08.html">*抛物线的焦点与准线</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter12.html">圆</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section01.html">圆的确定</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section02.html">圆心角、弧、弦、弦心距的关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section03.html">垂径定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section04.html">*圆周角定理与弦切角定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section05.html">点和圆的位置关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section06.html">直线和圆的位置关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section07.html">圆和圆的位置关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section08.html">正多边形与圆</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section09.html">*三角形的外接圆与内切圆</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section10.html">*圆内接四边形与托勒密定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section11.html">*四点共圆</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section12.html">*圆幂定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section13.html">*阿基米德折弦定理</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter13.html">统计初步</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter13Section01.html">数据整理与表示</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter13Section02.html">反映一组数据平均水平、波动程度、数据分布的量</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">高中数学</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter14.html">初高衔接</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter14Section01.html">一次函数与二次函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter14Section02.html">二次函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter14Section03.html">因式分解</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter14Section04.html">绝对值</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter15.html">集合</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section01.html">集合</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section02.html">集合的韦恩图</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section03.html">数集的最大数与最小数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section04.html">区间表示法</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section05.html">点集</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section06.html">子集和真子集</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section07.html">空集</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section08.html">集合中的定义域问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section09.html">集合中的动态区间问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section10.html">集合中的取整数问题</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter16.html">不等式</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter16Section01.html">不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter16Section02.html">解各种不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter16Section03.html">基本不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter16Section04.html">柯西不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter16Section05.html">绝对值不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter16Section06.html">不等式证明</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter16Section07.html">有理不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter16Section08.html">无理不等式</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="Chapter17.html">命题逻辑</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter18.html">函数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter18Section01.html">函数的定义域</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter18Section02.html">函数的性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter18Section03.html">反函数</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter19.html">幂指对函数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section01.html">幂函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section02.html">指数函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section03.html">对数函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section04.html">值域</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section05.html">函数的周期性</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section06.html">函数的对称性</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section07.html">对称性与周期性的关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section08.html">复合函数与图像变换</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section09.html">抽象函数模型与特值法</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section10.html">分段函数</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter20.html">复数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section01.html">复数的概念</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section02.html">复数的四则运算</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section03.html">复数相等</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section04.html">共轭复数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section05.html">复数比大小</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section06.html">复数解的共轭性</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section07.html">复数的几何意义</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section08.html">复数的模长</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section09.html">复数的高次方运算</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section10.html">复数与曲线</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section11.html">复数的新定义</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter21.html">三角函数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter21Section01.html">三角函数线</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter21Section02.html">特殊角的三角函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter21Section03.html"><span class="math notranslate nohighlight">\(y=\sin x\)</span> 的图像与性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter21Section04.html"><span class="math notranslate nohighlight">\(y=\cos x\)</span> 的图像与性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter21Section05.html"><span class="math notranslate nohighlight">\(y=A\sin(\omega x+\phi)\)</span> 的性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter21Section06.html">特殊公式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter21Section07.html">反三角函数的图像</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter22.html">解三角形</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter22Section01.html">正弦定理与余弦定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter22Section02.html">复杂式子的化简</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter22Section03.html">对边对角模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter22Section04.html">中线和角平分线模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter22Section05.html">特殊模型与最值、范围问题</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter23.html">向量</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter23Section01.html">向量</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter23Section02.html">向量的运算</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter23Section03.html">向量的坐标表示</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter23Section04.html">极化恒等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter23Section05.html">投影</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter24.html">立体几何</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section01.html">异面直线</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section02.html">外接球</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section03.html">立体几何的几何法证明</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section04.html">线线平行 (Line-Line Parallel)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section05.html">线面平行 (Line-Plane Parallel)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section06.html">线面垂直 (Line-Plane Perpendicular)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section07.html">面面垂直 (Plane-Plane Perpendicular)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section08.html">证明线面垂直</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section09.html">异面直线所成的角</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section10.html">空间中的动点和距离问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section11.html">计算空间距离</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section12.html">建系法探究空间关系</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter25.html">数列</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter25Section01.html">数列的基本概念</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter25Section02.html">等差数列</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter25Section03.html">等比数列</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter25Section04.html">数列的求和</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter25Section05.html">数列的递推关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter25Section06.html">其他题型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter25Section07.html">数列习题</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter26.html">直线</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter26Section01.html">直线的基本概念</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter26Section02.html">直线相关的题型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter26Section03.html">直线题库</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter27.html">圆</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter27Section01.html">圆的基本概念</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter27Section02.html">圆的相关题型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter27Section03.html">直线和圆的位置关系</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="Chapter28.html">椭圆曲线</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter29.html">椭圆</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section01.html">椭圆的推导</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section02.html">椭圆的长短轴和焦距</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section03.html">求椭圆中的参数 <span class="math notranslate nohighlight">\(a,b,c\)</span></a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section04.html">椭圆的离心率</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section05.html">与焦点有关的性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section06.html">求椭圆的离心率</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section07.html">椭圆中的最值问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section08.html">综合练习</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section09.html">椭圆的大题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section10.html">椭圆 CheetSheet</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section11.html">椭圆中常见的二级结论</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section12.html">轨迹问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section13.html">三角换元在椭圆中的应用</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section14.html">圆锥曲线中的大题解法</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter30.html">双曲线</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter30Section01.html">双曲线</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter30Section02.html">双曲线中常见的二级结论</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter31.html">抛物线</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter31Section01.html">抛物线的定义</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter31Section02.html">抛物线的单点设法</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter31Section03.html">抛物线和直线的联立</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter31Section04.html">二级结论</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter32.html">极点极线</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter32Section01.html">极点极线</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter33.html">导数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter33Section01.html">导数的基础概念</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter33Section02.html">导数的几何意义</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter33Section03.html">导数的计算</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter33Section04.html">利用导数的几何意义求解问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter33Section05.html">借助导数研究函数单调性与极值</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter33Section06.html">特殊的几种函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter33Section07.html">对数糖水不等式</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter34.html">概率</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter34Section01.html">概率模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter34Section02.html">概率计算</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter35.html">排列组合</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter35Section01.html">排列组合的定义</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter35Section02.html">二项式定理</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter36.html">统计</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter36Section01.html">方差</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter37.html">补考复习</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter37Section01.html">直线的基本概念</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter37Section02.html">三、解答题</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="Chapter38.html">Todo</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter39.html">参考文献</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter39Section01.html">参考文献</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter40.html">鸽巢原理</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter40Section01.html">鸽巢原理</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter41.html">函数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter41Section01.html">函数的基本性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter41Section02.html">对数函数常用运算性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter41Section03.html">三角函数的正割和余割</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter41Section04.html">讨论式的诱导公式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter41Section05.html">和差化积和积化和差</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter41Section06.html">平方关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter41Section07.html">反三角函数</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">专题训练</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter42.html">一轮闯关训练 · 立体几何</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter42Section01.html">第1讲  空间几何体</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter42Section02.html">第2讲  空间中的平行关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter42Section03.html">第3讲  空间中的垂直关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter42Section04.html">第4讲  空间中的夹角与距离</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter42Section05.html">第5讲  向量法解立体几何</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter42Section06.html">第6讲  基础测试卷</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter42Section07.html">第7讲  中档检测卷</a></li>
+</ul>
+</details></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/Shichien/SeniorMath" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="源码库"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/Shichien/SeniorMath/edit/online/docs/Chapter05Section10.md" target="_blank"
+   class="btn btn-sm btn-source-edit-button dropdown-item"
+   title="Suggest edit"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-pencil-alt"></i>
+  </span>
+<span class="btn__text-container">Suggest edit</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="下载此页面">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/Chapter05Section10.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="下载源文件"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="列印成 PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="全屏模式"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="亮色"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="暗色"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="搜索" aria-label="搜索" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>一次函数夹角问题</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<h1>一次函数夹角问题<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
+<p>本节原稿仅列标题，正文待补充。</p>
+</section>
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="Chapter05Section09.html"
+       title="上一页">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">上一页</p>
+        <p class="prev-next-title">一次函数与将军饮马问题</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="Chapter05Section11.html"
+       title="下一页">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">下一页</p>
+        <p class="prev-next-title">一次函数几何综合</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+作者： Shichien
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright Shichien · CC BY-NC-SA 4.0.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

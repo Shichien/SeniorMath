@@ -1,0 +1,1361 @@
+
+<!DOCTYPE html>
+
+
+<html lang="zh-CN" data-content_root="./" data-theme="auto">
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>第3讲 空间中的垂直关系 &#8212; 初高中数学讲义</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "auto";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "auto";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="_static/reader.css?v=bfa9cc4a" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="_static/documentation_options.js?v=15296eb0"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script src="_static/translations.js?v=beaddf03"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script>window.MathJax = {"svg": {"fontCache": "local"}, "options": {"enableMenu": false, "processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="_static/tex-svg-full.js?v=fe9f5dce"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'Chapter42Section03';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="_static/reader.js?v=88b33dd1"></script>
+    
+    <link rel="icon" href="_static/cover.svg"/>
+    <link rel="index" title="索引" href="genindex.html" />
+    <link rel="search" title="搜索" href="search.html" />
+    <link rel="next" title="第4讲 空间中的夹角与距离" href="Chapter42Section04.html" />
+    <link rel="prev" title="第2讲 空间中的平行关系" href="Chapter42Section02.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="zh-CN"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="auto">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">跳转至主要内容</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>回到顶部</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="版本警告"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="网页导航">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="搜索" aria-label="搜索" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">搜索</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="搜索" aria-label="搜索" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">搜索</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="当前页面">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">初高中数学讲义</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="搜索" aria-label="搜索" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">搜索</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">初中数学</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="Chapter01.html">初中数学讲义</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Chapter02.html">二次根式</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Chapter03.html">全等三角形</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter04.html">反比例函数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter04Section01.html">反比例函数与一次函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter04Section02.html">反比例函数与四边形</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter05.html">一次函数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section01.html">斜率与截距</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section02.html">平移与对称</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section03.html">垂直直线的斜率关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section04.html">直线交点与方程解的关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section05.html">一次函数与不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section06.html">一次函数中的坐标轴问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section07.html">一次函数中的面积问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section08.html">一次函数过定点问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section09.html">一次函数与将军饮马问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section10.html">一次函数夹角问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section11.html">一次函数几何综合</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section12.html">一次函数图像分析</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section13.html">一次函数与实际应用</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter05Section14.html">点到直线距离公式</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter06.html">代数方程</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter06Section01.html">一元一次方程与不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter06Section02.html">一元二次方程与不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter06Section03.html">分式方程</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter06Section04.html">无理方程</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter06Section05.html">根与增根问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter06Section06.html">高次方程组的解法</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter06Section07.html">方程组</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter06Section08.html">应用</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter07.html">四边形</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section01.html">多边形</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section02.html">平行四边形基础</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section03.html">平行四边形的坐标</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section04.html">平行四边形的对称中心</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section05.html">面积问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section06.html">矩形基础</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section07.html">腰双高模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section08.html">翻折问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section09.html">四边形与勾股定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section10.html">菱形基础</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section11.html">内角为<span class="math notranslate nohighlight">\(60^\circ\)</span>的菱形</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section12.html">正方形基础</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section13.html">旋转模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section14.html">十字架模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section15.html">外角平分线模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section16.html">半角模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section17.html">对称性</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section18.html">手拉手模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section19.html">三垂直模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section20.html">最值问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section21.html">梯形基础</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section22.html">直角梯形</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section23.html">等腰梯形</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section24.html">蝴蝶定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section25.html">中位线</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section26.html">中点四边形</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter07Section27.html">平面向量</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter08.html">概率</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter08Section01.html">列表法与树形图法</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter08Section02.html">概率加法原理和乘法原理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter08Section03.html">有放回与无放回</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter08Section04.html">抽奖问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter08Section05.html">几何概型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter08Section06.html">简单的排列组合</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter09.html">相似三角形</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section01.html">比例</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section02.html">比例线段与黄金比例</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section03.html">面积法</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section04.html">平行线分线段成比例</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section05.html">三角形一边的平行线</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section06.html">梯形中的比例线段</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section07.html">三平行模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section08.html">三角形内接矩形</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section09.html">线束定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section10.html">三角形的重心</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section11.html">角平分线定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section12.html">*梅涅劳斯定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section13.html">*塞瓦定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section14.html">相似三角形的判定</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section15.html">相似三角形的性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section16.html">隐圆与相似</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section17.html">三角形的垂心</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section18.html">一线三等角</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section19.html">旋转相似</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section20.html">射影定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter09Section21.html">实数与向量相乘与向量的线性运算</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter10.html">锐角的三角比</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter10Section01.html">锐角的三角比及其性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter10Section02.html">特殊角的三角比</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter10Section03.html">解直角三角形</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter10Section04.html">*直线斜率与倾斜角正切值</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter10Section05.html">*正弦定理和余弦定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter10Section06.html">*正切两角和差公式与45度角模型</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter11.html">二次函数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter11Section01.html">二次函数的解析式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter11Section02.html">二次函数的图像与性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter11Section03.html">二次函数的图像变换</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter11Section04.html">二次函数最值</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter11Section05.html">二次函数与方程不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter11Section06.html">*二次函数与直线型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter11Section07.html">*二次函数与角平分线</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter11Section08.html">*抛物线的焦点与准线</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter12.html">圆</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section01.html">圆的确定</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section02.html">圆心角、弧、弦、弦心距的关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section03.html">垂径定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section04.html">*圆周角定理与弦切角定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section05.html">点和圆的位置关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section06.html">直线和圆的位置关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section07.html">圆和圆的位置关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section08.html">正多边形与圆</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section09.html">*三角形的外接圆与内切圆</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section10.html">*圆内接四边形与托勒密定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section11.html">*四点共圆</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section12.html">*圆幂定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter12Section13.html">*阿基米德折弦定理</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter13.html">统计初步</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter13Section01.html">数据整理与表示</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter13Section02.html">反映一组数据平均水平、波动程度、数据分布的量</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">高中数学</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter14.html">初高衔接</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter14Section01.html">一次函数与二次函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter14Section02.html">二次函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter14Section03.html">因式分解</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter14Section04.html">绝对值</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter15.html">集合</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section01.html">集合</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section02.html">集合的韦恩图</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section03.html">数集的最大数与最小数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section04.html">区间表示法</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section05.html">点集</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section06.html">子集和真子集</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section07.html">空集</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section08.html">集合中的定义域问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section09.html">集合中的动态区间问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter15Section10.html">集合中的取整数问题</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter16.html">不等式</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter16Section01.html">不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter16Section02.html">解各种不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter16Section03.html">基本不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter16Section04.html">柯西不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter16Section05.html">绝对值不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter16Section06.html">不等式证明</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter16Section07.html">有理不等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter16Section08.html">无理不等式</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="Chapter17.html">命题逻辑</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter18.html">函数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter18Section01.html">函数的定义域</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter18Section02.html">函数的性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter18Section03.html">反函数</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter19.html">幂指对函数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section01.html">幂函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section02.html">指数函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section03.html">对数函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section04.html">值域</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section05.html">函数的周期性</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section06.html">函数的对称性</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section07.html">对称性与周期性的关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section08.html">复合函数与图像变换</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section09.html">抽象函数模型与特值法</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter19Section10.html">分段函数</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter20.html">复数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section01.html">复数的概念</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section02.html">复数的四则运算</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section03.html">复数相等</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section04.html">共轭复数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section05.html">复数比大小</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section06.html">复数解的共轭性</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section07.html">复数的几何意义</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section08.html">复数的模长</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section09.html">复数的高次方运算</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section10.html">复数与曲线</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter20Section11.html">复数的新定义</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter21.html">三角函数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter21Section01.html">三角函数线</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter21Section02.html">特殊角的三角函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter21Section03.html"><span class="math notranslate nohighlight">\(y=\sin x\)</span> 的图像与性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter21Section04.html"><span class="math notranslate nohighlight">\(y=\cos x\)</span> 的图像与性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter21Section05.html"><span class="math notranslate nohighlight">\(y=A\sin(\omega x+\phi)\)</span> 的性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter21Section06.html">特殊公式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter21Section07.html">反三角函数的图像</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter22.html">解三角形</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter22Section01.html">正弦定理与余弦定理</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter22Section02.html">复杂式子的化简</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter22Section03.html">对边对角模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter22Section04.html">中线和角平分线模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter22Section05.html">特殊模型与最值、范围问题</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter23.html">向量</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter23Section01.html">向量</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter23Section02.html">向量的运算</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter23Section03.html">向量的坐标表示</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter23Section04.html">极化恒等式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter23Section05.html">投影</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter24.html">立体几何</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section01.html">异面直线</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section02.html">外接球</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section03.html">立体几何的几何法证明</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section04.html">线线平行 (Line-Line Parallel)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section05.html">线面平行 (Line-Plane Parallel)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section06.html">线面垂直 (Line-Plane Perpendicular)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section07.html">面面垂直 (Plane-Plane Perpendicular)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section08.html">证明线面垂直</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section09.html">异面直线所成的角</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section10.html">空间中的动点和距离问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section11.html">计算空间距离</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter24Section12.html">建系法探究空间关系</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter25.html">数列</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter25Section01.html">数列的基本概念</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter25Section02.html">等差数列</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter25Section03.html">等比数列</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter25Section04.html">数列的求和</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter25Section05.html">数列的递推关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter25Section06.html">其他题型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter25Section07.html">数列习题</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter26.html">直线</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter26Section01.html">直线的基本概念</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter26Section02.html">直线相关的题型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter26Section03.html">直线题库</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter27.html">圆</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter27Section01.html">圆的基本概念</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter27Section02.html">圆的相关题型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter27Section03.html">直线和圆的位置关系</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="Chapter28.html">椭圆曲线</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter29.html">椭圆</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section01.html">椭圆的推导</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section02.html">椭圆的长短轴和焦距</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section03.html">求椭圆中的参数 <span class="math notranslate nohighlight">\(a,b,c\)</span></a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section04.html">椭圆的离心率</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section05.html">与焦点有关的性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section06.html">求椭圆的离心率</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section07.html">椭圆中的最值问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section08.html">综合练习</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section09.html">椭圆的大题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section10.html">椭圆 CheetSheet</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section11.html">椭圆中常见的二级结论</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section12.html">轨迹问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section13.html">三角换元在椭圆中的应用</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter29Section14.html">圆锥曲线中的大题解法</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter30.html">双曲线</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter30Section01.html">双曲线</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter30Section02.html">双曲线中常见的二级结论</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter31.html">抛物线</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter31Section01.html">抛物线的定义</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter31Section02.html">抛物线的单点设法</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter31Section03.html">抛物线和直线的联立</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter31Section04.html">二级结论</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter32.html">极点极线</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter32Section01.html">极点极线</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter33.html">导数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter33Section01.html">导数的基础概念</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter33Section02.html">导数的几何意义</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter33Section03.html">导数的计算</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter33Section04.html">利用导数的几何意义求解问题</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter33Section05.html">借助导数研究函数单调性与极值</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter33Section06.html">特殊的几种函数</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter33Section07.html">对数糖水不等式</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter34.html">概率</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter34Section01.html">概率模型</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter34Section02.html">概率计算</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter35.html">排列组合</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter35Section01.html">排列组合的定义</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter35Section02.html">二项式定理</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter36.html">统计</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter36Section01.html">方差</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter37.html">补考复习</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter37Section01.html">直线的基本概念</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter37Section02.html">三、解答题</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="Chapter38.html">Todo</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter39.html">参考文献</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter39Section01.html">参考文献</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter40.html">鸽巢原理</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter40Section01.html">鸽巢原理</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Chapter41.html">函数</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Chapter41Section01.html">函数的基本性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter41Section02.html">对数函数常用运算性质</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter41Section03.html">三角函数的正割和余割</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter41Section04.html">讨论式的诱导公式</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter41Section05.html">和差化积和积化和差</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter41Section06.html">平方关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter41Section07.html">反三角函数</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">专题训练</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="Chapter42.html">一轮闯关训练 · 立体几何</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="Chapter42Section01.html">第1讲  空间几何体</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter42Section02.html">第2讲  空间中的平行关系</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">第3讲  空间中的垂直关系</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter42Section04.html">第4讲  空间中的夹角与距离</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter42Section05.html">第5讲  向量法解立体几何</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter42Section06.html">第6讲  基础测试卷</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Chapter42Section07.html">第7讲  中档检测卷</a></li>
+</ul>
+</details></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/Shichien/SeniorMath" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="源码库"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/Shichien/SeniorMath/edit/online/docs/Chapter42Section03.md" target="_blank"
+   class="btn btn-sm btn-source-edit-button dropdown-item"
+   title="Suggest edit"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-pencil-alt"></i>
+  </span>
+<span class="btn__text-container">Suggest edit</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="下载此页面">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/Chapter42Section03.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="下载源文件"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="列印成 PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="全屏模式"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="亮色"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="暗色"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="搜索" aria-label="搜索" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>第3讲  空间中的垂直关系</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> 目录 </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">夯基础</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">直线与平面垂直</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">平面与平面垂直判定</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id5">直线与直线垂直</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id6">刷中档</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id7">由点线面位置关系判定结论</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id8">直线与平面垂直</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id9">直线与直线垂直</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id10">平面与平面垂直的性质</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id11">提能力</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id12">平面与平面垂直的性质</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id13">平面与平面垂直的判定</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id14">直线与直线的垂直</a></li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<h1>第3讲  空间中的垂直关系<a class="headerlink" href="#id1" title="Link to this heading">#</a></h1>
+<section id="id2">
+<h2>夯基础<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
+<section id="id3">
+<h3>直线与平面垂直<a class="headerlink" href="#id3" title="Link to this heading">#</a></h3>
+<div class="note admonition">
+<p class="admonition-title">例题 53 · ★☆☆☆☆</p>
+<p>垂直于同一平面的两条直线一定</p>
+<p><strong>A.</strong> 平行</p>
+<p><strong>B.</strong> 相交</p>
+<p><strong>C.</strong> 异面</p>
+<p><strong>D.</strong> 以上都有可能</p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> A</p>
+<p>设直线 <span class="math notranslate nohighlight">\(a\)</span>、<span class="math notranslate nohighlight">\(b\)</span> 都与平面 <span class="math notranslate nohighlight">\(\alpha\)</span> 垂直，可以用反证法证明 <span class="math notranslate nohighlight">\(a\)</span>、<span class="math notranslate nohighlight">\(b\)</span> 必定是平行直线．假设 <span class="math notranslate nohighlight">\(a\)</span>、<span class="math notranslate nohighlight">\(b\)</span> 不平行，过直线 <span class="math notranslate nohighlight">\(b\)</span> 与平面 <span class="math notranslate nohighlight">\(\alpha\)</span> 的交点作直线 <span class="math notranslate nohighlight">\(d\)</span>，使 <span class="math notranslate nohighlight">\(d\parallel a\)</span>，<span class="math notranslate nohighlight">\(\therefore\)</span> 直线 <span class="math notranslate nohighlight">\(d\)</span> 与直线 <span class="math notranslate nohighlight">\(b\)</span> 是相交直线，设它们确定平面 <span class="math notranslate nohighlight">\(\beta\)</span>，且 <span class="math notranslate nohighlight">\(\beta\cap\alpha=c\)</span>．<span class="math notranslate nohighlight">\(\because b\perp\alpha\)</span>，<span class="math notranslate nohighlight">\(c\subset\alpha\)</span>，<span class="math notranslate nohighlight">\(\therefore b\perp c\)</span>．同理可得 <span class="math notranslate nohighlight">\(a\perp c\)</span>，又 <span class="math notranslate nohighlight">\(\because d\parallel a\)</span>，<span class="math notranslate nohighlight">\(\therefore d\perp c\)</span>．这样经过一点作出两条直线 <span class="math notranslate nohighlight">\(b\)</span>、<span class="math notranslate nohighlight">\(d\)</span> 都与直线 <span class="math notranslate nohighlight">\(c\)</span> 垂直，这是不可能的，<span class="math notranslate nohighlight">\(\therefore\)</span> 假设不成立，故原命题是真命题．</p>
+<p>故选：A．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 54 · ★☆☆☆☆</p>
+<p>一条直线与一个平面垂直的条件是这条直线</p>
+<p><strong>A.</strong> 垂直于平面内的一条直线</p>
+<p><strong>B.</strong> 垂直于平面内的两条直线</p>
+<p><strong>C.</strong> 垂直于平面内的无数条直线</p>
+<p><strong>D.</strong> 垂直于平面内的两条相交直线</p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> D</p>
+<p>由线面垂直的判定定理，可得一条直线与一个平面垂直的条件是这条直线垂直于平面内的两条相交直线．</p>
+<p>故选：D．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 55 · ★★☆☆☆</p>
+<p>已知直线 <span class="math notranslate nohighlight">\(m\)</span> 和平面 <span class="math notranslate nohighlight">\(\alpha\)</span>，<span class="math notranslate nohighlight">\(\beta\)</span>，若 <span class="math notranslate nohighlight">\(\alpha\perp\beta\)</span>，<span class="math notranslate nohighlight">\(m\perp\alpha\)</span>，则</p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(m\perp\beta\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(m\parallel \beta\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(m\subset\beta\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(m\parallel \beta\)</span> 或 <span class="math notranslate nohighlight">\(m\subset\beta\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> D</p>
+<p>结合线面垂直和面面垂直可知答案为 D．</p>
+<p>故选：D．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 56 · ★★☆☆☆</p>
+<p>正方体 <span class="math notranslate nohighlight">\(ABCD-A_1B_1C_1D_1\)</span> 中，与 <span class="math notranslate nohighlight">\(AD_1\)</span> 垂直的平面是</p>
+<p><strong>A.</strong> 平面 <span class="math notranslate nohighlight">\(DD_1C_1C\)</span></p>
+<p><strong>B.</strong> 平面 <span class="math notranslate nohighlight">\(A_1DB\)</span></p>
+<p><strong>C.</strong> 平面 <span class="math notranslate nohighlight">\(A_1B_1C_1D_1\)</span></p>
+<p><strong>D.</strong> 平面 <span class="math notranslate nohighlight">\(A_1DB_1\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> D</p>
+<p>正方体 <span class="math notranslate nohighlight">\(ABCD-A_1B_1C_1D_1\)</span> 中，</p>
+<p>在 A 中，<span class="math notranslate nohighlight">\(AD_1\)</span> 与平面 <span class="math notranslate nohighlight">\(DD_1C_1C\)</span> 相交但不垂直，故 A 错误；</p>
+<p>在 B 中，<span class="math notranslate nohighlight">\(AD_1\)</span> 与平面 <span class="math notranslate nohighlight">\(A_1DB\)</span> 相交但不垂直，故 B 错误；</p>
+<p>在 C 中，<span class="math notranslate nohighlight">\(AD_1\)</span> 与平面 <span class="math notranslate nohighlight">\(A_1B_1C_1D_1\)</span> 相交但不垂直，故 C 错误；</p>
+<p>在 D 中，<span class="math notranslate nohighlight">\(AD_1\perp A_1D\)</span>，<span class="math notranslate nohighlight">\(AD_1\perp A_1B_1\)</span>，<span class="math notranslate nohighlight">\(A_1D\cap A_1B_1=A_1\)</span>，<span class="math notranslate nohighlight">\(\therefore AD_1\perp\)</span> 平面 <span class="math notranslate nohighlight">\(A_1DB_1\)</span>，故 D 正确．</p>
+<p>故选：D．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 57 · ★★☆☆☆</p>
+<p>如图，四个正方体中，直线 <span class="math notranslate nohighlight">\(AB\)</span> 与平面 <span class="math notranslate nohighlight">\(CDE\)</span> 垂直的是
+<img alt="第3讲  空间中的垂直关系 · 图 314" src="_images/fig-314.png" /></p>
+<p><strong>A.</strong> ①②</p>
+<p><strong>B.</strong> ②④</p>
+<p><strong>C.</strong> ①③</p>
+<p><strong>D.</strong> ②③</p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> B</p>
+<p>在题图①中，<span class="math notranslate nohighlight">\(AB\)</span> 与 <span class="math notranslate nohighlight">\(CE\)</span> 所成的角为 <span class="math notranslate nohighlight">\(45^{\circ}\)</span>，<span class="math notranslate nohighlight">\(\therefore\)</span> 直线 <span class="math notranslate nohighlight">\(AB\)</span> 与平面 <span class="math notranslate nohighlight">\(CDE\)</span> 不垂直，故错误；</p>
+<p>在题图②中，<span class="math notranslate nohighlight">\(AB\perp EC\)</span>，<span class="math notranslate nohighlight">\(AB\perp ED\)</span>，<span class="math notranslate nohighlight">\(EC\cap ED=E\)</span>，<span class="math notranslate nohighlight">\(\therefore AB\perp\)</span> 平面 <span class="math notranslate nohighlight">\(CDE\)</span>，故正确；</p>
+<p>在题图③中，<span class="math notranslate nohighlight">\(AB\)</span> 与 <span class="math notranslate nohighlight">\(EC\)</span> 所成的角为 <span class="math notranslate nohighlight">\(60^{\circ}\)</span>，<span class="math notranslate nohighlight">\(\therefore\)</span> 直线 <span class="math notranslate nohighlight">\(AB\)</span> 与平面 <span class="math notranslate nohighlight">\(CDE\)</span> 不垂直，故错误；</p>
+<p>在题图④中，<span class="math notranslate nohighlight">\(AB\perp DE\)</span>，<span class="math notranslate nohighlight">\(AB\perp CE\)</span>，<span class="math notranslate nohighlight">\(EC\cap ED=E\)</span>，<span class="math notranslate nohighlight">\(\therefore AB\perp\)</span> 平面 <span class="math notranslate nohighlight">\(CDE\)</span>，故正确．</p>
+<p>故选：B．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 58 · ★★☆☆☆</p>
+<p>如图，在棱长为 <span class="math notranslate nohighlight">\(1\)</span> 的正方体 <span class="math notranslate nohighlight">\(ABCD-A_1B_1C_1D_1\)</span> 中．求证：<span class="math notranslate nohighlight">\(AC\perp\)</span> 平面 <span class="math notranslate nohighlight">\(B_1BDD_1\)</span>．
+<img alt="第3讲  空间中的垂直关系 · 图 315" src="_images/fig-315.png" /></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><span class="math notranslate nohighlight">\(\because\)</span> 几何体 <span class="math notranslate nohighlight">\(ABCD-A_1B_1C_1D_1\)</span> 是正方体，<span class="math notranslate nohighlight">\(\therefore\)</span> 四边形 <span class="math notranslate nohighlight">\(ABCD\)</span> 是正方形，<span class="math notranslate nohighlight">\(\therefore AC\perp BD\)</span>．又 <span class="math notranslate nohighlight">\(BB_1\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ABCD\)</span>，而 <span class="math notranslate nohighlight">\(AC\subset\)</span> 平面 <span class="math notranslate nohighlight">\(ABCD\)</span>，<span class="math notranslate nohighlight">\(\therefore BB_1\perp AC\)</span>．</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\because \begin{cases} AC\perp BD \\ AC\perp BB_1 \end{cases}\text{，$BD$，$BB_1$ 是平面 $B_1BDD_1$ 内的两条相交直线}
+\end{split}\]</div>
+<p><span class="math notranslate nohighlight">\(\therefore AC\perp\)</span> 平面 <span class="math notranslate nohighlight">\(B_1BDD_1\)</span>．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 59 · ★★☆☆☆</p>
+<p>如图，在三棱锥 <span class="math notranslate nohighlight">\(P-ABC\)</span> 中，<span class="math notranslate nohighlight">\(PA\)</span> 垂直于平面 <span class="math notranslate nohighlight">\(ABC\)</span>，<span class="math notranslate nohighlight">\(AC\perp BC\)</span>，求证：<span class="math notranslate nohighlight">\(BC\perp\)</span> 平面 <span class="math notranslate nohighlight">\(PAC\)</span>．
+<img alt="第3讲  空间中的垂直关系 · 图 316" src="_images/fig-316.png" /></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><span class="math notranslate nohighlight">\(\because PA\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ABC\)</span>，<span class="math notranslate nohighlight">\(BC\)</span> 在平面 <span class="math notranslate nohighlight">\(ABC\)</span> 内，<span class="math notranslate nohighlight">\(\therefore PA\perp BC\)</span>．又 <span class="math notranslate nohighlight">\(\because AC\perp BC\)</span>，<span class="math notranslate nohighlight">\(PA\cap AC=A\)</span>，<span class="math notranslate nohighlight">\(\therefore BC\perp\)</span> 平面 <span class="math notranslate nohighlight">\(PAC\)</span>．</p>
+</div>
+</section>
+<section id="id4">
+<h3>平面与平面垂直判定<a class="headerlink" href="#id4" title="Link to this heading">#</a></h3>
+<div class="note admonition">
+<p class="admonition-title">例题 60 · ★★☆☆☆</p>
+<p>如图，在立体图形 <span class="math notranslate nohighlight">\(D-ABC\)</span> 中，若 <span class="math notranslate nohighlight">\(AB=CB\)</span>，<span class="math notranslate nohighlight">\(AD=CD\)</span>，<span class="math notranslate nohighlight">\(E\)</span> 是 <span class="math notranslate nohighlight">\(AC\)</span> 的中点，则下列结论正确的是
+<img alt="第3讲  空间中的垂直关系 · 图 317" src="_images/fig-317.png" /></p>
+<p><strong>A.</strong> 平面 <span class="math notranslate nohighlight">\(ABC\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ABD\)</span></p>
+<p><strong>B.</strong> 平面 <span class="math notranslate nohighlight">\(ABD\perp\)</span> 平面 <span class="math notranslate nohighlight">\(BDC\)</span></p>
+<p><strong>C.</strong> 平面 <span class="math notranslate nohighlight">\(ABC\perp\)</span> 平面 <span class="math notranslate nohighlight">\(BDE\)</span>，且平面 <span class="math notranslate nohighlight">\(ADC\perp\)</span> 平面 <span class="math notranslate nohighlight">\(BDE\)</span></p>
+<p><strong>D.</strong> 平面 <span class="math notranslate nohighlight">\(ABC\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ADC\)</span>，且平面 <span class="math notranslate nohighlight">\(ADC\perp\)</span> 平面 <span class="math notranslate nohighlight">\(BDE\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> C</p>
+<p>因为 <span class="math notranslate nohighlight">\(AB=CB\)</span>，且 <span class="math notranslate nohighlight">\(E\)</span> 是 <span class="math notranslate nohighlight">\(AC\)</span> 的中点，所以 <span class="math notranslate nohighlight">\(BE\perp AC\)</span>．同理有 <span class="math notranslate nohighlight">\(DE\perp AC\)</span>，且 <span class="math notranslate nohighlight">\(BE\cap DE=E\)</span>，于是 <span class="math notranslate nohighlight">\(AC\perp\)</span> 平面 <span class="math notranslate nohighlight">\(BDE\)</span>．因为 <span class="math notranslate nohighlight">\(AC\subset\)</span> 平面 <span class="math notranslate nohighlight">\(ABC\)</span> 内，所以平面 <span class="math notranslate nohighlight">\(ABC\perp\)</span> 平面 <span class="math notranslate nohighlight">\(BDE\)</span>．又因为 <span class="math notranslate nohighlight">\(AC\subset\)</span> 平面 <span class="math notranslate nohighlight">\(ACD\)</span>，所以平面 <span class="math notranslate nohighlight">\(ACD\perp\)</span> 平面 <span class="math notranslate nohighlight">\(BDE\)</span>．</p>
+<p>故选：C．</p>
+</div>
+</section>
+<section id="id5">
+<h3>直线与直线垂直<a class="headerlink" href="#id5" title="Link to this heading">#</a></h3>
+<div class="note admonition">
+<p class="admonition-title">例题 61 · ★★☆☆☆</p>
+<p>如图，<span class="math notranslate nohighlight">\(PA\perp\)</span> 矩形 <span class="math notranslate nohighlight">\(ABCD\)</span>，下列结论中不正确的是
+<img alt="第3讲  空间中的垂直关系 · 图 318" src="_images/fig-318.png" /></p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(PD\perp BD\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(PD\perp CD\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(PB\perp BC\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(PA\perp BD\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> A</p>
+<p><span class="math notranslate nohighlight">\(\because PA\perp\)</span> 矩形 <span class="math notranslate nohighlight">\(ABCD\)</span>，<span class="math notranslate nohighlight">\(\therefore PA\perp CD\)</span>，又 <span class="math notranslate nohighlight">\(AD\perp CD\)</span>，<span class="math notranslate nohighlight">\(PA\cap AD=A\)</span>，<span class="math notranslate nohighlight">\(\therefore CD\perp\)</span> 平面 <span class="math notranslate nohighlight">\(PAD\)</span>，<span class="math notranslate nohighlight">\(\therefore PD\perp CD\)</span>，故 B 正确．</p>
+<p>又由 <span class="math notranslate nohighlight">\(AB\parallel CD\)</span>，则 <span class="math notranslate nohighlight">\(BA\perp\)</span> 平面 <span class="math notranslate nohighlight">\(PAD\)</span>．<span class="math notranslate nohighlight">\(\because PA\perp\)</span> 矩形 <span class="math notranslate nohighlight">\(ABCD\)</span>，<span class="math notranslate nohighlight">\(\therefore PA\perp BD\)</span>，若 <span class="math notranslate nohighlight">\(PD\perp BD\)</span>，由于 <span class="math notranslate nohighlight">\(PA\cap PD=P\)</span>，则 <span class="math notranslate nohighlight">\(BD\perp\)</span> 平面 <span class="math notranslate nohighlight">\(PAD\)</span>，又 <span class="math notranslate nohighlight">\(BA\perp\)</span> 平面 <span class="math notranslate nohighlight">\(PAD\)</span>，则过平面外一点有两条直线与平面垂直，不成立，故 <span class="math notranslate nohighlight">\(PD\perp BD\)</span> 不正确，故 A 不正确．</p>
+<p><span class="math notranslate nohighlight">\(\because PA\perp\)</span> 矩形 <span class="math notranslate nohighlight">\(ABCD\)</span>，<span class="math notranslate nohighlight">\(\therefore\)</span> 由三垂线定理得 <span class="math notranslate nohighlight">\(PB\perp BC\)</span>，故 C 正确．</p>
+<p><span class="math notranslate nohighlight">\(\because PA\perp\)</span> 矩形 <span class="math notranslate nohighlight">\(ABCD\)</span>，<span class="math notranslate nohighlight">\(\therefore\)</span> 由直线与平面垂直的性质得 <span class="math notranslate nohighlight">\(PA\perp BD\)</span>，故 D 正确．</p>
+<p>故选：A．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 62 · ★★☆☆☆</p>
+<p>如图，<span class="math notranslate nohighlight">\(O\)</span> 为正方体 <span class="math notranslate nohighlight">\(ABCD-A_1B_1C_1D_1\)</span> 的底面 <span class="math notranslate nohighlight">\(ABCD\)</span> 的中心，则下列直线中与 <span class="math notranslate nohighlight">\(B_1O\)</span> 垂直的是
+<img alt="第3讲  空间中的垂直关系 · 图 319" src="_images/fig-319.png" /></p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(A_1D\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(AA_1\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(A_1D_1\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(A_1C_1\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> D</p>
+<p>连接 <span class="math notranslate nohighlight">\(B_1D_1\)</span>．<span class="math notranslate nohighlight">\(\because ABCD-A_1B_1C_1D_1\)</span> 是正方体，<span class="math notranslate nohighlight">\(\therefore BB_1\perp\)</span> 平面 <span class="math notranslate nohighlight">\(A_1B_1C_1D_1\)</span>．<span class="math notranslate nohighlight">\(\because A_1C_1\subset\)</span> 平面 <span class="math notranslate nohighlight">\(A_1B_1C_1D_1\)</span>，<span class="math notranslate nohighlight">\(\therefore BB_1\perp A_1C_1\)</span>．<span class="math notranslate nohighlight">\(\because A_1B_1C_1D_1\)</span> 是正方形，<span class="math notranslate nohighlight">\(\therefore B_1D_1\perp A_1C_1\)</span>．<span class="math notranslate nohighlight">\(\because B_1D_1\)</span>，<span class="math notranslate nohighlight">\(BB_1\)</span> 是平面 <span class="math notranslate nohighlight">\(BB_1D_1D\)</span> 内的相交直线，<span class="math notranslate nohighlight">\(\therefore A_1C_1\perp\)</span> 平面 <span class="math notranslate nohighlight">\(BB_1D_1D\)</span>．<span class="math notranslate nohighlight">\(\because B_1O\subset\)</span> 平面 <span class="math notranslate nohighlight">\(BB_1D_1D\)</span>，<span class="math notranslate nohighlight">\(\therefore A_1C_1\perp B_1O\)</span>．</p>
+<p>故选：D．</p>
+</div>
+</section>
+</section>
+<section id="id6">
+<h2>刷中档<a class="headerlink" href="#id6" title="Link to this heading">#</a></h2>
+<section id="id7">
+<h3>由点线面位置关系判定结论<a class="headerlink" href="#id7" title="Link to this heading">#</a></h3>
+<div class="note admonition">
+<p class="admonition-title">例题 63 · ★★☆☆☆</p>
+<p>已知直线 <span class="math notranslate nohighlight">\(a\)</span>，<span class="math notranslate nohighlight">\(b\)</span> 都不在平面 <span class="math notranslate nohighlight">\(\alpha\)</span> 内，则下列命题错误的是</p>
+<p><strong>A.</strong> 若 <span class="math notranslate nohighlight">\(a\parallel b\)</span>，<span class="math notranslate nohighlight">\(a\parallel \alpha\)</span>，则 <span class="math notranslate nohighlight">\(b\parallel \alpha\)</span></p>
+<p><strong>B.</strong> 若 <span class="math notranslate nohighlight">\(a\parallel b\)</span>，<span class="math notranslate nohighlight">\(a\perp\alpha\)</span>，则 <span class="math notranslate nohighlight">\(b\perp\alpha\)</span></p>
+<p><strong>C.</strong> 若 <span class="math notranslate nohighlight">\(a\perp b\)</span>，<span class="math notranslate nohighlight">\(a\parallel \alpha\)</span>，则 <span class="math notranslate nohighlight">\(b\perp\alpha\)</span></p>
+<p><strong>D.</strong> 若 <span class="math notranslate nohighlight">\(a\perp b\)</span>，<span class="math notranslate nohighlight">\(a\perp\alpha\)</span>，则 <span class="math notranslate nohighlight">\(b\parallel \alpha\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> C</p>
+<p>当 <span class="math notranslate nohighlight">\(a\perp b\)</span>，<span class="math notranslate nohighlight">\(a\parallel \alpha\)</span> 时，<span class="math notranslate nohighlight">\(b\)</span> 与 <span class="math notranslate nohighlight">\(\alpha\)</span> 的位置关系可以是平行或相交．</p>
+<p>故选：C．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 64 · ★★☆☆☆</p>
+<p>已知不同的两条直线 <span class="math notranslate nohighlight">\(m\)</span>，<span class="math notranslate nohighlight">\(n\)</span>，不同的两个平面 <span class="math notranslate nohighlight">\(\alpha\)</span>，<span class="math notranslate nohighlight">\(\beta\)</span>，给出下列命题：</p>
+<p>①  若 <span class="math notranslate nohighlight">\(m\perp\alpha\)</span>，<span class="math notranslate nohighlight">\(n\perp\beta\)</span>，且 <span class="math notranslate nohighlight">\(m\perp n\)</span>，则 <span class="math notranslate nohighlight">\(\alpha\perp\beta\)</span></p>
+<p>②  若 <span class="math notranslate nohighlight">\(m\parallel \alpha\)</span>，<span class="math notranslate nohighlight">\(n\parallel \beta\)</span>，且 <span class="math notranslate nohighlight">\(m\parallel n\)</span>，则 <span class="math notranslate nohighlight">\(\alpha\parallel \beta\)</span></p>
+<p>③  若 <span class="math notranslate nohighlight">\(m\perp\alpha\)</span>，<span class="math notranslate nohighlight">\(n\parallel \beta\)</span>，且 <span class="math notranslate nohighlight">\(m\perp n\)</span>，则 <span class="math notranslate nohighlight">\(\alpha\parallel \beta\)</span></p>
+<p>④  若 <span class="math notranslate nohighlight">\(m\perp\alpha\)</span>，<span class="math notranslate nohighlight">\(n\parallel \beta\)</span>，且 <span class="math notranslate nohighlight">\(m\parallel n\)</span>，则 <span class="math notranslate nohighlight">\(\alpha\perp\beta\)</span></p>
+<p>其中正确的命题是</p>
+<p><strong>A.</strong> ②③</p>
+<p><strong>B.</strong> ①③</p>
+<p><strong>C.</strong> ①④</p>
+<p><strong>D.</strong> ③④</p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> C</p>
+<p>①若 <span class="math notranslate nohighlight">\(m\perp\alpha\)</span>，<span class="math notranslate nohighlight">\(n\perp\beta\)</span>，且 <span class="math notranslate nohighlight">\(m\perp n\)</span>，利用面面垂直的判定定理可得 <span class="math notranslate nohighlight">\(\alpha\perp\beta\)</span>，因此正确；</p>
+<p>②若 <span class="math notranslate nohighlight">\(m\parallel \alpha\)</span>，<span class="math notranslate nohighlight">\(n\parallel \beta\)</span>，且 <span class="math notranslate nohighlight">\(m\parallel n\)</span>，则 <span class="math notranslate nohighlight">\(\alpha\parallel \beta\)</span> 或相交，因此不正确；</p>
+<p>③若 <span class="math notranslate nohighlight">\(m\perp\alpha\)</span>，<span class="math notranslate nohighlight">\(n\parallel \beta\)</span>，且 <span class="math notranslate nohighlight">\(m\perp n\)</span>，则 <span class="math notranslate nohighlight">\(\alpha\parallel \beta\)</span> 或相交，因此不正确；</p>
+<p>④若 <span class="math notranslate nohighlight">\(m\perp\alpha\)</span>，<span class="math notranslate nohighlight">\(n\parallel \beta\)</span>，且 <span class="math notranslate nohighlight">\(m\parallel n\)</span>，利用面面垂直的判定定理可得 <span class="math notranslate nohighlight">\(\alpha\perp\beta\)</span>，因此正确．</p>
+<p>可知只有①④正确．</p>
+<p>故选：C．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 65 · ★★☆☆☆</p>
+<p>已知 <span class="math notranslate nohighlight">\(l\)</span>，<span class="math notranslate nohighlight">\(m\)</span> 是平面 <span class="math notranslate nohighlight">\(\alpha\)</span> 外的两条不同直线，给出下列三个论断：</p>
+<p>①<span class="math notranslate nohighlight">\(l\perp m\)</span>；②<span class="math notranslate nohighlight">\(m\parallel \alpha\)</span>；③<span class="math notranslate nohighlight">\(l\perp\alpha\)</span>．</p>
+<p>以其中的两个论断作为条件，余下的一个论断作为结论，写出一个正确的命题：</p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> 若 <span class="math notranslate nohighlight">\(m\parallel \alpha\)</span>，<span class="math notranslate nohighlight">\(l\perp\alpha\)</span>，则 <span class="math notranslate nohighlight">\(l\perp m\)</span>．（答案不唯一）</p>
+<p>当①②作为条件时，<span class="math notranslate nohighlight">\(l\)</span> 与平面 <span class="math notranslate nohighlight">\(\alpha\)</span> 的位置关系可能为平行或相交，故③不成立；当①③作为条件时，②成立；当②③作为条件时，①成立．</p>
+</div>
+</section>
+<section id="id8">
+<h3>直线与平面垂直<a class="headerlink" href="#id8" title="Link to this heading">#</a></h3>
+<div class="note admonition">
+<p class="admonition-title">例题 66 · ★★☆☆☆</p>
+<p>如果一条直线垂直于一个平面内的下列各种情况，能保证该直线与平面垂直的是</p>
+<p>①  三角形的两边</p>
+<p>②  梯形的两边</p>
+<p>③  圆的两条直径</p>
+<p>④  正六边形的两条边</p>
+<p><strong>A.</strong> ①③</p>
+<p><strong>B.</strong> ②</p>
+<p><strong>C.</strong> ②④</p>
+<p><strong>D.</strong> ①②④</p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> A</p>
+<p>因为三角形的任意两边是相交的，所以①可以证明线面垂直；因为梯形的上下两边是平行的，此时不相交，所以②不一定能保证线面垂直；因为圆的任意两条直径必相交，所以③可以证明线面垂直；因为正六边形的对边是平行的，所以④不一定能保证线面垂直．综上所述，正确的条件是：①③．</p>
+<p>故选：A．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 67 · ★★★☆☆</p>
+<p>如图，在正三棱锥 <span class="math notranslate nohighlight">\(P-ABC\)</span> 中，<span class="math notranslate nohighlight">\(E\)</span>，<span class="math notranslate nohighlight">\(F\)</span>，<span class="math notranslate nohighlight">\(G\)</span> 分别为线段 <span class="math notranslate nohighlight">\(PA\)</span>，<span class="math notranslate nohighlight">\(PB\)</span>，<span class="math notranslate nohighlight">\(BC\)</span> 的中点．求证：<span class="math notranslate nohighlight">\(BC\perp\)</span> 平面 <span class="math notranslate nohighlight">\(PAG\)</span>．
+<img alt="第3讲  空间中的垂直关系 · 图 320" src="_images/fig-320.png" /></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p>由正三棱锥可知，<span class="math notranslate nohighlight">\(\triangle ABC\)</span>，<span class="math notranslate nohighlight">\(\triangle PBC\)</span> 均为等腰三角形．<span class="math notranslate nohighlight">\(\because G\)</span> 为线段 <span class="math notranslate nohighlight">\(BC\)</span> 的中点，<span class="math notranslate nohighlight">\(\therefore AG\perp BC\)</span>，<span class="math notranslate nohighlight">\(PG\perp BC\)</span>，且 <span class="math notranslate nohighlight">\(AG\cap PG=G\)</span>，<span class="math notranslate nohighlight">\(AG\)</span>，<span class="math notranslate nohighlight">\(PG\subset\)</span> 平面 <span class="math notranslate nohighlight">\(PAG\)</span>，<span class="math notranslate nohighlight">\(\therefore BC\perp\)</span> 平面 <span class="math notranslate nohighlight">\(PAG\)</span>．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 68 · ★★★☆☆</p>
+<p>如图，在三棱锥 <span class="math notranslate nohighlight">\(D-ABC\)</span> 中，已知 <span class="math notranslate nohighlight">\(AC\perp BC\)</span>，<span class="math notranslate nohighlight">\(AC\perp DC\)</span>，<span class="math notranslate nohighlight">\(BC=DC\)</span>，<span class="math notranslate nohighlight">\(E\)</span>，<span class="math notranslate nohighlight">\(F\)</span> 分别为 <span class="math notranslate nohighlight">\(BD\)</span>，<span class="math notranslate nohighlight">\(CD\)</span> 的中点．求证：<span class="math notranslate nohighlight">\(BD\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ACE\)</span>．
+<img alt="第3讲  空间中的垂直关系 · 图 321" src="_images/fig-321.png" /></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p>因为 <span class="math notranslate nohighlight">\(AC\perp BC\)</span>，<span class="math notranslate nohighlight">\(AC\perp DC\)</span>，<span class="math notranslate nohighlight">\(BC\cap DC=C\)</span>，所以 <span class="math notranslate nohighlight">\(AC\perp\)</span> 平面 <span class="math notranslate nohighlight">\(BCD\)</span>．又 <span class="math notranslate nohighlight">\(BD\subset\)</span> 平面 <span class="math notranslate nohighlight">\(BCD\)</span>，所以 <span class="math notranslate nohighlight">\(BD\perp AC\)</span>．又 <span class="math notranslate nohighlight">\(BC=DC\)</span>，<span class="math notranslate nohighlight">\(E\)</span> 为 <span class="math notranslate nohighlight">\(BD\)</span> 的中点，所以 <span class="math notranslate nohighlight">\(BD\perp CE\)</span>．又 <span class="math notranslate nohighlight">\(AC\cap CE=C\)</span>，所以 <span class="math notranslate nohighlight">\(BD\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ACE\)</span>．</p>
+</div>
+</section>
+<section id="id9">
+<h3>直线与直线垂直<a class="headerlink" href="#id9" title="Link to this heading">#</a></h3>
+<div class="note admonition">
+<p class="admonition-title">例题 69 · ★★★☆☆</p>
+<p>如图，在 <span class="math notranslate nohighlight">\(\text{Rt}\triangle ABC\)</span> 中，<span class="math notranslate nohighlight">\(\angle ABC=90^{\circ}\)</span>，<span class="math notranslate nohighlight">\(P\)</span> 为 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 所在平面外一点，<span class="math notranslate nohighlight">\(PA\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ABC\)</span>，则四面体 <span class="math notranslate nohighlight">\(P-ABC\)</span> 中共有（ ）个直角三角形．
+<img alt="第3讲  空间中的垂直关系 · 图 322" src="_images/fig-322.png" /></p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(4\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(3\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(2\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(1\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> A</p>
+<p>在 <span class="math notranslate nohighlight">\(\text{Rt}\triangle ABC\)</span> 中，<span class="math notranslate nohighlight">\(\angle ABC=90^{\circ}\)</span>，<span class="math notranslate nohighlight">\(P\)</span> 为 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 所在平面外一点，<span class="math notranslate nohighlight">\(PA\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ABC\)</span>，<span class="math notranslate nohighlight">\(\therefore BC\perp PA\)</span>，<span class="math notranslate nohighlight">\(BC\perp AB\)</span>，<span class="math notranslate nohighlight">\(\because PA\cap AB=A\)</span>，<span class="math notranslate nohighlight">\(\therefore BC\perp\)</span> 平面 <span class="math notranslate nohighlight">\(PAB\)</span>，<span class="math notranslate nohighlight">\(\therefore\)</span> 四面体 <span class="math notranslate nohighlight">\(P-ABC\)</span> 中直角三角形有 <span class="math notranslate nohighlight">\(\triangle PAC\)</span>，<span class="math notranslate nohighlight">\(\triangle PAB\)</span>，<span class="math notranslate nohighlight">\(\triangle ABC\)</span>，<span class="math notranslate nohighlight">\(\triangle PBC\)</span>．</p>
+<p>故选：A．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 70 · ★★★☆☆</p>
+<p>如图，在 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 中，<span class="math notranslate nohighlight">\(PA\perp\)</span> 面 <span class="math notranslate nohighlight">\(ABC\)</span>，<span class="math notranslate nohighlight">\(AB=AC\)</span>，<span class="math notranslate nohighlight">\(D\)</span> 是 <span class="math notranslate nohighlight">\(BC\)</span> 的中点，则图中直角三角形的个数是
+<img alt="第3讲  空间中的垂直关系 · 图 323" src="_images/fig-323.png" /></p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(5\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(6\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(7\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(8\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> C</p>
+<p><span class="math notranslate nohighlight">\(\because\)</span> 在 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 中，<span class="math notranslate nohighlight">\(PA\perp\)</span> 面 <span class="math notranslate nohighlight">\(ABC\)</span>，<span class="math notranslate nohighlight">\(AB=AC\)</span>，<span class="math notranslate nohighlight">\(D\)</span> 是 <span class="math notranslate nohighlight">\(BC\)</span> 的中点，<span class="math notranslate nohighlight">\(\therefore\)</span> 图中直角三角形有 <span class="math notranslate nohighlight">\(\triangle ABD\)</span>，<span class="math notranslate nohighlight">\(\triangle ADC\)</span>，<span class="math notranslate nohighlight">\(\triangle PAD\)</span>，<span class="math notranslate nohighlight">\(\triangle PAB\)</span>，<span class="math notranslate nohighlight">\(\triangle PAC\)</span>，<span class="math notranslate nohighlight">\(\triangle PBD\)</span>，<span class="math notranslate nohighlight">\(\triangle PCD\)</span>，共 <span class="math notranslate nohighlight">\(7\)</span> 个．</p>
+<p>故选：C．</p>
+</div>
+</section>
+<section id="id10">
+<h3>平面与平面垂直的性质<a class="headerlink" href="#id10" title="Link to this heading">#</a></h3>
+<div class="note admonition">
+<p class="admonition-title">例题 71 · ★★★☆☆</p>
+<p>已知平面 <span class="math notranslate nohighlight">\(\alpha\)</span>，<span class="math notranslate nohighlight">\(\beta\)</span>，<span class="math notranslate nohighlight">\(\gamma\)</span> 两两垂直，直线 <span class="math notranslate nohighlight">\(a\)</span>，<span class="math notranslate nohighlight">\(b\)</span>，<span class="math notranslate nohighlight">\(c\)</span> 满足：<span class="math notranslate nohighlight">\(a\subset\alpha\)</span>，<span class="math notranslate nohighlight">\(b\subset\beta\)</span>，<span class="math notranslate nohighlight">\(c\subset\gamma\)</span>，则直线 <span class="math notranslate nohighlight">\(a\)</span>，<span class="math notranslate nohighlight">\(b\)</span>，<span class="math notranslate nohighlight">\(c\)</span> 不可能满足以下哪种关系</p>
+<p><strong>A.</strong> 两两垂直</p>
+<p><strong>B.</strong> 两两平行</p>
+<p><strong>C.</strong> 两两相交</p>
+<p><strong>D.</strong> 两两异面</p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> B</p>
+<p>如图，可得 <span class="math notranslate nohighlight">\(a\)</span>，<span class="math notranslate nohighlight">\(b\)</span>，<span class="math notranslate nohighlight">\(c\)</span> 可能两两垂直，且两两异面．
+<img alt="第3讲  空间中的垂直关系 · 图 324" src="_images/fig-324.png" />
+如图，可得 <span class="math notranslate nohighlight">\(a\)</span>，<span class="math notranslate nohighlight">\(b\)</span>，<span class="math notranslate nohighlight">\(c\)</span> 可能两两相交．
+<img alt="第3讲  空间中的垂直关系 · 图 325" src="_images/fig-325.png" /></p>
+<p>故选：B．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 72 · ★★★☆☆</p>
+<p>下列命题中错误的是</p>
+<p><strong>A.</strong> 如果平面 <span class="math notranslate nohighlight">\(\alpha\perp\)</span> 平面 <span class="math notranslate nohighlight">\(\gamma\)</span>，平面 <span class="math notranslate nohighlight">\(\beta\perp\)</span> 平面 <span class="math notranslate nohighlight">\(\gamma\)</span>，<span class="math notranslate nohighlight">\(\alpha\cap\beta=l\)</span>，那么 <span class="math notranslate nohighlight">\(l\perp\gamma\)</span></p>
+<p><strong>B.</strong> 如果平面 <span class="math notranslate nohighlight">\(\alpha\perp\)</span> 平面 <span class="math notranslate nohighlight">\(\beta\)</span>，那么平面 <span class="math notranslate nohighlight">\(\alpha\)</span> 内一定存在直线平行于平面 <span class="math notranslate nohighlight">\(\beta\)</span></p>
+<p><strong>C.</strong> 如果平面 <span class="math notranslate nohighlight">\(\alpha\perp\)</span> 平面 <span class="math notranslate nohighlight">\(\beta\)</span>，过 <span class="math notranslate nohighlight">\(\alpha\)</span> 与 <span class="math notranslate nohighlight">\(\beta\)</span> 交线上的点作交线的垂线，那么此垂线必垂直于 <span class="math notranslate nohighlight">\(\beta\)</span></p>
+<p><strong>D.</strong> 如果平面 <span class="math notranslate nohighlight">\(\alpha\)</span> 不垂直于平面 <span class="math notranslate nohighlight">\(\beta\)</span>，那么平面 <span class="math notranslate nohighlight">\(\alpha\)</span> 内一定不存在直线垂直于平面 <span class="math notranslate nohighlight">\(\beta\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> C</p>
+<p>A．平面 <span class="math notranslate nohighlight">\(\alpha\perp\)</span> 平面 <span class="math notranslate nohighlight">\(\gamma\)</span>，平面 <span class="math notranslate nohighlight">\(\beta\perp\)</span> 平面 <span class="math notranslate nohighlight">\(\gamma\)</span>，<span class="math notranslate nohighlight">\(\alpha\cap\beta=l\)</span>，则 <span class="math notranslate nohighlight">\(l\perp\gamma\)</span>，命题正确；</p>
+<p>B．平面 <span class="math notranslate nohighlight">\(\alpha\perp\)</span> 平面 <span class="math notranslate nohighlight">\(\beta\)</span>，不妨设 <span class="math notranslate nohighlight">\(\alpha\cap\beta=a\)</span>，作直线 <span class="math notranslate nohighlight">\(b\parallel a\)</span>，且 <span class="math notranslate nohighlight">\(b\subset\alpha\)</span>，则 <span class="math notranslate nohighlight">\(b\parallel \beta\)</span>，命题正确；</p>
+<p>C．平面 <span class="math notranslate nohighlight">\(\alpha\perp\)</span> 平面 <span class="math notranslate nohighlight">\(\beta\)</span>，过 <span class="math notranslate nohighlight">\(\alpha\)</span> 与 <span class="math notranslate nohighlight">\(\beta\)</span> 交线上的点作交线的垂线时，该垂线不一定垂直于 <span class="math notranslate nohighlight">\(\beta\)</span>，命题错误；</p>
+<p>D．假设平面 <span class="math notranslate nohighlight">\(\alpha\)</span> 内存在直线垂直于平面 <span class="math notranslate nohighlight">\(\beta\)</span>，则平面 <span class="math notranslate nohighlight">\(\alpha\)</span> 垂直于平面 <span class="math notranslate nohighlight">\(\beta\)</span>，这与已知平面 <span class="math notranslate nohighlight">\(\alpha\)</span> 与平面 <span class="math notranslate nohighlight">\(\beta\)</span> 不垂直矛盾，所以假设不成立，命题正确．</p>
+<p>故选：C．</p>
+</div>
+</section>
+</section>
+<section id="id11">
+<h2>提能力<a class="headerlink" href="#id11" title="Link to this heading">#</a></h2>
+<section id="id12">
+<h3>平面与平面垂直的性质<a class="headerlink" href="#id12" title="Link to this heading">#</a></h3>
+<div class="note admonition">
+<p class="admonition-title">例题 73 · ★★★☆☆</p>
+<p>如图所示，在四面体 <span class="math notranslate nohighlight">\(P-ABC\)</span> 中，<span class="math notranslate nohighlight">\(PB=\sqrt{13}\)</span>，平面 <span class="math notranslate nohighlight">\(PAB\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ABC\)</span>，<span class="math notranslate nohighlight">\(\angle ABC=90^{\circ}\)</span>，<span class="math notranslate nohighlight">\(BC=6\)</span>，则 <span class="math notranslate nohighlight">\(PC=\)</span>
+<img alt="第3讲  空间中的垂直关系 · 图 326" src="_images/fig-326.png" /></p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(7\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(8\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(9\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(10\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> A</p>
+<p>因为平面 <span class="math notranslate nohighlight">\(PAB\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ABC\)</span>，<span class="math notranslate nohighlight">\(\angle ABC=90^{\circ}\)</span>，又因为 <span class="math notranslate nohighlight">\(BC\subset\)</span> 平面 <span class="math notranslate nohighlight">\(ABC\)</span>，平面 <span class="math notranslate nohighlight">\(PAB\cap\)</span> 平面 <span class="math notranslate nohighlight">\(ABC=AB\)</span>，所以 <span class="math notranslate nohighlight">\(BC\perp\)</span> 平面 <span class="math notranslate nohighlight">\(PAB\)</span>．又因为 <span class="math notranslate nohighlight">\(PB\subset\)</span> 平面 <span class="math notranslate nohighlight">\(PAB\)</span>，所以 <span class="math notranslate nohighlight">\(BC\perp PB\)</span>，则在直角三角形 <span class="math notranslate nohighlight">\(PBC\)</span> 中，<span class="math notranslate nohighlight">\(PC=\sqrt{PB^2+BC^2}=\sqrt{13+36}=7\)</span>．</p>
+<p>故选：A．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 74 · ★★★☆☆</p>
+<p>在四面体 <span class="math notranslate nohighlight">\(ABCD\)</span> 中，<span class="math notranslate nohighlight">\(AB\perp AD\)</span>，<span class="math notranslate nohighlight">\(AB=AD=BC=CD=1\)</span>，且平面 <span class="math notranslate nohighlight">\(ABD\perp\)</span> 平面 <span class="math notranslate nohighlight">\(BCD\)</span>，<span class="math notranslate nohighlight">\(M\)</span> 为 <span class="math notranslate nohighlight">\(AB\)</span> 的中点，则线段 <span class="math notranslate nohighlight">\(CM\)</span> 的长为</p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(\sqrt{2}\)</span></p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(\sqrt{3}\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(\dfrac{\sqrt{3}}{2}\)</span></p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(\dfrac{\sqrt{2}}{2}\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> C
+<img alt="第3讲  空间中的垂直关系 · 图 327" src="_images/fig-327.png" />
+因为 <span class="math notranslate nohighlight">\(AB\perp AD\)</span>，<span class="math notranslate nohighlight">\(AB=AD=1\)</span>，所以 <span class="math notranslate nohighlight">\(BD=\sqrt{2}\)</span>．又因为 <span class="math notranslate nohighlight">\(BC=CD=1\)</span>，所以 <span class="math notranslate nohighlight">\(BC\perp CD\)</span>．过点 <span class="math notranslate nohighlight">\(M\)</span> 作 <span class="math notranslate nohighlight">\(MN\perp BD\)</span> 交 <span class="math notranslate nohighlight">\(BD\)</span> 于点 <span class="math notranslate nohighlight">\(N\)</span>，连结 <span class="math notranslate nohighlight">\(NC\)</span>，<span class="math notranslate nohighlight">\(MC\)</span>．因为平面 <span class="math notranslate nohighlight">\(ABD\perp\)</span> 平面 <span class="math notranslate nohighlight">\(BCD\)</span>，平面 <span class="math notranslate nohighlight">\(ABD\cap\)</span> 平面 <span class="math notranslate nohighlight">\(BCD=BD\)</span>，<span class="math notranslate nohighlight">\(MN\perp BD\)</span>，所以 <span class="math notranslate nohighlight">\(MN\perp\)</span> 平面 <span class="math notranslate nohighlight">\(BCD\)</span>，所以 <span class="math notranslate nohighlight">\(MN\perp NC\)</span>．因为 <span class="math notranslate nohighlight">\(AB=AD=1\)</span>，<span class="math notranslate nohighlight">\(BC=CD=1\)</span>，<span class="math notranslate nohighlight">\(M\)</span> 为 <span class="math notranslate nohighlight">\(AB\)</span> 的中点，取 <span class="math notranslate nohighlight">\(BD\)</span> 中点 <span class="math notranslate nohighlight">\(E\)</span>，连接 <span class="math notranslate nohighlight">\(CE\)</span>，在 <span class="math notranslate nohighlight">\(\text{Rt}\triangle ABD\)</span> 和 <span class="math notranslate nohighlight">\(\text{Rt}\triangle CEN\)</span> 中，计算得</p>
+<div class="math notranslate nohighlight">
+\[
+MN=\frac{\sqrt{2}}{4}\text{，}\quad CN=\sqrt{\left(\frac{\sqrt{2}}{2}\right)^2+\left(\frac{\sqrt{2}}{4}\right)^2}=\sqrt{\frac{5}{8}}\text{，}
+\]</div>
+<p>所以 <span class="math notranslate nohighlight">\(CM=\sqrt{MN^2+CN^2}=\dfrac{\sqrt{3}}{2}\)</span>．</p>
+<p>故选：C．</p>
+</div>
+</section>
+<section id="id13">
+<h3>平面与平面垂直的判定<a class="headerlink" href="#id13" title="Link to this heading">#</a></h3>
+<div class="note admonition">
+<p class="admonition-title">例题 75 · ★★★☆☆</p>
+<p>如图，以等腰直角三角形 <span class="math notranslate nohighlight">\(ABC\)</span> 的斜边 <span class="math notranslate nohighlight">\(BC\)</span> 上的高 <span class="math notranslate nohighlight">\(AD\)</span> 为折痕，把 <span class="math notranslate nohighlight">\(\triangle ABD\)</span> 和 <span class="math notranslate nohighlight">\(\triangle ACD\)</span> 折成互相垂直的两个平面后，某学生得出下列四个结论．</p>
+<p>①  <span class="math notranslate nohighlight">\(BD\perp AC\)</span>；</p>
+<p>②  <span class="math notranslate nohighlight">\(\triangle BAC\)</span> 是等边三角形；</p>
+<p>③  三棱锥 <span class="math notranslate nohighlight">\(D-ABC\)</span> 是正三棱锥；</p>
+<p>④  平面 <span class="math notranslate nohighlight">\(ADC\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ABC\)</span>．</p>
+<p>其中正确的是
+<img alt="第3讲  空间中的垂直关系 · 图 328" src="_images/fig-328.png" /></p>
+<p><strong>A.</strong> ①②④</p>
+<p><strong>B.</strong> ①②③</p>
+<p><strong>C.</strong> ②③④</p>
+<p><strong>D.</strong> ①③④</p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> B</p>
+<p>设 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 的腰为 <span class="math notranslate nohighlight">\(a\)</span>，则斜边 <span class="math notranslate nohighlight">\(BC=\sqrt{2}a\)</span>．</p>
+<p>①<span class="math notranslate nohighlight">\(\because D\)</span> 为 <span class="math notranslate nohighlight">\(BC\)</span> 的中点，<span class="math notranslate nohighlight">\(\therefore AD\perp BC\)</span>，又平面 <span class="math notranslate nohighlight">\(ABD\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ACD\)</span>，平面 <span class="math notranslate nohighlight">\(ABD\cap\)</span> 平面 <span class="math notranslate nohighlight">\(ACD=AD\)</span>，<span class="math notranslate nohighlight">\(BD\perp AD\)</span>，<span class="math notranslate nohighlight">\(BD\subset\)</span> 平面 <span class="math notranslate nohighlight">\(ABD\)</span>，<span class="math notranslate nohighlight">\(\therefore BD\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ADC\)</span>，又 <span class="math notranslate nohighlight">\(AC\subset\)</span> 平面 <span class="math notranslate nohighlight">\(ADC\)</span>，<span class="math notranslate nohighlight">\(\therefore BD\perp AC\)</span>，故①正确；</p>
+<p>②由①知，<span class="math notranslate nohighlight">\(BD\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ADC\)</span>，<span class="math notranslate nohighlight">\(CD\subset\)</span> 平面 <span class="math notranslate nohighlight">\(ADC\)</span>，<span class="math notranslate nohighlight">\(\therefore BD\perp CD\)</span>，又 <span class="math notranslate nohighlight">\(BD=CD=\dfrac{\sqrt{2}}{2}a\)</span>，<span class="math notranslate nohighlight">\(\therefore\)</span> 由勾股定理得 <span class="math notranslate nohighlight">\(BC=\sqrt{2}\cdot\dfrac{\sqrt{2}}{2}a=a\)</span>，又 <span class="math notranslate nohighlight">\(\because AB=AC=a\)</span>，<span class="math notranslate nohighlight">\(\therefore \triangle ABC\)</span> 是等边三角形，故②正确；</p>
+<p>③<span class="math notranslate nohighlight">\(\because \triangle ABC\)</span> 是等边三角形，<span class="math notranslate nohighlight">\(DA=DB=DC\)</span>，<span class="math notranslate nohighlight">\(\therefore\)</span> 三棱锥 <span class="math notranslate nohighlight">\(D-ABC\)</span> 是正三棱锥，故③正确；</p>
+<p>④<span class="math notranslate nohighlight">\(\because \triangle ADC\)</span> 为等腰直角三角形，取斜边 <span class="math notranslate nohighlight">\(AC\)</span> 的中点 <span class="math notranslate nohighlight">\(F\)</span>，则 <span class="math notranslate nohighlight">\(DF\perp AC\)</span>，又 <span class="math notranslate nohighlight">\(\triangle ABC\)</span> 为等边三角形，连接 <span class="math notranslate nohighlight">\(BF\)</span>，则 <span class="math notranslate nohighlight">\(BF\perp AC\)</span>，<span class="math notranslate nohighlight">\(\therefore \angle BFD\)</span> 为平面 <span class="math notranslate nohighlight">\(ADC\)</span> 与平面 <span class="math notranslate nohighlight">\(ABC\)</span> 的二面角的平面角，由 <span class="math notranslate nohighlight">\(BD\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ADC\)</span> 可知，<span class="math notranslate nohighlight">\(\angle BDF\)</span> 为直角，<span class="math notranslate nohighlight">\(\angle BFD\)</span> 不是直角，故平面 <span class="math notranslate nohighlight">\(ADC\)</span> 与平面 <span class="math notranslate nohighlight">\(ABC\)</span> 不垂直，故④错误．</p>
+<p>综上所述，正确的结论是①②③．</p>
+<p>故选：B．</p>
+</div>
+</section>
+<section id="id14">
+<h3>直线与直线的垂直<a class="headerlink" href="#id14" title="Link to this heading">#</a></h3>
+<div class="note admonition">
+<p class="admonition-title">例题 76 · ★★★☆☆</p>
+<p>如图所示，四边形 <span class="math notranslate nohighlight">\(ABCD\)</span> 中，<span class="math notranslate nohighlight">\(AD\parallel BC\)</span>，<span class="math notranslate nohighlight">\(AD=AB\)</span>，<span class="math notranslate nohighlight">\(\angle BAD=\angle BDC=90^{\circ}\)</span>，将 <span class="math notranslate nohighlight">\(\triangle ABD\)</span> 沿 <span class="math notranslate nohighlight">\(BD\)</span> 折起，使平面 <span class="math notranslate nohighlight">\(ABD\perp\)</span> 平面 <span class="math notranslate nohighlight">\(BCD\)</span>，构成三棱锥 <span class="math notranslate nohighlight">\(A-BCD\)</span>，则在三棱锥 <span class="math notranslate nohighlight">\(A-BCD\)</span> 中，下列说法不正确的是
+<img alt="第3讲  空间中的垂直关系 · 图 329" src="_images/fig-329.png" /></p>
+<p><strong>A.</strong> 直线 <span class="math notranslate nohighlight">\(BC\perp\)</span> 直线 <span class="math notranslate nohighlight">\(AD\)</span></p>
+<p><strong>B.</strong> 直线 <span class="math notranslate nohighlight">\(CD\perp\)</span> 直线 <span class="math notranslate nohighlight">\(AB\)</span></p>
+<p><strong>C.</strong> 直线 <span class="math notranslate nohighlight">\(CD\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ABD\)</span></p>
+<p><strong>D.</strong> 平面 <span class="math notranslate nohighlight">\(ACD\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ABD\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> A
+<img alt="第3讲  空间中的垂直关系 · 图 330" src="_images/fig-330.png" />
+取 <span class="math notranslate nohighlight">\(BD\)</span> 的中点 <span class="math notranslate nohighlight">\(E\)</span>．连接 <span class="math notranslate nohighlight">\(AE\)</span>，则 <span class="math notranslate nohighlight">\(AE\perp BD\)</span>．<span class="math notranslate nohighlight">\(\because\)</span> 平面 <span class="math notranslate nohighlight">\(ABD\perp\)</span> 平面 <span class="math notranslate nohighlight">\(BCD\)</span>，<span class="math notranslate nohighlight">\(AE\subset\)</span> 平面 <span class="math notranslate nohighlight">\(BCD\)</span>，<span class="math notranslate nohighlight">\(\therefore AE\perp\)</span> 平面 <span class="math notranslate nohighlight">\(BCD\)</span>，又 <span class="math notranslate nohighlight">\(BC\subset\)</span> 平面 <span class="math notranslate nohighlight">\(BCD\)</span>，<span class="math notranslate nohighlight">\(\therefore AE\perp BC\)</span>，假设 <span class="math notranslate nohighlight">\(BC\perp AD\)</span>，因为 <span class="math notranslate nohighlight">\(AD\)</span> 与 <span class="math notranslate nohighlight">\(AE\)</span> 交于 <span class="math notranslate nohighlight">\(E\)</span>，<span class="math notranslate nohighlight">\(\therefore BC\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ABD\)</span>，又 <span class="math notranslate nohighlight">\(BD\subset\)</span> 平面 <span class="math notranslate nohighlight">\(BCD\)</span>，<span class="math notranslate nohighlight">\(\therefore BC\perp BD\)</span>，这与 <span class="math notranslate nohighlight">\(\angle BDC=90^{\circ}\)</span> 相矛盾，故假设不成立，即直线 <span class="math notranslate nohighlight">\(BC\perp\)</span> 直线 <span class="math notranslate nohighlight">\(AD\)</span> 不成立．</p>
+<p>故选：A．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 77 · ★★★★☆</p>
+<p>已知矩形 <span class="math notranslate nohighlight">\(ABCD\)</span>，<span class="math notranslate nohighlight">\(AB=1\)</span>，<span class="math notranslate nohighlight">\(BC=\sqrt{2}\)</span>，将 <span class="math notranslate nohighlight">\(\triangle ABD\)</span> 沿矩形的对角线 <span class="math notranslate nohighlight">\(BD\)</span> 所在的直线进行翻折，在翻折过程中</p>
+<p><strong>A.</strong> 存在某个位置，使得直线 <span class="math notranslate nohighlight">\(AC\)</span> 与直线 <span class="math notranslate nohighlight">\(BD\)</span> 垂直</p>
+<p><strong>B.</strong> 存在某个位置，使得直线 <span class="math notranslate nohighlight">\(AB\)</span> 与直线 <span class="math notranslate nohighlight">\(CD\)</span> 垂直</p>
+<p><strong>C.</strong> 存在某个位置，使得直线 <span class="math notranslate nohighlight">\(AD\)</span> 与直线 <span class="math notranslate nohighlight">\(BC\)</span> 垂直</p>
+<p><strong>D.</strong> 对任意位置，三对直线“<span class="math notranslate nohighlight">\(AC\)</span> 与 <span class="math notranslate nohighlight">\(BD\)</span>”，“<span class="math notranslate nohighlight">\(AB\)</span> 与 <span class="math notranslate nohighlight">\(CD\)</span>”，“<span class="math notranslate nohighlight">\(AD\)</span> 与 <span class="math notranslate nohighlight">\(BC\)</span>”均不垂直</p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> B</p>
+<p>作 <span class="math notranslate nohighlight">\(AE\perp BD\)</span>，<span class="math notranslate nohighlight">\(CF\perp BD\)</span>，依题意，<span class="math notranslate nohighlight">\(AB=1\)</span>，<span class="math notranslate nohighlight">\(BC=\sqrt{2}\)</span>，<span class="math notranslate nohighlight">\(AE=CF=\dfrac{\sqrt{6}}{3}\)</span>，<span class="math notranslate nohighlight">\(BE=EF=FD=\dfrac{\sqrt{3}}{3}\)</span>．</p>
+<p>A．若存在某个位置，使得直线 <span class="math notranslate nohighlight">\(AC\)</span> 与直线 <span class="math notranslate nohighlight">\(BD\)</span> 垂直，则 <span class="math notranslate nohighlight">\(\because BD\perp AE\)</span>，<span class="math notranslate nohighlight">\(\therefore BD\perp\)</span> 平面 <span class="math notranslate nohighlight">\(AEC\)</span>，从而 <span class="math notranslate nohighlight">\(BD\perp EC\)</span>，这与已知矛盾，排除 A；</p>
+<p>B．若存在某个位置，使得直线 <span class="math notranslate nohighlight">\(AB\)</span> 与直线 <span class="math notranslate nohighlight">\(CD\)</span> 垂直，则 <span class="math notranslate nohighlight">\(CD\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ABC\)</span>，平面 <span class="math notranslate nohighlight">\(ABC\perp\)</span> 平面 <span class="math notranslate nohighlight">\(BCD\)</span>．取 <span class="math notranslate nohighlight">\(BC\)</span> 中点 <span class="math notranslate nohighlight">\(M\)</span>，连接 <span class="math notranslate nohighlight">\(ME\)</span>，则 <span class="math notranslate nohighlight">\(ME\perp BD\)</span>，<span class="math notranslate nohighlight">\(\therefore \angle AEM\)</span> 就是二面角 <span class="math notranslate nohighlight">\(A-BD-C\)</span> 的平面角，此角显然存在，即当 <span class="math notranslate nohighlight">\(A\)</span> 在底面上的射影位于 <span class="math notranslate nohighlight">\(BC\)</span> 的中点时，直线 <span class="math notranslate nohighlight">\(AB\)</span> 与直线 <span class="math notranslate nohighlight">\(CD\)</span> 垂直，故 B 正确；</p>
+<p>C．若存在某个位置，使得直线 <span class="math notranslate nohighlight">\(AD\)</span> 与直线 <span class="math notranslate nohighlight">\(BC\)</span> 垂直，则 <span class="math notranslate nohighlight">\(BC\perp\)</span> 平面 <span class="math notranslate nohighlight">\(ACD\)</span>，从而平面 <span class="math notranslate nohighlight">\(ACD\perp\)</span> 平面 <span class="math notranslate nohighlight">\(BCD\)</span>，即 <span class="math notranslate nohighlight">\(A\)</span> 在底面 <span class="math notranslate nohighlight">\(BCD\)</span> 上的射影应位于线段 <span class="math notranslate nohighlight">\(CD\)</span> 上，这是不可能的，排除 C；</p>
+<p>D．由上所述，可排除 D．</p>
+<p>故选：B．</p>
+</div>
+<div class="note admonition">
+<p class="admonition-title">例题 78 · ★★★★☆</p>
+<p>如图，在直二面角 <span class="math notranslate nohighlight">\(A-BD-C\)</span> 中，<span class="math notranslate nohighlight">\(\triangle ABD\)</span>，<span class="math notranslate nohighlight">\(\triangle CBD\)</span> 均是以 <span class="math notranslate nohighlight">\(BD\)</span> 为斜边的等腰直角三角形，取 <span class="math notranslate nohighlight">\(AD\)</span> 的中点 <span class="math notranslate nohighlight">\(E\)</span>，将 <span class="math notranslate nohighlight">\(\triangle ABE\)</span> 沿 <span class="math notranslate nohighlight">\(BE\)</span> 翻折到 <span class="math notranslate nohighlight">\(\triangle A_1BE\)</span>，在翻折过程中，下列不可能成立的是
+<img alt="第3讲  空间中的垂直关系 · 图 331" src="_images/fig-331.png" /></p>
+<p><strong>A.</strong> <span class="math notranslate nohighlight">\(BC\)</span> 与平面 <span class="math notranslate nohighlight">\(A_1BE\)</span> 内某直线平行</p>
+<p><strong>B.</strong> <span class="math notranslate nohighlight">\(CD\parallel\)</span> 平面 <span class="math notranslate nohighlight">\(A_1BE\)</span></p>
+<p><strong>C.</strong> <span class="math notranslate nohighlight">\(BC\)</span> 与平面 <span class="math notranslate nohighlight">\(A_1BE\)</span> 内某直线垂直</p>
+<p><strong>D.</strong> <span class="math notranslate nohighlight">\(BC\perp A_1B\)</span></p>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">解答</p>
+<p><strong>答案：</strong> D
+<img alt="第3讲  空间中的垂直关系 · 图 332" src="_images/fig-332.png" />
+连结 <span class="math notranslate nohighlight">\(CE\)</span>，当平面 <span class="math notranslate nohighlight">\(A_1BE\)</span> 与平面 <span class="math notranslate nohighlight">\(BCE\)</span> 重合时，<span class="math notranslate nohighlight">\(BC\subset\)</span> 平面 <span class="math notranslate nohighlight">\(A_1BE\)</span>，<span class="math notranslate nohighlight">\(\therefore\)</span> 平面 <span class="math notranslate nohighlight">\(A_1BE\)</span> 内必存在与 <span class="math notranslate nohighlight">\(BC\)</span> 平行和垂直的直线，故 A、C 可能成立．在平面 <span class="math notranslate nohighlight">\(BCD\)</span> 内，过 <span class="math notranslate nohighlight">\(B\)</span> 作 <span class="math notranslate nohighlight">\(CD\)</span> 的平行线 <span class="math notranslate nohighlight">\(BF\)</span>，使得 <span class="math notranslate nohighlight">\(BF=CD\)</span>，连结 <span class="math notranslate nohighlight">\(EF\)</span>，<span class="math notranslate nohighlight">\(FC\)</span>，则当平面 <span class="math notranslate nohighlight">\(A_1BE\)</span> 与平面 <span class="math notranslate nohighlight">\(BEF\)</span> 重合时，<span class="math notranslate nohighlight">\(BF\subset\)</span> 平面 <span class="math notranslate nohighlight">\(A_1BE\)</span>，故平面 <span class="math notranslate nohighlight">\(A_1BE\)</span> 内存在与 <span class="math notranslate nohighlight">\(BF\)</span> 平行的直线，即平面 <span class="math notranslate nohighlight">\(A_1BE\)</span> 内存在与 <span class="math notranslate nohighlight">\(CD\)</span> 平行的直线，<span class="math notranslate nohighlight">\(\therefore CD\parallel\)</span> 平面 <span class="math notranslate nohighlight">\(A_1BE\)</span>，故 B 可能成立．综上所述，排除 A、B、C．</p>
+<p>故选：D．</p>
+</div>
+</section>
+</section>
+</section>
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="Chapter42Section02.html"
+       title="上一页">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">上一页</p>
+        <p class="prev-next-title">第2讲  空间中的平行关系</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="Chapter42Section04.html"
+       title="下一页">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">下一页</p>
+        <p class="prev-next-title">第4讲  空间中的夹角与距离</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> 目录
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">夯基础</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">直线与平面垂直</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">平面与平面垂直判定</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id5">直线与直线垂直</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id6">刷中档</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id7">由点线面位置关系判定结论</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id8">直线与平面垂直</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id9">直线与直线垂直</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id10">平面与平面垂直的性质</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id11">提能力</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id12">平面与平面垂直的性质</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id13">平面与平面垂直的判定</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id14">直线与直线的垂直</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+作者： Shichien
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright Shichien · CC BY-NC-SA 4.0.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
