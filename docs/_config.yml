@@ -1,0 +1,38 @@
+title: 初高中数学讲义
+author: Shichien
+copyright: Shichien · CC BY-NC-SA 4.0
+only_build_toc_files: true
+execute:
+  execute_notebooks: 'off'
+repository:
+  url: https://github.com/Shichien/SeniorMath
+  branch: online
+  path_to_book: docs
+parse:
+  myst_enable_extensions: [amsmath, colon_fence, deflist, dollarmath, html_image]
+sphinx:
+  config:
+    language: zh_CN
+    html_static_path: ['_static']
+    html_css_files: [reader.css]
+    html_js_files: [reader.js]
+    html_show_sourcelink: false
+    extensions: [myst_nb, jupyter_book, sphinx_comments, sphinx_external_toc, sphinx_book_theme, sphinx_design]
+    mathjax_path: tex-svg-full.js
+    mathjax3_config:
+      svg:
+        fontCache: local
+      options:
+        enableMenu: false
+    html_context:
+      default_mode: auto
+    html_favicon: images/cover.svg
+    html_theme_options:
+      use_download_button: true
+      use_repository_button: true
+      use_edit_page_button: true
+      repository_url: https://github.com/Shichien/SeniorMath
+      repository_branch: online
+      path_to_docs: docs
+      show_toc_level: 2
+      navigation_with_keys: true

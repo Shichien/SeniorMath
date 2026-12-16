@@ -1,0 +1,333 @@
+format: jb-book
+root: intro
+parts:
+- caption: 初中数学
+  chapters:
+  - file: Chapter01
+  - file: Chapter02
+  - file: Chapter03
+  - file: Chapter04
+    sections:
+    - file: Chapter04Section01
+    - file: Chapter04Section02
+  - file: Chapter05
+    sections:
+    - file: Chapter05Section01
+    - file: Chapter05Section02
+    - file: Chapter05Section03
+    - file: Chapter05Section04
+    - file: Chapter05Section05
+    - file: Chapter05Section06
+    - file: Chapter05Section07
+    - file: Chapter05Section08
+    - file: Chapter05Section09
+    - file: Chapter05Section10
+    - file: Chapter05Section11
+    - file: Chapter05Section12
+    - file: Chapter05Section13
+    - file: Chapter05Section14
+  - file: Chapter06
+    sections:
+    - file: Chapter06Section01
+    - file: Chapter06Section02
+    - file: Chapter06Section03
+    - file: Chapter06Section04
+    - file: Chapter06Section05
+    - file: Chapter06Section06
+    - file: Chapter06Section07
+    - file: Chapter06Section08
+  - file: Chapter07
+    sections:
+    - file: Chapter07Section01
+    - file: Chapter07Section02
+    - file: Chapter07Section03
+    - file: Chapter07Section04
+    - file: Chapter07Section05
+    - file: Chapter07Section06
+    - file: Chapter07Section07
+    - file: Chapter07Section08
+    - file: Chapter07Section09
+    - file: Chapter07Section10
+    - file: Chapter07Section11
+    - file: Chapter07Section12
+    - file: Chapter07Section13
+    - file: Chapter07Section14
+    - file: Chapter07Section15
+    - file: Chapter07Section16
+    - file: Chapter07Section17
+    - file: Chapter07Section18
+    - file: Chapter07Section19
+    - file: Chapter07Section20
+    - file: Chapter07Section21
+    - file: Chapter07Section22
+    - file: Chapter07Section23
+    - file: Chapter07Section24
+    - file: Chapter07Section25
+    - file: Chapter07Section26
+    - file: Chapter07Section27
+  - file: Chapter08
+    sections:
+    - file: Chapter08Section01
+    - file: Chapter08Section02
+    - file: Chapter08Section03
+    - file: Chapter08Section04
+    - file: Chapter08Section05
+    - file: Chapter08Section06
+  - file: Chapter09
+    sections:
+    - file: Chapter09Section01
+    - file: Chapter09Section02
+    - file: Chapter09Section03
+    - file: Chapter09Section04
+    - file: Chapter09Section05
+    - file: Chapter09Section06
+    - file: Chapter09Section07
+    - file: Chapter09Section08
+    - file: Chapter09Section09
+    - file: Chapter09Section10
+    - file: Chapter09Section11
+    - file: Chapter09Section12
+    - file: Chapter09Section13
+    - file: Chapter09Section14
+    - file: Chapter09Section15
+    - file: Chapter09Section16
+    - file: Chapter09Section17
+    - file: Chapter09Section18
+    - file: Chapter09Section19
+    - file: Chapter09Section20
+    - file: Chapter09Section21
+  - file: Chapter10
+    sections:
+    - file: Chapter10Section01
+    - file: Chapter10Section02
+    - file: Chapter10Section03
+    - file: Chapter10Section04
+    - file: Chapter10Section05
+    - file: Chapter10Section06
+  - file: Chapter11
+    sections:
+    - file: Chapter11Section01
+    - file: Chapter11Section02
+    - file: Chapter11Section03
+    - file: Chapter11Section04
+    - file: Chapter11Section05
+    - file: Chapter11Section06
+    - file: Chapter11Section07
+    - file: Chapter11Section08
+  - file: Chapter12
+    sections:
+    - file: Chapter12Section01
+    - file: Chapter12Section02
+    - file: Chapter12Section03
+    - file: Chapter12Section04
+    - file: Chapter12Section05
+    - file: Chapter12Section06
+    - file: Chapter12Section07
+    - file: Chapter12Section08
+    - file: Chapter12Section09
+    - file: Chapter12Section10
+    - file: Chapter12Section11
+    - file: Chapter12Section12
+    - file: Chapter12Section13
+  - file: Chapter13
+    sections:
+    - file: Chapter13Section01
+    - file: Chapter13Section02
+- caption: 高中数学
+  chapters:
+  - file: Chapter14
+    sections:
+    - file: Chapter14Section01
+    - file: Chapter14Section02
+    - file: Chapter14Section03
+    - file: Chapter14Section04
+  - file: Chapter15
+    sections:
+    - file: Chapter15Section01
+    - file: Chapter15Section02
+    - file: Chapter15Section03
+    - file: Chapter15Section04
+    - file: Chapter15Section05
+    - file: Chapter15Section06
+    - file: Chapter15Section07
+    - file: Chapter15Section08
+    - file: Chapter15Section09
+    - file: Chapter15Section10
+  - file: Chapter16
+    sections:
+    - file: Chapter16Section01
+    - file: Chapter16Section02
+    - file: Chapter16Section03
+    - file: Chapter16Section04
+    - file: Chapter16Section05
+    - file: Chapter16Section06
+    - file: Chapter16Section07
+    - file: Chapter16Section08
+  - file: Chapter17
+  - file: Chapter18
+    sections:
+    - file: Chapter18Section01
+    - file: Chapter18Section02
+    - file: Chapter18Section03
+  - file: Chapter19
+    sections:
+    - file: Chapter19Section01
+    - file: Chapter19Section02
+    - file: Chapter19Section03
+    - file: Chapter19Section04
+    - file: Chapter19Section05
+    - file: Chapter19Section06
+    - file: Chapter19Section07
+    - file: Chapter19Section08
+    - file: Chapter19Section09
+    - file: Chapter19Section10
+  - file: Chapter20
+    sections:
+    - file: Chapter20Section01
+    - file: Chapter20Section02
+    - file: Chapter20Section03
+    - file: Chapter20Section04
+    - file: Chapter20Section05
+    - file: Chapter20Section06
+    - file: Chapter20Section07
+    - file: Chapter20Section08
+    - file: Chapter20Section09
+    - file: Chapter20Section10
+    - file: Chapter20Section11
+  - file: Chapter21
+    sections:
+    - file: Chapter21Section01
+    - file: Chapter21Section02
+    - file: Chapter21Section03
+    - file: Chapter21Section04
+    - file: Chapter21Section05
+    - file: Chapter21Section06
+    - file: Chapter21Section07
+  - file: Chapter22
+    sections:
+    - file: Chapter22Section01
+    - file: Chapter22Section02
+    - file: Chapter22Section03
+    - file: Chapter22Section04
+    - file: Chapter22Section05
+  - file: Chapter23
+    sections:
+    - file: Chapter23Section01
+    - file: Chapter23Section02
+    - file: Chapter23Section03
+    - file: Chapter23Section04
+    - file: Chapter23Section05
+  - file: Chapter24
+    sections:
+    - file: Chapter24Section01
+    - file: Chapter24Section02
+    - file: Chapter24Section03
+    - file: Chapter24Section04
+    - file: Chapter24Section05
+    - file: Chapter24Section06
+    - file: Chapter24Section07
+    - file: Chapter24Section08
+    - file: Chapter24Section09
+    - file: Chapter24Section10
+    - file: Chapter24Section11
+    - file: Chapter24Section12
+  - file: Chapter25
+    sections:
+    - file: Chapter25Section01
+    - file: Chapter25Section02
+    - file: Chapter25Section03
+    - file: Chapter25Section04
+    - file: Chapter25Section05
+    - file: Chapter25Section06
+    - file: Chapter25Section07
+  - file: Chapter26
+    sections:
+    - file: Chapter26Section01
+    - file: Chapter26Section02
+    - file: Chapter26Section03
+  - file: Chapter27
+    sections:
+    - file: Chapter27Section01
+    - file: Chapter27Section02
+    - file: Chapter27Section03
+  - file: Chapter28
+  - file: Chapter29
+    sections:
+    - file: Chapter29Section01
+    - file: Chapter29Section02
+    - file: Chapter29Section03
+    - file: Chapter29Section04
+    - file: Chapter29Section05
+    - file: Chapter29Section06
+    - file: Chapter29Section07
+    - file: Chapter29Section08
+    - file: Chapter29Section09
+    - file: Chapter29Section10
+    - file: Chapter29Section11
+    - file: Chapter29Section12
+    - file: Chapter29Section13
+    - file: Chapter29Section14
+  - file: Chapter30
+    sections:
+    - file: Chapter30Section01
+    - file: Chapter30Section02
+  - file: Chapter31
+    sections:
+    - file: Chapter31Section01
+    - file: Chapter31Section02
+    - file: Chapter31Section03
+    - file: Chapter31Section04
+  - file: Chapter32
+    sections:
+    - file: Chapter32Section01
+  - file: Chapter33
+    sections:
+    - file: Chapter33Section01
+    - file: Chapter33Section02
+    - file: Chapter33Section03
+    - file: Chapter33Section04
+    - file: Chapter33Section05
+    - file: Chapter33Section06
+    - file: Chapter33Section07
+  - file: Chapter34
+    sections:
+    - file: Chapter34Section01
+    - file: Chapter34Section02
+  - file: Chapter35
+    sections:
+    - file: Chapter35Section01
+    - file: Chapter35Section02
+  - file: Chapter36
+    sections:
+    - file: Chapter36Section01
+  - file: Chapter37
+    sections:
+    - file: Chapter37Section01
+    - file: Chapter37Section02
+  - file: Chapter38
+  - file: Chapter39
+    sections:
+    - file: Chapter39Section01
+  - file: Chapter40
+    sections:
+    - file: Chapter40Section01
+  - file: Chapter41
+    sections:
+    - file: Chapter41Section01
+    - file: Chapter41Section02
+    - file: Chapter41Section03
+    - file: Chapter41Section04
+    - file: Chapter41Section05
+    - file: Chapter41Section06
+    - file: Chapter41Section07
+- caption: 专题训练
+  chapters:
+  - file: Chapter42
+    sections:
+    - file: Chapter42Section01
+    - file: Chapter42Section02
+    - file: Chapter42Section03
+    - file: Chapter42Section04
+    - file: Chapter42Section05
+    - file: Chapter42Section06
+    - file: Chapter42Section07

@@ -1,0 +1,25 @@
+# 相似三角形
+
+## 本章目录
+
+- [9.1　比例](Chapter09Section01.md)
+- [9.2　比例线段与黄金比例](Chapter09Section02.md)
+- [9.3　面积法](Chapter09Section03.md)
+- [9.4　平行线分线段成比例](Chapter09Section04.md)
+- [9.5　三角形一边的平行线](Chapter09Section05.md)
+- [9.6　梯形中的比例线段](Chapter09Section06.md)
+- [9.7　三平行模型](Chapter09Section07.md)
+- [9.8　三角形内接矩形](Chapter09Section08.md)
+- [9.9　线束定理](Chapter09Section09.md)
+- [9.10　三角形的重心](Chapter09Section10.md)
+- [9.11　角平分线定理](Chapter09Section11.md)
+- [9.12　*梅涅劳斯定理](Chapter09Section12.md)
+- [9.13　*塞瓦定理](Chapter09Section13.md)
+- [9.14　相似三角形的判定](Chapter09Section14.md)
+- [9.15　相似三角形的性质](Chapter09Section15.md)
+- [9.16　隐圆与相似](Chapter09Section16.md)
+- [9.17　三角形的垂心](Chapter09Section17.md)
+- [9.18　一线三等角](Chapter09Section18.md)
+- [9.19　旋转相似](Chapter09Section19.md)
+- [9.20　射影定理](Chapter09Section20.md)
+- [9.21　实数与向量相乘与向量的线性运算](Chapter09Section21.md)

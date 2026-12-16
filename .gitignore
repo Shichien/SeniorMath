@@ -324,3 +324,4 @@ __pycache__/
 .venv/
 book/node_modules/
 production/
+docs/_build/

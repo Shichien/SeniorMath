@@ -1,5 +1,8 @@
 ![SeniorMath · 初高中数学讲义，椭圆上的点到两个焦点的距离之和为定值](assets/seniormath.svg)
 
+[在线阅读初高中数学讲义](https://shichien.github.io/SeniorMath/)　·　[Markdown 源码](docs/intro.md)　·　[编辑与构建](book/README.md)
+
+
 <p align="center">
   <strong><a href="main.pdf">阅读完整讲义</a>　·　<a href="CONTENTS.md">搜索知识点</a>　·　<a href="assets/contents/large-toc.pdf">大字双栏目录</a>　·　<a href="#讲义预览">看样张</a></strong>
 </p>
